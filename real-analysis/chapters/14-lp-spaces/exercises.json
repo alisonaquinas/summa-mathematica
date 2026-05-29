@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:14-lp-spaces-1",
       "difficulty": "routine",
-      "prompt": "Prove ||cf||_p=|c|||f||_p.",
-      "originality_signature": "14-lp-spaces-1-specific-remediation-2026-05-26",
+      "prompt": "Show that Lp norm zero implies the function is zero almost everywhere.",
+      "originality_signature": "14-lp-spaces-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:14-lp-spaces-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:14-lp-spaces-2",
-      "difficulty": "medium",
-      "prompt": "Show norm zero implies f=0 a.e.",
-      "originality_signature": "14-lp-spaces-2-specific-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "Compute the Lp norm of the indicator 1_[0,a] on the interval [0,1].",
+      "originality_signature": "14-lp-spaces-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:14-lp-spaces-2"
     },
     {
       "type": "medium",
       "anchor": "exr:14-lp-spaces-3",
       "difficulty": "medium",
-      "prompt": "Use Holder to prove fg is integrable.",
-      "originality_signature": "14-lp-spaces-3-specific-remediation-2026-05-26",
+      "prompt": "State Holder inequality with conjugate exponents and the required Lp memberships.",
+      "originality_signature": "14-lp-spaces-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:14-lp-spaces-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:14-lp-spaces-4",
-      "difficulty": "challenge",
-      "prompt": "Give an infinite-measure warning for Lq subset Lp.",
-      "originality_signature": "14-lp-spaces-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Use Holder inequality to prove the finite-measure Lp-to-Lq inclusion.",
+      "originality_signature": "14-lp-spaces-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:14-lp-spaces-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:14-lp-spaces-5",
-      "difficulty": "challenge",
-      "prompt": "Explain why completeness is about equivalence classes.",
-      "originality_signature": "14-lp-spaces-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Explain why Lp uses equivalence classes.",
+      "originality_signature": "14-lp-spaces-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:14-lp-spaces-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:14-lp-spaces-6",
+      "difficulty": "challenge",
+      "prompt": "Outline the proof of Minkowski inequality from Holder inequality.",
+      "originality_signature": "14-lp-spaces-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:14-lp-spaces-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:14-lp-spaces-7",
+      "difficulty": "challenge",
+      "prompt": "Give an infinite-measure counterexample to Lp subset Lq.",
+      "originality_signature": "14-lp-spaces-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:14-lp-spaces-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:14-lp-spaces-8",
+      "difficulty": "challenge",
+      "prompt": "Outline the Riesz-Fischer completeness proof for Lp spaces.",
+      "originality_signature": "14-lp-spaces-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:14-lp-spaces-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:14-lp-spaces-1",
       "exercise_anchor": "exr:14-lp-spaces-1",
-      "solution": "Pull |c|^p out of the integral."
+      "solution": "If ||f||_p=0, then int |f|^p=0. Each set {|f|>1/n} must have measure zero, and {|f|>0} is their countable union, so f=0 almost everywhere."
     },
     {
       "anchor": "sol:14-lp-spaces-2",
       "exercise_anchor": "exr:14-lp-spaces-2",
-      "solution": "Use sets {|f|>1/n}."
+      "solution": "The p-th power of the norm is int_0^1 1_[0,a] dx = a. Taking p-th roots gives ||1_[0,a]||_p = a^{1/p}."
     },
     {
       "anchor": "sol:14-lp-spaces-3",
       "exercise_anchor": "exr:14-lp-spaces-3",
-      "solution": "Holder bounds int |fg| by finite norms."
+      "solution": "If 1/p+1/q=1, f is in Lp, and g is in Lq, then int |fg| <= ||f||_p||g||_q. The inequality makes fg integrable."
     },
     {
       "anchor": "sol:14-lp-spaces-4",
       "exercise_anchor": "exr:14-lp-spaces-4",
-      "solution": "Finite-measure inclusions can fail on R."
+      "solution": "Apply Holder to |f|^q times 1, using conjugate exponents p/q and p/(p-q). The integral of 1 contributes the finite-measure factor."
     },
     {
       "anchor": "sol:14-lp-spaces-5",
       "exercise_anchor": "exr:14-lp-spaces-5",
-      "solution": "The norm limit is an Lp class, not a chosen pointwise representative everywhere."
+      "solution": "Null-set changes have norm zero, so a pointwise function model would violate positive definiteness."
+    },
+    {
+      "anchor": "sol:14-lp-spaces-6",
+      "exercise_anchor": "exr:14-lp-spaces-6",
+      "solution": "For p>1, expand |f+g|^p as |f+g|^{p-1}|f+g| and bound by terms involving |f| and |g|. Holder controls each term, then divide by ||f+g||_p^{p-1}."
+    },
+    {
+      "anchor": "sol:14-lp-spaces-7",
+      "exercise_anchor": "exr:14-lp-spaces-7",
+      "solution": "On [1,infinity), power functions can belong to one Lp and not another depending on decay."
+    },
+    {
+      "anchor": "sol:14-lp-spaces-8",
+      "exercise_anchor": "exr:14-lp-spaces-8",
+      "solution": "Choose a summable-gap subsequence, build an a.e. limit, then return to the full Cauchy sequence."
     }
   ]
 }

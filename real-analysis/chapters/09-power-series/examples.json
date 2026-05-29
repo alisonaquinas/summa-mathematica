@@ -1,26 +1,54 @@
 [
   {
-    "id": "ex:09-power-xovern",
-    "problem": "Find interval of convergence for sum x^n/n.",
-    "setup": "Use root test and endpoints.",
+    "id": "ex:09-power-series-1",
+    "problem": "Find the radius of sum n x^n.",
+    "setup": "Use the root test.",
     "steps": [
-      "The radius is 1.",
-      "At x=1 the harmonic series diverges.",
-      "At x=-1 the alternating harmonic series converges."
+      "|c_n|^{1/n}=n^{1/n}.",
+      "n^{1/n}->1.",
+      "Thus R=1.",
+      "At x=1, terms n diverge; at x=-1, terms n(-1)^n do not tend to 0."
     ],
-    "answer": "The interval is [-1,1).",
-    "check": "Endpoints differ."
+    "answer": "Radius is 1 and both endpoints diverge.",
+    "check": "Endpoint tests are separate."
   },
   {
-    "id": "ex:09-power-geometric-derivative",
-    "problem": "Differentiate sum x^n inside (-1,1).",
-    "setup": "Use termwise differentiation.",
+    "id": "ex:09-power-series-2",
+    "problem": "Analyze sum x^n/n.",
+    "setup": "Check interior and endpoints.",
     "steps": [
-      "sum x^n=1/(1-x).",
-      "Differentiate termwise.",
-      "The derivative is sum n x^(n-1)=1/(1-x)^2."
+      "Root test gives R=1.",
+      "At x=1, sum 1/n diverges.",
+      "At x=-1, sum (-1)^n/n converges conditionally.",
+      "Uniform convergence holds on [-r,r] for r<1."
     ],
-    "answer": "The identity holds for |x|<1.",
+    "answer": "Interval of convergence is [-1,1).",
+    "check": "The two endpoints differ."
+  },
+  {
+    "id": "ex:09-power-series-3",
+    "problem": "Justify differentiating sum x^n/n^2 inside (-1,1).",
+    "setup": "Use compact subintervals.",
+    "steps": [
+      "The radius is 1.",
+      "On [-r,r] with r<1, the original and differentiated series are uniformly convergent.",
+      "The differentiated series is sum x^{n-1}/n.",
+      "Derivative interchange applies on each compact subinterval."
+    ],
+    "answer": "The derivative is sum_{n>=1} x^{n-1}/n for |x|<1.",
     "check": "No endpoint claim is made."
+  },
+  {
+    "id": "ex:09-power-series-4",
+    "problem": "Recover coefficients from a power series.",
+    "setup": "Differentiate at the center.",
+    "steps": [
+      "If f(x)=sum c_n x^n near 0, then f(0)=c_0.",
+      "Termwise differentiation gives f'(0)=c_1.",
+      "Repeating gives f^{(k)}(0)=k! c_k.",
+      "Thus c_k=f^{(k)}(0)/k!."
+    ],
+    "answer": "Coefficients are uniquely determined.",
+    "check": "This uses interior termwise differentiation."
   }
 ]

@@ -1,26 +1,54 @@
 [
   {
-    "id": "ex:06-riemann-x",
-    "problem": "Compute int_0^1 x dx by Darboux sums.",
-    "setup": "Use equal partitions.",
+    "id": "ex:06-riemann-integration-1",
+    "problem": "Compute the Riemann integral of f(x)=x on [0,1].",
+    "setup": "Use uniform partitions.",
     "steps": [
-      "Lower sum is (n-1)/(2n).",
-      "Upper sum is (n+1)/(2n).",
-      "Both tend to 1/2."
+      "For P_n with subintervals of length 1/n, lower sum is sum_{k=0}^{n-1} k/n * 1/n.",
+      "Upper sum is sum_{k=1}^{n} k/n * 1/n.",
+      "The gap is 1/n.",
+      "Both sums converge to 1/2."
     ],
     "answer": "The integral is 1/2.",
-    "check": "The upper-lower gap is 1/n."
+    "check": "Upper and lower sums squeeze the value."
   },
   {
-    "id": "ex:06-riemann-dirichlet",
+    "id": "ex:06-riemann-integration-2",
     "problem": "Show 1_Q on [0,1] is not Riemann integrable.",
     "setup": "Use density of Q and its complement.",
     "steps": [
-      "Every subinterval has infimum 0.",
-      "Every subinterval has supremum 1.",
-      "All lower sums are 0 and all upper sums are 1."
+      "Every subinterval contains rationals and irrationals.",
+      "The infimum on every subinterval is 0.",
+      "The supremum on every subinterval is 1.",
+      "Thus L=0 and U=1 for every partition."
     ],
-    "answer": "The function is not Riemann integrable.",
-    "check": "Boundedness alone is insufficient."
+    "answer": "The Darboux criterion fails.",
+    "check": "Boundedness alone is not enough."
+  },
+  {
+    "id": "ex:06-riemann-integration-3",
+    "problem": "Prove a step function is integrable.",
+    "setup": "Choose partition points at jumps.",
+    "steps": [
+      "Put every jump point into the partition.",
+      "On each open subinterval the function is constant.",
+      "Only zero-length partition boundaries remain.",
+      "Upper and lower sums agree."
+    ],
+    "answer": "Step functions are Riemann integrable.",
+    "check": "The partition must respect the jump set."
+  },
+  {
+    "id": "ex:06-riemann-integration-4",
+    "problem": "Test the improper integral int_1^infty 1/x^p dx.",
+    "setup": "Compute truncated integrals.",
+    "steps": [
+      "For p != 1, int_1^R x^{-p} dx = (R^{1-p}-1)/(1-p).",
+      "As R -> infinity, this converges exactly when p>1.",
+      "For p=1, the truncated integral is log R.",
+      "log R diverges."
+    ],
+    "answer": "The improper integral converges iff p>1.",
+    "check": "Improper convergence is a limit question."
   }
 ]

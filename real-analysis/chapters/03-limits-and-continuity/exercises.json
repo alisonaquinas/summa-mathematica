@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:03-limits-and-continuity-1",
       "difficulty": "routine",
-      "prompt": "Prove lim_{x->2}(3x+1)=7.",
-      "originality_signature": "03-limits-and-continuity-1-clean-room-remediation-2026-05-26",
+      "prompt": "Prove f(x)=3x-2 is uniformly continuous on R.",
+      "originality_signature": "03-limits-and-continuity-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:03-limits-and-continuity-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:03-limits-and-continuity-2",
-      "difficulty": "medium",
-      "prompt": "Use sequences to show 1/x is not continuous at 0.",
-      "originality_signature": "03-limits-and-continuity-2-clean-room-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "State the negation of continuity at a point.",
+      "originality_signature": "03-limits-and-continuity-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:03-limits-and-continuity-2"
     },
     {
       "type": "medium",
       "anchor": "exr:03-limits-and-continuity-3",
       "difficulty": "medium",
-      "prompt": "State exact EVT hypotheses.",
-      "originality_signature": "03-limits-and-continuity-3-clean-room-remediation-2026-05-26",
+      "prompt": "Use the sequential criterion to prove discontinuity of 1/x at 0 on R with f(0)=0.",
+      "originality_signature": "03-limits-and-continuity-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:03-limits-and-continuity-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:03-limits-and-continuity-4",
-      "difficulty": "challenge",
-      "prompt": "Explain why IVT fails for 1/x on [-1,1].",
-      "originality_signature": "03-limits-and-continuity-4-clean-room-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Show continuous images of compact sets are bounded.",
+      "originality_signature": "03-limits-and-continuity-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:03-limits-and-continuity-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:03-limits-and-continuity-5",
-      "difficulty": "challenge",
-      "prompt": "Prove continuous image of compact metric set is compact.",
-      "originality_signature": "03-limits-and-continuity-5-clean-room-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Explain why 1/x is uniformly continuous on [1,2].",
+      "originality_signature": "03-limits-and-continuity-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:03-limits-and-continuity-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:03-limits-and-continuity-6",
+      "difficulty": "challenge",
+      "prompt": "Prove IVT using the supremum construction.",
+      "originality_signature": "03-limits-and-continuity-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:03-limits-and-continuity-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:03-limits-and-continuity-7",
+      "difficulty": "challenge",
+      "prompt": "Give a continuous function on an open interval with no maximum.",
+      "originality_signature": "03-limits-and-continuity-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:03-limits-and-continuity-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:03-limits-and-continuity-8",
+      "difficulty": "challenge",
+      "prompt": "Show uniform continuity preserves Cauchy sequences.",
+      "originality_signature": "03-limits-and-continuity-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:03-limits-and-continuity-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:03-limits-and-continuity-1",
       "exercise_anchor": "exr:03-limits-and-continuity-1",
-      "solution": "Use delta=epsilon/3."
+      "solution": "Use |f(x)-f(y)| = 3|x-y| and choose delta = epsilon/3."
     },
     {
       "anchor": "sol:03-limits-and-continuity-2",
       "exercise_anchor": "exr:03-limits-and-continuity-2",
-      "solution": "Take x_n=1/n."
+      "solution": "There is epsilon > 0 such that every delta > 0 admits x within delta of a with output epsilon away."
     },
     {
       "anchor": "sol:03-limits-and-continuity-3",
       "exercise_anchor": "exr:03-limits-and-continuity-3",
-      "solution": "Compact domain and continuous function."
+      "solution": "Take x_n=1/n; outputs n do not converge to 0."
     },
     {
       "anchor": "sol:03-limits-and-continuity-4",
       "exercise_anchor": "exr:03-limits-and-continuity-4",
-      "solution": "The function is not continuous on the whole interval."
+      "solution": "Compact image in R is bounded."
     },
     {
       "anchor": "sol:03-limits-and-continuity-5",
       "exercise_anchor": "exr:03-limits-and-continuity-5",
-      "solution": "Pull back sequences and use continuity on convergent subsequences."
+      "solution": "It is continuous on a compact interval, so Heine-Cantor applies."
+    },
+    {
+      "anchor": "sol:03-limits-and-continuity-6",
+      "exercise_anchor": "exr:03-limits-and-continuity-6",
+      "solution": "Let A={x:f(x)<y}; take c=sup A and use continuity to rule out f(c)<y and f(c)>y."
+    },
+    {
+      "anchor": "sol:03-limits-and-continuity-7",
+      "exercise_anchor": "exr:03-limits-and-continuity-7",
+      "solution": "f(x)=x on (0,1) is continuous but has no maximum."
+    },
+    {
+      "anchor": "sol:03-limits-and-continuity-8",
+      "exercise_anchor": "exr:03-limits-and-continuity-8",
+      "solution": "Given epsilon choose uniform delta; Cauchy inputs eventually delta-close, so outputs are epsilon-close."
     }
   ]
 }

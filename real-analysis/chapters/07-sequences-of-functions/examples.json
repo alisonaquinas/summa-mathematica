@@ -1,26 +1,52 @@
 [
   {
-    "id": "ex:07-functions-xn",
-    "problem": "Analyze x^n on [0,1].",
-    "setup": "Compute the pointwise limit.",
+    "id": "ex:07-sequences-of-functions-1",
+    "problem": "Analyze f_n(x)=x^n on [0,1].",
+    "setup": "Compute pointwise limit and test uniformity.",
     "steps": [
-      "For 0<=x<1, x^n->0.",
+      "For 0 <= x < 1, x^n -> 0.",
       "At x=1, x^n=1.",
-      "The limit is discontinuous."
+      "The pointwise limit is discontinuous.",
+      "A uniform limit of continuous functions would be continuous."
     ],
-    "answer": "Convergence is pointwise but not uniform.",
-    "check": "Uniform convergence would preserve continuity."
+    "answer": "Convergence is pointwise but not uniform on [0,1].",
+    "check": "The endpoint carries the failure."
   },
   {
-    "id": "ex:07-functions-xovern",
-    "problem": "Show x/n->0 uniformly on [0,1].",
-    "setup": "Use a sup bound.",
+    "id": "ex:07-sequences-of-functions-2",
+    "problem": "Show f_n(x)=x/n converges uniformly on [0,1].",
+    "setup": "Use the supremum norm.",
     "steps": [
-      "For x in [0,1], |x/n|<=1/n.",
-      "Choose N>1/epsilon.",
-      "Then n>=N works for all x."
+      "The pointwise limit is 0.",
+      "sup_{x in [0,1]} |x/n| = 1/n.",
+      "Since 1/n -> 0, convergence is uniform."
     ],
-    "answer": "The convergence is uniform.",
-    "check": "One N works on the whole domain."
+    "answer": "f_n -> 0 uniformly.",
+    "check": "A single bound works for all x."
+  },
+  {
+    "id": "ex:07-sequences-of-functions-3",
+    "problem": "Compare x^n on [0,a] with a<1.",
+    "setup": "Domain changes the result.",
+    "steps": [
+      "sup_{x in [0,a]} x^n = a^n.",
+      "Because 0 <= a < 1, a^n -> 0.",
+      "Thus convergence to 0 is uniform on [0,a]."
+    ],
+    "answer": "Uniform convergence holds on compact subintervals away from 1.",
+    "check": "Uniformity depends on domain."
+  },
+  {
+    "id": "ex:07-sequences-of-functions-4",
+    "problem": "Use uniform convergence to pass integrals for x/n.",
+    "setup": "Bound integral error by sup norm.",
+    "steps": [
+      "The limit is 0.",
+      "sup |x/n| = 1/n.",
+      "|int_0^1 x/n dx - 0| <= 1/n.",
+      "The integral also equals 1/(2n)."
+    ],
+    "answer": "The integrals converge to the integral of the limit.",
+    "check": "The estimate is theorem-level, not accident-level."
   }
 ]

@@ -7,27 +7,66 @@
     },
     {
       "id": "def:real-analysis-lebesgue-measure-caratheodory",
-      "deps": []
+      "deps": [
+        "def:real-analysis-lebesgue-measure"
+      ]
+    },
+    {
+      "id": "def:real-analysis-lebesgue-measure-borel",
+      "deps": [
+        "def:real-analysis-lebesgue-measure"
+      ]
+    },
+    {
+      "id": "def:real-analysis-lebesgue-measure-completion",
+      "deps": [
+        "def:real-analysis-lebesgue-measure"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-lebesgue-measure-sigma",
       "deps": [
-        "def:real-analysis-lebesgue-measure"
+        "def:real-analysis-lebesgue-measure",
+        "def:real-analysis-lebesgue-measure-caratheodory"
       ]
     },
     {
       "id": "thm:real-analysis-lebesgue-measure-properties",
       "deps": [
-        "def:real-analysis-lebesgue-measure"
+        "def:real-analysis-lebesgue-measure",
+        "def:real-analysis-lebesgue-measure-caratheodory"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-lebesgue-measure-borel",
+      "deps": [
+        "def:real-analysis-lebesgue-measure",
+        "def:real-analysis-lebesgue-measure-caratheodory"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-lebesgue-measure-continuity",
+      "deps": [
+        "def:real-analysis-lebesgue-measure",
+        "def:real-analysis-lebesgue-measure-caratheodory"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-lebesgue-measure",
     "def:real-analysis-lebesgue-measure-caratheodory",
+    "def:real-analysis-lebesgue-measure-borel",
+    "def:real-analysis-lebesgue-measure-completion",
     "thm:real-analysis-lebesgue-measure-sigma",
-    "thm:real-analysis-lebesgue-measure-properties"
+    "thm:real-analysis-lebesgue-measure-properties",
+    "thm:real-analysis-lebesgue-measure-borel",
+    "thm:real-analysis-lebesgue-measure-continuity"
+  ],
+  "dependencies": [
+    "10-previous-real-analysis-chapter",
+    "def:real-analysis-lebesgue-measure",
+    "def:real-analysis-lebesgue-measure-caratheodory"
   ]
 }

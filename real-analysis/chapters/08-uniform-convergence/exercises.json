@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:08-uniform-convergence-1",
       "difficulty": "routine",
-      "prompt": "Use M-test for sum sin(nx)/n^2.",
-      "originality_signature": "08-uniform-convergence-1-specific-remediation-2026-05-26",
+      "prompt": "State the Weierstrass M-test with its majorant and uniform-convergence conclusion.",
+      "originality_signature": "08-uniform-convergence-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:08-uniform-convergence-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:08-uniform-convergence-2",
-      "difficulty": "medium",
-      "prompt": "Prove integral convergence from uniform convergence on [a,b].",
-      "originality_signature": "08-uniform-convergence-2-specific-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "Prove sum x^n/2^n converges uniformly on [-1,1].",
+      "originality_signature": "08-uniform-convergence-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:08-uniform-convergence-2"
     },
     {
       "type": "medium",
       "anchor": "exr:08-uniform-convergence-3",
       "difficulty": "medium",
-      "prompt": "State derivative-interchange hypotheses.",
-      "originality_signature": "08-uniform-convergence-3-specific-remediation-2026-05-26",
+      "prompt": "Show the M-test proves continuity of sum x^n/n^2 on [-1,1].",
+      "originality_signature": "08-uniform-convergence-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:08-uniform-convergence-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:08-uniform-convergence-4",
-      "difficulty": "challenge",
-      "prompt": "Give pointwise convergence with failing integral convergence.",
-      "originality_signature": "08-uniform-convergence-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Bound the integral of a uniformly convergent series tail by a sup-norm estimate.",
+      "originality_signature": "08-uniform-convergence-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:08-uniform-convergence-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:08-uniform-convergence-5",
-      "difficulty": "challenge",
-      "prompt": "Diagnose differentiating sum x^n near endpoint 1.",
-      "originality_signature": "08-uniform-convergence-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Explain why sum x^n is uniform on [0,a] for a<1.",
+      "originality_signature": "08-uniform-convergence-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:08-uniform-convergence-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:08-uniform-convergence-6",
+      "difficulty": "challenge",
+      "prompt": "Prove the derivative interchange theorem in outline with base-point convergence.",
+      "originality_signature": "08-uniform-convergence-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:08-uniform-convergence-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:08-uniform-convergence-7",
+      "difficulty": "challenge",
+      "prompt": "Give a uniformly convergent series where the M-test with obvious absolute bounds fails.",
+      "originality_signature": "08-uniform-convergence-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:08-uniform-convergence-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:08-uniform-convergence-8",
+      "difficulty": "challenge",
+      "prompt": "Diagnose whether termwise differentiation is valid for sum x^n/n on (-1,1).",
+      "originality_signature": "08-uniform-convergence-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:08-uniform-convergence-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:08-uniform-convergence-1",
       "exercise_anchor": "exr:08-uniform-convergence-1",
-      "solution": "Bound by 1/n^2."
+      "solution": "Find nonnegative numbers M_n with |u_n(x)| <= M_n for every x in the domain. If the numerical series sum M_n converges, then the function series sum u_n is uniformly absolutely convergent by the uniform Cauchy criterion."
     },
     {
       "anchor": "sol:08-uniform-convergence-2",
       "exercise_anchor": "exr:08-uniform-convergence-2",
-      "solution": "Bound by (b-a)sup|f_n-f|."
+      "solution": "For every x in [-1,1], |x^n/2^n| <= 1/2^n. The geometric series sum 1/2^n converges, so the M-test gives uniform convergence on the whole interval."
     },
     {
       "anchor": "sol:08-uniform-convergence-3",
       "exercise_anchor": "exr:08-uniform-convergence-3",
-      "solution": "Use uniform convergence of f_n' and convergence at one point."
+      "solution": "Each partial sum is continuous. The M-test gives uniform convergence of the partial sums on [-1,1], and the uniform limit theorem then makes the infinite sum continuous."
     },
     {
       "anchor": "sol:08-uniform-convergence-4",
       "exercise_anchor": "exr:08-uniform-convergence-4",
-      "solution": "Use spikes n1_(0,1/n)."
+      "solution": "If R_N is the tail, then |int_a^b R_N| <= int_a^b |R_N| <= (b-a) sup_{[a,b]} |R_N|. Uniform convergence makes the final sup norm tend to 0."
     },
     {
       "anchor": "sol:08-uniform-convergence-5",
       "exercise_anchor": "exr:08-uniform-convergence-5",
-      "solution": "Termwise differentiation is safe only inside the radius, not at the endpoint."
+      "solution": "For 0 <= x <= a < 1, the geometric tail is bounded by a^{N+1}/(1-a). This bound is independent of x and tends to 0 as N tends to infinity."
+    },
+    {
+      "anchor": "sol:08-uniform-convergence-6",
+      "exercise_anchor": "exr:08-uniform-convergence-6",
+      "solution": "Use convergence at one base point and uniform convergence of derivatives. The mean value theorem makes f_n uniformly Cauchy, then the difference quotient of the limit is identified by the uniform derivative limit."
+    },
+    {
+      "anchor": "sol:08-uniform-convergence-7",
+      "exercise_anchor": "exr:08-uniform-convergence-7",
+      "solution": "An alternating function series may have cancellation that is invisible to absolute majorants. In that case the M-test can fail even though a uniform Dirichlet or Abel-type argument proves uniform convergence on the chosen domain."
+    },
+    {
+      "anchor": "sol:08-uniform-convergence-8",
+      "exercise_anchor": "exr:08-uniform-convergence-8",
+      "solution": "On every compact subinterval [-r,r] with r<1, derivative series are uniformly controlled and termwise differentiation is valid. Near the endpoints, a separate convergence check is required."
     }
   ]
 }

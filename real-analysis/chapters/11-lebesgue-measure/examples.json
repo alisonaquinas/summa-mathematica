@@ -1,26 +1,54 @@
 [
   {
-    "id": "ex:11-measure-countable",
-    "problem": "Prove countable subsets of R have measure zero.",
-    "setup": "Use interval covers with summable lengths.",
+    "id": "ex:11-lebesgue-measure-1",
+    "problem": "Prove countable subsets of R have outer measure zero.",
+    "setup": "Use summable interval covers.",
     "steps": [
       "Enumerate E as x_n.",
-      "Cover x_n by an interval of length epsilon/2^n.",
-      "The total cover length is at most epsilon."
+      "For epsilon > 0, cover x_n by an interval of length epsilon/2^n.",
+      "The total cover length is at most epsilon.",
+      "Nonnegativity gives m*(E)=0."
     ],
-    "answer": "m*(E)=0, so E is null.",
+    "answer": "Countable sets are null.",
     "check": "The proof uses covers, not density."
   },
   {
-    "id": "ex:11-measure-open",
-    "problem": "Explain why open subsets of R are measurable.",
-    "setup": "Use interval structure and sigma closure.",
+    "id": "ex:11-lebesgue-measure-2",
+    "problem": "Show m*((a,b)) <= b-a.",
+    "setup": "Cover by a slightly larger interval.",
     "steps": [
-      "Open subsets of R decompose into countably many disjoint open intervals.",
-      "Intervals are measurable.",
-      "Countable unions of measurable sets are measurable."
+      "For epsilon > 0, cover (a,b) by (a-epsilon/2,b+epsilon/2).",
+      "The cover length is b-a+epsilon.",
+      "Take the infimum over covers.",
+      "Let epsilon decrease to 0."
     ],
-    "answer": "Open sets, hence Borel sets, are measurable.",
-    "check": "This separates Borel generation from Lebesgue completion."
+    "answer": "m*((a,b)) <= b-a.",
+    "check": "The reverse inequality needs a compactness/lower-bound argument."
+  },
+  {
+    "id": "ex:11-lebesgue-measure-3",
+    "problem": "Explain why open subsets of R are measurable.",
+    "setup": "Use interval decomposition and sigma closure.",
+    "steps": [
+      "Every open subset of R is a countable disjoint union of open intervals.",
+      "Intervals are measurable.",
+      "Measurable sets are closed under countable unions.",
+      "Therefore open sets are measurable."
+    ],
+    "answer": "All open sets are Lebesgue measurable.",
+    "check": "This separates Borel generation from completion."
+  },
+  {
+    "id": "ex:11-lebesgue-measure-4",
+    "problem": "Use continuity from below for A_n=[0,1-1/n].",
+    "setup": "The sets increase to [0,1).",
+    "steps": [
+      "Each A_n is measurable.",
+      "m(A_n)=1-1/n.",
+      "The union is [0,1).",
+      "Continuity from below gives m([0,1))=lim(1-1/n)=1."
+    ],
+    "answer": "m([0,1))=1.",
+    "check": "The theorem handles a limiting set operation."
   }
 ]

@@ -6,28 +6,67 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-lp-spaces-essential-supremum",
-      "deps": []
+      "id": "def:real-analysis-lp-spaces-norm",
+      "deps": [
+        "def:real-analysis-lp-spaces"
+      ]
+    },
+    {
+      "id": "def:real-analysis-lp-spaces-essential-sup",
+      "deps": [
+        "def:real-analysis-lp-spaces"
+      ]
+    },
+    {
+      "id": "def:real-analysis-lp-spaces-finite-measure",
+      "deps": [
+        "def:real-analysis-lp-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-lp-spaces-holder-minkowski",
       "deps": [
-        "def:real-analysis-lp-spaces"
+        "def:real-analysis-lp-spaces",
+        "def:real-analysis-lp-spaces-norm"
       ]
     },
     {
-      "id": "thm:real-analysis-lp-spaces-completeness",
+      "id": "thm:real-analysis-lp-spaces-complete",
       "deps": [
-        "def:real-analysis-lp-spaces"
+        "def:real-analysis-lp-spaces",
+        "def:real-analysis-lp-spaces-norm"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-lp-spaces-norm-zero",
+      "deps": [
+        "def:real-analysis-lp-spaces",
+        "def:real-analysis-lp-spaces-norm"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-lp-spaces-inclusion",
+      "deps": [
+        "def:real-analysis-lp-spaces",
+        "def:real-analysis-lp-spaces-norm"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-lp-spaces",
-    "def:real-analysis-lp-spaces-essential-supremum",
+    "def:real-analysis-lp-spaces-norm",
+    "def:real-analysis-lp-spaces-essential-sup",
+    "def:real-analysis-lp-spaces-finite-measure",
     "thm:real-analysis-lp-spaces-holder-minkowski",
-    "thm:real-analysis-lp-spaces-completeness"
+    "thm:real-analysis-lp-spaces-complete",
+    "thm:real-analysis-lp-spaces-norm-zero",
+    "thm:real-analysis-lp-spaces-inclusion"
+  ],
+  "dependencies": [
+    "13-previous-real-analysis-chapter",
+    "def:real-analysis-lp-spaces",
+    "def:real-analysis-lp-spaces-norm"
   ]
 }

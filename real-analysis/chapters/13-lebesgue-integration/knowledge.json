@@ -6,28 +6,67 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-lebesgue-integration-integrable",
-      "deps": []
+      "id": "def:real-analysis-lebesgue-integration-nonnegative",
+      "deps": [
+        "def:real-analysis-lebesgue-integration"
+      ]
+    },
+    {
+      "id": "def:real-analysis-lebesgue-integration-signed",
+      "deps": [
+        "def:real-analysis-lebesgue-integration"
+      ]
+    },
+    {
+      "id": "def:real-analysis-lebesgue-integration-ae",
+      "deps": [
+        "def:real-analysis-lebesgue-integration"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-lebesgue-integration-properties",
       "deps": [
-        "def:real-analysis-lebesgue-integration"
+        "def:real-analysis-lebesgue-integration",
+        "def:real-analysis-lebesgue-integration-nonnegative"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-lebesgue-integration-mct-preview",
+      "deps": [
+        "def:real-analysis-lebesgue-integration",
+        "def:real-analysis-lebesgue-integration-nonnegative"
       ]
     },
     {
       "id": "thm:real-analysis-lebesgue-integration-riemann",
       "deps": [
-        "def:real-analysis-lebesgue-integration"
+        "def:real-analysis-lebesgue-integration",
+        "def:real-analysis-lebesgue-integration-nonnegative"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-lebesgue-integration-comparison",
+      "deps": [
+        "def:real-analysis-lebesgue-integration",
+        "def:real-analysis-lebesgue-integration-nonnegative"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-lebesgue-integration",
-    "def:real-analysis-lebesgue-integration-integrable",
+    "def:real-analysis-lebesgue-integration-nonnegative",
+    "def:real-analysis-lebesgue-integration-signed",
+    "def:real-analysis-lebesgue-integration-ae",
     "thm:real-analysis-lebesgue-integration-properties",
-    "thm:real-analysis-lebesgue-integration-riemann"
+    "thm:real-analysis-lebesgue-integration-mct-preview",
+    "thm:real-analysis-lebesgue-integration-riemann",
+    "thm:real-analysis-lebesgue-integration-comparison"
+  ],
+  "dependencies": [
+    "12-previous-real-analysis-chapter",
+    "def:real-analysis-lebesgue-integration",
+    "def:real-analysis-lebesgue-integration-nonnegative"
   ]
 }

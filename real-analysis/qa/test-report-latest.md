@@ -1,6 +1,6 @@
 # Book test report — `real-analysis`
 
-**Generated:** 2026-05-26T14:18:12+00:00
+**Generated:** 2026-05-29T00:03:15+00:00
 
 ## Gate A (build/render)
 

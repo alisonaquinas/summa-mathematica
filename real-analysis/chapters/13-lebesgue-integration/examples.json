@@ -1,26 +1,54 @@
 [
   {
-    "id": "ex:13-integral-simple",
-    "problem": "Compute int(3 1_[0,2] + 5 1_[2,3]).",
-    "setup": "Refine overlap at one point.",
+    "id": "ex:13-lebesgue-integration-1",
+    "problem": "Integrate s=3 1_A + 2 1_B for disjoint measurable A,B.",
+    "setup": "Use the simple integral definition.",
     "steps": [
-      "The overlap has measure zero.",
-      "Use disjoint pieces [0,2) and [2,3].",
-      "Compute 3*2+5*1."
+      "Assume mu(A)=4 and mu(B)=5.",
+      "The integral is 3 mu(A)+2 mu(B).",
+      "Compute 12+10.",
+      "No limiting process is needed."
     ],
-    "answer": "The integral is 11.",
-    "check": "Null overlaps do not change the value."
+    "answer": "int s dmu = 22.",
+    "check": "Disjoint measurable pieces are the unit of computation."
   },
   {
-    "id": "ex:13-integral-rationals",
-    "problem": "Compute int_[0,1] 1_Q.",
-    "setup": "Use the null set Q cap [0,1].",
+    "id": "ex:13-lebesgue-integration-2",
+    "problem": "Compute the Lebesgue integral of 1_Q on [0,1].",
+    "setup": "Use null-set invariance.",
     "steps": [
-      "The integrand is an indicator.",
-      "The measurable set has measure zero.",
-      "The integral of an indicator is the measure."
+      "Q cap [0,1] is countable, hence null.",
+      "1_Q is zero outside this null set.",
+      "It equals 0 almost everywhere.",
+      "The integral of a null-supported bounded function is 0."
     ],
     "answer": "The integral is 0.",
     "check": "This contrasts with Riemann nonintegrability."
+  },
+  {
+    "id": "ex:13-lebesgue-integration-3",
+    "problem": "Show int_0^1 x dx = 1/2 using simple approximants.",
+    "setup": "Use dyadic lower sums.",
+    "steps": [
+      "Let s_n=2^{-n} floor(2^n x).",
+      "Then s_n increases to x.",
+      "Each int s_n is a finite dyadic sum.",
+      "The sums converge to 1/2."
+    ],
+    "answer": "The Lebesgue integral agrees with the Riemann value.",
+    "check": "Simple approximation replaces partition sums."
+  },
+  {
+    "id": "ex:13-lebesgue-integration-4",
+    "problem": "Diagnose f(x)=1/x on (0,1).",
+    "setup": "Use nonnegative integral and improper comparison.",
+    "steps": [
+      "f is nonnegative measurable.",
+      "int_epsilon^1 1/x dx = -log epsilon.",
+      "The values diverge as epsilon -> 0.",
+      "Thus the nonnegative Lebesgue integral is infinity."
+    ],
+    "answer": "1/x is not integrable on (0,1).",
+    "check": "Nonnegative integrals may be infinite."
   }
 ]

@@ -1,25 +1,54 @@
 [
   {
-    "id": "ex:04-metric-discrete",
-    "problem": "Analyze convergence in the discrete metric.",
-    "setup": "Use epsilon=1/2.",
+    "id": "ex:04-metric-spaces-1",
+    "problem": "Analyze the discrete metric d(x,y)=1 for x != y.",
+    "setup": "Check balls by radius.",
     "steps": [
-      "If d(x_n,x)<1/2, then x_n=x.",
-      "Convergence means eventual equality."
+      "If r <= 1, B(x,r)={x}.",
+      "Every subset is open as a union of singleton balls.",
+      "Every subset is also closed.",
+      "A sequence converges iff it is eventually constant."
     ],
-    "answer": "Sequences converge exactly when eventually constant.",
-    "check": "Metric definitions can change intuition."
+    "answer": "The topology is discrete.",
+    "check": "Metric choice changes convergence."
   },
   {
-    "id": "ex:04-metric-incomplete",
+    "id": "ex:04-metric-spaces-2",
     "problem": "Show (0,1) is not complete.",
-    "setup": "Use a Cauchy sequence leaving the space.",
+    "setup": "Use a Cauchy sequence with a missing limit.",
     "steps": [
-      "1/n lies in (0,1) for n>=2.",
-      "It is Cauchy.",
-      "Its real limit 0 is not in the space."
+      "Let x_n = 1/n.",
+      "The sequence is Cauchy in the usual metric.",
+      "Its real limit is 0.",
+      "0 is not in (0,1)."
     ],
     "answer": "(0,1) is incomplete.",
-    "check": "Completeness is internal."
+    "check": "The ambient limit must belong to the space."
+  },
+  {
+    "id": "ex:04-metric-spaces-3",
+    "problem": "Prove T(x)=x/2 is a contraction on R.",
+    "setup": "Use the usual metric.",
+    "steps": [
+      "|T(x)-T(y)| = |x-y|/2.",
+      "The contraction constant is c=1/2.",
+      "R is complete.",
+      "The unique fixed point solves x=x/2."
+    ],
+    "answer": "The fixed point is 0.",
+    "check": "Completeness and c<1 are both used."
+  },
+  {
+    "id": "ex:04-metric-spaces-4",
+    "problem": "Show the unit ball in an infinite-dimensional normed space need not be compact.",
+    "setup": "Use separated sequences.",
+    "steps": [
+      "In l^2, let e_n be standard basis vectors.",
+      "Each e_n has norm 1.",
+      "For m != n, ||e_m-e_n|| = sqrt(2).",
+      "No subsequence can be Cauchy."
+    ],
+    "answer": "Closed and bounded is not enough in general metric spaces.",
+    "check": "This marks the R^n boundary."
   }
 ]

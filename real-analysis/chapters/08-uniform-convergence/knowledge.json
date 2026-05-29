@@ -6,28 +6,67 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-uniform-convergence-series",
-      "deps": []
+      "id": "def:real-analysis-uniform-convergence-mtest-def",
+      "deps": [
+        "def:real-analysis-uniform-convergence"
+      ]
+    },
+    {
+      "id": "def:real-analysis-uniform-convergence-interchange",
+      "deps": [
+        "def:real-analysis-uniform-convergence"
+      ]
+    },
+    {
+      "id": "def:real-analysis-uniform-convergence-derivative",
+      "deps": [
+        "def:real-analysis-uniform-convergence"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-uniform-convergence-mtest",
       "deps": [
-        "def:real-analysis-uniform-convergence"
+        "def:real-analysis-uniform-convergence",
+        "def:real-analysis-uniform-convergence-mtest-def"
       ]
     },
     {
-      "id": "thm:real-analysis-uniform-convergence-interchange",
+      "id": "thm:real-analysis-uniform-convergence-continuity",
       "deps": [
-        "def:real-analysis-uniform-convergence"
+        "def:real-analysis-uniform-convergence",
+        "def:real-analysis-uniform-convergence-mtest-def"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-uniform-convergence-integral",
+      "deps": [
+        "def:real-analysis-uniform-convergence",
+        "def:real-analysis-uniform-convergence-mtest-def"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-uniform-convergence-derivative",
+      "deps": [
+        "def:real-analysis-uniform-convergence",
+        "def:real-analysis-uniform-convergence-mtest-def"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-uniform-convergence",
-    "def:real-analysis-uniform-convergence-series",
+    "def:real-analysis-uniform-convergence-mtest-def",
+    "def:real-analysis-uniform-convergence-interchange",
+    "def:real-analysis-uniform-convergence-derivative",
     "thm:real-analysis-uniform-convergence-mtest",
-    "thm:real-analysis-uniform-convergence-interchange"
+    "thm:real-analysis-uniform-convergence-continuity",
+    "thm:real-analysis-uniform-convergence-integral",
+    "thm:real-analysis-uniform-convergence-derivative"
+  ],
+  "dependencies": [
+    "07-previous-real-analysis-chapter",
+    "def:real-analysis-uniform-convergence",
+    "def:real-analysis-uniform-convergence-mtest-def"
   ]
 }

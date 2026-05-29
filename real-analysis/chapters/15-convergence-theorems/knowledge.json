@@ -6,28 +6,67 @@
       "deps": []
     },
     {
+      "id": "def:real-analysis-convergence-theorems-monotone",
+      "deps": [
+        "def:real-analysis-convergence-theorems"
+      ]
+    },
+    {
       "id": "def:real-analysis-convergence-theorems-domination",
-      "deps": []
+      "deps": [
+        "def:real-analysis-convergence-theorems"
+      ]
+    },
+    {
+      "id": "def:real-analysis-convergence-theorems-fatou",
+      "deps": [
+        "def:real-analysis-convergence-theorems"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-convergence-theorems-mct-fatou",
       "deps": [
-        "def:real-analysis-convergence-theorems"
+        "def:real-analysis-convergence-theorems",
+        "def:real-analysis-convergence-theorems-monotone"
       ]
     },
     {
       "id": "thm:real-analysis-convergence-theorems-dct",
       "deps": [
-        "def:real-analysis-convergence-theorems"
+        "def:real-analysis-convergence-theorems",
+        "def:real-analysis-convergence-theorems-monotone"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-convergence-theorems-bounded",
+      "deps": [
+        "def:real-analysis-convergence-theorems",
+        "def:real-analysis-convergence-theorems-monotone"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-convergence-theorems-l1",
+      "deps": [
+        "def:real-analysis-convergence-theorems",
+        "def:real-analysis-convergence-theorems-monotone"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-convergence-theorems",
+    "def:real-analysis-convergence-theorems-monotone",
     "def:real-analysis-convergence-theorems-domination",
+    "def:real-analysis-convergence-theorems-fatou",
     "thm:real-analysis-convergence-theorems-mct-fatou",
-    "thm:real-analysis-convergence-theorems-dct"
+    "thm:real-analysis-convergence-theorems-dct",
+    "thm:real-analysis-convergence-theorems-bounded",
+    "thm:real-analysis-convergence-theorems-l1"
+  ],
+  "dependencies": [
+    "14-previous-real-analysis-chapter",
+    "def:real-analysis-convergence-theorems",
+    "def:real-analysis-convergence-theorems-monotone"
   ]
 }

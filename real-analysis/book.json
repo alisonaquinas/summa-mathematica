@@ -102,9 +102,10 @@
   },
   "replacement_value": "Real Analysis stands alone for its declared syllabus with section-level teaching prose, theorem-selection practice, clean-room examples, and source-aligned sidecars.",
   "teaching_remediation": {
-    "audit": "obsidian-llm-wiki/audits/real-analysis/teaching-audit-2026-05-25.md",
-    "date": "2026-05-26",
-    "status": "remediated",
+    "audit": "obsidian-llm-wiki/audits/real-analysis/teaching-audit-2026-05-28.md",
+    "date": "2026-05-28",
+    "status": "implemented",
+    "scope": "Chapters 11-15 rebuilt as measure/integration chapters; chapters 1-10 and 16 deepened with topic-specific proof ladders, examples, exercises, knowledge sidecars, source maps, and Aquinas QA.",
     "source_cache_exception": "No normalized external PDF prose cache is claimed; repo-derived notes are the load-bearing clean-room source."
   }
 }

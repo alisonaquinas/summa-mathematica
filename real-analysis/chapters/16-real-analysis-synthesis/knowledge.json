@@ -6,28 +6,67 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-real-analysis-synthesis-convergence-map",
-      "deps": []
+      "id": "def:real-analysis-real-analysis-synthesis-mode",
+      "deps": [
+        "def:real-analysis-real-analysis-synthesis"
+      ]
+    },
+    {
+      "id": "def:real-analysis-real-analysis-synthesis-hypothesis",
+      "deps": [
+        "def:real-analysis-real-analysis-synthesis"
+      ]
+    },
+    {
+      "id": "def:real-analysis-real-analysis-synthesis-counterexample",
+      "deps": [
+        "def:real-analysis-real-analysis-synthesis"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-real-analysis-synthesis-selection",
       "deps": [
-        "def:real-analysis-real-analysis-synthesis"
+        "def:real-analysis-real-analysis-synthesis",
+        "def:real-analysis-real-analysis-synthesis-mode"
       ]
     },
     {
-      "id": "thm:real-analysis-real-analysis-synthesis-diagnostics",
+      "id": "thm:real-analysis-real-analysis-synthesis-compactness",
       "deps": [
-        "def:real-analysis-real-analysis-synthesis"
+        "def:real-analysis-real-analysis-synthesis",
+        "def:real-analysis-real-analysis-synthesis-mode"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-real-analysis-synthesis-integral",
+      "deps": [
+        "def:real-analysis-real-analysis-synthesis",
+        "def:real-analysis-real-analysis-synthesis-mode"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-real-analysis-synthesis-lp",
+      "deps": [
+        "def:real-analysis-real-analysis-synthesis",
+        "def:real-analysis-real-analysis-synthesis-mode"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-real-analysis-synthesis",
-    "def:real-analysis-real-analysis-synthesis-convergence-map",
+    "def:real-analysis-real-analysis-synthesis-mode",
+    "def:real-analysis-real-analysis-synthesis-hypothesis",
+    "def:real-analysis-real-analysis-synthesis-counterexample",
     "thm:real-analysis-real-analysis-synthesis-selection",
-    "thm:real-analysis-real-analysis-synthesis-diagnostics"
+    "thm:real-analysis-real-analysis-synthesis-compactness",
+    "thm:real-analysis-real-analysis-synthesis-integral",
+    "thm:real-analysis-real-analysis-synthesis-lp"
+  ],
+  "dependencies": [
+    "15-previous-real-analysis-chapter",
+    "def:real-analysis-real-analysis-synthesis",
+    "def:real-analysis-real-analysis-synthesis-mode"
   ]
 }

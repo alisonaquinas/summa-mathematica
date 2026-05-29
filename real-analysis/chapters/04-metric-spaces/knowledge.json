@@ -6,28 +6,67 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-metric-spaces-topology",
-      "deps": []
+      "id": "def:real-analysis-metric-spaces-open-closed",
+      "deps": [
+        "def:real-analysis-metric-spaces"
+      ]
+    },
+    {
+      "id": "def:real-analysis-metric-spaces-complete",
+      "deps": [
+        "def:real-analysis-metric-spaces"
+      ]
+    },
+    {
+      "id": "def:real-analysis-metric-spaces-total-bounded",
+      "deps": [
+        "def:real-analysis-metric-spaces"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-metric-spaces-compactness",
       "deps": [
-        "def:real-analysis-metric-spaces"
+        "def:real-analysis-metric-spaces",
+        "def:real-analysis-metric-spaces-open-closed"
       ]
     },
     {
       "id": "thm:real-analysis-metric-spaces-banach",
       "deps": [
-        "def:real-analysis-metric-spaces"
+        "def:real-analysis-metric-spaces",
+        "def:real-analysis-metric-spaces-open-closed"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-metric-spaces-closed-complete",
+      "deps": [
+        "def:real-analysis-metric-spaces",
+        "def:real-analysis-metric-spaces-open-closed"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-metric-spaces-continuity",
+      "deps": [
+        "def:real-analysis-metric-spaces",
+        "def:real-analysis-metric-spaces-open-closed"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-metric-spaces",
-    "def:real-analysis-metric-spaces-topology",
+    "def:real-analysis-metric-spaces-open-closed",
+    "def:real-analysis-metric-spaces-complete",
+    "def:real-analysis-metric-spaces-total-bounded",
     "thm:real-analysis-metric-spaces-compactness",
-    "thm:real-analysis-metric-spaces-banach"
+    "thm:real-analysis-metric-spaces-banach",
+    "thm:real-analysis-metric-spaces-closed-complete",
+    "thm:real-analysis-metric-spaces-continuity"
+  ],
+  "dependencies": [
+    "03-previous-real-analysis-chapter",
+    "def:real-analysis-metric-spaces",
+    "def:real-analysis-metric-spaces-open-closed"
   ]
 }

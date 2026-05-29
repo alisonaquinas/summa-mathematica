@@ -1,37 +1,40 @@
 # Aquinas Style Review: Measurable Functions
 
-score: 18/20
-
+score: 17/20
 ## Question Form
 
-- The chapter opens with a governing question: How do preimage tests and simple functions make functions compatible with measure?
+- The chapter opens with the governing question: How do preimage tests, closure rules, simple approximation, and a.e. modification make functions measurable?
 
 ## Objections
 
-- Measurability is continuity.
-- Testing one level set is enough.
-- Changing a function on a null set changes its measure-theoretic role.
+- A function is measurable only when all point preimages are measurable.
+- Pointwise limits require uniform convergence to stay measurable.
+- Changing a function on a null set can change its measurable status unpredictably.
 
 ## Contrary
 
-- The contrary section requires definitions, theorem hypotheses, examples, and boundary cases to stay visible.
+- The contrary now requires proof routes, hypothesis ledgers, worked method, and boundary failures rather than accepting theorem-name summaries.
 
 ## Main Answer
 
-- The main answer gives section-level exposition before theorem use and examples.
+- Main answer includes 4 anchored definitions, 4 theorem proof ladders, and topic-specific section prose.
 
 ## Replies
 
-- Replies answer the listed misconceptions by returning to exact definitions and hypotheses.
+- Replies return each misconception to exact definitions, verified hypotheses, and a named counterexample pattern.
 
 ## Logical Flow
 
-- Flow runs from definition to theorem path to worked examples to exercises and boundary checks.
+- Flow runs from definitions to method sections, theorem proof ladders, worked examples, exercises, and boundary checks.
 
 ## Voice
 
-- Voice is direct, instructional, and topic-specific rather than generic scorekeeping.
+- Voice is direct and instructional. It avoids generic proof-placeholder language and names the actual mathematical move.
 
 ## Term Control
 
-- Core terms are introduced as anchored definitions and reused consistently in examples and exercises.
+- Core terms are anchored in `chapter.md`, mirrored in `knowledge.json`, and reused in examples and exercises.
+
+## Remaining Exception
+
+- External PDF alignment remains a manifest/source-note inference because no normalized external prose cache is claimed for this book.

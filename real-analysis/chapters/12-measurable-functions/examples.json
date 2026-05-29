@@ -1,26 +1,54 @@
 [
   {
-    "id": "ex:12-measurable-indicator",
+    "id": "ex:12-measurable-functions-1",
     "problem": "Show 1_E is measurable iff E is measurable.",
-    "setup": "Compute ray preimages.",
+    "setup": "Use the ray {1_E > 1/2}.",
     "steps": [
-      "If E is measurable, ray preimages are E, X, or empty.",
-      "If 1_E is measurable, E={1_E>1/2}.",
-      "Thus the conditions are equivalent."
+      "If E is measurable, all ray preimages are built from E, E^c, empty set, and X.",
+      "If 1_E is measurable, then E={x:1_E(x)>1/2}.",
+      "The ray preimage is measurable.",
+      "Therefore E is measurable."
     ],
-    "answer": "Indicators translate set measurability into function measurability.",
-    "check": "This is the set-function bridge."
+    "answer": "Indicator measurability equals set measurability.",
+    "check": "This powers simple functions."
   },
   {
-    "id": "ex:12-measurable-limit",
-    "problem": "Show pointwise limits of measurable functions are measurable.",
-    "setup": "Use limsup and countable operations.",
+    "id": "ex:12-measurable-functions-2",
+    "problem": "Prove the pointwise limit of measurable f_n is measurable.",
+    "setup": "Use limsup and liminf.",
     "steps": [
-      "sup_{n>=N} f_n is measurable.",
-      "inf_N sup_{n>=N} f_n is measurable.",
-      "For a convergent sequence this equals the limit."
+      "limsup f_n is inf_N sup_{n>=N} f_n.",
+      "Countable suprema and infima of measurable functions are measurable.",
+      "If f_n -> f, then f=limsup f_n=liminf f_n.",
+      "Thus f is measurable."
     ],
-    "answer": "The pointwise limit is measurable.",
-    "check": "Countable closure is essential."
+    "answer": "Pointwise limits preserve measurability.",
+    "check": "No uniform convergence is needed."
+  },
+  {
+    "id": "ex:12-measurable-functions-3",
+    "problem": "Construct simple approximants for f(x)=x on [0,1].",
+    "setup": "Use dyadic floors.",
+    "steps": [
+      "Let s_n(x)=2^{-n} floor(2^n x).",
+      "Each s_n takes finitely many dyadic values.",
+      "Preimages are dyadic intervals, hence measurable.",
+      "s_n increases to x pointwise."
+    ],
+    "answer": "x is approximated by increasing simple functions.",
+    "check": "This is the model for nonnegative measurable functions."
+  },
+  {
+    "id": "ex:12-measurable-functions-4",
+    "problem": "Modify a function on Q cap [0,1].",
+    "setup": "Use null-set invariance.",
+    "steps": [
+      "Let f=0 and g=1_Q on [0,1].",
+      "The exceptional set is Q cap [0,1], which is null.",
+      "g is measurable as an indicator of a measurable null set.",
+      "Later integrals will agree."
+    ],
+    "answer": "f=g almost everywhere and both are measurable.",
+    "check": "Dense exceptional sets can still be null."
   }
 ]

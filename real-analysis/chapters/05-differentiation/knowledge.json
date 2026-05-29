@@ -6,28 +6,67 @@
       "deps": []
     },
     {
+      "id": "def:real-analysis-differentiation-local-linear",
+      "deps": [
+        "def:real-analysis-differentiation"
+      ]
+    },
+    {
       "id": "def:real-analysis-differentiation-taylor",
-      "deps": []
+      "deps": [
+        "def:real-analysis-differentiation"
+      ]
+    },
+    {
+      "id": "def:real-analysis-differentiation-critical",
+      "deps": [
+        "def:real-analysis-differentiation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-differentiation-mvt",
       "deps": [
-        "def:real-analysis-differentiation"
+        "def:real-analysis-differentiation",
+        "def:real-analysis-differentiation-local-linear"
       ]
     },
     {
-      "id": "thm:real-analysis-differentiation-consequences",
+      "id": "thm:real-analysis-differentiation-rolle",
       "deps": [
-        "def:real-analysis-differentiation"
+        "def:real-analysis-differentiation",
+        "def:real-analysis-differentiation-local-linear"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-differentiation-estimates",
+      "deps": [
+        "def:real-analysis-differentiation",
+        "def:real-analysis-differentiation-local-linear"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-differentiation-taylor",
+      "deps": [
+        "def:real-analysis-differentiation",
+        "def:real-analysis-differentiation-local-linear"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-differentiation",
+    "def:real-analysis-differentiation-local-linear",
     "def:real-analysis-differentiation-taylor",
+    "def:real-analysis-differentiation-critical",
     "thm:real-analysis-differentiation-mvt",
-    "thm:real-analysis-differentiation-consequences"
+    "thm:real-analysis-differentiation-rolle",
+    "thm:real-analysis-differentiation-estimates",
+    "thm:real-analysis-differentiation-taylor"
+  ],
+  "dependencies": [
+    "04-previous-real-analysis-chapter",
+    "def:real-analysis-differentiation",
+    "def:real-analysis-differentiation-local-linear"
   ]
 }

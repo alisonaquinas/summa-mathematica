@@ -1,26 +1,53 @@
 [
   {
-    "id": "ex:05-differentiation-abs",
+    "id": "ex:05-differentiation-1",
+    "problem": "Use MVT to bound |sin x - sin y|.",
+    "setup": "Derivative of sin is cos.",
+    "steps": [
+      "On the interval between x and y, sin is continuous and differentiable.",
+      "MVT gives sin x - sin y = cos(c)(x-y).",
+      "|cos(c)| <= 1.",
+      "Therefore |sin x - sin y| <= |x-y|."
+    ],
+    "answer": "sin is 1-Lipschitz on R.",
+    "check": "MVT converts derivative bound to function bound."
+  },
+  {
+    "id": "ex:05-differentiation-2",
     "problem": "Show |x| is not differentiable at 0.",
     "setup": "Compare one-sided difference quotients.",
     "steps": [
-      "For h>0 the quotient is 1.",
-      "For h<0 the quotient is -1.",
-      "The two one-sided limits differ."
+      "For h>0, (|h|-0)/h = 1.",
+      "For h<0, (|h|-0)/h = -1.",
+      "The two-sided limit does not exist."
     ],
-    "answer": "The derivative at 0 does not exist.",
+    "answer": "|x| has no derivative at 0.",
     "check": "Continuity does not imply differentiability."
   },
   {
-    "id": "ex:05-differentiation-lipschitz",
-    "problem": "Prove |sin x-sin y|<=|x-y|.",
-    "setup": "Use MVT and |cos c|<=1.",
+    "id": "ex:05-differentiation-3",
+    "problem": "Prove x^3 is increasing on R.",
+    "setup": "Use derivative sign plus MVT.",
     "steps": [
-      "If x=y the result is trivial.",
-      "For x!=y, MVT gives sin x-sin y=cos(c)(x-y).",
-      "Taking absolute values gives the bound."
+      "For x<y, MVT gives y^3-x^3 = 3c^2(y-x).",
+      "This is nonnegative.",
+      "A direct factorization shows strict positivity for x<y.",
+      "Thus the function is strictly increasing."
     ],
-    "answer": "sin is 1-Lipschitz on R.",
-    "check": "The hypotheses of MVT are satisfied on the interval between x and y."
+    "answer": "x^3 is strictly increasing.",
+    "check": "Derivative nonnegative alone may need extra reasoning for strictness."
+  },
+  {
+    "id": "ex:05-differentiation-4",
+    "problem": "Estimate e^x near 0 with Taylor's theorem.",
+    "setup": "Use second-order expansion and remainder.",
+    "steps": [
+      "e^x = 1+x+x^2 e^c/2 for some c between 0 and x.",
+      "If |x| <= 1, then e^c <= e.",
+      "The error after 1+x is at most e x^2/2.",
+      "This gives a quantitative approximation."
+    ],
+    "answer": "e^x = 1+x+O(x^2) near 0.",
+    "check": "The remainder bound is the teaching target."
   }
 ]

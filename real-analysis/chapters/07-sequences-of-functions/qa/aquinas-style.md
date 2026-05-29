@@ -1,37 +1,40 @@
 # Aquinas Style Review: Sequences Of Functions
 
 score: 18/20
-
 ## Question Form
 
-- The chapter opens with a governing question: How do pointwise, uniform, and uniform-Cauchy convergence differ for functions?
+- The chapter opens with the governing question: Which properties survive limits of functions, and which convergence mode is needed?
 
 ## Objections
 
-- Pointwise convergence preserves continuity.
-- Checking many sample points proves uniform convergence.
-- Uniform Cauchy does not depend on codomain completeness.
+- Pointwise convergence is enough to preserve continuity.
+- Uniform convergence can be checked at one point.
+- If every f_n is bounded then the limit is uniformly bounded.
 
 ## Contrary
 
-- The contrary section requires definitions, theorem hypotheses, examples, and boundary cases to stay visible.
+- The contrary now requires proof routes, hypothesis ledgers, worked method, and boundary failures rather than accepting theorem-name summaries.
 
 ## Main Answer
 
-- The main answer gives section-level exposition before theorem use and examples.
+- Main answer includes 4 anchored definitions, 4 theorem proof ladders, and topic-specific section prose.
 
 ## Replies
 
-- Replies answer the listed misconceptions by returning to exact definitions and hypotheses.
+- Replies return each misconception to exact definitions, verified hypotheses, and a named counterexample pattern.
 
 ## Logical Flow
 
-- Flow runs from definition to theorem path to worked examples to exercises and boundary checks.
+- Flow runs from definitions to method sections, theorem proof ladders, worked examples, exercises, and boundary checks.
 
 ## Voice
 
-- Voice is direct, instructional, and topic-specific rather than generic scorekeeping.
+- Voice is direct and instructional. It avoids generic proof-placeholder language and names the actual mathematical move.
 
 ## Term Control
 
-- Core terms are introduced as anchored definitions and reused consistently in examples and exercises.
+- Core terms are anchored in `chapter.md`, mirrored in `knowledge.json`, and reused in examples and exercises.
+
+## Remaining Exception
+
+- External PDF alignment remains a manifest/source-note inference because no normalized external prose cache is claimed for this book.

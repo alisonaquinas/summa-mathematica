@@ -6,28 +6,67 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-sequences-of-functions-uniform-cauchy",
-      "deps": []
+      "id": "def:real-analysis-sequences-of-functions-uniform",
+      "deps": [
+        "def:real-analysis-sequences-of-functions"
+      ]
+    },
+    {
+      "id": "def:real-analysis-sequences-of-functions-cauchy",
+      "deps": [
+        "def:real-analysis-sequences-of-functions"
+      ]
+    },
+    {
+      "id": "def:real-analysis-sequences-of-functions-preservation",
+      "deps": [
+        "def:real-analysis-sequences-of-functions"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-sequences-of-functions-uniform-limit",
       "deps": [
-        "def:real-analysis-sequences-of-functions"
+        "def:real-analysis-sequences-of-functions",
+        "def:real-analysis-sequences-of-functions-uniform"
       ]
     },
     {
-      "id": "thm:real-analysis-sequences-of-functions-cauchy-test",
+      "id": "thm:real-analysis-sequences-of-functions-cauchy",
       "deps": [
-        "def:real-analysis-sequences-of-functions"
+        "def:real-analysis-sequences-of-functions",
+        "def:real-analysis-sequences-of-functions-uniform"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-sequences-of-functions-bounded",
+      "deps": [
+        "def:real-analysis-sequences-of-functions",
+        "def:real-analysis-sequences-of-functions-uniform"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-sequences-of-functions-integral",
+      "deps": [
+        "def:real-analysis-sequences-of-functions",
+        "def:real-analysis-sequences-of-functions-uniform"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-sequences-of-functions",
-    "def:real-analysis-sequences-of-functions-uniform-cauchy",
+    "def:real-analysis-sequences-of-functions-uniform",
+    "def:real-analysis-sequences-of-functions-cauchy",
+    "def:real-analysis-sequences-of-functions-preservation",
     "thm:real-analysis-sequences-of-functions-uniform-limit",
-    "thm:real-analysis-sequences-of-functions-cauchy-test"
+    "thm:real-analysis-sequences-of-functions-cauchy",
+    "thm:real-analysis-sequences-of-functions-bounded",
+    "thm:real-analysis-sequences-of-functions-integral"
+  ],
+  "dependencies": [
+    "06-previous-real-analysis-chapter",
+    "def:real-analysis-sequences-of-functions",
+    "def:real-analysis-sequences-of-functions-uniform"
   ]
 }

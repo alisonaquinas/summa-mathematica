@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:16-real-analysis-synthesis-1",
       "difficulty": "routine",
-      "prompt": "Choose the theorem for a Cauchy real sequence.",
-      "originality_signature": "16-real-analysis-synthesis-1-specific-remediation-2026-05-26",
+      "prompt": "Build a complete hypothesis ledger for applying the extreme value theorem.",
+      "originality_signature": "16-real-analysis-synthesis-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:16-real-analysis-synthesis-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:16-real-analysis-synthesis-2",
-      "difficulty": "medium",
-      "prompt": "Choose the theorem for maximum of continuous f on [a,b].",
-      "originality_signature": "16-real-analysis-synthesis-2-specific-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "Build a complete hypothesis ledger for applying the dominated convergence theorem.",
+      "originality_signature": "16-real-analysis-synthesis-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:16-real-analysis-synthesis-2"
     },
     {
       "type": "medium",
       "anchor": "exr:16-real-analysis-synthesis-3",
       "difficulty": "medium",
-      "prompt": "Choose the theorem for continuous f_n converging uniformly.",
-      "originality_signature": "16-real-analysis-synthesis-3-specific-remediation-2026-05-26",
+      "prompt": "Choose between MCT and DCT for increasing indicators 1_[0,1-1/n].",
+      "originality_signature": "16-real-analysis-synthesis-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:16-real-analysis-synthesis-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:16-real-analysis-synthesis-4",
-      "difficulty": "challenge",
-      "prompt": "List failed convergence theorems for n1_(0,1/n).",
-      "originality_signature": "16-real-analysis-synthesis-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Choose the correct theorem for a uniform limit of continuous functions.",
+      "originality_signature": "16-real-analysis-synthesis-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:16-real-analysis-synthesis-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:16-real-analysis-synthesis-5",
-      "difficulty": "challenge",
-      "prompt": "Build a limit-through-integral checklist.",
-      "originality_signature": "16-real-analysis-synthesis-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Identify the missing hypothesis in claiming L2 subset L1 on R.",
+      "originality_signature": "16-real-analysis-synthesis-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:16-real-analysis-synthesis-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:16-real-analysis-synthesis-6",
+      "difficulty": "challenge",
+      "prompt": "Solve a capstone: prove int f_n g -> int f g when f_n -> f in Lp and g in Lq.",
+      "originality_signature": "16-real-analysis-synthesis-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:16-real-analysis-synthesis-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:16-real-analysis-synthesis-7",
+      "difficulty": "challenge",
+      "prompt": "Create a counterexample for pointwise convergence under integrals.",
+      "originality_signature": "16-real-analysis-synthesis-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:16-real-analysis-synthesis-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:16-real-analysis-synthesis-8",
+      "difficulty": "challenge",
+      "prompt": "Design a proof route from simple approximation to Lp convergence.",
+      "originality_signature": "16-real-analysis-synthesis-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:16-real-analysis-synthesis-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:16-real-analysis-synthesis-1",
       "exercise_anchor": "exr:16-real-analysis-synthesis-1",
-      "solution": "Use completeness of R."
+      "solution": "Record compact domain, continuity on that domain, and real-valued output. Then EVT gives both existence and attainment of maximum and minimum values."
     },
     {
       "anchor": "sol:16-real-analysis-synthesis-2",
       "exercise_anchor": "exr:16-real-analysis-synthesis-2",
-      "solution": "Use EVT on compact interval."
+      "solution": "Record measurability, almost-everywhere convergence, and a single integrable dominating function independent of n. Without the envelope, moving-spike examples can fail."
     },
     {
       "anchor": "sol:16-real-analysis-synthesis-3",
       "exercise_anchor": "exr:16-real-analysis-synthesis-3",
-      "solution": "Use uniform limit theorem."
+      "solution": "MCT is direct; DCT also works on finite measure, but monotonicity is the sharper structure."
     },
     {
       "anchor": "sol:16-real-analysis-synthesis-4",
       "exercise_anchor": "exr:16-real-analysis-synthesis-4",
-      "solution": "MCT not monotone; DCT lacks dominator; Fatou gives only an inequality."
+      "solution": "Use the uniform limit theorem. Verify every f_n is continuous on the same domain and that sup_x |f_n-f| tends to zero. Pointwise convergence alone is not enough because x^n on [0,1] gives a discontinuous pointwise limit."
     },
     {
       "anchor": "sol:16-real-analysis-synthesis-5",
       "exercise_anchor": "exr:16-real-analysis-synthesis-5",
-      "solution": "Check nonnegativity/monotonicity for MCT, domination for DCT, or L1 convergence directly."
+      "solution": "Finite measure is missing. On R, L2 does not automatically sit inside L1 because the constant function used in the Holder inclusion proof is not integrable."
+    },
+    {
+      "anchor": "sol:16-real-analysis-synthesis-6",
+      "exercise_anchor": "exr:16-real-analysis-synthesis-6",
+      "solution": "Use Holder on |f_n-f||g|. The bound is |int (f_n-f)g| <= ||f_n-f||_p ||g||_q, and the first factor tends to 0."
+    },
+    {
+      "anchor": "sol:16-real-analysis-synthesis-7",
+      "exercise_anchor": "exr:16-real-analysis-synthesis-7",
+      "solution": "Use moving spikes f_n=n 1_(0,1/n). They converge to 0 almost everywhere but have integral 1 for every n, so pointwise convergence is insufficient."
+    },
+    {
+      "anchor": "sol:16-real-analysis-synthesis-8",
+      "exercise_anchor": "exr:16-real-analysis-synthesis-8",
+      "solution": "Approximate the measurable target by simple functions, estimate the Lp error of the approximation, then use completeness of Lp to pass from Cauchy approximants to an Lp limit."
     }
   ]
 }

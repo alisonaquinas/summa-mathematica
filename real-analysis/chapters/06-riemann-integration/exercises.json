@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:06-riemann-integration-1",
       "difficulty": "routine",
-      "prompt": "Integrate a constant c on [a,b].",
-      "originality_signature": "06-riemann-integration-1-specific-remediation-2026-05-26",
+      "prompt": "Compute lower and upper sums for f(x)=c on [a,b].",
+      "originality_signature": "06-riemann-integration-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:06-riemann-integration-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:06-riemann-integration-2",
-      "difficulty": "medium",
-      "prompt": "Prove refinement raises lower sums and lowers upper sums.",
-      "originality_signature": "06-riemann-integration-2-specific-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "Prove refining a partition raises lower sums.",
+      "originality_signature": "06-riemann-integration-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:06-riemann-integration-2"
     },
     {
       "type": "medium",
       "anchor": "exr:06-riemann-integration-3",
       "difficulty": "medium",
-      "prompt": "Use Darboux criterion for f(x)=x on [0,1].",
-      "originality_signature": "06-riemann-integration-3-specific-remediation-2026-05-26",
+      "prompt": "Use Darboux criterion to prove x^2 is integrable on [0,1].",
+      "originality_signature": "06-riemann-integration-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:06-riemann-integration-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:06-riemann-integration-4",
-      "difficulty": "challenge",
-      "prompt": "Explain why int_1^infty 1/x dx diverges.",
-      "originality_signature": "06-riemann-integration-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Show changing a Riemann integrable function at one point does not change the integral.",
+      "originality_signature": "06-riemann-integration-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:06-riemann-integration-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:06-riemann-integration-5",
-      "difficulty": "challenge",
-      "prompt": "State FTC hypotheses for F(x)=int_a^x f.",
-      "originality_signature": "06-riemann-integration-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "State the two parts of the FTC with hypotheses.",
+      "originality_signature": "06-riemann-integration-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:06-riemann-integration-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:06-riemann-integration-6",
+      "difficulty": "challenge",
+      "prompt": "Prove every monotone function on [a,b] is Riemann integrable.",
+      "originality_signature": "06-riemann-integration-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:06-riemann-integration-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:06-riemann-integration-7",
+      "difficulty": "challenge",
+      "prompt": "Give an improper integral whose integrand tends to 0 but integral diverges.",
+      "originality_signature": "06-riemann-integration-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:06-riemann-integration-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:06-riemann-integration-8",
+      "difficulty": "challenge",
+      "prompt": "Explain how the Lebesgue criterion reframes Riemann integrability.",
+      "originality_signature": "06-riemann-integration-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:06-riemann-integration-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:06-riemann-integration-1",
       "exercise_anchor": "exr:06-riemann-integration-1",
-      "solution": "All lower and upper sums equal c(b-a)."
+      "solution": "Both sums equal c(b-a) for every partition."
     },
     {
       "anchor": "sol:06-riemann-integration-2",
       "exercise_anchor": "exr:06-riemann-integration-2",
-      "solution": "On smaller intervals infima can only increase and suprema can only decrease."
+      "solution": "Infimum on a smaller interval is at least the infimum on the larger interval."
     },
     {
       "anchor": "sol:06-riemann-integration-3",
       "exercise_anchor": "exr:06-riemann-integration-3",
-      "solution": "Equal partitions make upper-lower gap 1/n."
+      "solution": "Uniform continuity gives small oscillation on sufficiently fine partitions."
     },
     {
       "anchor": "sol:06-riemann-integration-4",
       "exercise_anchor": "exr:06-riemann-integration-4",
-      "solution": "It equals lim_{b->infty} log b."
+      "solution": "Isolate the point in a tiny interval; outside it the sums match."
     },
     {
       "anchor": "sol:06-riemann-integration-5",
       "exercise_anchor": "exr:06-riemann-integration-5",
-      "solution": "Continuity of f at x gives F'(x)=f(x)."
+      "solution": "Use continuity of f for the accumulation derivative and existence of an antiderivative for evaluation."
+    },
+    {
+      "anchor": "sol:06-riemann-integration-6",
+      "exercise_anchor": "exr:06-riemann-integration-6",
+      "solution": "Use partitions with small mesh and telescope oscillation bounds by total variation."
+    },
+    {
+      "anchor": "sol:06-riemann-integration-7",
+      "exercise_anchor": "exr:06-riemann-integration-7",
+      "solution": "int_1^infty 1/x dx diverges."
+    },
+    {
+      "anchor": "sol:06-riemann-integration-8",
+      "exercise_anchor": "exr:06-riemann-integration-8",
+      "solution": "A bounded function on [a,b] is Riemann integrable iff its discontinuity set has measure zero."
     }
   ]
 }

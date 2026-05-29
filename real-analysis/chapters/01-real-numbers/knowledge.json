@@ -7,27 +7,65 @@
     },
     {
       "id": "def:real-analysis-real-numbers-supremum-test",
-      "deps": []
+      "deps": [
+        "def:real-analysis-real-numbers"
+      ]
+    },
+    {
+      "id": "def:real-analysis-real-numbers-infimum-test",
+      "deps": [
+        "def:real-analysis-real-numbers"
+      ]
+    },
+    {
+      "id": "def:real-analysis-real-numbers-density",
+      "deps": [
+        "def:real-analysis-real-numbers"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-real-numbers-archimedean-density",
       "deps": [
-        "def:real-analysis-real-numbers"
+        "def:real-analysis-real-numbers",
+        "def:real-analysis-real-numbers-supremum-test"
       ]
     },
     {
       "id": "thm:real-analysis-real-numbers-nested-intervals",
       "deps": [
-        "def:real-analysis-real-numbers"
+        "def:real-analysis-real-numbers",
+        "def:real-analysis-real-numbers-supremum-test"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-real-numbers-monotone-completeness",
+      "deps": [
+        "def:real-analysis-real-numbers",
+        "def:real-analysis-real-numbers-supremum-test"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-real-numbers-q-boundary",
+      "deps": [
+        "def:real-analysis-real-numbers",
+        "def:real-analysis-real-numbers-supremum-test"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-real-numbers",
     "def:real-analysis-real-numbers-supremum-test",
+    "def:real-analysis-real-numbers-infimum-test",
+    "def:real-analysis-real-numbers-density",
     "thm:real-analysis-real-numbers-archimedean-density",
-    "thm:real-analysis-real-numbers-nested-intervals"
+    "thm:real-analysis-real-numbers-nested-intervals",
+    "thm:real-analysis-real-numbers-monotone-completeness",
+    "thm:real-analysis-real-numbers-q-boundary"
+  ],
+  "dependencies": [
+    "def:real-analysis-real-numbers",
+    "def:real-analysis-real-numbers-supremum-test"
   ]
 }

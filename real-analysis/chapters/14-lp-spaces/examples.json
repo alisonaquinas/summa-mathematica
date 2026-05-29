@@ -1,26 +1,54 @@
 [
   {
-    "id": "ex:14-lp-null",
-    "problem": "Show 1_Q is the zero element of Lp on [0,1].",
-    "setup": "Use that Q is null.",
+    "id": "ex:14-lp-spaces-1",
+    "problem": "Show 1_Q represents zero in Lp([0,1]).",
+    "setup": "Use a.e. equality.",
     "steps": [
-      "int |1_Q|^p=0 for finite p.",
+      "Q cap [0,1] is null.",
       "1_Q=0 almost everywhere.",
-      "Thus its equivalence class is zero."
+      "int |1_Q|^p = m(Q cap [0,1]) = 0.",
+      "Thus its Lp norm is 0."
     ],
-    "answer": "A nonzero pointwise function can be zero in Lp.",
-    "check": "Lp equality is a.e. equality."
+    "answer": "1_Q is the zero Lp class.",
+    "check": "Pointwise nonzero on a dense set can still be zero in Lp."
   },
   {
-    "id": "ex:14-lp-inclusion",
-    "problem": "On [0,1], show L^q subset L^p for q>p.",
-    "setup": "Use Holder and finite measure.",
+    "id": "ex:14-lp-spaces-2",
+    "problem": "Test x^{-alpha} in Lp(0,1).",
+    "setup": "Integrate |f|^p.",
     "steps": [
-      "Write |f|^p times 1.",
-      "Apply Holder with exponent q/p.",
-      "The measure factor is finite."
+      "|x^{-alpha}|^p=x^{-alpha p}.",
+      "int_0^1 x^{-alpha p} dx converges iff alpha p < 1.",
+      "Thus f is in Lp iff alpha < 1/p.",
+      "At equality the integral diverges logarithmically."
     ],
-    "answer": "Finite measure gives the inclusion.",
-    "check": "This can fail on infinite measure spaces."
+    "answer": "x^{-alpha} belongs to Lp(0,1) exactly when alpha < 1/p.",
+    "check": "Endpoint singularities are measured by integrability."
+  },
+  {
+    "id": "ex:14-lp-spaces-3",
+    "problem": "Use finite-measure inclusion on [0,1].",
+    "setup": "Let q <= p.",
+    "steps": [
+      "The measure of [0,1] is 1.",
+      "The inclusion theorem gives ||f||_q <= ||f||_p.",
+      "Thus Lp([0,1]) subset Lq([0,1]).",
+      "The conclusion can fail on infinite measure spaces."
+    ],
+    "answer": "Higher p controls lower q on [0,1].",
+    "check": "Finite measure is load-bearing."
+  },
+  {
+    "id": "ex:14-lp-spaces-4",
+    "problem": "Compute an essential supremum with a null spike.",
+    "setup": "Let f=0 except f(0)=100.",
+    "steps": [
+      "The set where |f|>0 is {0}.",
+      "{0} is null.",
+      "|f| <= 0 almost everywhere.",
+      "The essential supremum is 0."
+    ],
+    "answer": "||f||_infty=0.",
+    "check": "Essential bounds ignore null sets."
   }
 ]

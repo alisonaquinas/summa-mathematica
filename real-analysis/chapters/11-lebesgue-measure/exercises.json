@@ -5,15 +5,15 @@
       "anchor": "exr:11-lebesgue-measure-1",
       "difficulty": "routine",
       "prompt": "Show m*(empty set)=0.",
-      "originality_signature": "11-lebesgue-measure-1-specific-remediation-2026-05-26",
+      "originality_signature": "11-lebesgue-measure-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:11-lebesgue-measure-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:11-lebesgue-measure-2",
-      "difficulty": "medium",
+      "difficulty": "routine",
       "prompt": "Prove monotonicity of outer measure.",
-      "originality_signature": "11-lebesgue-measure-2-specific-remediation-2026-05-26",
+      "originality_signature": "11-lebesgue-measure-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:11-lebesgue-measure-2"
     },
     {
@@ -21,24 +21,48 @@
       "anchor": "exr:11-lebesgue-measure-3",
       "difficulty": "medium",
       "prompt": "Prove countable subadditivity of outer measure.",
-      "originality_signature": "11-lebesgue-measure-3-specific-remediation-2026-05-26",
+      "originality_signature": "11-lebesgue-measure-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:11-lebesgue-measure-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:11-lebesgue-measure-4",
-      "difficulty": "challenge",
-      "prompt": "Explain why finite outer measure does not imply Caratheodory measurability.",
-      "originality_signature": "11-lebesgue-measure-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Show every subset of a null set is measurable.",
+      "originality_signature": "11-lebesgue-measure-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:11-lebesgue-measure-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:11-lebesgue-measure-5",
-      "difficulty": "challenge",
-      "prompt": "State the Borel/Lebesgue distinction.",
-      "originality_signature": "11-lebesgue-measure-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Explain why Borel measurable and Lebesgue measurable are not synonyms.",
+      "originality_signature": "11-lebesgue-measure-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:11-lebesgue-measure-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:11-lebesgue-measure-6",
+      "difficulty": "challenge",
+      "prompt": "Outline the proof that intervals are Caratheodory measurable.",
+      "originality_signature": "11-lebesgue-measure-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:11-lebesgue-measure-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:11-lebesgue-measure-7",
+      "difficulty": "challenge",
+      "prompt": "Prove continuity from below using disjoint increments.",
+      "originality_signature": "11-lebesgue-measure-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:11-lebesgue-measure-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:11-lebesgue-measure-8",
+      "difficulty": "challenge",
+      "prompt": "State where nonmeasurable sets enter the boundary of the theory.",
+      "originality_signature": "11-lebesgue-measure-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:11-lebesgue-measure-8"
     }
   ],
   "solutions": [
@@ -50,22 +74,37 @@
     {
       "anchor": "sol:11-lebesgue-measure-2",
       "exercise_anchor": "exr:11-lebesgue-measure-2",
-      "solution": "Every cover of B covers A when A subset B."
+      "solution": "Every cover of B is also a cover of A when A subset B."
     },
     {
       "anchor": "sol:11-lebesgue-measure-3",
       "exercise_anchor": "exr:11-lebesgue-measure-3",
-      "solution": "Combine nearly optimal covers with epsilon/2^n errors."
+      "solution": "Choose epsilon/2^n nearly optimal covers for each E_n and combine them."
     },
     {
       "anchor": "sol:11-lebesgue-measure-4",
       "exercise_anchor": "exr:11-lebesgue-measure-4",
-      "solution": "A number from covers does not guarantee exact splitting of every test set."
+      "solution": "Use monotonicity to give the subset outer measure zero, then verify the split by subadditivity."
     },
     {
       "anchor": "sol:11-lebesgue-measure-5",
       "exercise_anchor": "exr:11-lebesgue-measure-5",
-      "solution": "Lebesgue sets complete Borel measure by adding subsets of null Borel sets."
+      "solution": "Lebesgue completion adds all subsets of null Borel sets; non-Borel subsets of null sets can be Lebesgue measurable."
+    },
+    {
+      "anchor": "sol:11-lebesgue-measure-6",
+      "exercise_anchor": "exr:11-lebesgue-measure-6",
+      "solution": "Split each covering interval by the target interval and compare lengths up to epsilon."
+    },
+    {
+      "anchor": "sol:11-lebesgue-measure-7",
+      "exercise_anchor": "exr:11-lebesgue-measure-7",
+      "solution": "Set B_1=A_1 and B_n=A_n\\A_{n-1}; apply countable additivity."
+    },
+    {
+      "anchor": "sol:11-lebesgue-measure-8",
+      "exercise_anchor": "exr:11-lebesgue-measure-8",
+      "solution": "Choice-based constructions can violate Caratheodory measurability; no explicit construction is needed for the chapter's method."
     }
   ]
 }

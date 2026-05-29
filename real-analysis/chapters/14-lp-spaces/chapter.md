@@ -5,111 +5,185 @@ sources:
 - real-analysis-repo-derived §14
 kg_deps:
   def:real-analysis-lp-spaces: []
-  def:real-analysis-lp-spaces-essential-supremum: []
+  def:real-analysis-lp-spaces-norm: []
+  def:real-analysis-lp-spaces-essential-sup: []
+  def:real-analysis-lp-spaces-finite-measure: []
   thm:real-analysis-lp-spaces-holder-minkowski:
   - def:real-analysis-lp-spaces
-  thm:real-analysis-lp-spaces-completeness:
+  - def:real-analysis-lp-spaces-norm
+  thm:real-analysis-lp-spaces-complete:
   - def:real-analysis-lp-spaces
+  - def:real-analysis-lp-spaces-norm
+  thm:real-analysis-lp-spaces-norm-zero:
+  - def:real-analysis-lp-spaces
+  - def:real-analysis-lp-spaces-norm
+  thm:real-analysis-lp-spaces-inclusion:
+  - def:real-analysis-lp-spaces
+  - def:real-analysis-lp-spaces-norm
 exports:
 - def:real-analysis-lp-spaces
-- def:real-analysis-lp-spaces-essential-supremum
+- def:real-analysis-lp-spaces-norm
+- def:real-analysis-lp-spaces-essential-sup
+- def:real-analysis-lp-spaces-finite-measure
 - thm:real-analysis-lp-spaces-holder-minkowski
-- thm:real-analysis-lp-spaces-completeness
+- thm:real-analysis-lp-spaces-complete
+- thm:real-analysis-lp-spaces-norm-zero
+- thm:real-analysis-lp-spaces-inclusion
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How do almost-everywhere equivalence, norms, Holder, Minkowski, and completeness define Lp spaces?
+How do equivalence classes, p-norms, Holder, Minkowski, and completeness shape Lp spaces?
 
 ## Topic-Specific Objections
 
-1. Norm zero means pointwise zero.
-2. Holder and Minkowski ignore integrability hypotheses.
-3. Lp convergence is pointwise convergence everywhere.
+1. An Lp function is an ordinary pointwise function, not an equivalence class.
+2. Norm zero means the formula is broken.
+3. Holder and Minkowski are optional inequalities rather than structural tools.
 
 ## On The Contrary
 
-Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
+A replacement-quality chapter must show the proof route, the hypothesis ledger, the worked method, and the boundary failure. A theorem name alone is not instruction.
 
 ## Main Answer
 
 > [!def] Lp space {#def:real-analysis-lp-spaces}
-> L^p consists of measurable functions with finite p-norm modulo equality almost everywhere.
+> For 1 <= p < infinity, Lp consists of measurable functions with int |f|^p < infinity, identified up to almost-everywhere equality.
 
-> [!def] Essential supremum {#def:real-analysis-lp-spaces-essential-supremum}
-> ||f||_infinity is the least M such that |f|<=M almost everywhere.
+> [!def] Lp norm {#def:real-analysis-lp-spaces-norm}
+> ||f||_p = (int |f|^p)^{1/p} on equivalence classes, so norm zero means f=0 almost everywhere.
 
-### Equivalence classes
+> [!def] Essential supremum {#def:real-analysis-lp-spaces-essential-sup}
+> ||f||_infty is the infimum of M such that |f| <= M almost everywhere.
 
-Functions equal almost everywhere represent the same Lp element; null-set differences have norm zero.
+> [!def] Finite-measure inclusion {#def:real-analysis-lp-spaces-finite-measure}
+> On finite measure spaces, larger p-integrability controls smaller q-integrability for 1 <= q <= p.
 
-### Norms
+### Equivalence Classes
 
-For 1<=p<infinity, ||f||_p=(int |f|^p)^(1/p). For p=infinity, use essential supremum.
+Lp spaces identify functions that differ only on null sets. This is necessary because the norm cannot see null-set changes. Statements about point values must be translated into almost-everywhere statements.
 
-### Inequalities
+### Norm And Essential Supremum
 
-Holder controls products with conjugate exponents, and Minkowski gives the triangle inequality.
+For finite p, size is measured by an integral of |f|^p. For p=infinity, size is measured by an almost-everywhere bound. Essential supremum ignores null spikes.
+
+### Holder And Minkowski
+
+Holder controls products and dual pairing. Minkowski is the triangle inequality for the Lp norm. Without these, Lp would be a set but not a useful normed vector space.
 
 ### Completeness
 
-Lp is complete for 1<=p<=infinity. Norm convergence is not the same as pointwise convergence.
+Completeness means every Lp-Cauchy approximation has an Lp limit. This is the bridge from integration to functional analysis and justifies solving problems by limits of approximations.
 
-> [!thm] Holder and Minkowski {#thm:real-analysis-lp-spaces-holder-minkowski}
-> Holder gives int |fg|<=||f||_p||g||_q; Minkowski gives ||f+g||_p<=||f||_p+||g||_p.
-> [!proof]
-> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
+### Proof Ladders
 
-> [!thm] Riesz-Fischer completeness {#thm:real-analysis-lp-spaces-completeness}
-> For 1<=p<=infinity, L^p is complete.
+> [!thm] Holder and Minkowski inequalities {#thm:real-analysis-lp-spaces-holder-minkowski}
+> If 1/p+1/q=1, then int |fg| <= ||f||_p||g||_q, and ||f+g||_p <= ||f||_p+||g||_p.
 > [!proof]
-> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
+> 1. Prove Young's inequality for normalized nonnegative numbers.
+> 2. Apply it pointwise to |f|/||f||_p and |g|/||g||_q, then integrate for Holder.
+> 3. For Minkowski, write |f+g|^p <= |f||f+g|^{p-1}+|g||f+g|^{p-1}.
+> 4. Apply Holder to the two terms and divide by the appropriate norm.
+
+> [!thm] Riesz-Fischer completeness {#thm:real-analysis-lp-spaces-complete}
+> Lp is complete for 1 <= p <= infinity.
+> [!proof]
+> 1. From a Cauchy sequence choose a subsequence whose successive norm gaps are summable.
+> 2. The pointwise series of absolute increments has finite Lp norm by Minkowski.
+> 3. This gives an almost-everywhere finite limit function.
+> 4. The original sequence converges to that limit in Lp norm.
+
+> [!thm] Norm-zero identification {#thm:real-analysis-lp-spaces-norm-zero}
+> ||f||_p=0 iff f=0 almost everywhere.
+> [!proof]
+> 1. If f=0 a.e., the integral of |f|^p is 0.
+> 2. If the integral is 0, sets {|f|>1/n} must have measure zero.
+> 3. The set {|f|>0} is the countable union of those sets.
+> 4. Thus f=0 outside a null set.
+
+> [!thm] Finite measure inclusion {#thm:real-analysis-lp-spaces-inclusion}
+> If mu(X)<infinity and 1 <= q <= p, then Lp subset Lq with ||f||_q <= mu(X)^{1/q-1/p}||f||_p.
+> [!proof]
+> 1. Apply Holder to |f|^q times 1.
+> 2. Use conjugate exponents p/q and p/(p-q).
+> 3. The integral of 1 contributes a power of mu(X).
+> 4. Take q-th roots.
 
 ## Worked Examples
 
-> [!example] Show 1_Q is the zero element of Lp on [0,1]. {#ex:14-lp-null}
-> **Problem.** Show 1_Q is the zero element of Lp on [0,1].
-> **Setup.** Use that Q is null.
+> [!example] Show 1_Q represents zero in Lp([0,1]). {#ex:14-lp-spaces-1}
+> **Problem.** Show 1_Q represents zero in Lp([0,1]).
+> **Setup.** Use a.e. equality.
 > **Steps.**
-> 1. int |1_Q|^p=0 for finite p.
+> 1. Q cap [0,1] is null.
 > 2. 1_Q=0 almost everywhere.
-> 3. Thus its equivalence class is zero.
-> **Answer.** A nonzero pointwise function can be zero in Lp.
-> **Check.** Lp equality is a.e. equality.
+> 3. int |1_Q|^p = m(Q cap [0,1]) = 0.
+> 4. Thus its Lp norm is 0.
+> **Answer.** 1_Q is the zero Lp class.
+> **Check.** Pointwise nonzero on a dense set can still be zero in Lp.
 
-> [!example] On [0,1], show L^q subset L^p for q>p. {#ex:14-lp-inclusion}
-> **Problem.** On [0,1], show L^q subset L^p for q>p.
-> **Setup.** Use Holder and finite measure.
+> [!example] Test x^{-alpha} in Lp(0,1). {#ex:14-lp-spaces-2}
+> **Problem.** Test x^{-alpha} in Lp(0,1).
+> **Setup.** Integrate |f|^p.
 > **Steps.**
-> 1. Write |f|^p times 1.
-> 2. Apply Holder with exponent q/p.
-> 3. The measure factor is finite.
-> **Answer.** Finite measure gives the inclusion.
-> **Check.** This can fail on infinite measure spaces.
+> 1. |x^{-alpha}|^p=x^{-alpha p}.
+> 2. int_0^1 x^{-alpha p} dx converges iff alpha p < 1.
+> 3. Thus f is in Lp iff alpha < 1/p.
+> 4. At equality the integral diverges logarithmically.
+> **Answer.** x^{-alpha} belongs to Lp(0,1) exactly when alpha < 1/p.
+> **Check.** Endpoint singularities are measured by integrability.
 
-## Review And Boundary Checks
+> [!example] Use finite-measure inclusion on [0,1]. {#ex:14-lp-spaces-3}
+> **Problem.** Use finite-measure inclusion on [0,1].
+> **Setup.** Let q <= p.
+> **Steps.**
+> 1. The measure of [0,1] is 1.
+> 2. The inclusion theorem gives ||f||_q <= ||f||_p.
+> 3. Thus Lp([0,1]) subset Lq([0,1]).
+> 4. The conclusion can fail on infinite measure spaces.
+> **Answer.** Higher p controls lower q on [0,1].
+> **Check.** Finite measure is load-bearing.
 
-Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
+> [!example] Compute an essential supremum with a null spike. {#ex:14-lp-spaces-4}
+> **Problem.** Compute an essential supremum with a null spike.
+> **Setup.** Let f=0 except f(0)=100.
+> **Steps.**
+> 1. The set where |f|>0 is {0}.
+> 2. {0} is null.
+> 3. |f| <= 0 almost everywhere.
+> 4. The essential supremum is 0.
+> **Answer.** ||f||_infty=0.
+> **Check.** Essential bounds ignore null sets.
+
+## Theorem Selection And Boundary Checks
+
+Before applying a theorem, record the object, domain, convergence mode, size bound, and target conclusion. Then remove one hypothesis and name the standard failure mode. If the failure mode matches the problem, the theorem has not been earned.
 
 ## Exercise Set
 
-1. **routine.** Prove ||cf||_p=|c|||f||_p.
-   **Solution.** Pull |c|^p out of the integral.
-2. **medium.** Show norm zero implies f=0 a.e.
-   **Solution.** Use sets {|f|>1/n}.
-3. **medium.** Use Holder to prove fg is integrable.
-   **Solution.** Holder bounds int |fg| by finite norms.
-4. **challenge.** Give an infinite-measure warning for Lq subset Lp.
-   **Solution.** Finite-measure inclusions can fail on R.
-5. **challenge.** Explain why completeness is about equivalence classes.
-   **Solution.** The norm limit is an Lp class, not a chosen pointwise representative everywhere.
+1. **routine.** Show that Lp norm zero implies the function is zero almost everywhere.
+   **Solution.** If ||f||_p=0, then int |f|^p=0. Each set {|f|>1/n} must have measure zero, and {|f|>0} is their countable union, so f=0 almost everywhere.
+2. **routine.** Compute the Lp norm of the indicator 1_[0,a] on the interval [0,1].
+   **Solution.** The p-th power of the norm is int_0^1 1_[0,a] dx = a. Taking p-th roots gives ||1_[0,a]||_p = a^{1/p}.
+3. **medium.** State Holder inequality with conjugate exponents and the required Lp memberships.
+   **Solution.** If 1/p+1/q=1, f is in Lp, and g is in Lq, then int |fg| <= ||f||_p||g||_q. The inequality makes fg integrable.
+4. **medium.** Use Holder inequality to prove the finite-measure Lp-to-Lq inclusion.
+   **Solution.** Apply Holder to |f|^q times 1, using conjugate exponents p/q and p/(p-q). The integral of 1 contributes the finite-measure factor.
+5. **medium.** Explain why Lp uses equivalence classes.
+   **Solution.** Null-set changes have norm zero, so a pointwise function model would violate positive definiteness.
+6. **challenge.** Outline the proof of Minkowski inequality from Holder inequality.
+   **Solution.** For p>1, expand |f+g|^p as |f+g|^{p-1}|f+g| and bound by terms involving |f| and |g|. Holder controls each term, then divide by ||f+g||_p^{p-1}.
+7. **challenge.** Give an infinite-measure counterexample to Lp subset Lq.
+   **Solution.** On [1,infinity), power functions can belong to one Lp and not another depending on decay.
+8. **challenge.** Outline the Riesz-Fischer completeness proof for Lp spaces.
+   **Solution.** Choose a summable-gap subsequence, build an a.e. limit, then return to the full Cauchy sequence.
 
 ## Replies
 
-Reply to objection 1: Norm zero means pointwise zero. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+Reply to objection 1: An Lp function is an ordinary pointwise function, not an equivalence class. The correction is to use the exact definition, verify the load-bearing hypotheses, and test the standard boundary counterexample before drawing the conclusion.
 
-Reply to objection 2: Holder and Minkowski ignore integrability hypotheses. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+Reply to objection 2: Norm zero means the formula is broken. The correction is to use the exact definition, verify the load-bearing hypotheses, and test the standard boundary counterexample before drawing the conclusion.
 
-Reply to objection 3: Lp convergence is pointwise convergence everywhere. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+Reply to objection 3: Holder and Minkowski are optional inequalities rather than structural tools. The correction is to use the exact definition, verify the load-bearing hypotheses, and test the standard boundary counterexample before drawing the conclusion.

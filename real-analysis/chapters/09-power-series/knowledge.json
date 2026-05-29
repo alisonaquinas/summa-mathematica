@@ -6,28 +6,67 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-power-series-endpoints",
-      "deps": []
+      "id": "def:real-analysis-power-series-radius-def",
+      "deps": [
+        "def:real-analysis-power-series"
+      ]
+    },
+    {
+      "id": "def:real-analysis-power-series-compact",
+      "deps": [
+        "def:real-analysis-power-series"
+      ]
+    },
+    {
+      "id": "def:real-analysis-power-series-abel",
+      "deps": [
+        "def:real-analysis-power-series"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-power-series-radius",
       "deps": [
-        "def:real-analysis-power-series"
+        "def:real-analysis-power-series",
+        "def:real-analysis-power-series-radius-def"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-power-series-uniform",
+      "deps": [
+        "def:real-analysis-power-series",
+        "def:real-analysis-power-series-radius-def"
       ]
     },
     {
       "id": "thm:real-analysis-power-series-termwise",
       "deps": [
-        "def:real-analysis-power-series"
+        "def:real-analysis-power-series",
+        "def:real-analysis-power-series-radius-def"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-power-series-identity",
+      "deps": [
+        "def:real-analysis-power-series",
+        "def:real-analysis-power-series-radius-def"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-power-series",
-    "def:real-analysis-power-series-endpoints",
+    "def:real-analysis-power-series-radius-def",
+    "def:real-analysis-power-series-compact",
+    "def:real-analysis-power-series-abel",
     "thm:real-analysis-power-series-radius",
-    "thm:real-analysis-power-series-termwise"
+    "thm:real-analysis-power-series-uniform",
+    "thm:real-analysis-power-series-termwise",
+    "thm:real-analysis-power-series-identity"
+  ],
+  "dependencies": [
+    "08-previous-real-analysis-chapter",
+    "def:real-analysis-power-series",
+    "def:real-analysis-power-series-radius-def"
   ]
 }

@@ -6,28 +6,67 @@
       "deps": []
     },
     {
+      "id": "def:real-analysis-riemann-integration-integrable",
+      "deps": [
+        "def:real-analysis-riemann-integration"
+      ]
+    },
+    {
+      "id": "def:real-analysis-riemann-integration-refinement",
+      "deps": [
+        "def:real-analysis-riemann-integration"
+      ]
+    },
+    {
       "id": "def:real-analysis-riemann-integration-improper",
-      "deps": []
+      "deps": [
+        "def:real-analysis-riemann-integration"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-riemann-integration-criterion",
       "deps": [
-        "def:real-analysis-riemann-integration"
+        "def:real-analysis-riemann-integration",
+        "def:real-analysis-riemann-integration-integrable"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-riemann-integration-continuous",
+      "deps": [
+        "def:real-analysis-riemann-integration",
+        "def:real-analysis-riemann-integration-integrable"
       ]
     },
     {
       "id": "thm:real-analysis-riemann-integration-ftc",
       "deps": [
-        "def:real-analysis-riemann-integration"
+        "def:real-analysis-riemann-integration",
+        "def:real-analysis-riemann-integration-integrable"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-riemann-integration-discontinuity",
+      "deps": [
+        "def:real-analysis-riemann-integration",
+        "def:real-analysis-riemann-integration-integrable"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-riemann-integration",
+    "def:real-analysis-riemann-integration-integrable",
+    "def:real-analysis-riemann-integration-refinement",
     "def:real-analysis-riemann-integration-improper",
     "thm:real-analysis-riemann-integration-criterion",
-    "thm:real-analysis-riemann-integration-ftc"
+    "thm:real-analysis-riemann-integration-continuous",
+    "thm:real-analysis-riemann-integration-ftc",
+    "thm:real-analysis-riemann-integration-discontinuity"
+  ],
+  "dependencies": [
+    "05-previous-real-analysis-chapter",
+    "def:real-analysis-riemann-integration",
+    "def:real-analysis-riemann-integration-integrable"
   ]
 }

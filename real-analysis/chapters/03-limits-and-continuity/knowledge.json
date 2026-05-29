@@ -6,28 +6,67 @@
       "deps": []
     },
     {
+      "id": "def:real-analysis-limits-and-continuity-point-limit",
+      "deps": [
+        "def:real-analysis-limits-and-continuity"
+      ]
+    },
+    {
       "id": "def:real-analysis-limits-and-continuity-uniform",
-      "deps": []
+      "deps": [
+        "def:real-analysis-limits-and-continuity"
+      ]
+    },
+    {
+      "id": "def:real-analysis-limits-and-continuity-connected",
+      "deps": [
+        "def:real-analysis-limits-and-continuity"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-limits-and-continuity-sequential",
       "deps": [
-        "def:real-analysis-limits-and-continuity"
+        "def:real-analysis-limits-and-continuity",
+        "def:real-analysis-limits-and-continuity-point-limit"
       ]
     },
     {
-      "id": "thm:real-analysis-limits-and-continuity-compact-connected",
+      "id": "thm:real-analysis-limits-and-continuity-heine-cantor",
       "deps": [
-        "def:real-analysis-limits-and-continuity"
+        "def:real-analysis-limits-and-continuity",
+        "def:real-analysis-limits-and-continuity-point-limit"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-limits-and-continuity-evt",
+      "deps": [
+        "def:real-analysis-limits-and-continuity",
+        "def:real-analysis-limits-and-continuity-point-limit"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-limits-and-continuity-ivt",
+      "deps": [
+        "def:real-analysis-limits-and-continuity",
+        "def:real-analysis-limits-and-continuity-point-limit"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-limits-and-continuity",
+    "def:real-analysis-limits-and-continuity-point-limit",
     "def:real-analysis-limits-and-continuity-uniform",
+    "def:real-analysis-limits-and-continuity-connected",
     "thm:real-analysis-limits-and-continuity-sequential",
-    "thm:real-analysis-limits-and-continuity-compact-connected"
+    "thm:real-analysis-limits-and-continuity-heine-cantor",
+    "thm:real-analysis-limits-and-continuity-evt",
+    "thm:real-analysis-limits-and-continuity-ivt"
+  ],
+  "dependencies": [
+    "02-previous-real-analysis-chapter",
+    "def:real-analysis-limits-and-continuity",
+    "def:real-analysis-limits-and-continuity-point-limit"
   ]
 }

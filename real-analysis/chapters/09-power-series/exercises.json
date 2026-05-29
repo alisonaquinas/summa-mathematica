@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:09-power-series-1",
       "difficulty": "routine",
-      "prompt": "Find radius of sum n x^n.",
-      "originality_signature": "09-power-series-1-specific-remediation-2026-05-26",
+      "prompt": "Find the radius of sum x^n/n^3.",
+      "originality_signature": "09-power-series-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:09-power-series-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:09-power-series-2",
-      "difficulty": "medium",
-      "prompt": "Test endpoints for sum x^n/n^2.",
-      "originality_signature": "09-power-series-2-specific-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "Test endpoints of sum x^n/n^3.",
+      "originality_signature": "09-power-series-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:09-power-series-2"
     },
     {
       "type": "medium",
       "anchor": "exr:09-power-series-3",
       "difficulty": "medium",
-      "prompt": "Prove uniform convergence on [-r,r] for r<1.",
-      "originality_signature": "09-power-series-3-specific-remediation-2026-05-26",
+      "prompt": "Find the radius of sum n! x^n.",
+      "originality_signature": "09-power-series-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:09-power-series-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:09-power-series-4",
-      "difficulty": "challenge",
-      "prompt": "Show sum x^n is not uniform on (-1,1).",
-      "originality_signature": "09-power-series-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Prove uniform convergence of a power series on [-r,r] with r<R.",
+      "originality_signature": "09-power-series-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:09-power-series-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:09-power-series-5",
-      "difficulty": "challenge",
-      "prompt": "State safe Abel endpoint nuance.",
-      "originality_signature": "09-power-series-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Explain why endpoint convergence does not imply endpoint differentiability.",
+      "originality_signature": "09-power-series-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:09-power-series-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:09-power-series-6",
+      "difficulty": "challenge",
+      "prompt": "Show differentiated power series has same radius.",
+      "originality_signature": "09-power-series-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:09-power-series-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:09-power-series-7",
+      "difficulty": "challenge",
+      "prompt": "Use Abel-style caution on sum x^n/n at x=-1.",
+      "originality_signature": "09-power-series-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:09-power-series-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:09-power-series-8",
+      "difficulty": "challenge",
+      "prompt": "Prove uniqueness of power-series coefficients.",
+      "originality_signature": "09-power-series-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:09-power-series-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:09-power-series-1",
       "exercise_anchor": "exr:09-power-series-1",
-      "solution": "lim n^(1/n)=1, so R=1."
+      "solution": "Root test gives R=1."
     },
     {
       "anchor": "sol:09-power-series-2",
       "exercise_anchor": "exr:09-power-series-2",
-      "solution": "Both endpoints converge absolutely."
+      "solution": "At x=1 absolutely converges; at x=-1 absolutely converges."
     },
     {
       "anchor": "sol:09-power-series-3",
       "exercise_anchor": "exr:09-power-series-3",
-      "solution": "Use |x^n|<=r^n."
+      "solution": "Root or ratio test gives R=0."
     },
     {
       "anchor": "sol:09-power-series-4",
       "exercise_anchor": "exr:09-power-series-4",
-      "solution": "Tails near x=1 are not uniformly small."
+      "solution": "Choose rho with r<rho<R and use comparison with a convergent numerical series."
     },
     {
       "anchor": "sol:09-power-series-5",
       "exercise_anchor": "exr:09-power-series-5",
-      "solution": "Endpoint limiting requires convergence of the endpoint series and Abel's hypotheses."
+      "solution": "Termwise derivative may diverge at the endpoint even if the original series converges."
+    },
+    {
+      "anchor": "sol:09-power-series-6",
+      "exercise_anchor": "exr:09-power-series-6",
+      "solution": "Use limsup |n c_n|^{1/n}=limsup |c_n|^{1/n} since n^{1/n}->1."
+    },
+    {
+      "anchor": "sol:09-power-series-7",
+      "exercise_anchor": "exr:09-power-series-7",
+      "solution": "The endpoint sum converges, but uniform behavior up to x=1 fails."
+    },
+    {
+      "anchor": "sol:09-power-series-8",
+      "exercise_anchor": "exr:09-power-series-8",
+      "solution": "Differentiate k times and evaluate at the center."
     }
   ]
 }

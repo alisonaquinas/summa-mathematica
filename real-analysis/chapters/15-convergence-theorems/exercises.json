@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:15-convergence-theorems-1",
       "difficulty": "routine",
-      "prompt": "State DCT hypotheses.",
-      "originality_signature": "15-convergence-theorems-1-specific-remediation-2026-05-26",
+      "prompt": "State MCT with all sign and monotonicity hypotheses.",
+      "originality_signature": "15-convergence-theorems-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:15-convergence-theorems-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:15-convergence-theorems-2",
-      "difficulty": "medium",
-      "prompt": "Use MCT for min(f,n) when f>=0.",
-      "originality_signature": "15-convergence-theorems-2-specific-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "State the dominated convergence theorem with domination independent of n.",
+      "originality_signature": "15-convergence-theorems-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:15-convergence-theorems-2"
     },
     {
       "type": "medium",
       "anchor": "exr:15-convergence-theorems-3",
       "difficulty": "medium",
-      "prompt": "Give strict Fatou example.",
-      "originality_signature": "15-convergence-theorems-3-specific-remediation-2026-05-26",
+      "prompt": "Apply bounded convergence on a finite measure space using DCT.",
+      "originality_signature": "15-convergence-theorems-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:15-convergence-theorems-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:15-convergence-theorems-4",
-      "difficulty": "challenge",
-      "prompt": "Why cannot g=1/x dominate on (0,1) for DCT?",
-      "originality_signature": "15-convergence-theorems-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Explain why bounded convergence can fail on infinite measure spaces.",
+      "originality_signature": "15-convergence-theorems-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:15-convergence-theorems-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:15-convergence-theorems-5",
-      "difficulty": "challenge",
-      "prompt": "Compare a.e. convergence and L1 convergence in DCT.",
-      "originality_signature": "15-convergence-theorems-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Compute the integral of the moving spike n 1_(0,1/n) and interpret it.",
+      "originality_signature": "15-convergence-theorems-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:15-convergence-theorems-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:15-convergence-theorems-6",
+      "difficulty": "challenge",
+      "prompt": "Prove Fatou's lemma from the monotone convergence theorem.",
+      "originality_signature": "15-convergence-theorems-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:15-convergence-theorems-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:15-convergence-theorems-7",
+      "difficulty": "challenge",
+      "prompt": "Prove the dominated convergence theorem from Fatou's lemma.",
+      "originality_signature": "15-convergence-theorems-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:15-convergence-theorems-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:15-convergence-theorems-8",
+      "difficulty": "challenge",
+      "prompt": "Distinguish a.e. convergence, L1 convergence, and convergence in measure by examples.",
+      "originality_signature": "15-convergence-theorems-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:15-convergence-theorems-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:15-convergence-theorems-1",
       "exercise_anchor": "exr:15-convergence-theorems-1",
-      "solution": "Measurable functions, a.e. convergence, and an integrable dominating function."
+      "solution": "Require measurable nonnegative functions f_n with f_n increasing pointwise almost everywhere to f. Then monotone convergence gives int f_n increasing to int f, possibly infinity."
     },
     {
       "anchor": "sol:15-convergence-theorems-2",
       "exercise_anchor": "exr:15-convergence-theorems-2",
-      "solution": "The truncations increase to f."
+      "solution": "Require f_n -> f almost everywhere and one integrable function g such that |f_n| <= g for every n. The same g must dominate the whole sequence."
     },
     {
       "anchor": "sol:15-convergence-theorems-3",
       "exercise_anchor": "exr:15-convergence-theorems-3",
-      "solution": "Use n1_(0,1/n)."
+      "solution": "If |f_n| <= M and the measure space has finite measure, then the constant M is integrable. Dominated convergence applies with g=M."
     },
     {
       "anchor": "sol:15-convergence-theorems-4",
       "exercise_anchor": "exr:15-convergence-theorems-4",
-      "solution": "It is not integrable."
+      "solution": "The constant bound may not be integrable."
     },
     {
       "anchor": "sol:15-convergence-theorems-5",
       "exercise_anchor": "exr:15-convergence-theorems-5",
-      "solution": "DCT upgrades a.e. convergence under domination to L1 convergence."
+      "solution": "The integral equals n times the length of (0,1/n), hence n*(1/n)=1. Since the pointwise a.e. limit is 0, this shows pointwise convergence alone does not pass through integrals."
+    },
+    {
+      "anchor": "sol:15-convergence-theorems-6",
+      "exercise_anchor": "exr:15-convergence-theorems-6",
+      "solution": "Set g_n=inf_{k>=n} f_k. Then g_n increases to liminf f_n, so MCT applies to g_n; since g_n <= f_k for k>=n, the integral inequality follows."
+    },
+    {
+      "anchor": "sol:15-convergence-theorems-7",
+      "exercise_anchor": "exr:15-convergence-theorems-7",
+      "solution": "Apply Fatou to g+f_n and g-f_n, both nonnegative because |f_n| <= g. The two inequalities squeeze limsup and liminf of int f_n to int f."
+    },
+    {
+      "anchor": "sol:15-convergence-theorems-8",
+      "exercise_anchor": "exr:15-convergence-theorems-8",
+      "solution": "Moving spikes separate a.e. convergence from integral convergence; shrinking supports can give convergence in measure; L1 convergence requires the integral of |f_n-f| to tend to 0."
     }
   ]
 }

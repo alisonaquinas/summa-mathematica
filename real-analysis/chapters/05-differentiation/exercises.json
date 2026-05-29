@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:05-differentiation-1",
       "difficulty": "routine",
-      "prompt": "Differentiate x^2 from the definition.",
-      "originality_signature": "05-differentiation-1-specific-remediation-2026-05-26",
+      "prompt": "Prove that differentiability at a point implies continuity at that same point.",
+      "originality_signature": "05-differentiation-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:05-differentiation-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:05-differentiation-2",
-      "difficulty": "medium",
-      "prompt": "Prove f'>0 on an interval implies f is strictly increasing.",
-      "originality_signature": "05-differentiation-2-specific-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "State all hypotheses of Rolle's theorem and explain where each is used.",
+      "originality_signature": "05-differentiation-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:05-differentiation-2"
     },
     {
       "type": "medium",
       "anchor": "exr:05-differentiation-3",
       "difficulty": "medium",
-      "prompt": "State why Rolle needs continuity on [a,b].",
-      "originality_signature": "05-differentiation-3-specific-remediation-2026-05-26",
+      "prompt": "Use MVT to prove |cos x - cos y| <= |x-y|.",
+      "originality_signature": "05-differentiation-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:05-differentiation-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:05-differentiation-4",
-      "difficulty": "challenge",
-      "prompt": "Give a Taylor error bound for e^x at 0 through degree 2 on |x|<=1.",
-      "originality_signature": "05-differentiation-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Show that f'=0 on an interval implies f is constant on that interval.",
+      "originality_signature": "05-differentiation-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:05-differentiation-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:05-differentiation-5",
-      "difficulty": "challenge",
-      "prompt": "Explain why f'(a)=0 alone does not imply f has an extremum at a.",
-      "originality_signature": "05-differentiation-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Explain why MVT can fail without continuity at an endpoint.",
+      "originality_signature": "05-differentiation-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:05-differentiation-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:05-differentiation-6",
+      "difficulty": "challenge",
+      "prompt": "Prove the interior extremum derivative test from one-sided quotient inequalities.",
+      "originality_signature": "05-differentiation-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:05-differentiation-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:05-differentiation-7",
+      "difficulty": "challenge",
+      "prompt": "Use Taylor theorem to bound |sin x - x| for |x| <= 1.",
+      "originality_signature": "05-differentiation-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:05-differentiation-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:05-differentiation-8",
+      "difficulty": "challenge",
+      "prompt": "Give a differentiable function whose derivative is not continuous.",
+      "originality_signature": "05-differentiation-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:05-differentiation-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:05-differentiation-1",
       "exercise_anchor": "exr:05-differentiation-1",
-      "solution": "The quotient ((a+h)^2-a^2)/h=2a+h tends to 2a."
+      "solution": "Write f(a+h)-f(a)=h times the difference quotient. The quotient tends to f'(a), hence stays bounded near h=0, and multiplication by h forces f(a+h)-f(a) to tend to 0."
     },
     {
       "anchor": "sol:05-differentiation-2",
       "exercise_anchor": "exr:05-differentiation-2",
-      "solution": "For x<y, MVT gives f(y)-f(x)=f'(c)(y-x)>0."
+      "solution": "Continuity on [a,b], differentiability on (a,b), and equal endpoint values."
     },
     {
       "anchor": "sol:05-differentiation-3",
       "exercise_anchor": "exr:05-differentiation-3",
-      "solution": "The proof needs an attained maximum or minimum from EVT."
+      "solution": "Apply the mean value theorem to cos on the interval between x and y. Then cos x - cos y = -sin(c)(x-y) for some c, and |sin(c)| <= 1 gives the estimate."
     },
     {
       "anchor": "sol:05-differentiation-4",
       "exercise_anchor": "exr:05-differentiation-4",
-      "solution": "The remainder is e^c x^3/6, hence bounded by e|x|^3/6."
+      "solution": "For any x<y in the interval, the mean value theorem gives f(y)-f(x)=f'(c)(y-x) for some c between them. Since f'(c)=0, all values are equal."
     },
     {
       "anchor": "sol:05-differentiation-5",
       "exercise_anchor": "exr:05-differentiation-5",
-      "solution": "f(x)=x^3 has f'(0)=0 but is increasing through 0."
+      "solution": "A jump at an endpoint can make the secant slope unrelated to interior derivatives."
+    },
+    {
+      "anchor": "sol:05-differentiation-6",
+      "exercise_anchor": "exr:05-differentiation-6",
+      "solution": "Use nonnegative and nonpositive one-sided difference quotient inequalities."
+    },
+    {
+      "anchor": "sol:05-differentiation-7",
+      "exercise_anchor": "exr:05-differentiation-7",
+      "solution": "Taylor with third derivative bounded by 1 gives error at most |x|^3/6."
+    },
+    {
+      "anchor": "sol:05-differentiation-8",
+      "exercise_anchor": "exr:05-differentiation-8",
+      "solution": "x^2 sin(1/x^2) at x != 0 and 0 at x=0 works with derivative oscillation."
     }
   ]
 }

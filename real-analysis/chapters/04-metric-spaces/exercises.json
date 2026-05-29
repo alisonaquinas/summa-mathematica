@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:04-metric-spaces-1",
       "difficulty": "routine",
-      "prompt": "Prove metric balls are open.",
-      "originality_signature": "04-metric-spaces-1-clean-room-remediation-2026-05-26",
+      "prompt": "Prove every metric ball is open.",
+      "originality_signature": "04-metric-spaces-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:04-metric-spaces-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:04-metric-spaces-2",
-      "difficulty": "medium",
-      "prompt": "Prove uniqueness of metric limits.",
-      "originality_signature": "04-metric-spaces-2-clean-room-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "Show convergent sequences are Cauchy in any metric space.",
+      "originality_signature": "04-metric-spaces-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:04-metric-spaces-2"
     },
     {
       "type": "medium",
       "anchor": "exr:04-metric-spaces-3",
       "difficulty": "medium",
-      "prompt": "Prove closed subsets of complete spaces are complete.",
-      "originality_signature": "04-metric-spaces-3-clean-room-remediation-2026-05-26",
+      "prompt": "Prove closed sets contain limits of convergent sequences.",
+      "originality_signature": "04-metric-spaces-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:04-metric-spaces-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:04-metric-spaces-4",
-      "difficulty": "challenge",
-      "prompt": "Give closed bounded noncompact metric example.",
-      "originality_signature": "04-metric-spaces-4-clean-room-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Show compact metric spaces are bounded.",
+      "originality_signature": "04-metric-spaces-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:04-metric-spaces-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:04-metric-spaces-5",
-      "difficulty": "challenge",
-      "prompt": "Why does Banach fail without completeness?",
-      "originality_signature": "04-metric-spaces-5-clean-room-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Prove a contraction is continuous.",
+      "originality_signature": "04-metric-spaces-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:04-metric-spaces-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:04-metric-spaces-6",
+      "difficulty": "challenge",
+      "prompt": "Show total boundedness is stronger than boundedness.",
+      "originality_signature": "04-metric-spaces-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:04-metric-spaces-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:04-metric-spaces-7",
+      "difficulty": "challenge",
+      "prompt": "Prove uniqueness in Banach fixed point theorem.",
+      "originality_signature": "04-metric-spaces-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:04-metric-spaces-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:04-metric-spaces-8",
+      "difficulty": "challenge",
+      "prompt": "Give a complete but noncompact metric space.",
+      "originality_signature": "04-metric-spaces-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:04-metric-spaces-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:04-metric-spaces-1",
       "exercise_anchor": "exr:04-metric-spaces-1",
-      "solution": "Use triangle inequality with radius r-d(x,y)."
+      "solution": "Use the triangle inequality with leftover radius r-d(x,a)."
     },
     {
       "anchor": "sol:04-metric-spaces-2",
       "exercise_anchor": "exr:04-metric-spaces-2",
-      "solution": "Bound d(a,b) by d(a,x_n)+d(x_n,b)."
+      "solution": "Use the triangle inequality through the limit."
     },
     {
       "anchor": "sol:04-metric-spaces-3",
       "exercise_anchor": "exr:04-metric-spaces-3",
-      "solution": "Limits of Cauchy sequences stay in the closed subset."
+      "solution": "If the limit were outside, an open complement ball would eventually contain the sequence."
     },
     {
       "anchor": "sol:04-metric-spaces-4",
       "exercise_anchor": "exr:04-metric-spaces-4",
-      "solution": "Infinite discrete metric space."
+      "solution": "Cover by unit balls and take a finite subcover."
     },
     {
       "anchor": "sol:04-metric-spaces-5",
       "exercise_anchor": "exr:04-metric-spaces-5",
-      "solution": "The fixed point may lie in the completion but outside the space."
+      "solution": "d(Tx,Ty) <= c d(x,y) gives epsilon-delta with delta=epsilon/c when c>0."
+    },
+    {
+      "anchor": "sol:04-metric-spaces-6",
+      "exercise_anchor": "exr:04-metric-spaces-6",
+      "solution": "In an infinite discrete metric space, the space is bounded but not totally bounded for epsilon < 1."
+    },
+    {
+      "anchor": "sol:04-metric-spaces-7",
+      "exercise_anchor": "exr:04-metric-spaces-7",
+      "solution": "If x,y fixed, d(x,y)=d(Tx,Ty)<=c d(x,y), so d(x,y)=0."
+    },
+    {
+      "anchor": "sol:04-metric-spaces-8",
+      "exercise_anchor": "exr:04-metric-spaces-8",
+      "solution": "R with the usual metric is complete but not totally bounded, hence not compact."
     }
   ]
 }

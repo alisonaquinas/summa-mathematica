@@ -7,27 +7,66 @@
     },
     {
       "id": "def:real-analysis-measurable-functions-simple",
-      "deps": []
+      "deps": [
+        "def:real-analysis-measurable-functions"
+      ]
+    },
+    {
+      "id": "def:real-analysis-measurable-functions-ae",
+      "deps": [
+        "def:real-analysis-measurable-functions"
+      ]
+    },
+    {
+      "id": "def:real-analysis-measurable-functions-extended",
+      "deps": [
+        "def:real-analysis-measurable-functions"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-measurable-functions-closure",
       "deps": [
-        "def:real-analysis-measurable-functions"
+        "def:real-analysis-measurable-functions",
+        "def:real-analysis-measurable-functions-simple"
       ]
     },
     {
-      "id": "thm:real-analysis-measurable-functions-approximation",
+      "id": "thm:real-analysis-measurable-functions-simple-approx",
       "deps": [
-        "def:real-analysis-measurable-functions"
+        "def:real-analysis-measurable-functions",
+        "def:real-analysis-measurable-functions-simple"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-measurable-functions-ae",
+      "deps": [
+        "def:real-analysis-measurable-functions",
+        "def:real-analysis-measurable-functions-simple"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-measurable-functions-indicator",
+      "deps": [
+        "def:real-analysis-measurable-functions",
+        "def:real-analysis-measurable-functions-simple"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-measurable-functions",
     "def:real-analysis-measurable-functions-simple",
+    "def:real-analysis-measurable-functions-ae",
+    "def:real-analysis-measurable-functions-extended",
     "thm:real-analysis-measurable-functions-closure",
-    "thm:real-analysis-measurable-functions-approximation"
+    "thm:real-analysis-measurable-functions-simple-approx",
+    "thm:real-analysis-measurable-functions-ae",
+    "thm:real-analysis-measurable-functions-indicator"
+  ],
+  "dependencies": [
+    "11-previous-real-analysis-chapter",
+    "def:real-analysis-measurable-functions",
+    "def:real-analysis-measurable-functions-simple"
   ]
 }

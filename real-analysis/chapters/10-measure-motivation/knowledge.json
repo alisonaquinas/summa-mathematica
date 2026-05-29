@@ -6,28 +6,67 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-measure-motivation-sigma",
-      "deps": []
+      "id": "def:real-analysis-measure-motivation-null",
+      "deps": [
+        "def:real-analysis-measure-motivation"
+      ]
+    },
+    {
+      "id": "def:real-analysis-measure-motivation-countable-additivity",
+      "deps": [
+        "def:real-analysis-measure-motivation"
+      ]
+    },
+    {
+      "id": "def:real-analysis-measure-motivation-outer-preview",
+      "deps": [
+        "def:real-analysis-measure-motivation"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-measure-motivation-null-countable",
       "deps": [
-        "def:real-analysis-measure-motivation"
+        "def:real-analysis-measure-motivation",
+        "def:real-analysis-measure-motivation-null"
       ]
     },
     {
-      "id": "thm:real-analysis-measure-motivation-countable-additivity",
+      "id": "thm:real-analysis-measure-motivation-riemann",
       "deps": [
-        "def:real-analysis-measure-motivation"
+        "def:real-analysis-measure-motivation",
+        "def:real-analysis-measure-motivation-null"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-measure-motivation-sigma",
+      "deps": [
+        "def:real-analysis-measure-motivation",
+        "def:real-analysis-measure-motivation-null"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-measure-motivation-additivity",
+      "deps": [
+        "def:real-analysis-measure-motivation",
+        "def:real-analysis-measure-motivation-null"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-measure-motivation",
-    "def:real-analysis-measure-motivation-sigma",
+    "def:real-analysis-measure-motivation-null",
+    "def:real-analysis-measure-motivation-countable-additivity",
+    "def:real-analysis-measure-motivation-outer-preview",
     "thm:real-analysis-measure-motivation-null-countable",
-    "thm:real-analysis-measure-motivation-countable-additivity"
+    "thm:real-analysis-measure-motivation-riemann",
+    "thm:real-analysis-measure-motivation-sigma",
+    "thm:real-analysis-measure-motivation-additivity"
+  ],
+  "dependencies": [
+    "09-previous-real-analysis-chapter",
+    "def:real-analysis-measure-motivation",
+    "def:real-analysis-measure-motivation-null"
   ]
 }

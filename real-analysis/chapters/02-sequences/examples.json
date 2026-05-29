@@ -1,26 +1,50 @@
 [
   {
-    "id": "ex:02-sequences-geometric",
-    "problem": "Prove r^n->0 for |r|<1.",
-    "setup": "Convert the ratio into an epsilon-N estimate.",
+    "id": "ex:02-sequences-1",
+    "problem": "Prove 1/n -> 0.",
+    "setup": "Solve 1/n < epsilon.",
     "steps": [
-      "Let c=1/|r|>1.",
-      "Choose N so c^n>1/epsilon for n>=N.",
-      "Then |r^n|<epsilon."
+      "Given epsilon > 0, choose N > 1/epsilon.",
+      "If n >= N, then 0 < 1/n <= 1/N < epsilon.",
+      "Thus |1/n - 0| < epsilon."
     ],
-    "answer": "r^n converges to 0.",
-    "check": "The same N controls all later n."
+    "answer": "The limit is 0.",
+    "check": "N depends on epsilon, not on n."
   },
   {
-    "id": "ex:02-sequences-limsup",
-    "problem": "Compute limsup and liminf of (-1)^n+1/n.",
-    "setup": "Separate even and odd subsequences.",
+    "id": "ex:02-sequences-2",
+    "problem": "Show (-1)^n does not converge.",
+    "setup": "Use two subsequences.",
     "steps": [
-      "Even terms tend to 1.",
-      "Odd terms tend to -1.",
-      "Tail envelopes tend to those values."
+      "Even terms converge to 1.",
+      "Odd terms converge to -1.",
+      "A convergent sequence forces every subsequence to share its limit."
     ],
-    "answer": "limsup=1 and liminf=-1.",
-    "check": "Unequal envelopes prove divergence."
+    "answer": "The sequence diverges.",
+    "check": "Boundedness alone is not convergence."
+  },
+  {
+    "id": "ex:02-sequences-3",
+    "problem": "Find limsup and liminf of (-1)^n + 1/n.",
+    "setup": "Track tail upper and lower behavior.",
+    "steps": [
+      "Even terms are 1 + 1/(2k), tending to 1.",
+      "Odd terms are -1 + 1/(2k-1), tending to -1.",
+      "No later tail can avoid both families."
+    ],
+    "answer": "limsup = 1 and liminf = -1.",
+    "check": "The small 1/n term does not remove oscillation."
+  },
+  {
+    "id": "ex:02-sequences-4",
+    "problem": "Prove a_n = n/(n+1) is Cauchy.",
+    "setup": "It is enough to show convergence to 1.",
+    "steps": [
+      "Rewrite |n/(n+1)-1| = 1/(n+1).",
+      "Choose N > 2/epsilon.",
+      "For m,n >= N, triangle inequality gives |a_m-a_n| <= |a_m-1|+|a_n-1| < epsilon."
+    ],
+    "answer": "The sequence is Cauchy.",
+    "check": "Convergence in R implies Cauchy."
   }
 ]

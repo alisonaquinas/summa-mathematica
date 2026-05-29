@@ -6,28 +6,67 @@
       "deps": []
     },
     {
-      "id": "def:real-analysis-sequences-limsup",
-      "deps": []
+      "id": "def:real-analysis-sequences-subsequence",
+      "deps": [
+        "def:real-analysis-sequences"
+      ]
+    },
+    {
+      "id": "def:real-analysis-sequences-cauchy-def",
+      "deps": [
+        "def:real-analysis-sequences"
+      ]
+    },
+    {
+      "id": "def:real-analysis-sequences-limsup-liminf",
+      "deps": [
+        "def:real-analysis-sequences"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:real-analysis-sequences-cauchy",
       "deps": [
-        "def:real-analysis-sequences"
+        "def:real-analysis-sequences",
+        "def:real-analysis-sequences-subsequence"
       ]
     },
     {
-      "id": "thm:real-analysis-sequences-bolzano-weierstrass",
+      "id": "thm:real-analysis-sequences-monotone",
       "deps": [
-        "def:real-analysis-sequences"
+        "def:real-analysis-sequences",
+        "def:real-analysis-sequences-subsequence"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-sequences-bolzano",
+      "deps": [
+        "def:real-analysis-sequences",
+        "def:real-analysis-sequences-subsequence"
+      ]
+    },
+    {
+      "id": "thm:real-analysis-sequences-limsup",
+      "deps": [
+        "def:real-analysis-sequences",
+        "def:real-analysis-sequences-subsequence"
       ]
     }
   ],
   "exports": [
     "def:real-analysis-sequences",
-    "def:real-analysis-sequences-limsup",
+    "def:real-analysis-sequences-subsequence",
+    "def:real-analysis-sequences-cauchy-def",
+    "def:real-analysis-sequences-limsup-liminf",
     "thm:real-analysis-sequences-cauchy",
-    "thm:real-analysis-sequences-bolzano-weierstrass"
+    "thm:real-analysis-sequences-monotone",
+    "thm:real-analysis-sequences-bolzano",
+    "thm:real-analysis-sequences-limsup"
+  ],
+  "dependencies": [
+    "01-previous-real-analysis-chapter",
+    "def:real-analysis-sequences",
+    "def:real-analysis-sequences-subsequence"
   ]
 }

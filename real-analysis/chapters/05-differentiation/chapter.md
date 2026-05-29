@@ -5,111 +5,184 @@ sources:
 - real-analysis-repo-derived §5
 kg_deps:
   def:real-analysis-differentiation: []
+  def:real-analysis-differentiation-local-linear: []
   def:real-analysis-differentiation-taylor: []
+  def:real-analysis-differentiation-critical: []
   thm:real-analysis-differentiation-mvt:
   - def:real-analysis-differentiation
-  thm:real-analysis-differentiation-consequences:
+  - def:real-analysis-differentiation-local-linear
+  thm:real-analysis-differentiation-rolle:
   - def:real-analysis-differentiation
+  - def:real-analysis-differentiation-local-linear
+  thm:real-analysis-differentiation-estimates:
+  - def:real-analysis-differentiation
+  - def:real-analysis-differentiation-local-linear
+  thm:real-analysis-differentiation-taylor:
+  - def:real-analysis-differentiation
+  - def:real-analysis-differentiation-local-linear
 exports:
 - def:real-analysis-differentiation
+- def:real-analysis-differentiation-local-linear
 - def:real-analysis-differentiation-taylor
+- def:real-analysis-differentiation-critical
 - thm:real-analysis-differentiation-mvt
-- thm:real-analysis-differentiation-consequences
+- thm:real-analysis-differentiation-rolle
+- thm:real-analysis-differentiation-estimates
+- thm:real-analysis-differentiation-taylor
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How does the derivative control local approximation and global function behavior?
+How does the derivative connect local linear behavior with global estimates?
 
 ## Topic-Specific Objections
 
-1. Derivative formulas replace the limit definition.
-2. A derivative zero at one point controls a whole interval.
-3. Taylor polynomials are useful without a remainder estimate.
+1. A derivative formula is enough without checking the point or interval.
+2. The mean value theorem applies on any open set.
+3. Taylor polynomials are equal to the function without a remainder term.
 
 ## On The Contrary
 
-Definitions, theorem hypotheses, examples, and boundary cases must stay visible. This chapter teaches when a theorem is available and what fails when a hypothesis is missing.
+A replacement-quality chapter must show the proof route, the hypothesis ledger, the worked method, and the boundary failure. A theorem name alone is not instruction.
 
 ## Main Answer
 
 > [!def] Derivative {#def:real-analysis-differentiation}
-> f'(a) is the limit of (f(a+h)-f(a))/h as h tends to 0, when that limit exists.
+> f'(a) is the limit of (f(a+h)-f(a))/h as h -> 0, when that limit exists.
+
+> [!def] Local linear approximation {#def:real-analysis-differentiation-local-linear}
+> Differentiability at a means f(a+h)=f(a)+f'(a)h+r(h) with r(h)/h -> 0.
 
 > [!def] Taylor remainder {#def:real-analysis-differentiation-taylor}
-> A Taylor expansion is controlled by an explicit remainder term, usually bounded by a later derivative.
+> A Taylor formula is a polynomial approximation plus a controlled remainder term.
 
-### Derivative as approximation
+> [!def] Critical point {#def:real-analysis-differentiation-critical}
+> An interior point is critical when f'(c)=0 or the derivative fails to exist.
 
-The derivative at a is the coefficient of the linear approximation whose error is small compared with |x-a|. Difference quotients prove this; memorized rules only shorten later computations.
+### Derivative As Approximation
 
-### Rolle and MVT chain
+Differentiability is stronger than continuity because it gives a best linear first-order model. The error must be small compared with h, not merely small.
 
-Rolle's theorem uses continuity on [a,b], differentiability on (a,b), and equal endpoint values. The mean value theorem reduces to Rolle by subtracting the secant line.
+### Rolle To MVT
 
-### Consequences
+The mean value theorem is not a black box. It rests on compactness for extrema, interior derivative behavior at extrema, and a secant-line subtraction trick.
 
-Derivative sign controls monotonicity. A derivative bound controls Lipschitz estimates. If f'=0 on an interval, MVT proves f is constant there.
+### Global Consequences
 
-### Taylor boundary
+Derivative sign and size control monotonicity, Lipschitz estimates, and uniqueness arguments. The theorem is global only because the hypotheses cover the closed interval and its interior.
 
-Taylor's theorem is a polynomial plus a remainder. The theorem teaches approximation only when the remainder is bounded or tends to zero.
+### Taylor Boundaries
+
+Taylor work is incomplete without a remainder. The useful question is not only what polynomial appears, but which derivative bound makes the remainder small.
+
+### Proof Ladders
 
 > [!thm] Mean value theorem {#thm:real-analysis-differentiation-mvt}
-> If f is continuous on [a,b] and differentiable on (a,b), then some c in (a,b) satisfies f'(c)=(f(b)-f(a))/(b-a).
+> If f is continuous on [a,b] and differentiable on (a,b), then f(b)-f(a)=f'(c)(b-a) for some c in (a,b).
 > [!proof]
-> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
+> 1. First prove Rolle's theorem by applying EVT to get an interior extremum when endpoints match.
+> 2. At an interior extremum, the derivative is 0 by comparing one-sided difference quotients.
+> 3. Subtract the secant line from f to reduce MVT to Rolle.
+> 4. Solve the resulting derivative equation for the secant slope.
 
-> [!thm] MVT consequences {#thm:real-analysis-differentiation-consequences}
-> Derivative sign, derivative bounds, and zero derivative statements on intervals follow from the mean value theorem.
+> [!thm] Rolle theorem {#thm:real-analysis-differentiation-rolle}
+> If f(a)=f(b), f is continuous on [a,b], and differentiable on (a,b), then f'(c)=0 for some c in (a,b).
 > [!proof]
-> Proof idea: expand the definitions, isolate the controlling estimate or closure property, and check where each hypothesis is used. The result is not a naming convention; it is a legal move under those hypotheses.
+> 1. EVT gives a maximum and minimum.
+> 2. If both occur only at endpoints, equal endpoint values force f constant.
+> 3. Otherwise an interior extremum exists.
+> 4. Difference quotients from left and right force derivative 0.
+
+> [!thm] Derivative estimate {#thm:real-analysis-differentiation-estimates}
+> If |f'| <= M on an interval, then |f(x)-f(y)| <= M|x-y|.
+> [!proof]
+> 1. Apply MVT on the interval between x and y.
+> 2. The difference quotient equals f'(c).
+> 3. Take absolute values.
+> 4. Insert the derivative bound.
+
+> [!thm] Taylor theorem with remainder {#thm:real-analysis-differentiation-taylor}
+> Under enough derivatives, f is a Taylor polynomial plus a remainder controlled by a higher derivative.
+> [!proof]
+> 1. Subtract the Taylor polynomial and impose zero derivatives at the base point.
+> 2. Apply Rolle repeatedly to the error function.
+> 3. The last derivative controls the error.
+> 4. State the exact remainder form before using an estimate.
 
 ## Worked Examples
 
-> [!example] Show |x| is not differentiable at 0. {#ex:05-differentiation-abs}
+> [!example] Use MVT to bound |sin x - sin y|. {#ex:05-differentiation-1}
+> **Problem.** Use MVT to bound |sin x - sin y|.
+> **Setup.** Derivative of sin is cos.
+> **Steps.**
+> 1. On the interval between x and y, sin is continuous and differentiable.
+> 2. MVT gives sin x - sin y = cos(c)(x-y).
+> 3. |cos(c)| <= 1.
+> 4. Therefore |sin x - sin y| <= |x-y|.
+> **Answer.** sin is 1-Lipschitz on R.
+> **Check.** MVT converts derivative bound to function bound.
+
+> [!example] Show |x| is not differentiable at 0. {#ex:05-differentiation-2}
 > **Problem.** Show |x| is not differentiable at 0.
 > **Setup.** Compare one-sided difference quotients.
 > **Steps.**
-> 1. For h>0 the quotient is 1.
-> 2. For h<0 the quotient is -1.
-> 3. The two one-sided limits differ.
-> **Answer.** The derivative at 0 does not exist.
+> 1. For h>0, (|h|-0)/h = 1.
+> 2. For h<0, (|h|-0)/h = -1.
+> 3. The two-sided limit does not exist.
+> **Answer.** |x| has no derivative at 0.
 > **Check.** Continuity does not imply differentiability.
 
-> [!example] Prove |sin x-sin y|<=|x-y|. {#ex:05-differentiation-lipschitz}
-> **Problem.** Prove |sin x-sin y|<=|x-y|.
-> **Setup.** Use MVT and |cos c|<=1.
+> [!example] Prove x^3 is increasing on R. {#ex:05-differentiation-3}
+> **Problem.** Prove x^3 is increasing on R.
+> **Setup.** Use derivative sign plus MVT.
 > **Steps.**
-> 1. If x=y the result is trivial.
-> 2. For x!=y, MVT gives sin x-sin y=cos(c)(x-y).
-> 3. Taking absolute values gives the bound.
-> **Answer.** sin is 1-Lipschitz on R.
-> **Check.** The hypotheses of MVT are satisfied on the interval between x and y.
+> 1. For x<y, MVT gives y^3-x^3 = 3c^2(y-x).
+> 2. This is nonnegative.
+> 3. A direct factorization shows strict positivity for x<y.
+> 4. Thus the function is strictly increasing.
+> **Answer.** x^3 is strictly increasing.
+> **Check.** Derivative nonnegative alone may need extra reasoning for strictness.
 
-## Review And Boundary Checks
+> [!example] Estimate e^x near 0 with Taylor's theorem. {#ex:05-differentiation-4}
+> **Problem.** Estimate e^x near 0 with Taylor's theorem.
+> **Setup.** Use second-order expansion and remainder.
+> **Steps.**
+> 1. e^x = 1+x+x^2 e^c/2 for some c between 0 and x.
+> 2. If |x| <= 1, then e^c <= e.
+> 3. The error after 1+x is at most e x^2/2.
+> 4. This gives a quantitative approximation.
+> **Answer.** e^x = 1+x+O(x^2) near 0.
+> **Check.** The remainder bound is the teaching target.
 
-Before applying a theorem, name the domain, codomain, convergence mode, boundedness, compactness, measurability, domination, differentiability, or finite-measure condition doing the work. Then remove one hypothesis and identify the failure mode.
+## Theorem Selection And Boundary Checks
+
+Before applying a theorem, record the object, domain, convergence mode, size bound, and target conclusion. Then remove one hypothesis and name the standard failure mode. If the failure mode matches the problem, the theorem has not been earned.
 
 ## Exercise Set
 
-1. **routine.** Differentiate x^2 from the definition.
-   **Solution.** The quotient ((a+h)^2-a^2)/h=2a+h tends to 2a.
-2. **medium.** Prove f'>0 on an interval implies f is strictly increasing.
-   **Solution.** For x<y, MVT gives f(y)-f(x)=f'(c)(y-x)>0.
-3. **medium.** State why Rolle needs continuity on [a,b].
-   **Solution.** The proof needs an attained maximum or minimum from EVT.
-4. **challenge.** Give a Taylor error bound for e^x at 0 through degree 2 on |x|<=1.
-   **Solution.** The remainder is e^c x^3/6, hence bounded by e|x|^3/6.
-5. **challenge.** Explain why f'(a)=0 alone does not imply f has an extremum at a.
-   **Solution.** f(x)=x^3 has f'(0)=0 but is increasing through 0.
+1. **routine.** Prove that differentiability at a point implies continuity at that same point.
+   **Solution.** Write f(a+h)-f(a)=h times the difference quotient. The quotient tends to f'(a), hence stays bounded near h=0, and multiplication by h forces f(a+h)-f(a) to tend to 0.
+2. **routine.** State all hypotheses of Rolle's theorem and explain where each is used.
+   **Solution.** Continuity on [a,b], differentiability on (a,b), and equal endpoint values.
+3. **medium.** Use MVT to prove |cos x - cos y| <= |x-y|.
+   **Solution.** Apply the mean value theorem to cos on the interval between x and y. Then cos x - cos y = -sin(c)(x-y) for some c, and |sin(c)| <= 1 gives the estimate.
+4. **medium.** Show that f'=0 on an interval implies f is constant on that interval.
+   **Solution.** For any x<y in the interval, the mean value theorem gives f(y)-f(x)=f'(c)(y-x) for some c between them. Since f'(c)=0, all values are equal.
+5. **medium.** Explain why MVT can fail without continuity at an endpoint.
+   **Solution.** A jump at an endpoint can make the secant slope unrelated to interior derivatives.
+6. **challenge.** Prove the interior extremum derivative test from one-sided quotient inequalities.
+   **Solution.** Use nonnegative and nonpositive one-sided difference quotient inequalities.
+7. **challenge.** Use Taylor theorem to bound |sin x - x| for |x| <= 1.
+   **Solution.** Taylor with third derivative bounded by 1 gives error at most |x|^3/6.
+8. **challenge.** Give a differentiable function whose derivative is not continuous.
+   **Solution.** x^2 sin(1/x^2) at x != 0 and 0 at x=0 works with derivative oscillation.
 
 ## Replies
 
-Reply to objection 1: Derivative formulas replace the limit definition. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+Reply to objection 1: A derivative formula is enough without checking the point or interval. The correction is to use the exact definition, verify the load-bearing hypotheses, and test the standard boundary counterexample before drawing the conclusion.
 
-Reply to objection 2: A derivative zero at one point controls a whole interval. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+Reply to objection 2: The mean value theorem applies on any open set. The correction is to use the exact definition, verify the load-bearing hypotheses, and test the standard boundary counterexample before drawing the conclusion.
 
-Reply to objection 3: Taylor polynomials are useful without a remainder estimate. The corrected method is to check the chapter's definitions and theorem hypotheses before using the conclusion.
+Reply to objection 3: Taylor polynomials are equal to the function without a remainder term. The correction is to use the exact definition, verify the load-bearing hypotheses, and test the standard boundary counterexample before drawing the conclusion.

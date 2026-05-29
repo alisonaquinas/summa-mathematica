@@ -1,25 +1,53 @@
 [
   {
-    "id": "ex:01-real-numbers-sqrt2",
-    "problem": "Find sup and inf of {x in R: x>0 and x^2<2}.",
-    "setup": "Use completeness, then rule out s^2<2 and s^2>2.",
+    "id": "ex:01-real-numbers-1",
+    "problem": "Find sup and inf of A = {x in R : x > 0 and x^2 < 2}.",
+    "setup": "Use completeness, then perturb a supposed supremum.",
     "steps": [
-      "The set is nonempty and bounded above.",
-      "Let s be its supremum.",
-      "Small perturbations rule out s^2<2 and s^2>2."
+      "A is nonempty because 1 is in A and bounded above by 2.",
+      "Let s = sup A.",
+      "If s^2 < 2, a small increase keeps the square below 2, contradicting upper-bound status.",
+      "If s^2 > 2, a small decrease is still an upper bound, contradicting leastness."
     ],
-    "answer": "sup is sqrt(2) and inf is 0.",
-    "check": "This uses the supremum definition, not decimal evidence."
+    "answer": "sup A = sqrt(2) and inf A = 0.",
+    "check": "The proof uses the supremum property, not decimal approximation."
   },
   {
-    "id": "ex:01-real-numbers-density",
+    "id": "ex:01-real-numbers-2",
     "problem": "Prove a rational lies between 1.41 and sqrt(2).",
-    "setup": "First prove strict inequality, then apply density.",
+    "setup": "First prove the gap is strict, then apply density.",
     "steps": [
-      "1.41^2<2, so 1.41<sqrt(2).",
-      "Density of Q gives q in Q with 1.41<q<sqrt(2)."
+      "Compute 1.41^2 = 1.9881 < 2.",
+      "Thus 1.41 < sqrt(2).",
+      "Rational density gives q in Q with 1.41 < q < sqrt(2)."
     ],
     "answer": "Such q exists.",
-    "check": "Density is applied after the needed strict inequality."
+    "check": "Density applies only after strict inequality is known."
+  },
+  {
+    "id": "ex:01-real-numbers-3",
+    "problem": "Use nested intervals I_n = [1, 1 + 1/n] to locate the intersection.",
+    "setup": "Lengths tend to 0 and intervals are nested.",
+    "steps": [
+      "Each I_{n+1} sits inside I_n.",
+      "The length is 1/n, which tends to 0.",
+      "Every common point must be at least 1 and at most 1 + 1/n for every n.",
+      "The epsilon test forces the point to equal 1."
+    ],
+    "answer": "The intersection is {1}.",
+    "check": "Closedness matters; (1, 1 + 1/n) has empty intersection."
+  },
+  {
+    "id": "ex:01-real-numbers-4",
+    "problem": "Show a bounded increasing sequence can be trapped near its limit.",
+    "setup": "Let L be the supremum of the range.",
+    "steps": [
+      "Given epsilon > 0, L - epsilon is not an upper bound.",
+      "Choose N with a_N > L - epsilon.",
+      "For n >= N, monotonicity gives L - epsilon < a_N <= a_n <= L.",
+      "Hence |a_n - L| < epsilon."
+    ],
+    "answer": "a_n converges to L.",
+    "check": "Completeness supplies L; monotonicity supplies the tail estimate."
   }
 ]

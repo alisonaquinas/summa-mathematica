@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:02-sequences-1",
       "difficulty": "routine",
-      "prompt": "Prove 1/n->0.",
-      "originality_signature": "02-sequences-1-clean-room-remediation-2026-05-26",
+      "prompt": "Prove 3 + 2/n converges to 3.",
+      "originality_signature": "02-sequences-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:02-sequences-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:02-sequences-2",
-      "difficulty": "medium",
+      "difficulty": "routine",
       "prompt": "Show every convergent sequence is bounded.",
-      "originality_signature": "02-sequences-2-clean-room-remediation-2026-05-26",
+      "originality_signature": "02-sequences-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:02-sequences-2"
     },
     {
       "type": "medium",
       "anchor": "exr:02-sequences-3",
       "difficulty": "medium",
-      "prompt": "Prove monotone increasing bounded sequences converge.",
-      "originality_signature": "02-sequences-3-clean-room-remediation-2026-05-26",
+      "prompt": "Prove uniqueness of limits for a real sequence using the epsilon definition.",
+      "originality_signature": "02-sequences-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:02-sequences-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:02-sequences-4",
-      "difficulty": "challenge",
-      "prompt": "Give a bounded divergent sequence and its limsup/liminf.",
-      "originality_signature": "02-sequences-4-clean-room-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Show a sequence with two subsequential limits cannot converge.",
+      "originality_signature": "02-sequences-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:02-sequences-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:02-sequences-5",
-      "difficulty": "challenge",
-      "prompt": "Explain rational Cauchy failure in Q.",
-      "originality_signature": "02-sequences-5-clean-room-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Prove bounded increasing sequences are Cauchy.",
+      "originality_signature": "02-sequences-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:02-sequences-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:02-sequences-6",
+      "difficulty": "challenge",
+      "prompt": "Compute limsup and liminf of sin(n*pi/2).",
+      "originality_signature": "02-sequences-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:02-sequences-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:02-sequences-7",
+      "difficulty": "challenge",
+      "prompt": "Give a Cauchy sequence in Q that does not converge in Q.",
+      "originality_signature": "02-sequences-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:02-sequences-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:02-sequences-8",
+      "difficulty": "challenge",
+      "prompt": "Prove convergence iff limsup = liminf for a bounded sequence.",
+      "originality_signature": "02-sequences-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:02-sequences-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:02-sequences-1",
       "exercise_anchor": "exr:02-sequences-1",
-      "solution": "Choose N>1/epsilon."
+      "solution": "Estimate |3+2/n-3| = 2/n and choose N > 2/epsilon."
     },
     {
       "anchor": "sol:02-sequences-2",
       "exercise_anchor": "exr:02-sequences-2",
-      "solution": "Use epsilon=1 for the tail and finitely many early terms."
+      "solution": "Put the tail in a unit ball around the limit and bound the finite initial segment separately."
     },
     {
       "anchor": "sol:02-sequences-3",
       "exercise_anchor": "exr:02-sequences-3",
-      "solution": "Use the supremum of the range."
+      "solution": "If L != M, use epsilon = |L-M|/3 and the triangle inequality contradiction."
     },
     {
       "anchor": "sol:02-sequences-4",
       "exercise_anchor": "exr:02-sequences-4",
-      "solution": "(-1)^n has limsup 1 and liminf -1."
+      "solution": "Every subsequence of a convergent sequence has the same limit."
     },
     {
       "anchor": "sol:02-sequences-5",
       "exercise_anchor": "exr:02-sequences-5",
-      "solution": "Rational approximations to sqrt(2) are Cauchy but have no rational limit."
+      "solution": "Use convergence by monotone completeness, then convergent implies Cauchy."
+    },
+    {
+      "anchor": "sol:02-sequences-6",
+      "exercise_anchor": "exr:02-sequences-6",
+      "solution": "The values cycle through 1, 0, -1, 0, so limsup is 1 and liminf is -1."
+    },
+    {
+      "anchor": "sol:02-sequences-7",
+      "exercise_anchor": "exr:02-sequences-7",
+      "solution": "Use rational decimal truncations of sqrt(2); they are Cauchy in Q but have no rational limit."
+    },
+    {
+      "anchor": "sol:02-sequences-8",
+      "exercise_anchor": "exr:02-sequences-8",
+      "solution": "Use tail sup/inf squeezing around their common value."
     }
   ]
 }

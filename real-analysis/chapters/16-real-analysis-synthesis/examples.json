@@ -1,26 +1,54 @@
 [
   {
-    "id": "ex:16-synthesis-series",
-    "problem": "Justify exchanging int_0^1 and sum x^n/2^n.",
-    "setup": "Use M-test then uniform integral interchange.",
+    "id": "ex:16-real-analysis-synthesis-1",
+    "problem": "Choose a theorem for int_0^1 x^n dx -> 0.",
+    "setup": "Classify as limit under integral.",
     "steps": [
-      "|x^n/2^n|<=1/2^n.",
-      "The M-test gives uniform convergence.",
-      "Uniform convergence on [0,1] permits integration term by term."
+      "Pointwise a.e. convergence to 0 holds.",
+      "The functions are dominated by 1.",
+      "The domain has finite measure, so 1 is integrable.",
+      "DCT or bounded convergence applies."
     ],
-    "answer": "The exchange is valid.",
-    "check": "The selected tool is uniform convergence."
+    "answer": "Use DCT/bounded convergence.",
+    "check": "MCT is wrong because x^n decreases on (0,1)."
   },
   {
-    "id": "ex:16-synthesis-spike",
-    "problem": "Diagnose false claim: pointwise f_n->0 implies int f_n->0.",
-    "setup": "Use spike functions.",
+    "id": "ex:16-real-analysis-synthesis-2",
+    "problem": "Choose a theorem for continuous f on [a,b] being uniformly continuous.",
+    "setup": "Local-to-global continuity problem.",
     "steps": [
-      "Let f_n=n1_(0,1/n).",
-      "Then f_n->0 pointwise a.e.",
-      "But int f_n=1."
+      "The domain [a,b] is compact.",
+      "f is continuous.",
+      "The target is one delta for all points.",
+      "Heine-Cantor applies."
     ],
-    "answer": "Pointwise convergence alone is insufficient.",
-    "check": "DCT lacks an integrable dominator."
+    "answer": "Use compactness via Heine-Cantor.",
+    "check": "On R, x^2 is the boundary failure."
+  },
+  {
+    "id": "ex:16-real-analysis-synthesis-3",
+    "problem": "Handle an Lp product estimate.",
+    "setup": "Target is integrability of fg.",
+    "steps": [
+      "Identify p and q with 1/p+1/q=1.",
+      "Check f in Lp and g in Lq.",
+      "Apply Holder.",
+      "Conclude fg in L1 with norm bound."
+    ],
+    "answer": "Use Holder inequality.",
+    "check": "Pointwise boundedness is not the relevant hypothesis."
+  },
+  {
+    "id": "ex:16-real-analysis-synthesis-4",
+    "problem": "Diagnose moving spikes f_n=n 1_(0,1/n).",
+    "setup": "Test DCT hypotheses.",
+    "steps": [
+      "f_n -> 0 a.e.",
+      "Integrals stay equal to 1.",
+      "Any dominating g would need large values near 0 at infinitely many scales.",
+      "DCT cannot apply."
+    ],
+    "answer": "Pointwise convergence does not justify exchanging limit and integral.",
+    "check": "This is the standard domination failure."
   }
 ]

@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:12-measurable-functions-1",
       "difficulty": "routine",
-      "prompt": "Prove constant functions are measurable.",
-      "originality_signature": "12-measurable-functions-1-specific-remediation-2026-05-26",
+      "prompt": "Show constant functions are measurable.",
+      "originality_signature": "12-measurable-functions-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:12-measurable-functions-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:12-measurable-functions-2",
-      "difficulty": "medium",
-      "prompt": "Show max(f,g) is measurable.",
-      "originality_signature": "12-measurable-functions-2-specific-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "Show finite-valued measurable functions are simple.",
+      "originality_signature": "12-measurable-functions-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:12-measurable-functions-2"
     },
     {
       "type": "medium",
       "anchor": "exr:12-measurable-functions-3",
       "difficulty": "medium",
-      "prompt": "Build simple functions increasing to x on [0,1].",
-      "originality_signature": "12-measurable-functions-3-specific-remediation-2026-05-26",
+      "prompt": "Prove the equivalence of {f>a} and {f>=a} ray tests.",
+      "originality_signature": "12-measurable-functions-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:12-measurable-functions-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:12-measurable-functions-4",
-      "difficulty": "challenge",
-      "prompt": "Prove a.e. equality is transitive.",
-      "originality_signature": "12-measurable-functions-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Show max(f,g) is measurable when f and g are measurable.",
+      "originality_signature": "12-measurable-functions-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:12-measurable-functions-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:12-measurable-functions-5",
-      "difficulty": "challenge",
-      "prompt": "Why do extended values need care?",
-      "originality_signature": "12-measurable-functions-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Show f+g is measurable for real-valued measurable f,g.",
+      "originality_signature": "12-measurable-functions-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:12-measurable-functions-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:12-measurable-functions-6",
+      "difficulty": "challenge",
+      "prompt": "Construct increasing simple approximants for a nonnegative measurable f.",
+      "originality_signature": "12-measurable-functions-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:12-measurable-functions-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:12-measurable-functions-7",
+      "difficulty": "challenge",
+      "prompt": "Prove a.e. modification preserves measurability in the completed Lebesgue sigma-algebra.",
+      "originality_signature": "12-measurable-functions-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:12-measurable-functions-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:12-measurable-functions-8",
+      "difficulty": "challenge",
+      "prompt": "Explain why infinity minus infinity is excluded.",
+      "originality_signature": "12-measurable-functions-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:12-measurable-functions-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:12-measurable-functions-1",
       "exercise_anchor": "exr:12-measurable-functions-1",
-      "solution": "Borel preimages are X or empty."
+      "solution": "Every ray preimage is empty or the whole space."
     },
     {
       "anchor": "sol:12-measurable-functions-2",
       "exercise_anchor": "exr:12-measurable-functions-2",
-      "solution": "{max(f,g)>a}={f>a} union {g>a}."
+      "solution": "Write the function as a finite sum of values times indicators of level sets."
     },
     {
       "anchor": "sol:12-measurable-functions-3",
       "exercise_anchor": "exr:12-measurable-functions-3",
-      "solution": "Use dyadic lower step functions 2^-n floor(2^n x)."
+      "solution": "Use countable intersections or unions over rational shifts."
     },
     {
       "anchor": "sol:12-measurable-functions-4",
       "exercise_anchor": "exr:12-measurable-functions-4",
-      "solution": "Unite the two null exceptional sets."
+      "solution": "{max(f,g)>a}={f>a} union {g>a}."
     },
     {
       "anchor": "sol:12-measurable-functions-5",
       "exercise_anchor": "exr:12-measurable-functions-5",
-      "solution": "Operations such as infinity minus infinity are undefined."
+      "solution": "Use rational decompositions of {f+g>a}."
+    },
+    {
+      "anchor": "sol:12-measurable-functions-6",
+      "exercise_anchor": "exr:12-measurable-functions-6",
+      "solution": "Use dyadic range partitions and measurable preimage slices."
+    },
+    {
+      "anchor": "sol:12-measurable-functions-7",
+      "exercise_anchor": "exr:12-measurable-functions-7",
+      "solution": "Split every ray preimage into the null exceptional part and its complement."
+    },
+    {
+      "anchor": "sol:12-measurable-functions-8",
+      "exercise_anchor": "exr:12-measurable-functions-8",
+      "solution": "Extended-real closure statements require operations to be defined pointwise."
     }
   ]
 }

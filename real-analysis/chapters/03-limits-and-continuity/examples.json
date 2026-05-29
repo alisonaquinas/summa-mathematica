@@ -1,26 +1,52 @@
 [
   {
-    "id": "ex:03-continuity-square",
-    "problem": "Prove x^2 is continuous at c.",
-    "setup": "Factor and bound x near c.",
+    "id": "ex:03-limits-and-continuity-1",
+    "problem": "Prove f(x)=x^2 is continuous at a.",
+    "setup": "Factor the difference.",
     "steps": [
-      "Assume |x-c|<1.",
-      "Then |x+c|<=2|c|+1.",
-      "Choose delta=min(1,epsilon/(2|c|+1))."
+      "|x^2-a^2| = |x-a||x+a|.",
+      "Restrict |x-a| < 1 so |x+a| <= 2|a|+1.",
+      "Choose delta = min(1, epsilon/(2|a|+1))."
     ],
-    "answer": "Continuity follows.",
-    "check": "Delta may depend on c."
+    "answer": "x^2 is continuous at every a.",
+    "check": "The local bound on |x+a| is the key."
   },
   {
-    "id": "ex:03-continuity-uniform-fail",
+    "id": "ex:03-limits-and-continuity-2",
     "problem": "Show x^2 is not uniformly continuous on R.",
-    "setup": "Use pairs with small input gap and large output gap.",
+    "setup": "Construct close inputs with far outputs.",
     "steps": [
-      "Take x_n=n and y_n=n+1/n.",
-      "|x_n-y_n|->0.",
-      "|y_n^2-x_n^2|->2."
+      "Let x_n = n and y_n = n + 1/n.",
+      "Then |x_n-y_n| = 1/n -> 0.",
+      "|x_n^2-y_n^2| = 2 + 1/n^2, not tending to 0."
     ],
-    "answer": "Uniform continuity fails.",
-    "check": "Global control is missing."
+    "answer": "No single delta works on all of R.",
+    "check": "Continuity at each point does not imply uniform continuity on noncompact domains."
+  },
+  {
+    "id": "ex:03-limits-and-continuity-3",
+    "problem": "Use EVT for f(x)=x(1-x) on [0,1].",
+    "setup": "Continuity plus compactness guarantees attainment.",
+    "steps": [
+      "f is continuous as a polynomial.",
+      "[0,1] is compact.",
+      "Complete the square: f(x)=1/4-(x-1/2)^2.",
+      "The maximum is at x=1/2 and endpoint minima are 0."
+    ],
+    "answer": "max = 1/4 and min = 0.",
+    "check": "EVT guarantees existence; algebra locates the points."
+  },
+  {
+    "id": "ex:03-limits-and-continuity-4",
+    "problem": "Prove a root exists for x^3-x-1 on [1,2].",
+    "setup": "Use IVT.",
+    "steps": [
+      "f(1) = -1.",
+      "f(2) = 5.",
+      "The polynomial is continuous.",
+      "0 lies between f(1) and f(2)."
+    ],
+    "answer": "There is c in (1,2) with c^3-c-1=0.",
+    "check": "Continuity on the whole interval is required."
   }
 ]

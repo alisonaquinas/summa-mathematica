@@ -4,68 +4,107 @@
       "type": "routine",
       "anchor": "exr:13-lebesgue-integration-1",
       "difficulty": "routine",
-      "prompt": "Compute int 1_E.",
-      "originality_signature": "13-lebesgue-integration-1-specific-remediation-2026-05-26",
+      "prompt": "Integrate a 1_E for measurable E.",
+      "originality_signature": "13-lebesgue-integration-1-teaching-audit-2026-05-28",
       "solution_anchor": "sol:13-lebesgue-integration-1"
     },
     {
-      "type": "medium",
+      "type": "routine",
       "anchor": "exr:13-lebesgue-integration-2",
-      "difficulty": "medium",
-      "prompt": "Prove monotonicity for nonnegative integrals.",
-      "originality_signature": "13-lebesgue-integration-2-specific-remediation-2026-05-26",
+      "difficulty": "routine",
+      "prompt": "Show int 0 dmu = 0.",
+      "originality_signature": "13-lebesgue-integration-2-teaching-audit-2026-05-28",
       "solution_anchor": "sol:13-lebesgue-integration-2"
     },
     {
       "type": "medium",
       "anchor": "exr:13-lebesgue-integration-3",
       "difficulty": "medium",
-      "prompt": "Show null-set changes do not alter integrals.",
-      "originality_signature": "13-lebesgue-integration-3-specific-remediation-2026-05-26",
+      "prompt": "Prove monotonicity of the nonnegative integral.",
+      "originality_signature": "13-lebesgue-integration-3-teaching-audit-2026-05-28",
       "solution_anchor": "sol:13-lebesgue-integration-3"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:13-lebesgue-integration-4",
-      "difficulty": "challenge",
-      "prompt": "Why is infinity minus infinity forbidden?",
-      "originality_signature": "13-lebesgue-integration-4-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Explain why signed integrability forbids infinity minus infinity.",
+      "originality_signature": "13-lebesgue-integration-4-teaching-audit-2026-05-28",
       "solution_anchor": "sol:13-lebesgue-integration-4"
     },
     {
-      "type": "challenge",
+      "type": "medium",
       "anchor": "exr:13-lebesgue-integration-5",
-      "difficulty": "challenge",
-      "prompt": "State Riemann comparison.",
-      "originality_signature": "13-lebesgue-integration-5-specific-remediation-2026-05-26",
+      "difficulty": "medium",
+      "prompt": "Show changing f on a null set does not change int f.",
+      "originality_signature": "13-lebesgue-integration-5-teaching-audit-2026-05-28",
       "solution_anchor": "sol:13-lebesgue-integration-5"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:13-lebesgue-integration-6",
+      "difficulty": "challenge",
+      "prompt": "Prove the comparison test for integrability.",
+      "originality_signature": "13-lebesgue-integration-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:13-lebesgue-integration-6"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:13-lebesgue-integration-7",
+      "difficulty": "challenge",
+      "prompt": "Show bounded Riemann integrable functions have matching Lebesgue integrals.",
+      "originality_signature": "13-lebesgue-integration-7-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:13-lebesgue-integration-7"
+    },
+    {
+      "type": "challenge",
+      "anchor": "exr:13-lebesgue-integration-8",
+      "difficulty": "challenge",
+      "prompt": "Build the nonnegative integral from simple approximants.",
+      "originality_signature": "13-lebesgue-integration-8-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:13-lebesgue-integration-8"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:13-lebesgue-integration-1",
       "exercise_anchor": "exr:13-lebesgue-integration-1",
-      "solution": "It equals m(E)."
+      "solution": "The integral is a mu(E) when a>=0, and for signed constants use positive/negative parts."
     },
     {
       "anchor": "sol:13-lebesgue-integration-2",
       "exercise_anchor": "exr:13-lebesgue-integration-2",
-      "solution": "Simple functions below f are also below g when f<=g."
+      "solution": "The zero simple function has weighted sum 0."
     },
     {
       "anchor": "sol:13-lebesgue-integration-3",
       "exercise_anchor": "exr:13-lebesgue-integration-3",
-      "solution": "The absolute difference is supported on a null set."
+      "solution": "Every simple function below f is also below g when f<=g."
     },
     {
       "anchor": "sol:13-lebesgue-integration-4",
       "exercise_anchor": "exr:13-lebesgue-integration-4",
-      "solution": "Both positive and negative parts infinite give no defined signed value."
+      "solution": "Both positive and negative parts must have finite integrals."
     },
     {
       "anchor": "sol:13-lebesgue-integration-5",
       "exercise_anchor": "exr:13-lebesgue-integration-5",
-      "solution": "Bounded Riemann integrable functions on [a,b] agree with Lebesgue integration."
+      "solution": "The difference is supported on a null set and integrates to 0."
+    },
+    {
+      "anchor": "sol:13-lebesgue-integration-6",
+      "exercise_anchor": "exr:13-lebesgue-integration-6",
+      "solution": "Use |f|<=g, monotonicity, and finiteness of int g."
+    },
+    {
+      "anchor": "sol:13-lebesgue-integration-7",
+      "exercise_anchor": "exr:13-lebesgue-integration-7",
+      "solution": "Squeeze by partition step functions with arbitrarily small Darboux gap."
+    },
+    {
+      "anchor": "sol:13-lebesgue-integration-8",
+      "exercise_anchor": "exr:13-lebesgue-integration-8",
+      "solution": "Define it as a supremum and verify monotonicity and homogeneity."
     }
   ]
 }

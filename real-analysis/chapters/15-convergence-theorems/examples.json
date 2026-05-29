@@ -1,26 +1,54 @@
 [
   {
-    "id": "ex:15-convergence-mct",
-    "problem": "Apply MCT to 1_[0,n] on [0,infinity).",
-    "setup": "Check monotone nonnegative convergence.",
+    "id": "ex:15-convergence-theorems-1",
+    "problem": "Apply MCT to f_n=1_[0,1-1/n].",
+    "setup": "The functions increase to 1_[0,1).",
     "steps": [
-      "The sequence increases to 1.",
-      "The integrals are n.",
-      "The limit integral is infinity."
+      "0 <= f_n <= f_{n+1}.",
+      "The pointwise limit is 1_[0,1).",
+      "int f_n = 1-1/n.",
+      "MCT gives int limit = lim int f_n = 1."
     ],
-    "answer": "MCT gives n->infinity.",
-    "check": "Infinite values are allowed."
+    "answer": "The limit integral is 1.",
+    "check": "Monotonicity does the work."
   },
   {
-    "id": "ex:15-convergence-spike",
-    "problem": "Show pointwise convergence need not imply integral convergence.",
-    "setup": "Use f_n=n1_(0,1/n).",
+    "id": "ex:15-convergence-theorems-2",
+    "problem": "Use DCT for f_n(x)=x^n on [0,1].",
+    "setup": "Find an integrable dominating function.",
     "steps": [
-      "f_n->0 pointwise a.e.",
-      "Each integral equals 1.",
-      "No integrable dominator exists."
+      "x^n -> 0 for x in [0,1) and equals 1 at x=1.",
+      "The a.e. limit is 0.",
+      "0 <= x^n <= 1.",
+      "The constant 1 is integrable on [0,1]."
     ],
-    "answer": "The integrals do not converge to 0.",
-    "check": "DCT hypothesis is missing."
+    "answer": "int_0^1 x^n dx -> 0.",
+    "check": "Point x=1 is null, and domination is integrable."
+  },
+  {
+    "id": "ex:15-convergence-theorems-3",
+    "problem": "Moving spike counterexample.",
+    "setup": "Let f_n=n 1_(0,1/n).",
+    "steps": [
+      "f_n -> 0 almost everywhere.",
+      "int f_n = 1 for every n.",
+      "No integrable dominating function exists.",
+      "The integral limit is not the integral of the pointwise limit."
+    ],
+    "answer": "Pointwise convergence alone fails.",
+    "check": "The spike keeps mass while moving into a small set."
+  },
+  {
+    "id": "ex:15-convergence-theorems-4",
+    "problem": "Use Fatou on arbitrary nonnegative f_n.",
+    "setup": "Extract the safe inequality.",
+    "steps": [
+      "Define h=liminf f_n.",
+      "Fatou says int h <= liminf int f_n.",
+      "Equality is not promised.",
+      "Use it when monotone or dominated hypotheses are absent."
+    ],
+    "answer": "Fatou gives a lower bound.",
+    "check": "It is not DCT."
   }
 ]

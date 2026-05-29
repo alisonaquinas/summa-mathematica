@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-riemannian-metrics",
+      "terms": [
+        "metrics",
+        "length",
+        "volume"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-riemannian-metrics",
       "deps": [
         "def:differential-geometry-riemannian-metrics"
-      ]
+      ],
+      "method": "Euclidean Metric In Polar Coordinates"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-riemannian-metrics"
   ],
   "exports": [
     "def:differential-geometry-riemannian-metrics",

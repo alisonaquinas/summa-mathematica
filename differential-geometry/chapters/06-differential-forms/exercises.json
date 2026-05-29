@@ -1,12 +1,17 @@
 [
   {
     "id": "exr:differential-geometry-differential-forms-definition",
-    "prompt": "Write the central definition needed for Differential Forms and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "prompt": "State the central definition behind Differential Forms and identify one hypothesis that cannot be dropped.",
+    "solution": "Use the chapter definition for exterior algebra, exterior derivative, pullback; the non-droppable hypothesis is visible in the worked example check."
+  },
+  {
+    "id": "exr:differential-geometry-differential-forms-worked-computation",
+    "prompt": "Reproduce the worked computation for polar exterior derivative and explain the geometric meaning.",
+    "solution": "d(r^2 dtheta)=2r dr wedge dtheta=2 dx wedge dy."
   },
   {
     "id": "exr:differential-geometry-differential-forms-routing",
-    "prompt": "Give one problem that belongs in Differential Forms and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "prompt": "Give one problem that belongs in Differential Forms and one nearby problem that requires a later chapter.",
+    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
   }
 ]

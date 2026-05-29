@@ -1,0 +1,63 @@
+{
+  "book": "differential-geometry",
+  "timestamp": "2026-05-29T17:15:16+00:00",
+  "overall_pass": true,
+  "gates": {
+    "A": [
+      {
+        "gate": "A:markdownlint",
+        "status": "skip",
+        "note": "markdownlint-cli2 not available (npx probe failed); skipped",
+        "output": ""
+      },
+      {
+        "gate": "A:validate_manifest",
+        "status": "pass",
+        "note": "",
+        "output": "# Book manifest validation\n\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\differential-geometry\n- issues: 0\n\nAll checks passed.\n"
+      },
+      {
+        "gate": "A:lint_cross_refs",
+        "status": "pass",
+        "note": "",
+        "output": "lint_cross_refs: all checks passed\n"
+      },
+      {
+        "gate": "A:build_figures",
+        "status": "pass",
+        "note": "",
+        "output": "# build_figures\n- book: C:\\Users\\aaqui\\math-student-skills\\summa-mathematica\\differential-geometry\n- mode: check\n\n\n## Summary: 0 ok, 0 xfail, 0 error(s)\n"
+      },
+      {
+        "gate": "A:latex",
+        "status": "pass",
+        "note": "",
+        "output": "LaTeX balance: OK\n"
+      }
+    ],
+    "D": {
+      "gate": "D",
+      "status": "pass",
+      "note": "",
+      "output": "## Tier A n-gram\n# Originality report\n\n**Book:** `differential-geometry`\n\n## Warnings\n\n- WARNING: source-differential-geometry-source-notes has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\text\\differential-geometry-source-notes.txt, skipping\n\n**Result: PASS** — no n-gram matches found.\n\nWARNING: source-differential-geometry-source-notes has no normalized text companion at C:\\Users\\aaqui\\math-student-skills\\sources\\text\\differential-geometry-source-notes.txt, skipping\n"
+    },
+    "E": {
+      "gate": "E",
+      "status": "pass",
+      "note": "",
+      "output": "# Source coverage report\n\n- book: differential-geometry\n- issues: 0\n\n| source | listed in book? | referenced by chapters | load-bearing covered? |\n|--------|----------------|----------------------|----------------------|\n| differential-geometry-source-notes | yes | yes | n/a |\n\n## Warnings\n- WARNING: could not resolve family for source 'differential-geometry-source-notes'; skipping load-bearing check\n\nAll checks passed.\n\nWARNING: could not resolve family for source 'differential-geometry-source-notes'; skipping load-bearing check\n"
+    },
+    "STYLE": {
+      "gate": "STYLE",
+      "status": "skip",
+      "note": "style validation not required",
+      "output": ""
+    },
+    "REPLACEMENT": {
+      "gate": "REPLACEMENT",
+      "status": "skip",
+      "note": "replacement audit not required",
+      "output": ""
+    }
+  }
+}

@@ -13,109 +13,87 @@ exports:
 
 ## Question
 
-How to recognize the part of Differential Geometry where differential forms is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Why are differential forms the natural objects for pullback and integration?
 
 ## Learning Targets
 
-- Use exterior algebra as a load-bearing idea, not just as vocabulary.
-- Use exterior derivative as a load-bearing idea, not just as vocabulary.
-- Use pullback as a load-bearing idea, not just as vocabulary.
-- Build a worked example around exterior algebra.
-- Explain when a problem involving differential forms should instead route to a prerequisite or continuation chapter.
+- Use exterior algebra as a load-bearing idea in examples and checks.
+- Use exterior derivative as a load-bearing idea in examples and checks.
+- Use pullback as a load-bearing idea in examples and checks.
+- Connect coordinate computations to geometric meaning.
+- Diagnose one boundary case where the chapter tool does not apply.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/differential-geometry-source-notes.md` and the local source family
-under `sources/differential-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+Use the book prerequisites: calculus, linear algebra, and topology. The prose is clean-room synthesis from the indexed source lane and does not use restricted source caches.
 
 ## Motivation
 
-The point of this chapter is to stop treating differential forms as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is exterior algebra, exterior derivative, and pullback.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of exterior algebra.
-Third, use exterior derivative and pullback to check whether the proposed argument is valid.
+A k-form eats k tangent vectors and is alternating. This sign rule encodes oriented length, area, volume, and flux-like measurements. Forms pull back naturally along smooth maps, which is why integration over parametrized domains is clean.
 
 ## Core Definitions
 
 > [!def] Differential Forms Core Object {#def:differential-geometry-differential-forms}
-> The core object of this chapter is the structure that packages exterior algebra, exterior derivative, and pullback
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A differential k-form is a smooth section of Lambda^k T*M. The wedge product is graded alternating. The exterior derivative d raises degree by one, has d^2=0, and satisfies the graded product rule. Pullback replaces coordinates by their composites with a smooth map.
 
 > [!thm] Differential Forms Working Test {#thm:differential-geometry-differential-forms}
-> A problem belongs in this chapter when its solution genuinely depends on
-> exterior algebra, exterior derivative, and pullback. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Compute forms in a coordinate coframe using wedge signs, d(f dx^I)=df wedge dx^I, and pullback by substituting the map's coordinate functions and differentiating.
 
-## Standard Workflow
+## Working Method
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of exterior algebra, exterior derivative, and pullback is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
-
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+1. Identify the degree of the form.
+2. Expand in a coordinate coframe.
+3. Use antisymmetry to simplify repeated factors.
+4. Apply d with the product rule.
+5. For pullback, substitute coordinate functions before simplifying.
 
 ## Worked Example
 
-> [!ex] First Routing Example {#ex:differential-geometry-differential-forms}
-> Problem: Decide whether a sample task belongs to differential forms.
-> Setup: Compare the task against the targets exterior algebra, exterior derivative, and pullback.
+> [!ex] Polar Exterior Derivative {#ex:differential-geometry-differential-forms}
+> Problem: Compute d(r^2 dtheta) on the punctured plane.
+> Setup: Use polar coordinates x=r cos theta and y=r sin theta.
 > Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where exterior algebra is visible.
-> 4. Try one boundary case where exterior derivative fails or must be strengthened.
-> Answer: The task belongs here exactly when exterior algebra, exterior derivative, and pullback control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> 1. Apply d(f beta)=df wedge beta+f d beta.
+> 2. Since d(dtheta)=0, d(r^2 dtheta)=d(r^2) wedge dtheta.
+> 3. Compute d(r^2)=2r dr.
+> 4. Use dx wedge dy=r dr wedge dtheta.
+> Answer: d(r^2 dtheta)=2r dr wedge dtheta=2 dx wedge dy.
+> Check: theta is not a global smooth function on the punctured plane, so use local angle charts or the global 1-form dtheta.
 
-## Proof And Computation Pattern
+## Second Example
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to exterior algebra, and then use exterior derivative as the first test. If the test
-passes, continue to pullback. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+For F(t)=(t,t^2) and beta=x dy-y dx, F^*beta=t(2t dt)-t^2 dt=t^2 dt. A line integral on the parabola becomes an ordinary integral in t.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to exterior algebra, verify the
-condition attached to exterior derivative, and report the conclusion with the assumptions
-still attached.
+## Teaching Details
 
-## Common Failure Modes
+The polar example teaches three habits. First, keep the degree visible: r^2 dtheta is a 1-form, so its exterior derivative is a 2-form. Second, use the product rule with wedge signs. Third, translate back to a geometric form, here the area form dx wedge dy.
 
-- Treating exterior algebra as a label without checking its hypotheses.
-- Using exterior derivative in a setting where the required structure has not been built.
-- Forgetting that pullback may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+Pullback is the operational advantage of forms. For a parametrized curve or surface, replace x, y, dx, and dy by their expressions in the parameters. The result lives on the parameter domain and can be integrated there. This is cleaner than trying to push an integral forward through a parametrization.
 
-## Worked Example Queue
+The warning about theta is not pedantry. A locally defined coordinate can give valid local formulas while failing globally. The punctured plane has no single-valued smooth angle function, but it has a globally defined closed 1-form represented locally by dtheta. This distinction prepares de Rham cohomology.
 
-1. A minimal concrete example where exterior algebra is visible by direct inspection.
-2. A proof or derivation where exterior derivative supplies the decisive step.
-3. A boundary example where pullback forces a handoff or stronger hypothesis.
+Routing check: if orientation, pullback, or integration over parametrized domains is central, use forms. If the problem asks for length or angle, a metric is also needed.
+
+## Nonexamples And Failure Modes
+
+dx wedge dx is zero and dx wedge dy=-dy wedge dx. A vector field does not pull back naturally along arbitrary maps; forms do.
+
+## Study Routine
+
+A reliable way to study this chapter is to keep three columns on the page. In the first column, write the geometric object and the base point or domain. In the second column, write the coordinate expression or algebraic test. In the third column, write the invariant conclusion. For this chapter the three recurring entries are `exterior algebra`, `exterior derivative`, and `pullback`. The point of the table is to stop formulas from floating away from the geometry they represent.
+
+When reading a proof, underline the exact hypothesis that permits the main theorem or construction. If the proof uses `exterior algebra`, identify where it is introduced. If it uses `exterior derivative`, identify the computation that verifies it. If it uses `pullback`, state whether it is a definition, a theorem output, or a continuation structure. This habit catches most false applications.
+
+When solving exercises, finish with a one-sentence diagnostic: what would break if the main hypothesis were removed? This diagnostic is often more valuable than the computation itself, because it tells the learner why the chapter exists.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute d(x dy) on R^2.
+2. Compute d(x dy wedge dz) on R^3.
+3. Pull back dx wedge dy along F(u,v)=(u,uv).
+4. Show d(df)=0 for f=x^2y.
+5. Explain how reversing orientation changes a top-degree form integral.
 
 ## Source Notes
 
-- Primary index: `docs/differential-geometry-source-notes.md`.
-- Source cache family: `sources/differential-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Source lane: `differential-geometry-source-notes section-differential-forms`. This chapter uses the lane for topic boundaries only and gives independent worked mathematics.

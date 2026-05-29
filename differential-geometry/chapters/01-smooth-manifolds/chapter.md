@@ -13,109 +13,87 @@ exports:
 
 ## Question
 
-How to recognize the part of Differential Geometry where smooth manifolds is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do charts make calculus possible on spaces that are not open subsets of R^n?
 
 ## Learning Targets
 
-- Use charts as a load-bearing idea, not just as vocabulary.
-- Use atlases as a load-bearing idea, not just as vocabulary.
-- Use smooth maps as a load-bearing idea, not just as vocabulary.
-- Build a worked example around charts.
-- Explain when a problem involving smooth manifolds should instead route to a prerequisite or continuation chapter.
+- Use charts as a load-bearing idea in examples and checks.
+- Use atlases as a load-bearing idea in examples and checks.
+- Use smooth maps as a load-bearing idea in examples and checks.
+- Connect coordinate computations to geometric meaning.
+- Diagnose one boundary case where the chapter tool does not apply.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/differential-geometry-source-notes.md` and the local source family
-under `sources/differential-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+Use the book prerequisites: calculus, linear algebra, and topology. The prose is clean-room synthesis from the indexed source lane and does not use restricted source caches.
 
 ## Motivation
 
-The point of this chapter is to stop treating smooth manifolds as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is charts, atlases, and smooth maps.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of charts.
-Third, use atlases and smooth maps to check whether the proposed argument is valid.
+A manifold is local Euclidean calculus plus compatible coordinate changes. The compatibility is not decoration: it is what makes derivatives, smooth maps, tangent vectors, and later forms independent of the chosen coordinate dictionary.
 
 ## Core Definitions
 
 > [!def] Smooth Manifolds Core Object {#def:differential-geometry-smooth-manifolds}
-> The core object of this chapter is the structure that packages charts, atlases, and smooth maps
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A smooth n-manifold is a Hausdorff, second-countable space with charts to open subsets of R^n whose transition maps are smooth. A smooth map is one whose coordinate representations are smooth.
 
 > [!thm] Smooth Manifolds Working Test {#thm:differential-geometry-smooth-manifolds}
-> A problem belongs in this chapter when its solution genuinely depends on
-> charts, atlases, and smooth maps. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> To prove a smooth manifold structure, cover by chart domains, check open coordinate images, and compute smooth transition maps. To prove smoothness of a map, check it in charts.
 
-## Standard Workflow
+## Working Method
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of charts, atlases, and smooth maps is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
-
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+1. Identify the underlying topology and candidate chart domains.
+2. Verify coordinate images are open Euclidean sets.
+3. Compute transition maps on every overlap.
+4. Check maps by composing with source and target charts.
+5. Test a nonexample where coverage, openness, or smoothness fails.
 
 ## Worked Example
 
-> [!ex] First Routing Example {#ex:differential-geometry-smooth-manifolds}
-> Problem: Decide whether a sample task belongs to smooth manifolds.
-> Setup: Compare the task against the targets charts, atlases, and smooth maps.
+> [!ex] The Circle By Stereographic Charts {#ex:differential-geometry-smooth-manifolds}
+> Problem: Give S^1 a smooth structure without one global angle coordinate.
+> Setup: Use north and south stereographic chart domains on S^1.
 > Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where charts is visible.
-> 4. Try one boundary case where atlases fails or must be strengthened.
-> Answer: The task belongs here exactly when charts, atlases, and smooth maps control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> 1. The two domains S^1 without N and S^1 without S cover the circle.
+> 2. Each projection is a bijection onto R.
+> 3. On the overlap, the transition is t -> 1/t up to convention.
+> 4. That transition is smooth wherever it is defined.
+> Answer: The two charts form a smooth atlas, and maps into S^1 are smooth when all chart expressions are smooth.
+> Check: A single angle coordinate misses a cut point, so it is not one global chart.
 
-## Proof And Computation Pattern
+## Second Example
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to charts, and then use atlases as the first test. If the test
-passes, continue to smooth maps. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+The graph y=abs(x) is locally a topological curve, but at the origin its usual parametrization has a corner. It is not a smooth embedded submanifold with the inherited structure because no smooth coordinate straightens the corner while preserving the ambient smooth structure.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to charts, verify the
-condition attached to atlases, and report the conclusion with the assumptions
-still attached.
+## Teaching Details
 
-## Common Failure Modes
+The circle computation is a model for every later chart argument. First identify what the chart forgets: stereographic projection forgets the pole used for projection, so a second chart is required. Then identify what must agree on the overlap: two different real coordinates describe the same point of S^1, and their conversion is a smooth function on the overlap. The learner should write this conversion explicitly rather than saying the pictures are smooth.
 
-- Treating charts as a label without checking its hypotheses.
-- Using atlases in a setting where the required structure has not been built.
-- Forgetting that smooth maps may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+A useful coordinate habit is to mark domains beside formulas. The map t -> 1/t is smooth on R without 0, not on all of R. That domain qualification is exactly why the overlap matters. Smoothness is always local, but not domain-free.
 
-## Worked Example Queue
+Geometrically, the atlas lets us do calculus on S^1 without choosing a permanent cut. A smooth map into S^1 is tested by looking at its chart coordinates near each point. A smooth map out of S^1 is tested by precomposing with chart inverses. Both tests reduce manifold calculus to ordinary Euclidean calculus while preserving the global shape.
 
-1. A minimal concrete example where charts is visible by direct inspection.
-2. A proof or derivation where atlases supplies the decisive step.
-3. A boundary example where smooth maps forces a handoff or stronger hypothesis.
+Routing check: if a problem only asks whether a subset is open or connected, this chapter may be too much. If it asks whether derivatives make sense on a curved space, chart compatibility is load-bearing.
+
+## Nonexamples And Failure Modes
+
+A picture is not a chart. A bijection is not a chart without continuity, open image, and smooth compatible transitions. Local Euclidean behavior also does not imply one global coordinate.
+
+## Study Routine
+
+A reliable way to study this chapter is to keep three columns on the page. In the first column, write the geometric object and the base point or domain. In the second column, write the coordinate expression or algebraic test. In the third column, write the invariant conclusion. For this chapter the three recurring entries are `charts`, `atlases`, and `smooth maps`. The point of the table is to stop formulas from floating away from the geometry they represent.
+
+When reading a proof, underline the exact hypothesis that permits the main theorem or construction. If the proof uses `charts`, identify where it is introduced. If it uses `atlases`, identify the computation that verifies it. If it uses `smooth maps`, state whether it is a definition, a theorem output, or a continuation structure. This habit catches most false applications.
+
+When solving exercises, finish with a one-sentence diagnostic: what would break if the main hypothesis were removed? This diagnostic is often more valuable than the computation itself, because it tells the learner why the chapter exists.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Show R^n with the identity chart is a smooth manifold.
+2. Build two slope charts on the projective line and compute the transition.
+3. Explain why S^1 cannot have one global interval chart.
+4. Check smoothness of F:S^1->R, F(x,y)=x, using stereographic charts.
+5. Give one subset of R^2 that is locally not a one-manifold.
 
 ## Source Notes
 
-- Primary index: `docs/differential-geometry-source-notes.md`.
-- Source cache family: `sources/differential-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Source lane: `differential-geometry-source-notes section-smooth-manifolds`. This chapter uses the lane for topic boundaries only and gives independent worked mathematics.

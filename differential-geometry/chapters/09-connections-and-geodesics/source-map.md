@@ -5,12 +5,12 @@
 - `docs/differential-geometry-source-notes.md`
 - `sources/differential-geometry/`
 
-## Draft Coverage
+## Expanded Coverage
 
-- `Levi-Civita connection` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
-- `geodesics` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
-- `parallel transport` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
+- `Levi-Civita connection` is taught through: Polar Christoffel Symbols.
+- `geodesics` is tied to the chapter method and exercises.
+- `parallel transport` is tied to the boundary check and routing exercise.
 
-## Rights Posture
+## Clean-Room Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+The chapter uses indexed sources as boundary evidence only. It does not claim access to restricted source caches and does not copy restricted source prose. Worked examples are independent coordinate or geometric derivations.

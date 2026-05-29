@@ -1,12 +1,17 @@
 [
   {
     "id": "exr:differential-geometry-smooth-manifolds-definition",
-    "prompt": "Write the central definition needed for Smooth Manifolds and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "prompt": "State the central definition behind Smooth Manifolds and identify one hypothesis that cannot be dropped.",
+    "solution": "Use the chapter definition for charts, atlases, smooth maps; the non-droppable hypothesis is visible in the worked example check."
+  },
+  {
+    "id": "exr:differential-geometry-smooth-manifolds-worked-computation",
+    "prompt": "Reproduce the worked computation for the circle by stereographic charts and explain the geometric meaning.",
+    "solution": "The two charts form a smooth atlas, and maps into S^1 are smooth when all chart expressions are smooth."
   },
   {
     "id": "exr:differential-geometry-smooth-manifolds-routing",
-    "prompt": "Give one problem that belongs in Smooth Manifolds and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "prompt": "Give one problem that belongs in Smooth Manifolds and one nearby problem that requires a later chapter.",
+    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
   }
 ]

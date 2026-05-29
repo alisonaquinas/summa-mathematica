@@ -1,14 +1,16 @@
 [
   {
     "id": "ex:differential-geometry-smooth-manifolds",
-    "problem": "Classify a starter task for Smooth Manifolds.",
-    "setup": "The task mentions charts, atlases, smooth maps.",
+    "title": "The Circle By Stereographic Charts",
+    "problem": "Give S^1 a smooth structure without one global angle coordinate.",
+    "setup": "Use north and south stereographic chart domains on S^1.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "The two domains S^1 without N and S^1 without S cover the circle.",
+      "Each projection is a bijection onto R.",
+      "On the overlap, the transition is t -> 1/t up to convention.",
+      "That transition is smooth wherever it is defined."
     ],
-    "answer": "The task belongs in Smooth Manifolds when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The two charts form a smooth atlas, and maps into S^1 are smooth when all chart expressions are smooth.",
+    "check": "A single angle coordinate misses a cut point, so it is not one global chart."
   }
 ]

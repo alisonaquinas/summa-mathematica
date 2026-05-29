@@ -1,14 +1,16 @@
 [
   {
     "id": "ex:differential-geometry-connections-and-geodesics",
-    "problem": "Classify a starter task for Connections And Geodesics.",
-    "setup": "The task mentions Levi-Civita connection, geodesics, parallel transport.",
+    "title": "Polar Christoffel Symbols",
+    "problem": "Compute the Levi-Civita symbols for the Euclidean plane in polar coordinates.",
+    "setup": "Use g=dr^2+r^2 dtheta^2.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "The inverse metric is diag(1,1/r^2).",
+      "Only partial_r g_{theta theta}=2r is nonzero.",
+      "Compute Gamma^r_{theta theta}=-r.",
+      "Compute Gamma^theta_{r theta}=Gamma^theta_{theta r}=1/r."
     ],
-    "answer": "The task belongs in Connections And Geodesics when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The symbols are nonzero in polar coordinates even though the Euclidean plane is flat.",
+    "check": "Nonzero Christoffel symbols do not imply curvature."
   }
 ]

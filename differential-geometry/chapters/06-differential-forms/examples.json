@@ -1,14 +1,16 @@
 [
   {
     "id": "ex:differential-geometry-differential-forms",
-    "problem": "Classify a starter task for Differential Forms.",
-    "setup": "The task mentions exterior algebra, exterior derivative, pullback.",
+    "title": "Polar Exterior Derivative",
+    "problem": "Compute d(r^2 dtheta) on the punctured plane.",
+    "setup": "Use polar coordinates x=r cos theta and y=r sin theta.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Apply d(f beta)=df wedge beta+f d beta.",
+      "Since d(dtheta)=0, d(r^2 dtheta)=d(r^2) wedge dtheta.",
+      "Compute d(r^2)=2r dr.",
+      "Use dx wedge dy=r dr wedge dtheta."
     ],
-    "answer": "The task belongs in Differential Forms when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "d(r^2 dtheta)=2r dr wedge dtheta=2 dx wedge dy.",
+    "check": "theta is not a global smooth function on the punctured plane, so use local angle charts or the global 1-form dtheta."
   }
 ]

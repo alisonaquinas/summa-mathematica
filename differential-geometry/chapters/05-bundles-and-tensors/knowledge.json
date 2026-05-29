@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-bundles-and-tensors",
+      "terms": [
+        "vector bundles",
+        "sections",
+        "tensor fields"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-bundles-and-tensors",
       "deps": [
         "def:differential-geometry-bundles-and-tensors"
-      ]
+      ],
+      "method": "Tangent Bundle Of The Circle"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-bundles-and-tensors"
   ],
   "exports": [
     "def:differential-geometry-bundles-and-tensors",

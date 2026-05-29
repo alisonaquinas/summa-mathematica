@@ -5,12 +5,12 @@
 - `docs/differential-geometry-source-notes.md`
 - `sources/differential-geometry/`
 
-## Draft Coverage
+## Expanded Coverage
 
-- `Lie bracket` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
-- `flows` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
-- `Frobenius` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
+- `Lie bracket` is taught through: Rotation Flow And Bracket.
+- `flows` is tied to the chapter method and exercises.
+- `Frobenius` is tied to the boundary check and routing exercise.
 
-## Rights Posture
+## Clean-Room Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+The chapter uses indexed sources as boundary evidence only. It does not claim access to restricted source caches and does not copy restricted source prose. Worked examples are independent coordinate or geometric derivations.

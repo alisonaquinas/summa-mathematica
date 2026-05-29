@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-differential-forms",
+      "terms": [
+        "exterior algebra",
+        "exterior derivative",
+        "pullback"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-differential-forms",
       "deps": [
         "def:differential-geometry-differential-forms"
-      ]
+      ],
+      "method": "Polar Exterior Derivative"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-differential-forms"
   ],
   "exports": [
     "def:differential-geometry-differential-forms",

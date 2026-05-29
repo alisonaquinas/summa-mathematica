@@ -1,14 +1,16 @@
 [
   {
     "id": "ex:differential-geometry-tangent-spaces",
-    "problem": "Classify a starter task for Tangent Spaces.",
-    "setup": "The task mentions derivations, curves, differentials.",
+    "title": "Tangent Space To The Sphere",
+    "problem": "Compute T_pS^n for p on the unit sphere.",
+    "setup": "Use curves c(t) in S^n with c(0)=p and velocity v=c'(0).",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Differentiate ||c(t)||^2=1 at t=0.",
+      "Obtain 2 p dot v=0.",
+      "So every tangent vector lies in p-perp.",
+      "For v in p-perp, normalize p+tv to build a curve with initial velocity v."
     ],
-    "answer": "The task belongs in Tangent Spaces when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "T_pS^n is {v in R^{n+1}: p dot v=0}.",
+    "check": "The vector p is normal, not tangent, because p dot p=1."
   }
 ]

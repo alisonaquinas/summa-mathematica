@@ -13,109 +13,87 @@ exports:
 
 ## Question
 
-How to recognize the part of Differential Geometry where bundles and tensors is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How do tangent spaces, cotangent spaces, and multilinear data vary smoothly?
 
 ## Learning Targets
 
-- Use vector bundles as a load-bearing idea, not just as vocabulary.
-- Use sections as a load-bearing idea, not just as vocabulary.
-- Use tensor fields as a load-bearing idea, not just as vocabulary.
-- Build a worked example around vector bundles.
-- Explain when a problem involving bundles and tensors should instead route to a prerequisite or continuation chapter.
+- Use vector bundles as a load-bearing idea in examples and checks.
+- Use sections as a load-bearing idea in examples and checks.
+- Use tensor fields as a load-bearing idea in examples and checks.
+- Connect coordinate computations to geometric meaning.
+- Diagnose one boundary case where the chapter tool does not apply.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/differential-geometry-source-notes.md` and the local source family
-under `sources/differential-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+Use the book prerequisites: calculus, linear algebra, and topology. The prose is clean-room synthesis from the indexed source lane and does not use restricted source caches.
 
 ## Motivation
 
-The point of this chapter is to stop treating bundles and tensors as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is vector bundles, sections, and tensor fields.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of vector bundles.
-Third, use sections and tensor fields to check whether the proposed argument is valid.
+Bundles package pointwise vector spaces into smooth families. Sections are the smooth choices of one vector in each fiber. Tensor fields, metrics, forms, and vector fields are all sections of suitable bundles, so bundle language prevents pointwise linear algebra from losing its smooth dependence on p.
 
 ## Core Definitions
 
 > [!def] Bundles And Tensors Core Object {#def:differential-geometry-bundles-and-tensors}
-> The core object of this chapter is the structure that packages vector bundles, sections, and tensor fields
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A rank r vector bundle pi:E->M has r-dimensional fibers and local trivializations over M. A section s has pi o s=id_M. A tensor field is a smooth section of a tensor bundle built from TM and T*M.
 
 > [!thm] Bundles And Tensors Working Test {#thm:differential-geometry-bundles-and-tensors}
-> A problem belongs in this chapter when its solution genuinely depends on
-> vector bundles, sections, and tensor fields. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> In a local frame, a section is smooth exactly when its component functions are smooth and transform by the transition functions on overlaps.
 
-## Standard Workflow
+## Working Method
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of vector bundles, sections, and tensor fields is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
-
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+1. Identify base, total space, projection, and fiber type.
+2. Choose a local frame.
+3. Write sections in components.
+4. Check component smoothness.
+5. Verify the overlap transformation rule.
 
 ## Worked Example
 
-> [!ex] First Routing Example {#ex:differential-geometry-bundles-and-tensors}
-> Problem: Decide whether a sample task belongs to bundles and tensors.
-> Setup: Compare the task against the targets vector bundles, sections, and tensor fields.
+> [!ex] Tangent Bundle Of The Circle {#ex:differential-geometry-bundles-and-tensors}
+> Problem: Describe TS^1 and a smooth section.
+> Setup: For p=(x,y) in S^1 define X_p=(-y,x).
 > Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where vector bundles is visible.
-> 4. Try one boundary case where sections fails or must be strengthened.
-> Answer: The task belongs here exactly when vector bundles, sections, and tensor fields control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> 1. The fiber over p is T_pS^1={v: p dot v=0}.
+> 2. Compute p dot X_p=x(-y)+y x=0.
+> 3. Thus X_p lies in the correct fiber for every p.
+> 4. Its components are smooth restrictions of polynomial functions.
+> Answer: TS^1 is a rank-one vector bundle and X is a nowhere-zero smooth section.
+> Check: A local product description does not imply every bundle is globally a product.
 
-## Proof And Computation Pattern
+## Second Example
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to vector bundles, and then use sections as the first test. If the test
-passes, continue to tensor fields. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+On R^2, g=dx tensor dx+dy tensor dy takes v=(a,b), w=(c,d) to ac+bd. The matrix [[1,0],[0,1]] is only a coordinate representation of the tensor.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to vector bundles, verify the
-condition attached to sections, and report the conclusion with the assumptions
-still attached.
+## Teaching Details
 
-## Common Failure Modes
+The tangent bundle of S^1 is a simple way to separate fibers from the total space. The fiber over p is one tangent line. The total space is the union of all those lines with their base points remembered. A section does not choose a free-floating vector; it chooses one vector in the correct fiber over each p.
 
-- Treating vector bundles as a label without checking its hypotheses.
-- Using sections in a setting where the required structure has not been built.
-- Forgetting that tensor fields may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+The field X_p=(-y,x) demonstrates the two checks every section needs. First, it lands in the right fiber because p dot X_p=0. Second, it varies smoothly because its ambient coordinate functions are smooth restrictions. Both checks matter. A formula with smooth components is still wrong if it lands in the wrong fiber.
 
-## Worked Example Queue
+Tensor fields add slot discipline. A covector eats a vector. A metric eats two vectors. A 2-form eats two vectors and changes sign when the inputs swap. Local matrices and component arrays are only representations of these slot operations.
 
-1. A minimal concrete example where vector bundles is visible by direct inspection.
-2. A proof or derivation where sections supplies the decisive step.
-3. A boundary example where tensor fields forces a handoff or stronger hypothesis.
+Routing check: use bundles when objects vary over M. Use tensor language when the operation is multilinear at each point. Move to forms when the tensors are alternating and meant for pullback or integration.
+
+## Nonexamples And Failure Modes
+
+Components alone are not tensors unless they transform correctly. Local triviality is not global triviality; the Mobius band is the standard warning.
+
+## Study Routine
+
+A reliable way to study this chapter is to keep three columns on the page. In the first column, write the geometric object and the base point or domain. In the second column, write the coordinate expression or algebraic test. In the third column, write the invariant conclusion. For this chapter the three recurring entries are `vector bundles`, `sections`, and `tensor fields`. The point of the table is to stop formulas from floating away from the geometry they represent.
+
+When reading a proof, underline the exact hypothesis that permits the main theorem or construction. If the proof uses `vector bundles`, identify where it is introduced. If it uses `sections`, identify the computation that verifies it. If it uses `tensor fields`, state whether it is a definition, a theorem output, or a continuation structure. This habit catches most false applications.
+
+When solving exercises, finish with a one-sentence diagnostic: what would break if the main hypothesis were removed? This diagnostic is often more valuable than the computation itself, because it tells the learner why the chapter exists.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Write the coordinate frame and coframe on R^n.
+2. Show X_p=(-y,x) is nowhere zero on S^1.
+3. Evaluate alpha=x dy on 3 partial_x+4 partial_y at (2,5).
+4. Explain why a smooth function is a section of M x R.
+5. State the slot type of a metric, vector field, and 2-form.
 
 ## Source Notes
 
-- Primary index: `docs/differential-geometry-source-notes.md`.
-- Source cache family: `sources/differential-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Source lane: `differential-geometry-source-notes section-bundles-and-tensors`. This chapter uses the lane for topic boundaries only and gives independent worked mathematics.

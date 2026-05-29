@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-submanifolds-and-regular-values",
+      "terms": [
+        "immersions",
+        "submersions",
+        "regular value theorem"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-submanifolds-and-regular-values",
       "deps": [
         "def:differential-geometry-submanifolds-and-regular-values"
-      ]
+      ],
+      "method": "Sphere From A Regular Value"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-submanifolds-and-regular-values"
   ],
   "exports": [
     "def:differential-geometry-submanifolds-and-regular-values",

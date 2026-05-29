@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-integration-and-de-rham",
+      "terms": [
+        "orientation",
+        "Stokes theorem",
+        "de Rham cohomology"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-integration-and-de-rham",
       "deps": [
         "def:differential-geometry-integration-and-de-rham"
-      ]
+      ],
+      "method": "Stokes On A Rectangle"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-integration-and-de-rham"
   ],
   "exports": [
     "def:differential-geometry-integration-and-de-rham",

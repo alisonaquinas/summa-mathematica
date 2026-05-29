@@ -13,109 +13,87 @@ exports:
 
 ## Question
 
-How to recognize the part of Differential Geometry where tangent spaces is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What is a tangent vector when the manifold itself is not a vector space?
 
 ## Learning Targets
 
-- Use derivations as a load-bearing idea, not just as vocabulary.
-- Use curves as a load-bearing idea, not just as vocabulary.
-- Use differentials as a load-bearing idea, not just as vocabulary.
-- Build a worked example around derivations.
-- Explain when a problem involving tangent spaces should instead route to a prerequisite or continuation chapter.
+- Use derivations as a load-bearing idea in examples and checks.
+- Use curves as a load-bearing idea in examples and checks.
+- Use differentials as a load-bearing idea in examples and checks.
+- Connect coordinate computations to geometric meaning.
+- Diagnose one boundary case where the chapter tool does not apply.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/differential-geometry-source-notes.md` and the local source family
-under `sources/differential-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+Use the book prerequisites: calculus, linear algebra, and topology. The prose is clean-room synthesis from the indexed source lane and does not use restricted source caches.
 
 ## Motivation
 
-The point of this chapter is to stop treating tangent spaces as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is derivations, curves, and differentials.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of derivations.
-Third, use curves and differentials to check whether the proposed argument is valid.
+A tangent vector can be seen as a curve velocity or as a derivation on smooth functions. Coordinates give components, but the base point is part of the data. The differential of a map is the linear map induced on these attached vector spaces.
 
 ## Core Definitions
 
 > [!def] Tangent Spaces Core Object {#def:differential-geometry-tangent-spaces}
-> The core object of this chapter is the structure that packages derivations, curves, and differentials
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> T_pM is the vector space of tangent vectors at p, represented by curve velocities or derivations. For F:M->N, dF_p sends c'(0) to (F o c)'(0). Cotangent vectors are linear functionals on T_pM.
 
 > [!thm] Tangent Spaces Working Test {#thm:differential-geometry-tangent-spaces}
-> A problem belongs in this chapter when its solution genuinely depends on
-> derivations, curves, and differentials. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> In a chart, each tangent vector is uniquely sum v^i partial_i at p. For a regular level set F^{-1}(a), the tangent space is ker dF_p.
 
-## Standard Workflow
+## Working Method
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of derivations, curves, and differentials is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
-
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+1. Name the base point first.
+2. Choose curves for constraints, derivations for functions, or coordinates for matrices.
+3. Compute components or a kernel.
+4. Apply differentials by the chain rule.
+5. Use cotangent vectors as objects that eat tangent vectors.
 
 ## Worked Example
 
-> [!ex] First Routing Example {#ex:differential-geometry-tangent-spaces}
-> Problem: Decide whether a sample task belongs to tangent spaces.
-> Setup: Compare the task against the targets derivations, curves, and differentials.
+> [!ex] Tangent Space To The Sphere {#ex:differential-geometry-tangent-spaces}
+> Problem: Compute T_pS^n for p on the unit sphere.
+> Setup: Use curves c(t) in S^n with c(0)=p and velocity v=c'(0).
 > Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where derivations is visible.
-> 4. Try one boundary case where curves fails or must be strengthened.
-> Answer: The task belongs here exactly when derivations, curves, and differentials control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> 1. Differentiate ||c(t)||^2=1 at t=0.
+> 2. Obtain 2 p dot v=0.
+> 3. So every tangent vector lies in p-perp.
+> 4. For v in p-perp, normalize p+tv to build a curve with initial velocity v.
+> Answer: T_pS^n is {v in R^{n+1}: p dot v=0}.
+> Check: The vector p is normal, not tangent, because p dot p=1.
 
-## Proof And Computation Pattern
+## Second Example
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to derivations, and then use curves as the first test. If the test
-passes, continue to differentials. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+For F(x,y)=(x^2-y,xy), the Jacobian at (1,2) is [[2,-1],[2,1]]. The tangent vector (a,b) maps to (2a-b,2a+b). The differential is linear between tangent spaces at specified base points.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to derivations, verify the
-condition attached to curves, and report the conclusion with the assumptions
-still attached.
+## Teaching Details
 
-## Common Failure Modes
+The sphere computation shows why tangent vectors are based objects. The vector v is not merely an arrow in R^{n+1}; it is an allowable velocity at p. The equation p dot v=0 depends on p. Moving the base point rotates the allowable hyperplane.
 
-- Treating derivations as a label without checking its hypotheses.
-- Using curves in a setting where the required structure has not been built.
-- Forgetting that differentials may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+The curve model is usually the easiest way to find necessary conditions. If c(t) stays on S^n, then every identity true on S^n remains true after substituting c(t). Differentiating the identity ||c(t)||^2=1 forces p dot c'(0)=0. The converse direction is just as important for teaching: normalizing p+tv shows every vector satisfying the condition is genuinely realized by a curve.
 
-## Worked Example Queue
+The derivation model explains why this is intrinsic. A tangent vector acts on functions by directional differentiation. Coordinates give a basis partial_i, but a different chart changes the components by the Jacobian. The vector is the operator, not the list of numbers.
 
-1. A minimal concrete example where derivations is visible by direct inspection.
-2. A proof or derivation where curves supplies the decisive step.
-3. A boundary example where differentials forces a handoff or stronger hypothesis.
+Routing check: if a problem asks for first-order behavior of a map, use dF_p. If it asks for comparing vectors at different points, tangent spaces alone are not enough; a connection or ambient identification is being assumed.
+
+## Nonexamples And Failure Modes
+
+A vector in the ambient R^n is not automatically tangent to a submanifold. Tangent spaces at different points are not canonically the same unless extra structure identifies them.
+
+## Study Routine
+
+A reliable way to study this chapter is to keep three columns on the page. In the first column, write the geometric object and the base point or domain. In the second column, write the coordinate expression or algebraic test. In the third column, write the invariant conclusion. For this chapter the three recurring entries are `derivations`, `curves`, and `differentials`. The point of the table is to stop formulas from floating away from the geometry they represent.
+
+When reading a proof, underline the exact hypothesis that permits the main theorem or construction. If the proof uses `derivations`, identify where it is introduced. If it uses `curves`, identify the computation that verifies it. If it uses `differentials`, state whether it is a definition, a theorem output, or a continuation structure. This habit catches most false applications.
+
+When solving exercises, finish with a one-sentence diagnostic: what would break if the main hypothesis were removed? This diagnostic is often more valuable than the computation itself, because it tells the learner why the chapter exists.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute T_pS^2 at p=(0,0,1).
+2. Find the tangent plane to x^2+y^2-z=0 at (1,0,1).
+3. Prove d(G o F)_p=dG_{F(p)} o dF_p using curves.
+4. Evaluate a partial_x+b partial_y on f=x^2y at (1,3).
+5. Explain why df_p=0 means p is critical for f.
 
 ## Source Notes
 
-- Primary index: `docs/differential-geometry-source-notes.md`.
-- Source cache family: `sources/differential-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Source lane: `differential-geometry-source-notes section-tangent-spaces`. This chapter uses the lane for topic boundaries only and gives independent worked mathematics.

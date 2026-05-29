@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-connections-and-geodesics",
+      "terms": [
+        "Levi-Civita connection",
+        "geodesics",
+        "parallel transport"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-connections-and-geodesics",
       "deps": [
         "def:differential-geometry-connections-and-geodesics"
-      ]
+      ],
+      "method": "Polar Christoffel Symbols"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-connections-and-geodesics"
   ],
   "exports": [
     "def:differential-geometry-connections-and-geodesics",

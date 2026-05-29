@@ -13,109 +13,87 @@ exports:
 
 ## Question
 
-How to recognize the part of Differential Geometry where curvature is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What does curvature measure after a connection defines parallel transport?
 
 ## Learning Targets
 
-- Use Riemann tensor as a load-bearing idea, not just as vocabulary.
-- Use Ricci curvature as a load-bearing idea, not just as vocabulary.
-- Use sectional curvature as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Riemann tensor.
-- Explain when a problem involving curvature should instead route to a prerequisite or continuation chapter.
+- Use Riemann tensor as a load-bearing idea in examples and checks.
+- Use Ricci curvature as a load-bearing idea in examples and checks.
+- Use sectional curvature as a load-bearing idea in examples and checks.
+- Connect coordinate computations to geometric meaning.
+- Diagnose one boundary case where the chapter tool does not apply.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/differential-geometry-source-notes.md` and the local source family
-under `sources/differential-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+Use the book prerequisites: calculus, linear algebra, and topology. The prose is clean-room synthesis from the indexed source lane and does not use restricted source caches.
 
 ## Motivation
 
-The point of this chapter is to stop treating curvature as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Riemann tensor, Ricci curvature, and sectional curvature.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Riemann tensor.
-Third, use Ricci curvature and sectional curvature to check whether the proposed argument is valid.
+Curvature measures the failure of covariant derivatives to commute and the failure of parallel transport around small loops to return vectors unchanged. The Riemann tensor is full data; sectional and Ricci curvature are contractions or summaries.
 
 ## Core Definitions
 
 > [!def] Curvature Core Object {#def:differential-geometry-curvature}
-> The core object of this chapter is the structure that packages Riemann tensor, Ricci curvature, and sectional curvature
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> R(X,Y)Z=nabla_Xnabla_YZ-nabla_Ynabla_XZ-nabla_[X,Y]Z. Sectional curvature is g(R(u,v)v,u) divided by the squared area of u,v. Ricci curvature is a trace of R in an orthonormal frame.
 
 > [!thm] Curvature Working Test {#thm:differential-geometry-curvature}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Riemann tensor, Ricci curvature, and sectional curvature. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Curvature is tensorial. Use convenient frames or coordinates at a point, but final values are coordinate-independent. Nonzero connection coefficients alone do not imply nonzero curvature.
 
-## Standard Workflow
+## Working Method
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Riemann tensor, Ricci curvature, and sectional curvature is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
-
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+1. Choose the connection.
+2. Compute R from the definition or coordinate formula.
+3. Use tensoriality to simplify at a point.
+4. For sectional curvature, choose a tangent 2-plane.
+5. For Ricci, trace over an orthonormal frame.
 
 ## Worked Example
 
-> [!ex] First Routing Example {#ex:differential-geometry-curvature}
-> Problem: Decide whether a sample task belongs to curvature.
-> Setup: Compare the task against the targets Riemann tensor, Ricci curvature, and sectional curvature.
+> [!ex] Unit Sphere Sectional Curvature {#ex:differential-geometry-curvature}
+> Problem: Compute the sectional curvature of the unit 2-sphere.
+> Setup: At a point choose an orthonormal tangent pair e1,e2.
 > Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Riemann tensor is visible.
-> 4. Try one boundary case where Ricci curvature fails or must be strengthened.
-> Answer: The task belongs here exactly when Riemann tensor, Ricci curvature, and sectional curvature control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> 1. For the unit sphere, R(e1,e2)e2=e1 under this convention.
+> 2. The numerator g(R(e1,e2)e2,e1) is 1.
+> 3. The denominator is the squared area of the e1,e2 parallelogram, also 1.
+> 4. Thus K(e1,e2)=1.
+> Answer: The unit sphere has constant sectional curvature 1; radius a gives curvature 1/a^2.
+> Check: Curvature sign depends on convention, so state the R convention.
 
-## Proof And Computation Pattern
+## Second Example
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Riemann tensor, and then use Ricci curvature as the first test. If the test
-passes, continue to sectional curvature. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+The Euclidean plane in polar coordinates has nonzero Christoffel symbols, but its curvature components cancel to zero. This is the clean test separating coordinate acceleration from intrinsic curvature.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Riemann tensor, verify the
-condition attached to Ricci curvature, and report the conclusion with the assumptions
-still attached.
+## Teaching Details
 
-## Common Failure Modes
+Curvature appears only after a connection exists. The operator R(X,Y)Z compares two orders of covariant differentiation and corrects by the bracket [X,Y]. This correction is what makes the result tensorial rather than a coordinate accident.
 
-- Treating Riemann tensor as a label without checking its hypotheses.
-- Using Ricci curvature in a setting where the required structure has not been built.
-- Forgetting that sectional curvature may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+The unit sphere example gives a model value. For an orthonormal tangent pair, the numerator of sectional curvature is the component of R(e1,e2)e2 in the e1 direction. On the unit sphere that value is 1, and the denominator is also 1. Scaling the sphere by radius a scales curvature to 1/a^2.
 
-## Worked Example Queue
+Ricci curvature is a trace, not a new kind of local bending. In dimension two it is equivalent to Gaussian curvature through Ric=K g. In higher dimensions, it averages sectional curvatures through a direction and therefore loses information about individual planes.
 
-1. A minimal concrete example where Riemann tensor is visible by direct inspection.
-2. A proof or derivation where Ricci curvature supplies the decisive step.
-3. A boundary example where sectional curvature forces a handoff or stronger hypothesis.
+Routing check: do not infer curvature from nonzero Christoffel symbols. First compute the curvature tensor or use a theorem identifying the model space.
+
+## Nonexamples And Failure Modes
+
+Curvature is not the same as bending in a drawing. Christoffel symbols are not tensors. Contracting to Ricci loses information in dimensions at least three.
+
+## Study Routine
+
+A reliable way to study this chapter is to keep three columns on the page. In the first column, write the geometric object and the base point or domain. In the second column, write the coordinate expression or algebraic test. In the third column, write the invariant conclusion. For this chapter the three recurring entries are `Riemann tensor`, `Ricci curvature`, and `sectional curvature`. The point of the table is to stop formulas from floating away from the geometry they represent.
+
+When reading a proof, underline the exact hypothesis that permits the main theorem or construction. If the proof uses `Riemann tensor`, identify where it is introduced. If it uses `Ricci curvature`, identify the computation that verifies it. If it uses `sectional curvature`, state whether it is a definition, a theorem output, or a continuation structure. This habit catches most false applications.
+
+When solving exercises, finish with a one-sentence diagnostic: what would break if the main hypothesis were removed? This diagnostic is often more valuable than the computation itself, because it tells the learner why the chapter exists.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Explain why R is linear over functions in each slot.
+2. Interpret the denominator of sectional curvature as squared area.
+3. State sectional curvature of Euclidean and hyperbolic space.
+4. Show Ric=K g in dimension two.
+5. Explain why coordinates can simplify curvature at one point but not erase it on a neighborhood.
 
 ## Source Notes
 
-- Primary index: `docs/differential-geometry-source-notes.md`.
-- Source cache family: `sources/differential-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Source lane: `differential-geometry-source-notes section-curvature`. This chapter uses the lane for topic boundaries only and gives independent worked mathematics.

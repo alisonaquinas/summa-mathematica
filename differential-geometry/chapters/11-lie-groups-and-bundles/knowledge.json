@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-lie-groups-and-bundles",
+      "terms": [
+        "Lie groups",
+        "principal bundles",
+        "curvature forms"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-lie-groups-and-bundles",
       "deps": [
         "def:differential-geometry-lie-groups-and-bundles"
-      ]
+      ],
+      "method": "The Lie Algebra Of SO(2)"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-lie-groups-and-bundles"
   ],
   "exports": [
     "def:differential-geometry-lie-groups-and-bundles",

@@ -13,109 +13,87 @@ exports:
 
 ## Question
 
-How to recognize the part of Differential Geometry where vector fields and flows is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+How does a vector field become motion, and how do two motions fail to commute?
 
 ## Learning Targets
 
-- Use Lie bracket as a load-bearing idea, not just as vocabulary.
-- Use flows as a load-bearing idea, not just as vocabulary.
-- Use Frobenius as a load-bearing idea, not just as vocabulary.
-- Build a worked example around Lie bracket.
-- Explain when a problem involving vector fields and flows should instead route to a prerequisite or continuation chapter.
+- Use Lie bracket as a load-bearing idea in examples and checks.
+- Use flows as a load-bearing idea in examples and checks.
+- Use Frobenius as a load-bearing idea in examples and checks.
+- Connect coordinate computations to geometric meaning.
+- Diagnose one boundary case where the chapter tool does not apply.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/differential-geometry-source-notes.md` and the local source family
-under `sources/differential-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+Use the book prerequisites: calculus, linear algebra, and topology. The prose is clean-room synthesis from the indexed source lane and does not use restricted source caches.
 
 ## Motivation
 
-The point of this chapter is to stop treating vector fields and flows as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is Lie bracket, flows, and Frobenius.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of Lie bracket.
-Third, use flows and Frobenius to check whether the proposed argument is valid.
+A vector field assigns a tangent vector at every point and drives an ordinary differential equation. A flow moves points. The Lie bracket measures the first-order failure of two flows to commute. Frobenius uses bracket closure to decide whether plane fields are tangent to actual leaves.
 
 ## Core Definitions
 
 > [!def] Vector Fields And Flows Core Object {#def:differential-geometry-vector-fields-and-flows}
-> The core object of this chapter is the structure that packages Lie bracket, flows, and Frobenius
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A smooth vector field is a section of TM. Its flow Phi_t satisfies d/dt Phi_t(p)=X_{Phi_t(p)}. The bracket [X,Y] acts on functions by X(Yf)-Y(Xf). A distribution assigns a subspace D_p of T_pM smoothly.
 
 > [!thm] Vector Fields And Flows Working Test {#thm:differential-geometry-vector-fields-and-flows}
-> A problem belongs in this chapter when its solution genuinely depends on
-> Lie bracket, flows, and Frobenius. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A constant-rank distribution can be tangent to a foliation only if it is involutive: brackets of tangent fields remain tangent. Frobenius gives the converse under the standard smooth hypotheses.
 
-## Standard Workflow
+## Working Method
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of Lie bracket, flows, and Frobenius is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
-
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+1. Write vector fields in local components.
+2. Solve u'=X(u) for flows.
+3. Compute brackets componentwise.
+4. For distributions, choose spanning fields.
+5. Check whether brackets stay in the span.
 
 ## Worked Example
 
-> [!ex] First Routing Example {#ex:differential-geometry-vector-fields-and-flows}
-> Problem: Decide whether a sample task belongs to vector fields and flows.
-> Setup: Compare the task against the targets Lie bracket, flows, and Frobenius.
+> [!ex] Rotation Flow And Bracket {#ex:differential-geometry-vector-fields-and-flows}
+> Problem: Compute a flow and a bracket on R^2.
+> Setup: Let X=-y partial_x+x partial_y and Y=x partial_x.
 > Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where Lie bracket is visible.
-> 4. Try one boundary case where flows fails or must be strengthened.
-> Answer: The task belongs here exactly when Lie bracket, flows, and Frobenius control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> 1. Integral curves of X solve x'=-y and y'=x.
+> 2. The solution from (a,b) is (a cos t-b sin t, a sin t+b cos t).
+> 3. Use [X,Y]^j=X(Y^j)-Y(X^j).
+> 4. Compute [X,Y]=y partial_x-x partial_y under this convention.
+> Answer: X rotates the plane and the nonzero bracket records noncommuting infinitesimal motions.
+> Check: State the bracket convention; reversing it changes the sign.
 
-## Proof And Computation Pattern
+## Second Example
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to Lie bracket, and then use flows as the first test. If the test
-passes, continue to Frobenius. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+In R^3, D=span(partial_x+y partial_z, partial_y) is not involutive because the bracket is -partial_z, not in D. The planes twist and do not come from tangent planes of surfaces.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to Lie bracket, verify the
-condition attached to flows, and report the conclusion with the assumptions
-still attached.
+## Teaching Details
 
-## Common Failure Modes
+A vector field is best taught as an instruction for motion. At each point it gives a velocity, and solving the ODE follows that instruction. The rotation field X=-y partial_x+x partial_y is ideal because the solution is familiar: every point moves around a centered circle with constant angular speed.
 
-- Treating Lie bracket as a label without checking its hypotheses.
-- Using flows in a setting where the required structure has not been built.
-- Forgetting that Frobenius may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+The bracket computation should be done on components and then interpreted. For [X,Y], compute how X changes the components of Y and how Y changes the components of X. The result is another vector field. If the bracket is zero, the infinitesimal motions commute to first order. If it is nonzero, the order of small moves matters.
 
-## Worked Example Queue
+Frobenius turns this local algebra into geometry. A distribution is a smoothly varying set of allowed directions. If allowed vector fields have a bracket pointing outside the allowed directions, then tiny allowed motions generate a forbidden direction. Such a plane field cannot be the tangent planes of a family of surfaces.
 
-1. A minimal concrete example where Lie bracket is visible by direct inspection.
-2. A proof or derivation where flows supplies the decisive step.
-3. A boundary example where Frobenius forces a handoff or stronger hypothesis.
+Routing check: use flows for motion generated by one field, brackets for comparing two fields, and Frobenius for deciding whether directions integrate to submanifolds.
+
+## Nonexamples And Failure Modes
+
+A smooth vector field need not have a global flow on a noncompact manifold; x'=x^2 blows up in finite time. A pointwise plane field is not integrable without bracket closure.
+
+## Study Routine
+
+A reliable way to study this chapter is to keep three columns on the page. In the first column, write the geometric object and the base point or domain. In the second column, write the coordinate expression or algebraic test. In the third column, write the invariant conclusion. For this chapter the three recurring entries are `Lie bracket`, `flows`, and `Frobenius`. The point of the table is to stop formulas from floating away from the geometry they represent.
+
+When reading a proof, underline the exact hypothesis that permits the main theorem or construction. If the proof uses `Lie bracket`, identify where it is introduced. If it uses `flows`, identify the computation that verifies it. If it uses `Frobenius`, state whether it is a definition, a theorem output, or a continuation structure. This habit catches most false applications.
+
+When solving exercises, finish with a one-sentence diagnostic: what would break if the main hypothesis were removed? This diagnostic is often more valuable than the computation itself, because it tells the learner why the chapter exists.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Find the flow of x partial_x on R.
+2. Compute [x partial_x,y partial_y].
+3. Verify span(partial_x,partial_y) in R^3 is involutive.
+4. Show the rotation field is tangent to centered circles.
+5. Explain why bracket closure is necessary for tangent spaces to leaves.
 
 ## Source Notes
 
-- Primary index: `docs/differential-geometry-source-notes.md`.
-- Source cache family: `sources/differential-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Source lane: `differential-geometry-source-notes section-vector-fields-and-flows`. This chapter uses the lane for topic boundaries only and gives independent worked mathematics.

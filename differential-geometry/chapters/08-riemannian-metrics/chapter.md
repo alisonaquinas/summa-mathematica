@@ -13,109 +13,87 @@ exports:
 
 ## Question
 
-How to recognize the part of Differential Geometry where riemannian metrics is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+What extra structure lets a manifold measure lengths, angles, gradients, and volumes?
 
 ## Learning Targets
 
-- Use metrics as a load-bearing idea, not just as vocabulary.
-- Use length as a load-bearing idea, not just as vocabulary.
-- Use volume as a load-bearing idea, not just as vocabulary.
-- Build a worked example around metrics.
-- Explain when a problem involving riemannian metrics should instead route to a prerequisite or continuation chapter.
+- Use metrics as a load-bearing idea in examples and checks.
+- Use length as a load-bearing idea in examples and checks.
+- Use volume as a load-bearing idea in examples and checks.
+- Connect coordinate computations to geometric meaning.
+- Diagnose one boundary case where the chapter tool does not apply.
 
 ## Prerequisites
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/differential-geometry-source-notes.md` and the local source family
-under `sources/differential-geometry/` as the boundary map. It avoids copying restricted
-source prose.
+Use the book prerequisites: calculus, linear algebra, and topology. The prose is clean-room synthesis from the indexed source lane and does not use restricted source caches.
 
 ## Motivation
 
-The point of this chapter is to stop treating riemannian metrics as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is metrics, length, and volume.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of metrics.
-Third, use length and volume to check whether the proposed argument is valid.
+A smooth manifold has calculus but no intrinsic measurement. A Riemannian metric assigns a smoothly varying positive definite inner product to tangent spaces. In coordinates it becomes a matrix, but the inner product is the invariant object.
 
 ## Core Definitions
 
 > [!def] Riemannian Metrics Core Object {#def:differential-geometry-riemannian-metrics}
-> The core object of this chapter is the structure that packages metrics, length, and volume
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A Riemannian metric is a smooth symmetric positive definite covariant 2-tensor g. Curve length is the integral of sqrt(g(gamma',gamma')) dt. Volume density in coordinates is sqrt(det(g_ij)) dx^1...dx^n.
 
 > [!thm] Riemannian Metrics Working Test {#thm:differential-geometry-riemannian-metrics}
-> A problem belongs in this chapter when its solution genuinely depends on
-> metrics, length, and volume. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> Compute metric quantities by writing g_ij, evaluating on tangent vectors, and using sqrt(det g_ij) for volume. Positive definiteness must hold at each point.
 
-## Standard Workflow
+## Working Method
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of metrics, length, and volume is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
-
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+1. Write the metric matrix.
+2. Check symmetry and positive definiteness.
+3. Insert curve velocity for length.
+4. Compute determinant for volume.
+5. Separate bad coordinates from bad geometry.
 
 ## Worked Example
 
-> [!ex] First Routing Example {#ex:differential-geometry-riemannian-metrics}
-> Problem: Decide whether a sample task belongs to riemannian metrics.
-> Setup: Compare the task against the targets metrics, length, and volume.
+> [!ex] Euclidean Metric In Polar Coordinates {#ex:differential-geometry-riemannian-metrics}
+> Problem: Express dx^2+dy^2 in polar coordinates.
+> Setup: Use x=r cos theta and y=r sin theta.
 > Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where metrics is visible.
-> 4. Try one boundary case where length fails or must be strengthened.
-> Answer: The task belongs here exactly when metrics, length, and volume control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> 1. Compute dx=cos theta dr-r sin theta dtheta.
+> 2. Compute dy=sin theta dr+r cos theta dtheta.
+> 3. Expand dx^2+dy^2 and cancel cross terms.
+> 4. Get g=dr^2+r^2 dtheta^2.
+> Answer: The speed is sqrt((r')^2+r^2(theta')^2) and area density is r dr dtheta for r>0.
+> Check: Degeneracy at r=0 is coordinate failure, not failure of the Euclidean metric.
 
-## Proof And Computation Pattern
+## Second Example
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to metrics, and then use length as the first test. If the test
-passes, continue to volume. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+On S^2, the induced metric in spherical coordinates is dphi^2+sin^2(phi)dtheta^2. Longitude directions shrink near the poles because the theta coefficient is sin^2(phi).
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to metrics, verify the
-condition attached to length, and report the conclusion with the assumptions
-still attached.
+## Teaching Details
 
-## Common Failure Modes
+The polar metric computation should be expanded line by line. The expressions for dx and dy have cross terms, but those terms cancel in dx^2+dy^2. The result dr^2+r^2 dtheta^2 says radial motion has unit cost while angular motion costs r times angular speed.
 
-- Treating metrics as a label without checking its hypotheses.
-- Using length in a setting where the required structure has not been built.
-- Forgetting that volume may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+This turns directly into curve length. For gamma(t)=(r(t),theta(t)), the squared speed is (r')^2+r^2(theta')^2. A circle r=R therefore has speed R|theta'| and circumference 2 pi R. The metric formula is not a static matrix; it is a measuring device.
 
-## Worked Example Queue
+Volume follows from the same matrix. The determinant of diag(1,r^2) is r^2, so the area density is r dr dtheta for r>0. The factor r is the familiar polar Jacobian, now understood as metric volume.
 
-1. A minimal concrete example where metrics is visible by direct inspection.
-2. A proof or derivation where length supplies the decisive step.
-3. A boundary example where volume forces a handoff or stronger hypothesis.
+Routing check: smooth manifolds give differentiability, not distance. If a problem asks for length, angle, gradient, or volume, the metric is not optional.
+
+## Nonexamples And Failure Modes
+
+A symmetric form with negative directions is not Riemannian. A semidefinite form is not a metric. Coordinate coefficients can look singular when the chart fails.
+
+## Study Routine
+
+A reliable way to study this chapter is to keep three columns on the page. In the first column, write the geometric object and the base point or domain. In the second column, write the coordinate expression or algebraic test. In the third column, write the invariant conclusion. For this chapter the three recurring entries are `metrics`, `length`, and `volume`. The point of the table is to stop formulas from floating away from the geometry they represent.
+
+When reading a proof, underline the exact hypothesis that permits the main theorem or construction. If the proof uses `metrics`, identify where it is introduced. If it uses `length`, identify the computation that verifies it. If it uses `volume`, state whether it is a definition, a theorem output, or a continuation structure. This habit catches most false applications.
+
+When solving exercises, finish with a one-sentence diagnostic: what would break if the main hypothesis were removed? This diagnostic is often more valuable than the computation itself, because it tells the learner why the chapter exists.
 
 ## Exercises
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+1. Compute length of r=R, theta=t, for 0<=t<=2 pi.
+2. Compute area of a polar rectangle.
+3. Show dx^2+e^{2x}dy^2 is Riemannian.
+4. Find grad x in the Euclidean metric.
+5. Explain why [[1,0],[0,-1]] is not Riemannian.
 
 ## Source Notes
 
-- Primary index: `docs/differential-geometry-source-notes.md`.
-- Source cache family: `sources/differential-geometry/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+Source lane: `differential-geometry-source-notes section-riemannian-metrics`. This chapter uses the lane for topic boundaries only and gives independent worked mathematics.

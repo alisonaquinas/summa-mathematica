@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-tangent-spaces",
+      "terms": [
+        "derivations",
+        "curves",
+        "differentials"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-tangent-spaces",
       "deps": [
         "def:differential-geometry-tangent-spaces"
-      ]
+      ],
+      "method": "Tangent Space To The Sphere"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-tangent-spaces"
   ],
   "exports": [
     "def:differential-geometry-tangent-spaces",

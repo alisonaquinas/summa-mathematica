@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-smooth-manifolds",
+      "terms": [
+        "charts",
+        "atlases",
+        "smooth maps"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-smooth-manifolds",
       "deps": [
         "def:differential-geometry-smooth-manifolds"
-      ]
+      ],
+      "method": "The Circle By Stereographic Charts"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-smooth-manifolds"
   ],
   "exports": [
     "def:differential-geometry-smooth-manifolds",

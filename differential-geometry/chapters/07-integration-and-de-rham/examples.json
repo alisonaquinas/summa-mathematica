@@ -1,14 +1,16 @@
 [
   {
     "id": "ex:differential-geometry-integration-and-de-rham",
-    "problem": "Classify a starter task for Integration And De Rham.",
-    "setup": "The task mentions orientation, Stokes theorem, de Rham cohomology.",
+    "title": "Stokes On A Rectangle",
+    "problem": "Verify Stokes theorem for alpha=x dy on [0,a]x[0,b].",
+    "setup": "Orient the rectangle by dx wedge dy and the boundary counterclockwise.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute d alpha=dx wedge dy.",
+      "The interior integral is ab.",
+      "On the boundary, only the right edge contributes: x=a and y runs 0 to b.",
+      "The boundary integral is also ab."
     ],
-    "answer": "The task belongs in Integration And De Rham when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Both sides of Stokes theorem equal ab.",
+    "check": "Reversing orientation changes both signs."
   }
 ]

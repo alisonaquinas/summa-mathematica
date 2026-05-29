@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-differential-geometry-synthesis",
+      "terms": [
+        "coordinate-free routing",
+        "forms-curvature bridge",
+        "continuation map"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-differential-geometry-synthesis",
       "deps": [
         "def:differential-geometry-differential-geometry-synthesis"
-      ]
+      ],
+      "method": "One Sphere, Many Structures"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-differential-geometry-synthesis"
   ],
   "exports": [
     "def:differential-geometry-differential-geometry-synthesis",

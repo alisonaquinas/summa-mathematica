@@ -1,12 +1,17 @@
 [
   {
     "id": "exr:differential-geometry-connections-and-geodesics-definition",
-    "prompt": "Write the central definition needed for Connections And Geodesics and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
+    "prompt": "State the central definition behind Connections And Geodesics and identify one hypothesis that cannot be dropped.",
+    "solution": "Use the chapter definition for Levi-Civita connection, geodesics, parallel transport; the non-droppable hypothesis is visible in the worked example check."
+  },
+  {
+    "id": "exr:differential-geometry-connections-and-geodesics-worked-computation",
+    "prompt": "Reproduce the worked computation for polar christoffel symbols and explain the geometric meaning.",
+    "solution": "The symbols are nonzero in polar coordinates even though the Euclidean plane is flat."
   },
   {
     "id": "exr:differential-geometry-connections-and-geodesics-routing",
-    "prompt": "Give one problem that belongs in Connections And Geodesics and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+    "prompt": "Give one problem that belongs in Connections And Geodesics and one nearby problem that requires a later chapter.",
+    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
   }
 ]

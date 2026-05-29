@@ -1,14 +1,16 @@
 [
   {
     "id": "ex:differential-geometry-submanifolds-and-regular-values",
-    "problem": "Classify a starter task for Submanifolds And Regular Values.",
-    "setup": "The task mentions immersions, submersions, regular value theorem.",
+    "title": "Sphere From A Regular Value",
+    "problem": "Prove that S^n is a smooth submanifold of R^{n+1}.",
+    "setup": "Let F(x)=||x||^2 and use S^n=F^{-1}(1).",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute dF_x(v)=2 x dot v.",
+      "For x in S^n, choose v=x to get dF_x(v)=2.",
+      "Thus dF_x is onto R at every point of the level set.",
+      "Apply the regular value theorem and compute the tangent kernel."
     ],
-    "answer": "The task belongs in Submanifolds And Regular Values when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "S^n is an n-dimensional embedded submanifold and T_xS^n={v: x dot v=0}.",
+    "check": "The value 0 is not regular for F because dF_0=0, so the theorem does not certify that level."
   }
 ]

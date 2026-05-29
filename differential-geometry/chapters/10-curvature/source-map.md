@@ -5,12 +5,12 @@
 - `docs/differential-geometry-source-notes.md`
 - `sources/differential-geometry/`
 
-## Draft Coverage
+## Expanded Coverage
 
-- `Riemann tensor` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
-- `Ricci curvature` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
-- `sectional curvature` maps to `docs/differential-geometry-source-notes.md` and `sources/differential-geometry/`.
+- `Riemann tensor` is taught through: Unit Sphere Sectional Curvature.
+- `Ricci curvature` is tied to the chapter method and exercises.
+- `sectional curvature` is tied to the boundary check and routing exercise.
 
-## Rights Posture
+## Clean-Room Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+The chapter uses indexed sources as boundary evidence only. It does not claim access to restricted source caches and does not copy restricted source prose. Worked examples are independent coordinate or geometric derivations.

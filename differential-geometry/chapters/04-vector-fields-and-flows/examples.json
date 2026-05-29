@@ -1,14 +1,16 @@
 [
   {
     "id": "ex:differential-geometry-vector-fields-and-flows",
-    "problem": "Classify a starter task for Vector Fields And Flows.",
-    "setup": "The task mentions Lie bracket, flows, Frobenius.",
+    "title": "Rotation Flow And Bracket",
+    "problem": "Compute a flow and a bracket on R^2.",
+    "setup": "Let X=-y partial_x+x partial_y and Y=x partial_x.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Integral curves of X solve x'=-y and y'=x.",
+      "The solution from (a,b) is (a cos t-b sin t, a sin t+b cos t).",
+      "Use [X,Y]^j=X(Y^j)-Y(X^j).",
+      "Compute [X,Y]=y partial_x-x partial_y under this convention."
     ],
-    "answer": "The task belongs in Vector Fields And Flows when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "X rotates the plane and the nonzero bracket records noncommuting infinitesimal motions.",
+    "check": "State the bracket convention; reversing it changes the sign."
   }
 ]

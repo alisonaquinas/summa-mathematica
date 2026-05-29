@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-curvature",
+      "terms": [
+        "Riemann tensor",
+        "Ricci curvature",
+        "sectional curvature"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-curvature",
       "deps": [
         "def:differential-geometry-curvature"
-      ]
+      ],
+      "method": "Unit Sphere Sectional Curvature"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-curvature"
   ],
   "exports": [
     "def:differential-geometry-curvature",

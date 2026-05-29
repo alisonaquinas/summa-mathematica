@@ -3,6 +3,11 @@
   "definitions": [
     {
       "id": "def:differential-geometry-vector-fields-and-flows",
+      "terms": [
+        "Lie bracket",
+        "flows",
+        "Frobenius"
+      ],
       "deps": []
     }
   ],
@@ -11,8 +16,12 @@
       "id": "thm:differential-geometry-vector-fields-and-flows",
       "deps": [
         "def:differential-geometry-vector-fields-and-flows"
-      ]
+      ],
+      "method": "Rotation Flow And Bracket"
     }
+  ],
+  "worked_examples": [
+    "ex:differential-geometry-vector-fields-and-flows"
   ],
   "exports": [
     "def:differential-geometry-vector-fields-and-flows",

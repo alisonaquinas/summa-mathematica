@@ -98,10 +98,10 @@ Network information theory produces regions, not single rates. The Slepian-Wolf 
 
 | region | inequality | meaning |
 | --- | --- | --- |
-| Slepian-Wolf X | R_X>=H(X | Y) | X bits with Y side info |
-| Slepian-Wolf Y | R_Y>=H(Y | X) | Y bits with X side info |
+| Slepian-Wolf X | R_X>=H(X \| Y) | X bits with Y side info |
+| Slepian-Wolf Y | R_Y>=H(Y \| X) | Y bits with X side info |
 | Slepian-Wolf sum | R_X+R_Y>=H(X,Y) | joint bottleneck |
-| MAC user 1 | R1<=I(X1;Y | X2) | decode user 1 with user 2 known |
+| MAC user 1 | R1<=I(X1;Y \| X2) | decode user 1 with user 2 known |
 | MAC sum | R1+R2<=I(X1,X2;Y) | shared output bottleneck |
 
 ## Topic Drill-Down

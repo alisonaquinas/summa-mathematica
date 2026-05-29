@@ -98,10 +98,10 @@ Mutual information measures dependence as uncertainty reduction and as KL diverg
 
 | form | requires | use |
 | --- | --- | --- |
-| H(X)-H(X | Y) | joint law | uncertainty reduction |
-| H(Y)-H(Y | X) | same joint law | channel calculation |
+| H(X)-H(X \| Y) | joint law | uncertainty reduction |
+| H(Y)-H(Y \| X) | same joint law | channel calculation |
 | KL to product marginals | support check | independence test |
-| I(X;Y | Z) | triple law | conditional dependence |
+| I(X;Y \| Z) | triple law | conditional dependence |
 | data processing | Markov order | feature/channel checks |
 
 ## Topic Drill-Down

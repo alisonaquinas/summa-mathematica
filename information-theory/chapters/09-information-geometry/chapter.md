@@ -96,7 +96,7 @@ The chapter is now honest about scope: it teaches KL geometry rather than overcl
 
 | feature | true statement | caution |
 | --- | --- | --- |
-| nonnegative | D(P |  | Q)>=0 | not symmetric |
+| nonnegative | D(P \|\| Q)>=0 | not symmetric |
 | support | Q=0<P gives infinity | check before computing |
 | projection | minimize KL to set | direction matters |
 | maximum entropy | max H under constraints | constraints must be explicit |

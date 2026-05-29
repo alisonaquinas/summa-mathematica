@@ -8,14 +8,22 @@ kg_deps:
     - def:numerical-analysis-conditioning-and-stability
   def:numerical-analysis-forward-backward-error:
     - def:numerical-analysis-conditioning-and-stability
+  def:numerical-analysis-normwise-residual-warning:
+    - def:numerical-analysis-forward-backward-error
+  def:numerical-analysis-unstable-formula:
+    - def:numerical-analysis-algorithmic-stability
   thm:numerical-analysis-conditioning-and-stability-test:
     - def:numerical-analysis-conditioning-and-stability
     - def:numerical-analysis-algorithmic-stability
     - def:numerical-analysis-forward-backward-error
+    - def:numerical-analysis-normwise-residual-warning
+    - def:numerical-analysis-unstable-formula
 exports:
   - def:numerical-analysis-conditioning-and-stability
   - def:numerical-analysis-algorithmic-stability
   - def:numerical-analysis-forward-backward-error
+  - def:numerical-analysis-normwise-residual-warning
+  - def:numerical-analysis-unstable-formula
   - thm:numerical-analysis-conditioning-and-stability-test
 ---
 
@@ -47,6 +55,12 @@ A problem may be sensitive even for a stable algorithm, and an unstable algorith
 
 > [!def] Forward and backward error {#def:numerical-analysis-forward-backward-error}
 > Forward error compares computed and exact answers; backward error asks how much the input must be changed to make the computed answer exact.
+
+> [!def] Normwise residual warning {#def:numerical-analysis-normwise-residual-warning}
+> A normwise residual warning reports residual scale together with a condition estimate before translating residual evidence into possible solution error.
+
+> [!def] Unstable formula {#def:numerical-analysis-unstable-formula}
+> An unstable formula is an algebraically valid expression whose floating-point evaluation introduces avoidable amplification or cancellation compared with an equivalent stable expression.
 
 For a scalar map `y=f(x)`, a relative condition number often has the form `|x f'(x)/f(x)|` when the expression is meaningful.
 For `Ax=b`, a small residual does not by itself guarantee a small solution error; conditioning controls how residual scale can become forward-error scale.
@@ -104,9 +118,27 @@ separately state whether chosen algorithm is known to be backward stable
 
 Example contrast: solving a Hilbert-like system by a backward stable method may have tiny backward error but poor coefficients because the matrix is ill-conditioned. Solving a benign least-squares problem by normal equations may introduce avoidable instability because forming `A^T A` squares the condition number. Good interpretation requires both parts: what the problem permits and what the algorithm adds.
 
+Worked normwise comparison:
+
+| case | `||r||/||b||` | `kappa(A)` | forward warning `kappa(A)||r||/||b||` | interpretation |
+|---|---:|---:|---:|---|
+| well conditioned | `1e-10` | `20` | `2e-9` | residual supports many digits |
+| ill conditioned | `1e-10` | `5e8` | `5e-2` | residual alone overstates accuracy |
+
+Same residual, different problem conditioning. The algorithm may have produced a small backward error in both cases, but the second problem can still lose coefficient accuracy.
+
+Same problem, different formula:
+
+| target | input | unstable expression | stable expression |
+|---|---:|---:|---:|
+| `sqrt(x+1)-sqrt(x)` | `x=1e8` | subtracts two numbers near `10000` | `1/(sqrt(x+1)+sqrt(x))` |
+| expected scale |  | about `5e-5` after cancellation | about `5e-5` without cancellation |
+
+The stable formula does not improve conditioning of the exact target. It removes avoidable algorithmic damage.
+
 ## Common Failure Mode
 
-The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
+The common failure is to treat small residual as a small forward error. The repair is to state the norm, estimate conditioning, and then decide whether the algorithm or the problem is responsible for the observed risk.
 
 ## Practice Directions
 

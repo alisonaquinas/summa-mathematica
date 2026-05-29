@@ -8,14 +8,22 @@ kg_deps:
     - def:numerical-analysis-numerical-differentiation
   def:numerical-analysis-richardson-extrapolation:
     - def:numerical-analysis-numerical-differentiation
+  def:numerical-analysis-differentiation-step-scan:
+    - def:numerical-analysis-numerical-differentiation
+  def:numerical-analysis-differentiation-noise-floor:
+    - def:numerical-analysis-differentiation-step-scan
   thm:numerical-analysis-numerical-differentiation-test:
     - def:numerical-analysis-numerical-differentiation
     - def:numerical-analysis-central-difference
     - def:numerical-analysis-richardson-extrapolation
+    - def:numerical-analysis-differentiation-step-scan
+    - def:numerical-analysis-differentiation-noise-floor
 exports:
   - def:numerical-analysis-numerical-differentiation
   - def:numerical-analysis-central-difference
   - def:numerical-analysis-richardson-extrapolation
+  - def:numerical-analysis-differentiation-step-scan
+  - def:numerical-analysis-differentiation-noise-floor
   - thm:numerical-analysis-numerical-differentiation-test
 ---
 
@@ -48,6 +56,12 @@ Difference quotients improve as Taylor truncation decreases, but finite-precisio
 > [!def] Richardson extrapolation {#def:numerical-analysis-richardson-extrapolation}
 > Richardson extrapolation combines approximations at related step sizes to cancel a known leading error term.
 
+> [!def] Differentiation step scan {#def:numerical-analysis-differentiation-step-scan}
+> A differentiation step scan computes derivative estimates over decreasing step sizes to locate the asymptotic range, plateau, and roundoff or noise deterioration.
+
+> [!def] Differentiation noise floor {#def:numerical-analysis-differentiation-noise-floor}
+> The differentiation noise floor is the error scale below which smaller steps mostly amplify measurement noise or roundoff instead of improving the derivative estimate.
+
 Taylor expansion gives the forward and backward formulas and shows their first-order truncation error.
 Symmetric subtraction cancels the first-order term and gives the central difference its second-order behavior.
 A simple total-error model is `C_1 h^p + C_2 u/h`, where the first term is truncation and the second is roundoff amplification.
@@ -75,9 +89,9 @@ Richardson extrapolation uses `D(h)=D+c h^p+...` to remove the leading term when
 > **Problem.** Richardson correction.
 > **Setup.** Suppose central estimates are `D(h)=1.0100` and `D(h/2)=1.0025`.
 > **Steps.**
-> 1. Use order `p=2`.
-> 2. Compute `(4D(h/2)-D(h))/3`.
-> 3. The result is `1.0000`.
+> 1. Use order `p=2` because central differences have leading error proportional to `h^2`.
+> 2. Combine the two estimates as `(4D(h/2)-D(h))/3` to cancel that leading term.
+> 3. Substitute the numbers: `(4*1.0025-1.0100)/3=1.0000`.
 > **Answer.** The leading second-order error cancels.
 > **Check.** The check depends on the assumed expansion.
 
@@ -106,9 +120,30 @@ use Richardson only inside the asymptotic smooth range
 
 Worked Richardson check: if central estimates for `sin'(0)` are `D(0.2)=0.993347` and `D(0.1)=0.998334`, then `(4D(0.1)-D(0.2))/3 approx 0.999996`. The improvement is justified because the function is smooth and the central-difference leading error is proportional to `h^2`.
 
+Observed step scan for `sin'(0)=1` with central differences:
+
+| `h` | estimate `sin(h)/h` | absolute error | reading |
+|---:|---:|---:|---|
+| `0.4` | `0.973546` | `2.65e-2` | truncation visible |
+| `0.2` | `0.993347` | `6.65e-3` | error about four times smaller |
+| `0.1` | `0.998334` | `1.67e-3` | second-order pattern |
+| `0.05` | `0.999583` | `4.17e-4` | still asymptotic |
+
+If samples carry noise of size `1e-5`, then the central quotient can inherit about `1e-5/h` derivative noise. At `h=0.05` that is `2e-4`, already comparable with the truncation error. A smaller step may look more precise while being less reliable.
+
+Endpoint stencil trace at `x0`:
+
+| condition matched | stencil `(-3f0+4f1-f2)/(2h)` |
+|---|---|
+| constant data | numerator `-3+4-1=0` |
+| linear data `x` | numerator `0+4h-2h=2h` |
+| derivative returned | `(2h)/(2h)=1` |
+
+The moment checks explain the coefficients and protect against copying a stencil outside its grid assumptions.
+
 ## Common Failure Mode
 
-The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
+The common failure is to choose the smallest available `h`. The repair is to run a step scan, identify an asymptotic plateau, and stop before roundoff or measurement noise dominates.
 
 ## Practice Directions
 

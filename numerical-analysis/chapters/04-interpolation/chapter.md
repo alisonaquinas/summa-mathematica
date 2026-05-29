@@ -8,14 +8,22 @@ kg_deps:
     - def:numerical-analysis-interpolation
   def:numerical-analysis-interpolation-error:
     - def:numerical-analysis-interpolation
+  def:numerical-analysis-barycentric-evaluation:
+    - def:numerical-analysis-interpolation
+  def:numerical-analysis-noisy-data-boundary:
+    - def:numerical-analysis-interpolation
   thm:numerical-analysis-interpolation-test:
     - def:numerical-analysis-interpolation
     - def:numerical-analysis-divided-differences
     - def:numerical-analysis-interpolation-error
+    - def:numerical-analysis-barycentric-evaluation
+    - def:numerical-analysis-noisy-data-boundary
 exports:
   - def:numerical-analysis-interpolation
   - def:numerical-analysis-divided-differences
   - def:numerical-analysis-interpolation-error
+  - def:numerical-analysis-barycentric-evaluation
+  - def:numerical-analysis-noisy-data-boundary
   - thm:numerical-analysis-interpolation-test
 ---
 
@@ -47,6 +55,12 @@ Interpolation is exact at the nodes, but behavior between nodes depends on repre
 
 > [!def] Interpolation error {#def:numerical-analysis-interpolation-error}
 > For smooth `f`, the error has the form `f^(n+1)(xi)/(n+1)!` times the node product `prod (x-x_j)`.
+
+> [!def] Barycentric evaluation {#def:numerical-analysis-barycentric-evaluation}
+> Barycentric evaluation computes the Lagrange interpolant from node weights without first converting to ill-conditioned monomial coefficients.
+
+> [!def] Noisy-data boundary {#def:numerical-analysis-noisy-data-boundary}
+> The noisy-data boundary is the point where exact interpolation stops being the right contract because it reproduces measurement error rather than the underlying relation.
 
 The Lagrange form makes the interpolation property visible. The Newton form makes updating by adding nodes visible.
 The remainder term separates function smoothness from node placement.
@@ -106,9 +120,27 @@ Node choice matters. Equally spaced high-degree interpolation can oscillate near
 
 Hermite interpolation adds derivative data. Cubic splines replace one global high-degree polynomial with piecewise cubics joined by continuity conditions. Splines are often the better numerical tool for many smooth tabulated data points because a local data change has mostly local effect.
 
+Node-product comparison for estimating `f(0.5)` with four nodes:
+
+| nodes | node product at `x=0.5` | teaching consequence |
+|---|---:|---|
+| equally spaced `{-1,-1/3,1/3,1}` | `0.1736` | larger possible smooth-function error |
+| clustered `{-0.924,-0.383,0.383,0.924}` | `0.0784` | smaller worst-case node-product scale |
+
+The derivative bound still matters, but node placement is visible in the arithmetic. This is the practical reason Chebyshev-style clustering is discussed before high-degree interpolation is trusted.
+
+Noisy-data diagnostic:
+
+| task | data noise | exact interpolation effect | better response |
+|---|---:|---|---|
+| sensor table with `1e-3` noise | nonzero | interpolant hits every noisy point | fit lower-degree model or smoothing spline |
+| exact function samples | negligible | interpolation can be meaningful | use barycentric or Newton form |
+
+Exact node matching is not automatically accuracy. For noisy data, residual-free interpolation can be a warning sign.
+
 ## Common Failure Mode
 
-The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
+The common failure is to build a high-degree polynomial because it passes through all points. The repair is to inspect node geometry, data noise, and evaluation form before deciding between interpolation, splines, or least squares.
 
 ## Practice Directions
 

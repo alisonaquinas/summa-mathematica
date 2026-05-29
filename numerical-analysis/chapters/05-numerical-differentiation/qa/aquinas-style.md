@@ -1,13 +1,14 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 17/20
 
-- question form: present
-- objections: three learner objections are included
-- contrary section: present and tied to numerical verification
-- main answer: definitions, formulas, examples, and theorem answer the question
-- replies: replies address the objections without overclaiming
-- logical flow: target, method, assumptions, error scale, verification
+- question form: asks how to approximate derivatives while balancing truncation and roundoff
+- objections: address copied stencil use, overtrust in single estimates, and ignored error models
+- contrary section: states why smaller `h` can hurt
+- main answer: includes forward/central differences, Richardson extrapolation, step scans, and noise floors
+- worked evidence: includes central-difference scan, endpoint-stencil moment table, and Richardson calculation
+- replies: reject smallest-step claims without asymptotic and noise checks
+- logical flow: Taylor stencil, truncation order, step scan, noise floor, then reported derivative
 - voice: impersonal and restrained
-- term control: core numerical-analysis terms are stable
-- exception notes: none
+- term control: keeps truncation, roundoff, measurement noise, Richardson extrapolation, and endpoint stencil assumptions distinct
+- residual risk: nonuniform stencil coefficients are explained by moment equations but not derived for a full irregular grid

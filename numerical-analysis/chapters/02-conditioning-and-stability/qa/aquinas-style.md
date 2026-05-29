@@ -1,13 +1,14 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 17/20
 
-- question form: present
-- objections: three learner objections are included
-- contrary section: present and tied to numerical verification
-- main answer: definitions, formulas, examples, and theorem answer the question
-- replies: replies address the objections without overclaiming
-- logical flow: target, method, assumptions, error scale, verification
+- question form: separates problem sensitivity from algorithm behavior
+- objections: cover recipe-first computation, residual overtrust, and unqualified standard-algorithm use
+- contrary section: states the two-way risk: sensitive problems and unstable algorithms
+- main answer: defines conditioning, stability, forward/backward error, residual-condition warning, and unstable formulas
+- worked evidence: includes same-residual/different-condition table and stable formula rewrite comparison
+- replies: correctly require norm, scale, and conditioning before interpreting residuals
+- logical flow: problem sensitivity is separated from algorithm behavior before residual evidence is interpreted
 - voice: impersonal and restrained
-- term control: core numerical-analysis terms are stable
-- exception notes: none
+- term control: keeps conditioning, stability, forward error, backward error, and residual warning distinct
+- residual risk: examples are low dimensional; a larger matrix perturbation case would deepen practice

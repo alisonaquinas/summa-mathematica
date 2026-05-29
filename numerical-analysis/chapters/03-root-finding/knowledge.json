@@ -19,6 +19,19 @@
       "deps": [
         "def:numerical-analysis-root-finding"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-safeguarded-newton",
+      "deps": [
+        "def:numerical-analysis-root-finding",
+        "def:numerical-analysis-newton-method"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-root-stopping-certificate",
+      "deps": [
+        "def:numerical-analysis-root-finding"
+      ]
     }
   ],
   "theorems": [
@@ -27,7 +40,9 @@
       "deps": [
         "def:numerical-analysis-root-finding",
         "def:numerical-analysis-newton-method",
-        "def:numerical-analysis-convergence-order"
+        "def:numerical-analysis-convergence-order",
+        "def:numerical-analysis-safeguarded-newton",
+        "def:numerical-analysis-root-stopping-certificate"
       ]
     }
   ],
@@ -35,6 +50,8 @@
     "def:numerical-analysis-root-finding",
     "def:numerical-analysis-newton-method",
     "def:numerical-analysis-convergence-order",
+    "def:numerical-analysis-safeguarded-newton",
+    "def:numerical-analysis-root-stopping-certificate",
     "thm:numerical-analysis-root-finding-test"
   ]
 }

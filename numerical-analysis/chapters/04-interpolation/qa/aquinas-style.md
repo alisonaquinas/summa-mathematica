@@ -1,13 +1,14 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 17/20
 
-- question form: present
-- objections: three learner objections are included
-- contrary section: present and tied to numerical verification
-- main answer: definitions, formulas, examples, and theorem answer the question
-- replies: replies address the objections without overclaiming
-- logical flow: target, method, assumptions, error scale, verification
+- question form: asks how to build an interpolant while controlling nodes and data error
+- objections: challenge recipe-first construction, graph-only trust, and omitted error terms
+- contrary section: says exact node matching does not control between-node behavior
+- main answer: includes Lagrange form, divided differences, interpolation error, barycentric evaluation, and noisy-data boundary
+- worked evidence: includes quadratic construction, Newton table, node-product comparison, and noisy-data decision table
+- replies: correctly require smoothness, node geometry, and data-quality checks
+- logical flow: node data, polynomial form, error product, node choice, then noisy-data boundary
 - voice: impersonal and restrained
-- term control: core numerical-analysis terms are stable
-- exception notes: none
+- term control: keeps Lagrange form, Newton form, barycentric evaluation, interpolation error, and approximation boundary distinct
+- residual risk: spline continuity systems are named but not fully solved in matrix form

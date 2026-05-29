@@ -20,6 +20,18 @@
       "deps": [
         "def:numerical-analysis-least-squares"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-svd-rank-diagnostic",
+      "deps": [
+        "def:numerical-analysis-least-squares"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-scaled-least-squares",
+      "deps": [
+        "def:numerical-analysis-least-squares"
+      ]
     }
   ],
   "theorems": [
@@ -28,7 +40,9 @@
       "deps": [
         "def:numerical-analysis-least-squares",
         "def:numerical-analysis-normal-equations",
-        "def:numerical-analysis-qr-least-squares"
+        "def:numerical-analysis-qr-least-squares",
+        "def:numerical-analysis-svd-rank-diagnostic",
+        "def:numerical-analysis-scaled-least-squares"
       ]
     }
   ],
@@ -36,6 +50,8 @@
     "def:numerical-analysis-least-squares",
     "def:numerical-analysis-normal-equations",
     "def:numerical-analysis-qr-least-squares",
+    "def:numerical-analysis-svd-rank-diagnostic",
+    "def:numerical-analysis-scaled-least-squares",
     "thm:numerical-analysis-least-squares-test"
   ]
 }

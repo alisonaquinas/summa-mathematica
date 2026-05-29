@@ -8,14 +8,22 @@ kg_deps:
     - def:numerical-analysis-floating-point-arithmetic
   def:numerical-analysis-cancellation:
     - def:numerical-analysis-floating-point-arithmetic
+  def:numerical-analysis-roundoff-propagation:
+    - def:numerical-analysis-unit-roundoff
+  def:numerical-analysis-overflow-underflow-scaling:
+    - def:numerical-analysis-floating-point-arithmetic
   thm:numerical-analysis-floating-point-arithmetic-test:
     - def:numerical-analysis-floating-point-arithmetic
     - def:numerical-analysis-unit-roundoff
     - def:numerical-analysis-cancellation
+    - def:numerical-analysis-roundoff-propagation
+    - def:numerical-analysis-overflow-underflow-scaling
 exports:
   - def:numerical-analysis-floating-point-arithmetic
   - def:numerical-analysis-unit-roundoff
   - def:numerical-analysis-cancellation
+  - def:numerical-analysis-roundoff-propagation
+  - def:numerical-analysis-overflow-underflow-scaling
   - thm:numerical-analysis-floating-point-arithmetic-test
 ---
 
@@ -47,6 +55,12 @@ A computed number is a claim about an exact target made through a finite represe
 
 > [!def] Cancellation {#def:numerical-analysis-cancellation}
 > Cancellation occurs when nearly equal quantities are subtracted and leading significant digits disappear, making prior errors large relative to the small result.
+
+> [!def] Roundoff propagation {#def:numerical-analysis-roundoff-propagation}
+> Roundoff propagation tracks how one-operation relative errors accumulate, cancel, or get amplified through a sequence of floating-point operations.
+
+> [!def] Overflow and underflow scaling {#def:numerical-analysis-overflow-underflow-scaling}
+> Overflow and underflow scaling rewrites a computation so intermediate magnitudes stay inside the floating-point exponent range while preserving the exact target.
 
 Machine epsilon is the spacing from `1` to the next larger floating-point number in a given format; unit roundoff is the maximum relative error for rounding to nearest, usually half that spacing.
 Absolute error `|x-xhat|` is measured in the original units. Relative error `|x-xhat|/|x|` compares the error with the size of the exact value and becomes dangerous when the exact value is near zero.
@@ -107,9 +121,31 @@ compare output with residual, invariant, or recomputation at changed precision
 
 Worked tradeoff: if a derivative formula has error model `h^2 + 1e-16/h`, minimizing gives `2h - 1e-16/h^2 = 0`, so `h^3 = 5e-17` and `h approx 3.7e-6`. Smaller `h` is worse after that point. This is why floating-point arithmetic is the foundation for later stability claims, not a detail postponed to programming.
 
+Worked propagation trace with four-digit decimal rounding:
+
+| operation | exact value | stored value | local effect |
+|---|---:|---:|---|
+| input `a` | `1.006` | `1.006` | exact in toy format |
+| input `b` | `0.994` | `0.994` | exact in toy format |
+| `a+b` | `2.000` | `2.000` | no visible loss |
+| `(a+b)-2` | `0.000` | `0.000` | target cancels exactly |
+| perturb `a` by `0.0005` | `0.0005` output shift | `0.0005` | small input error becomes whole output |
+
+The trace shows why absolute and relative scales must both be reported. The addition is benign, but the final subtraction makes the output scale tiny.
+
+Overflow scaling trace for a norm:
+
+| vector | unsafe intermediate | scaled computation |
+|---|---:|---:|
+| `(1e200, 1e200)` | squares require `1e400` | set `m=1e200` |
+| normalized entries | overflow before sum | `(1,1)` |
+| norm | not representable as formed | `m*sqrt(2)=1.4142e200` |
+
+The exact norm is representable, but the naive algorithm overflows. Scaling is part of the numerical method, not cosmetic programming.
+
 ## Common Failure Mode
 
-The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
+The common failure is to quote many digits after cancellation or after an overflow-prone intermediate. The repair is to state the floating-point scale, inspect dangerous operations, and recompute with scaling or an algebraically safer formula before interpreting digits.
 
 ## Practice Directions
 

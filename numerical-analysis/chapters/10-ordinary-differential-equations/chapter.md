@@ -8,14 +8,26 @@ kg_deps:
     - def:numerical-analysis-ordinary-differential-equations
   def:numerical-analysis-stiffness:
     - def:numerical-analysis-ordinary-differential-equations
+  def:numerical-analysis-embedded-error-estimate:
+    - def:numerical-analysis-runge-kutta-method
+  def:numerical-analysis-implicit-step:
+    - def:numerical-analysis-stiffness
+  def:numerical-analysis-ode-stability-region:
+    - def:numerical-analysis-ordinary-differential-equations
   thm:numerical-analysis-ordinary-differential-equations-test:
     - def:numerical-analysis-ordinary-differential-equations
     - def:numerical-analysis-runge-kutta-method
     - def:numerical-analysis-stiffness
+    - def:numerical-analysis-embedded-error-estimate
+    - def:numerical-analysis-implicit-step
+    - def:numerical-analysis-ode-stability-region
 exports:
   - def:numerical-analysis-ordinary-differential-equations
   - def:numerical-analysis-runge-kutta-method
   - def:numerical-analysis-stiffness
+  - def:numerical-analysis-embedded-error-estimate
+  - def:numerical-analysis-implicit-step
+  - def:numerical-analysis-ode-stability-region
   - thm:numerical-analysis-ordinary-differential-equations-test
 ---
 
@@ -47,6 +59,15 @@ Time stepping combines a model, a local update rule, accumulated global error, a
 
 > [!def] Stiffness {#def:numerical-analysis-stiffness}
 > Stiffness occurs when stability forces steps much smaller than accuracy alone would suggest.
+
+> [!def] Embedded error estimate {#def:numerical-analysis-embedded-error-estimate}
+> An embedded error estimate compares two Runge-Kutta approximations of different orders that share stage data to decide acceptance and next step size.
+
+> [!def] Implicit step {#def:numerical-analysis-implicit-step}
+> An implicit step defines `y_{n+1}` through an equation involving `f(t_{n+1},y_{n+1})`, usually requiring a nonlinear or linear solve.
+
+> [!def] ODE stability region {#def:numerical-analysis-ode-stability-region}
+> An ODE stability region is the set of `z=h lambda` values for which a time-stepping method keeps the scalar test equation from artificial growth.
 
 Local truncation error is one-step error from exact starting data. Global error is accumulated error over the interval.
 Improved Euler and midpoint methods use additional slope information; classical RK4 uses four stages for fourth-order behavior on smooth nonstiff problems.
@@ -109,9 +130,38 @@ while t < T:
 
 Multistep methods reuse previous values; they need startup values and have their own stability regions. No ODE answer is complete without naming local error, global error, stability restriction, and how tolerances scale across components.
 
+Embedded-pair accept/reject trace:
+
+| step try | `h` | scaled error estimate | decision | next `h` with safety |
+|---:|---:|---:|---|---:|
+| 1 | `0.20` | `3.2` | reject | `0.20*0.9*(1/3.2)^(1/5) approx 0.143` |
+| 1 retry | `0.143` | `0.62` | accept | `0.143*0.9*(1/0.62)^(1/5) approx 0.141` |
+| 2 | `0.141` | `0.08` | accept and enlarge cautiously | cap increase to avoid oscillation |
+
+The local estimate controls proposed steps only. A final answer still needs interval refinement or comparison with a stricter tolerance.
+
+Implicit backward Euler trace for `y'=-50y`, `h=0.1`:
+
+| method | update equation | amplification | result from `y0=1` |
+|---|---|---:|---:|
+| explicit Euler | `y1=1-5` | `-4` | unstable sign-changing growth |
+| backward Euler | `y1=1-5y1` | `1/(1+5)=1/6` | stable decay |
+
+For nonlinear `f`, backward Euler requires solving `G(y1)=y1-y0-h f(t1,y1)=0`, often by Newton iteration. This implicit solve is the cost paid for better stiff stability.
+
+Stability-region practice for explicit Euler:
+
+| `lambda` | `h` | `z=h lambda` | `|1+z|` | verdict |
+|---:|---:|---:|---:|---|
+| `-10` | `0.1` | `-1` | `0` | stable |
+| `-10` | `0.25` | `-2.5` | `1.5` | unstable |
+| `-100` | `0.01` | `-1` | `0` | stable but small step |
+
+When accuracy permits `h=0.25` but stability rejects it, the problem is showing stiffness relative to the explicit method.
+
 ## Common Failure Mode
 
-The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
+The common failure is to tune `h` from local error alone. The repair is to check amplification factors or stability regions, record rejected adaptive steps, and use an implicit method when stiffness dominates.
 
 ## Practice Directions
 

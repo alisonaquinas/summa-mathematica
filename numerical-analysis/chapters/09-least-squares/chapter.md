@@ -8,14 +8,22 @@ kg_deps:
     - def:numerical-analysis-least-squares
   def:numerical-analysis-qr-least-squares:
     - def:numerical-analysis-least-squares
+  def:numerical-analysis-svd-rank-diagnostic:
+    - def:numerical-analysis-least-squares
+  def:numerical-analysis-scaled-least-squares:
+    - def:numerical-analysis-least-squares
   thm:numerical-analysis-least-squares-test:
     - def:numerical-analysis-least-squares
     - def:numerical-analysis-normal-equations
     - def:numerical-analysis-qr-least-squares
+    - def:numerical-analysis-svd-rank-diagnostic
+    - def:numerical-analysis-scaled-least-squares
 exports:
   - def:numerical-analysis-least-squares
   - def:numerical-analysis-normal-equations
   - def:numerical-analysis-qr-least-squares
+  - def:numerical-analysis-svd-rank-diagnostic
+  - def:numerical-analysis-scaled-least-squares
   - thm:numerical-analysis-least-squares-test
 ---
 
@@ -47,6 +55,12 @@ Least squares is an approximation problem: the residual is generally nonzero but
 
 > [!def] QR least squares {#def:numerical-analysis-qr-least-squares}
 > QR least squares factors `A=QR` and solves `R x=Q^T b`, avoiding the condition-number squaring of normal equations.
+
+> [!def] SVD rank diagnostic {#def:numerical-analysis-svd-rank-diagnostic}
+> An SVD rank diagnostic reads singular values to decide which coefficient directions are well determined, nearly undetermined, or rank deficient.
+
+> [!def] Scaled least squares {#def:numerical-analysis-scaled-least-squares}
+> Scaled least squares rescales columns or variables before solving so unit choices do not masquerade as mathematical sensitivity.
 
 The residual need not vanish. The optimality condition is `A^T(b-Ax)=0`.
 Normal equations show geometry but can square the condition number and damage coefficient accuracy.
@@ -97,6 +111,24 @@ SVD gives the diagnostic route. If `A=U Sigma V^T`, then small singular values r
 
 Worked QR-sized example: fitting `y=a+b x` to `(0,1),(1,2),(2,2)` uses design rows `(1,0),(1,1),(1,2)`. The normal equations are `3a+3b=5` and `3a+5b=6`, so `b=0.5`, `a=7/6`, and residuals are `-1/6, 1/3, -1/6`. Their sum and weighted sum by `x` are zero, confirming residual orthogonality.
 
+Explicit QR computation for the same fit. With
+`A=[[1,0],[1,1],[1,2]]`, the thin QR columns are
+`q1=(1,1,1)/sqrt(3)` and `q2=(-1,0,1)/sqrt(2)`. Then
+`R=[[sqrt(3),sqrt(3)],[0,sqrt(2)]]` and
+`Q^T b=(5/sqrt(3),1/sqrt(2))`. Back substitution gives
+`sqrt(2)b_slope=1/sqrt(2)`, so `b_slope=1/2`; then
+`sqrt(3)a+sqrt(3)/2=5/sqrt(3)`, so `a=7/6`. This reaches the normal-equation answer without forming `A^T A`.
+
+SVD rank diagnostic trace:
+
+| singular values | tolerance | numerical rank | coefficient policy |
+|---|---:|---:|---|
+| `(10, 1, 1e-8)` | `1e-12` | `3` | keep all directions but warn sensitivity |
+| `(10, 1, 1e-8)` | `1e-6` | `2` | drop or regularize tiny direction |
+| `(10, 1, 0)` | any positive tol | `2` | report minimum-norm rank-deficient solution |
+
+Rank choice is part of the model report. A tiny residual with a tiny singular value can still mean the coefficients are not trustworthy.
+
 Pseudocode for stable dense least squares:
 
 ```text
@@ -111,7 +143,7 @@ Parameter accuracy and residual size are not the same. A small residual says the
 
 ## Common Failure Mode
 
-The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
+The common failure is to solve normal equations, print coefficients, and ignore rank. The repair is to use QR for stable full-rank solves, inspect SVD when sensitivity appears, and report residuals separately from coefficient reliability.
 
 ## Practice Directions
 

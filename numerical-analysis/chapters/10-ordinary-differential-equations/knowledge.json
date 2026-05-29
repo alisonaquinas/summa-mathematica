@@ -20,6 +20,24 @@
       "deps": [
         "def:numerical-analysis-ordinary-differential-equations"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-embedded-error-estimate",
+      "deps": [
+        "def:numerical-analysis-runge-kutta-method"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-implicit-step",
+      "deps": [
+        "def:numerical-analysis-stiffness"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-ode-stability-region",
+      "deps": [
+        "def:numerical-analysis-ordinary-differential-equations"
+      ]
     }
   ],
   "theorems": [
@@ -28,7 +46,10 @@
       "deps": [
         "def:numerical-analysis-ordinary-differential-equations",
         "def:numerical-analysis-runge-kutta-method",
-        "def:numerical-analysis-stiffness"
+        "def:numerical-analysis-stiffness",
+        "def:numerical-analysis-embedded-error-estimate",
+        "def:numerical-analysis-implicit-step",
+        "def:numerical-analysis-ode-stability-region"
       ]
     }
   ],
@@ -36,6 +57,9 @@
     "def:numerical-analysis-ordinary-differential-equations",
     "def:numerical-analysis-runge-kutta-method",
     "def:numerical-analysis-stiffness",
+    "def:numerical-analysis-embedded-error-estimate",
+    "def:numerical-analysis-implicit-step",
+    "def:numerical-analysis-ode-stability-region",
     "thm:numerical-analysis-ordinary-differential-equations-test"
   ]
 }

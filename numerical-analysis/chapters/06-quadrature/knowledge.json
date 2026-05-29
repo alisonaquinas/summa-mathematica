@@ -1,7 +1,6 @@
 {
   "chapter": "06-quadrature",
   "dependencies": [
-    "def:numerical-analysis-interpolation",
     "def:numerical-analysis-numerical-differentiation"
   ],
   "definitions": [
@@ -20,6 +19,18 @@
       "deps": [
         "def:numerical-analysis-quadrature"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-adaptive-quadrature",
+      "deps": [
+        "def:numerical-analysis-quadrature"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-quadrature-tolerance-budget",
+      "deps": [
+        "def:numerical-analysis-adaptive-quadrature"
+      ]
     }
   ],
   "theorems": [
@@ -28,7 +39,9 @@
       "deps": [
         "def:numerical-analysis-quadrature",
         "def:numerical-analysis-composite-rule",
-        "def:numerical-analysis-degree-of-exactness"
+        "def:numerical-analysis-degree-of-exactness",
+        "def:numerical-analysis-adaptive-quadrature",
+        "def:numerical-analysis-quadrature-tolerance-budget"
       ]
     }
   ],
@@ -36,6 +49,8 @@
     "def:numerical-analysis-quadrature",
     "def:numerical-analysis-composite-rule",
     "def:numerical-analysis-degree-of-exactness",
+    "def:numerical-analysis-adaptive-quadrature",
+    "def:numerical-analysis-quadrature-tolerance-budget",
     "thm:numerical-analysis-quadrature-test"
   ]
 }

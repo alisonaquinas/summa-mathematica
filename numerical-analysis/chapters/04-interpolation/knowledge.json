@@ -1,8 +1,7 @@
 {
   "chapter": "04-interpolation",
   "dependencies": [
-    "def:numerical-analysis-conditioning-and-stability",
-    "def:numerical-analysis-root-finding"
+    "def:numerical-analysis-conditioning-and-stability"
   ],
   "definitions": [
     {
@@ -20,6 +19,18 @@
       "deps": [
         "def:numerical-analysis-interpolation"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-barycentric-evaluation",
+      "deps": [
+        "def:numerical-analysis-interpolation"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-noisy-data-boundary",
+      "deps": [
+        "def:numerical-analysis-interpolation"
+      ]
     }
   ],
   "theorems": [
@@ -28,7 +39,9 @@
       "deps": [
         "def:numerical-analysis-interpolation",
         "def:numerical-analysis-divided-differences",
-        "def:numerical-analysis-interpolation-error"
+        "def:numerical-analysis-interpolation-error",
+        "def:numerical-analysis-barycentric-evaluation",
+        "def:numerical-analysis-noisy-data-boundary"
       ]
     }
   ],
@@ -36,6 +49,8 @@
     "def:numerical-analysis-interpolation",
     "def:numerical-analysis-divided-differences",
     "def:numerical-analysis-interpolation-error",
+    "def:numerical-analysis-barycentric-evaluation",
+    "def:numerical-analysis-noisy-data-boundary",
     "thm:numerical-analysis-interpolation-test"
   ]
 }

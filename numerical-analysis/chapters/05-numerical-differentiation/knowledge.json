@@ -1,8 +1,8 @@
 {
   "chapter": "05-numerical-differentiation",
   "dependencies": [
-    "def:numerical-analysis-interpolation",
-    "def:numerical-analysis-conditioning-and-stability"
+    "def:numerical-analysis-floating-point-arithmetic",
+    "def:numerical-analysis-interpolation"
   ],
   "definitions": [
     {
@@ -20,6 +20,18 @@
       "deps": [
         "def:numerical-analysis-numerical-differentiation"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-differentiation-step-scan",
+      "deps": [
+        "def:numerical-analysis-numerical-differentiation"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-differentiation-noise-floor",
+      "deps": [
+        "def:numerical-analysis-differentiation-step-scan"
+      ]
     }
   ],
   "theorems": [
@@ -28,7 +40,9 @@
       "deps": [
         "def:numerical-analysis-numerical-differentiation",
         "def:numerical-analysis-central-difference",
-        "def:numerical-analysis-richardson-extrapolation"
+        "def:numerical-analysis-richardson-extrapolation",
+        "def:numerical-analysis-differentiation-step-scan",
+        "def:numerical-analysis-differentiation-noise-floor"
       ]
     }
   ],
@@ -36,6 +50,8 @@
     "def:numerical-analysis-numerical-differentiation",
     "def:numerical-analysis-central-difference",
     "def:numerical-analysis-richardson-extrapolation",
+    "def:numerical-analysis-differentiation-step-scan",
+    "def:numerical-analysis-differentiation-noise-floor",
     "thm:numerical-analysis-numerical-differentiation-test"
   ]
 }

@@ -19,6 +19,18 @@
       "deps": [
         "def:numerical-analysis-conditioning-and-stability"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-normwise-residual-warning",
+      "deps": [
+        "def:numerical-analysis-forward-backward-error"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-unstable-formula",
+      "deps": [
+        "def:numerical-analysis-algorithmic-stability"
+      ]
     }
   ],
   "theorems": [
@@ -27,7 +39,9 @@
       "deps": [
         "def:numerical-analysis-conditioning-and-stability",
         "def:numerical-analysis-algorithmic-stability",
-        "def:numerical-analysis-forward-backward-error"
+        "def:numerical-analysis-forward-backward-error",
+        "def:numerical-analysis-normwise-residual-warning",
+        "def:numerical-analysis-unstable-formula"
       ]
     }
   ],
@@ -35,6 +49,8 @@
     "def:numerical-analysis-conditioning-and-stability",
     "def:numerical-analysis-algorithmic-stability",
     "def:numerical-analysis-forward-backward-error",
+    "def:numerical-analysis-normwise-residual-warning",
+    "def:numerical-analysis-unstable-formula",
     "thm:numerical-analysis-conditioning-and-stability-test"
   ]
 }

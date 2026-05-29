@@ -8,14 +8,22 @@ kg_deps:
     - def:numerical-analysis-quadrature
   def:numerical-analysis-degree-of-exactness:
     - def:numerical-analysis-quadrature
+  def:numerical-analysis-adaptive-quadrature:
+    - def:numerical-analysis-quadrature
+  def:numerical-analysis-quadrature-tolerance-budget:
+    - def:numerical-analysis-adaptive-quadrature
   thm:numerical-analysis-quadrature-test:
     - def:numerical-analysis-quadrature
     - def:numerical-analysis-composite-rule
     - def:numerical-analysis-degree-of-exactness
+    - def:numerical-analysis-adaptive-quadrature
+    - def:numerical-analysis-quadrature-tolerance-budget
 exports:
   - def:numerical-analysis-quadrature
   - def:numerical-analysis-composite-rule
   - def:numerical-analysis-degree-of-exactness
+  - def:numerical-analysis-adaptive-quadrature
+  - def:numerical-analysis-quadrature-tolerance-budget
   - thm:numerical-analysis-quadrature-test
 ---
 
@@ -47,6 +55,12 @@ A quadrature rule is reliable only through its smoothness assumptions, degree of
 
 > [!def] Degree of exactness {#def:numerical-analysis-degree-of-exactness}
 > The degree of exactness is the largest polynomial degree integrated exactly by the rule for all polynomials up to that degree.
+
+> [!def] Adaptive quadrature {#def:numerical-analysis-adaptive-quadrature}
+> Adaptive quadrature estimates local integration error by comparing a panel with its subdivided panels, then spends more samples where the estimate is largest.
+
+> [!def] Quadrature tolerance budget {#def:numerical-analysis-quadrature-tolerance-budget}
+> A quadrature tolerance budget separates truncation error, roundoff, singular or nonsmooth behavior, and data error before accepting final digits.
 
 Midpoint samples panel centers, trapezoid connects endpoints by lines, and Simpson fits a quadratic through paired panels.
 Composite midpoint and trapezoid rules have second-order behavior for smooth functions; composite Simpson has fourth-order behavior under its usual hypotheses.
@@ -105,9 +119,29 @@ else recursively split each half with half tolerance
 
 Gaussian quadrature chooses both nodes and weights so `n` nodes integrate polynomials through degree `2n-1` exactly under the relevant weight. It is strongest for smooth function evaluations. For fixed noisy data, increasing order may amplify noise; composite low-order or statistical treatment may be more honest.
 
+Adaptive Simpson trace for a tolerance request:
+
+| interval | `S(a,b)` | `S(a,m)+S(m,b)` | estimate `|S2-S|/15` | action |
+|---|---:|---:|---:|---|
+| `[0,1]` | `0.25000` | `0.23810` | `7.9e-4` | split if tol `1e-4` |
+| `[0,0.5]` | `0.10000` | `0.09880` | `8.0e-5` | accept for half budget |
+| `[0.5,1]` | `0.13810` | `0.13695` | `7.7e-5` | accept for half budget |
+
+The numbers are an audit trace, not a universal formula. They show tolerance accounting: the parent interval failed, two child intervals each met their assigned local budget, and the final claim should report the estimated quadrature scale.
+
+Difficult-integrand triage:
+
+| symptom | example behavior | response |
+|---|---|---|
+| endpoint singularity | refinement differences do not shrink by expected order | transform variable or isolate singular part |
+| oscillation | panels cancel but local values large | use oscillatory rule or resolve wavelength |
+| noisy samples | higher-order rule changes final digits erratically | report data-noise floor |
+
+Degree of exactness is not the same as reliability on nonsmooth or contaminated data.
+
 ## Common Failure Mode
 
-The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
+The common failure is to trust one mesh or one high-order rule. The repair is to show refinement, tolerance allocation, and a data/smoothness caveat before reporting final digits.
 
 ## Practice Directions
 

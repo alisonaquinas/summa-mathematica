@@ -1,5 +1,8 @@
 {
   "chapter": "01-floating-point-arithmetic",
+  "dependencies": [
+    "proof-and-sets:def:mathematical-statement"
+  ],
   "definitions": [
     {
       "id": "def:numerical-analysis-floating-point-arithmetic",
@@ -16,6 +19,18 @@
       "deps": [
         "def:numerical-analysis-floating-point-arithmetic"
       ]
+    },
+    {
+      "id": "def:numerical-analysis-roundoff-propagation",
+      "deps": [
+        "def:numerical-analysis-unit-roundoff"
+      ]
+    },
+    {
+      "id": "def:numerical-analysis-overflow-underflow-scaling",
+      "deps": [
+        "def:numerical-analysis-floating-point-arithmetic"
+      ]
     }
   ],
   "theorems": [
@@ -24,7 +39,9 @@
       "deps": [
         "def:numerical-analysis-floating-point-arithmetic",
         "def:numerical-analysis-unit-roundoff",
-        "def:numerical-analysis-cancellation"
+        "def:numerical-analysis-cancellation",
+        "def:numerical-analysis-roundoff-propagation",
+        "def:numerical-analysis-overflow-underflow-scaling"
       ]
     }
   ],
@@ -32,6 +49,8 @@
     "def:numerical-analysis-floating-point-arithmetic",
     "def:numerical-analysis-unit-roundoff",
     "def:numerical-analysis-cancellation",
+    "def:numerical-analysis-roundoff-propagation",
+    "def:numerical-analysis-overflow-underflow-scaling",
     "thm:numerical-analysis-floating-point-arithmetic-test"
   ]
 }

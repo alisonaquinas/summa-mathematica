@@ -1,13 +1,14 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 17/20
 
-- question form: present
-- objections: three learner objections are included
-- contrary section: present and tied to numerical verification
-- main answer: definitions, formulas, examples, and theorem answer the question
-- replies: replies address the objections without overclaiming
-- logical flow: target, method, assumptions, error scale, verification
+- question form: asks how to advance an IVP while tracking accuracy and stability
+- objections: challenge method-name recipes, local-error-only trust, and omitted stability analysis
+- contrary section: connects model, local update, global error, and stability restriction
+- main answer: includes explicit Euler, RK methods, stiffness, embedded estimates, implicit steps, and stability regions
+- worked evidence: includes Euler/RK4 comparison, embedded reject/accept table, backward-Euler amplification, and stability-region step table
+- replies: correctly identify stiffness when stability forces smaller steps than accuracy alone
+- logical flow: IVP target, local method, local/global error, stability restriction, adaptivity, then implicit/stiffness response
 - voice: impersonal and restrained
-- term control: core numerical-analysis terms are stable
-- exception notes: none
+- term control: keeps LTE/GTE, embedded error, implicit solve, amplification factor, stability region, and stiffness distinct
+- residual risk: nonlinear implicit solves are framed through `G(y)=0`; only scalar amplification arithmetic is fully traced

@@ -16,9 +16,9 @@
     "problem": "Richardson correction.",
     "setup": "Suppose central estimates are `D(h)=1.0100` and `D(h/2)=1.0025`.",
     "steps": [
-      "Use order `p=2`.",
-      "Compute `(4D(h/2)-D(h))/3`.",
-      "The result is `1.0000`."
+      "Use order `p=2` because central differences have leading error proportional to `h^2`.",
+      "Combine the two estimates as `(4D(h/2)-D(h))/3` to cancel that leading term.",
+      "Substitute the numbers: `(4*1.0025-1.0100)/3=1.0000`."
     ],
     "answer": "The leading second-order error cancels.",
     "check": "The check depends on the assumed expansion."

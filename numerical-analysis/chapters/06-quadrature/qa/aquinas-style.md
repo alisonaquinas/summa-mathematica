@@ -1,13 +1,14 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 17/20
 
-- question form: present
-- objections: three learner objections are included
-- contrary section: present and tied to numerical verification
-- main answer: definitions, formulas, examples, and theorem answer the question
-- replies: replies address the objections without overclaiming
-- logical flow: target, method, assumptions, error scale, verification
+- question form: asks how to approximate and check an integral when exact integration is unavailable
+- objections: cover formula copying, one-mesh overtrust, and omitted smoothness/tolerance assumptions
+- contrary section: requires smoothness, exactness degree, error behavior, and refinement checks
+- main answer: includes composite rules, degree of exactness, adaptive quadrature, and tolerance budgets
+- worked evidence: includes Simpson exactness, trapezoid refinement, adaptive Simpson table, and difficult-integrand triage
+- replies: correctly separate high-order polynomial exactness from real integrand reliability
+- logical flow: rule assumptions, exactness/order, refinement, local tolerance, then data/smoothness caveat
 - voice: impersonal and restrained
-- term control: core numerical-analysis terms are stable
-- exception notes: none
+- term control: keeps composite rule, degree of exactness, Romberg/adaptive logic, Gaussian exactness, and tolerance budget distinct
+- residual risk: Gaussian quadrature is described conceptually; a full node/weight solve remains a future enrichment

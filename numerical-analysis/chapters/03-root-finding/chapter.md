@@ -8,14 +8,23 @@ kg_deps:
     - def:numerical-analysis-root-finding
   def:numerical-analysis-convergence-order:
     - def:numerical-analysis-root-finding
+  def:numerical-analysis-safeguarded-newton:
+    - def:numerical-analysis-root-finding
+    - def:numerical-analysis-newton-method
+  def:numerical-analysis-root-stopping-certificate:
+    - def:numerical-analysis-root-finding
   thm:numerical-analysis-root-finding-test:
     - def:numerical-analysis-root-finding
     - def:numerical-analysis-newton-method
     - def:numerical-analysis-convergence-order
+    - def:numerical-analysis-safeguarded-newton
+    - def:numerical-analysis-root-stopping-certificate
 exports:
   - def:numerical-analysis-root-finding
   - def:numerical-analysis-newton-method
   - def:numerical-analysis-convergence-order
+  - def:numerical-analysis-safeguarded-newton
+  - def:numerical-analysis-root-stopping-certificate
   - thm:numerical-analysis-root-finding-test
 ---
 
@@ -47,6 +56,12 @@ Root-finding methods trade bracketing guarantees, local speed, derivative inform
 
 > [!def] Order of convergence {#def:numerical-analysis-convergence-order}
 > An iteration has order `p` near a root when the next error is approximately a constant times the current error raised to `p`.
+
+> [!def] Safeguarded Newton method {#def:numerical-analysis-safeguarded-newton}
+> A safeguarded Newton method proposes a Newton step but falls back to a bracket-preserving step when the derivative, residual, or trial point is unsafe.
+
+> [!def] Root stopping certificate {#def:numerical-analysis-root-stopping-certificate}
+> A root stopping certificate combines residual size, step size, bracket width or contraction evidence, and an iteration limit on the scale requested by the problem.
 
 Bisection is linearly convergent but reliable under the sign-change hypothesis; after `n` steps the interval length is `(b-a)/2^n`.
 Fixed-point iteration `x_{n+1}=g(x_n)` is locally reliable when `g` maps a neighborhood into itself and has derivative magnitude less than one there.
@@ -106,9 +121,29 @@ stop only when residual, step, and bracket width meet requested scales
 
 Worked comparison for `x^2-2`: bisection on `[1,2]` gives midpoint `1.5` and bracket `[1,1.5]`; the next midpoint is `1.25`, so bracket `[1.25,1.5]`. Newton from `1.5` gives `1.4166667`, then about `1.4142157`. Bisection supplies a certificate; Newton supplies fast local digits.
 
+Iteration trace for `f(x)=x^2-2`:
+
+| step | bisection bracket | midpoint | Newton iterate from `1.5` | evidence |
+|---:|---|---:|---:|---|
+| 0 | `[1,2]` |  | `1.5000000` | sign change and seed |
+| 1 | `[1,1.5]` | `1.5000000` | `1.4166667` | bracket halves; Newton residual drops |
+| 2 | `[1.25,1.5]` | `1.2500000` | `1.4142157` | bisection still certified |
+| 3 | `[1.375,1.5]` | `1.3750000` | `1.4142136` | Newton near machine-scale residual |
+
+Failure and repair trace for `f(x)=x^3-2x+2` from `x0=0`:
+
+| step | ordinary Newton | issue | safeguarded action |
+|---:|---:|---|---|
+| 0 | `0` | derivative `-2`, step to `1` | allowed if bracketed |
+| 1 | `1` | derivative `1`, step to `-1` | leaves trusted interval |
+| 2 | `-1` | derivative `1`, step to `0` | cycle risk |
+| repair |  | no monotone progress | use bracket or damp step |
+
+Method choice is evidence choice. Bisection gives containment, fixed point needs contraction, Newton needs a good local model, and secant needs denominator and progress checks.
+
 ## Common Failure Mode
 
-The common failure is to report a number or formula without the assumptions and verification evidence that make it numerically meaningful. The repair is to write the target, method, error scale, and check before interpreting the result.
+The common failure is to stop when two iterates look close but residual or bracket evidence is missing. The repair is to record residual, step, and a method-specific certificate before claiming a root.
 
 ## Practice Directions
 

@@ -1,13 +1,14 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 17/20
 
-- question form: present
-- objections: three learner objections are included
-- contrary section: present and tied to numerical verification
-- main answer: definitions, formulas, examples, and theorem answer the question
-- replies: replies address the objections without overclaiming
-- logical flow: target, method, assumptions, error scale, verification
+- question form: asks how to approximate and interpret an overdetermined system
+- objections: address normal-equation recipes, residual/plot overtrust, and missing sensitivity checks
+- contrary section: states residual orthogonality rather than exact solution
+- main answer: includes normal equations, QR least squares, SVD rank diagnostics, and scaling
+- worked evidence: adds explicit thin-QR computation and singular-value rank/tolerance table
+- replies: distinguish fit quality from coefficient reliability
+- logical flow: least-squares target, residual orthogonality, stable QR solve, SVD rank diagnostic, then reporting discipline
 - voice: impersonal and restrained
-- term control: core numerical-analysis terms are stable
-- exception notes: none
+- term control: keeps residual orthogonality, normal equations, QR, SVD rank, scaling, and coefficient sensitivity distinct
+- residual risk: SVD computation is diagnostic by singular values; a full hand SVD factorization is still omitted for length

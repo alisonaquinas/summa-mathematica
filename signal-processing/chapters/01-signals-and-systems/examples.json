@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:signal-processing-signals-and-systems",
-    "problem": "Classify a starter task for Signals And Systems.",
-    "setup": "The task mentions signal classes, systems, energy and power.",
+    "id": "ex:01-signal-energy-power",
+    "problem": "Classify `x[n]=(1/2)^n u[n]` by energy and average power.",
+    "setup": "`u[n]=1` for `n>=0` and `0` otherwise.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Compute `E_x=sum_{n=0}^infty (1/4)^n`.",
+      "The geometric sum is `4/3`.",
+      "Average power divides bounded partial energy by `2N+1`, so the limit is `0`."
     ],
-    "answer": "The task belongs in Signals And Systems when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Finite-energy, zero-power.",
+    "check": "A decaying one-sided signal should not behave like a persistent tone."
+  },
+  {
+    "id": "ex:01-system-property-trace",
+    "problem": "Test `T{x}[n]=x[n]-x[n-1]`.",
+    "setup": "Use arbitrary inputs and inspect sample dependencies.",
+    "steps": [
+      "Linearity follows by distributing subtraction over `a x+y`.",
+      "A shift of input shifts both terms, so time invariance holds.",
+      "The output uses present and past samples only."
+    ],
+    "answer": "Linear, time-invariant, causal, and not memoryless.",
+    "check": "Impulse response is `delta[n]-delta[n-1]`."
+  },
+  {
+    "id": "ex:01-periodic-boundary",
+    "problem": "Explain why `cos(pi n/3)` is not finite-energy.",
+    "setup": "The sequence is nonzero and periodic with period six.",
+    "steps": [
+      "One period has positive squared sum.",
+      "Infinitely many periods repeat that contribution.",
+      "Total energy diverges, while average power is the one-period squared average."
+    ],
+    "answer": "It is a power signal, not an energy signal.",
+    "check": "Persistent periodic content routes to power or spectrum language."
   }
 ]

@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:signal-processing-modulation-and-communications",
-    "problem": "Classify a starter task for Modulation And Communications.",
-    "setup": "The task mentions PAM, PSK, QAM.",
+    "id": "ex:10-pam",
+    "problem": "Decode `r=0.2` for 4-PAM `{-3,-1,1,3}`.",
+    "setup": "Assume equal priors and AWGN.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Distances are `3.2`, `1.2`, `0.8`, `2.8`.",
+      "Nearest level is `1`.",
+      "Thresholds are `-2`, `0`, `2`."
     ],
-    "answer": "The task belongs in Modulation And Communications when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Decide symbol `1`.",
+    "check": "`0.2` lies between `0` and `2`."
+  },
+  {
+    "id": "ex:10-qpsk",
+    "problem": "Decode QPSK point `0.7+0.4j` by quadrant.",
+    "setup": "Assume ideal carrier phase.",
+    "steps": [
+      "Real part is positive.",
+      "Imaginary part is positive.",
+      "Choose first-quadrant symbol."
+    ],
+    "answer": "Positive-I, positive-Q symbol.",
+    "check": "Carrier phase error would break this rule."
+  },
+  {
+    "id": "ex:10-qam",
+    "problem": "Find one-axis thresholds for 16-QAM levels `{-3,-1,1,3}`.",
+    "setup": "Each axis is 4-PAM.",
+    "steps": [
+      "Midpoint of `-3` and `-1` is `-2`.",
+      "Midpoint of `-1` and `1` is `0`.",
+      "Midpoint of `1` and `3` is `2`."
+    ],
+    "answer": "Axis thresholds are `-2`, `0`, `2`.",
+    "check": "Rectangular AWGN model makes axes separable."
   }
 ]

@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:signal-processing-fft-and-spectral-estimation",
-    "problem": "Classify a starter task for FFT And Spectral Estimation.",
-    "setup": "The task mentions FFT algorithms, windowing, periodogram.",
+    "id": "ex:06-radix2",
+    "problem": "Compute a length-4 DFT by even-odd splitting.",
+    "setup": "Let input be `[x0,x1,x2,x3]`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "`E0=x0+x2`, `E1=x0-x2`.",
+      "`O0=x1+x3`, `O1=x1-x3`.",
+      "Combine `X0=E0+O0`, `X2=E0-O0`, `X1=E1-jO1`, `X3=E1+jO1`."
     ],
-    "answer": "The task belongs in FFT And Spectral Estimation when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "A four-point DFT is built from two two-point DFTs.",
+    "check": "Only arithmetic changed, not the DFT meaning."
+  },
+  {
+    "id": "ex:06-window-choice",
+    "problem": "Choose a window for a weak tone near a strong off-bin tone.",
+    "setup": "Leakage from the strong tone can hide the weak tone.",
+    "steps": [
+      "Rectangular windows have narrow main lobes but high side lobes.",
+      "Hann windows widen the main lobe but lower side lobes.",
+      "If leakage masking dominates, side-lobe reduction can matter more."
+    ],
+    "answer": "Use a Hann-like taper as first repair.",
+    "check": "Very close tones may instead be limited by main-lobe width."
+  },
+  {
+    "id": "ex:06-periodogram",
+    "problem": "Form a basic periodogram from windowed samples.",
+    "setup": "Let `v[n]=w[n]x[n]`.",
+    "steps": [
+      "Compute the DFT `V[k]` of `v`.",
+      "Square magnitudes `|V[k]|^2`.",
+      "Scale by a stated convention, often using `sum w[n]^2`."
+    ],
+    "answer": "A periodogram is a scaled squared-magnitude DFT.",
+    "check": "Without scale convention, values are not comparable."
   }
 ]

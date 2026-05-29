@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-signals-and-systems",
       "deps": []
+    },
+    {
+      "id": "def:01-signals-and-systems:1",
+      "deps": [
+        "def:signal-processing-signals-and-systems"
+      ]
+    },
+    {
+      "id": "def:01-signals-and-systems:2",
+      "deps": [
+        "def:signal-processing-signals-and-systems"
+      ]
+    },
+    {
+      "id": "def:01-signals-and-systems:3",
+      "deps": [
+        "def:signal-processing-signals-and-systems"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-signals-and-systems"
       ]
+    },
+    {
+      "id": "thm:01-signals-and-systems:1",
+      "deps": [
+        "def:signal-processing-signals-and-systems",
+        "def:01-signals-and-systems:1"
+      ]
+    },
+    {
+      "id": "thm:01-signals-and-systems:2",
+      "deps": [
+        "def:signal-processing-signals-and-systems",
+        "def:01-signals-and-systems:2"
+      ]
+    },
+    {
+      "id": "thm:01-signals-and-systems:3",
+      "deps": [
+        "def:signal-processing-signals-and-systems",
+        "def:01-signals-and-systems:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-signals-and-systems",
-    "thm:signal-processing-signals-and-systems"
+    "thm:signal-processing-signals-and-systems",
+    "def:01-signals-and-systems:1",
+    "def:01-signals-and-systems:2",
+    "def:01-signals-and-systems:3",
+    "thm:01-signals-and-systems:1",
+    "thm:01-signals-and-systems:2",
+    "thm:01-signals-and-systems:3"
   ]
 }

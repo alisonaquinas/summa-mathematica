@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-fft-and-spectral-estimation",
       "deps": []
+    },
+    {
+      "id": "def:06-fft-and-spectral-estimation:1",
+      "deps": [
+        "def:signal-processing-fft-and-spectral-estimation"
+      ]
+    },
+    {
+      "id": "def:06-fft-and-spectral-estimation:2",
+      "deps": [
+        "def:signal-processing-fft-and-spectral-estimation"
+      ]
+    },
+    {
+      "id": "def:06-fft-and-spectral-estimation:3",
+      "deps": [
+        "def:signal-processing-fft-and-spectral-estimation"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-fft-and-spectral-estimation"
       ]
+    },
+    {
+      "id": "thm:06-fft-and-spectral-estimation:1",
+      "deps": [
+        "def:signal-processing-fft-and-spectral-estimation",
+        "def:06-fft-and-spectral-estimation:1"
+      ]
+    },
+    {
+      "id": "thm:06-fft-and-spectral-estimation:2",
+      "deps": [
+        "def:signal-processing-fft-and-spectral-estimation",
+        "def:06-fft-and-spectral-estimation:2"
+      ]
+    },
+    {
+      "id": "thm:06-fft-and-spectral-estimation:3",
+      "deps": [
+        "def:signal-processing-fft-and-spectral-estimation",
+        "def:06-fft-and-spectral-estimation:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-fft-and-spectral-estimation",
-    "thm:signal-processing-fft-and-spectral-estimation"
+    "thm:signal-processing-fft-and-spectral-estimation",
+    "def:06-fft-and-spectral-estimation:1",
+    "def:06-fft-and-spectral-estimation:2",
+    "def:06-fft-and-spectral-estimation:3",
+    "thm:06-fft-and-spectral-estimation:1",
+    "thm:06-fft-and-spectral-estimation:2",
+    "thm:06-fft-and-spectral-estimation:3"
   ]
 }

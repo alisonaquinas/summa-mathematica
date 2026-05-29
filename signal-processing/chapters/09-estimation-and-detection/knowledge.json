@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-estimation-and-detection",
       "deps": []
+    },
+    {
+      "id": "def:09-estimation-and-detection:1",
+      "deps": [
+        "def:signal-processing-estimation-and-detection"
+      ]
+    },
+    {
+      "id": "def:09-estimation-and-detection:2",
+      "deps": [
+        "def:signal-processing-estimation-and-detection"
+      ]
+    },
+    {
+      "id": "def:09-estimation-and-detection:3",
+      "deps": [
+        "def:signal-processing-estimation-and-detection"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-estimation-and-detection"
       ]
+    },
+    {
+      "id": "thm:09-estimation-and-detection:1",
+      "deps": [
+        "def:signal-processing-estimation-and-detection",
+        "def:09-estimation-and-detection:1"
+      ]
+    },
+    {
+      "id": "thm:09-estimation-and-detection:2",
+      "deps": [
+        "def:signal-processing-estimation-and-detection",
+        "def:09-estimation-and-detection:2"
+      ]
+    },
+    {
+      "id": "thm:09-estimation-and-detection:3",
+      "deps": [
+        "def:signal-processing-estimation-and-detection",
+        "def:09-estimation-and-detection:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-estimation-and-detection",
-    "thm:signal-processing-estimation-and-detection"
+    "thm:signal-processing-estimation-and-detection",
+    "def:09-estimation-and-detection:1",
+    "def:09-estimation-and-detection:2",
+    "def:09-estimation-and-detection:3",
+    "thm:09-estimation-and-detection:1",
+    "thm:09-estimation-and-detection:2",
+    "thm:09-estimation-and-detection:3"
   ]
 }

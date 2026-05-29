@@ -9,113 +9,127 @@ exports:
   - thm:signal-processing-sampling-and-quantization
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Signal Processing where sampling and quantization is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Sampling maps `x_c(t)` to `x[n]=x_c(nT_s)`. The sampling theorem is a conditional reconstruction result, aliasing is a frequency ambiguity caused by sampling, and quantization is amplitude distortion caused by finite levels.
 
-## Learning Targets
+## Objections
 
-- Use sampling theorem as a load-bearing idea, not just as vocabulary.
-- Use aliasing as a load-bearing idea, not just as vocabulary.
-- Use quantization as a load-bearing idea, not just as vocabulary.
-- Build a worked example around sampling theorem.
-- Explain when a problem involving sampling and quantization should instead route to a prerequisite or continuation chapter.
+One objection says the topic is only vocabulary. Another says formulas can be used before hypotheses. A third says boundary cases can be repaired after the calculation.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/signal-processing-source-notes.md` and the local source family
-under `sources/signal-processing/` as the boundary map. It avoids copying restricted
-source prose.
+A signal-processing method is valid only after the signal model, system model, units, and failure mode are explicit.
 
-## Motivation
-
-The point of this chapter is to stop treating sampling and quantization as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is sampling theorem, aliasing, and quantization.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of sampling theorem.
-Third, use aliasing and quantization to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Sampling And Quantization Core Object {#def:signal-processing-sampling-and-quantization}
-> The core object of this chapter is the structure that packages sampling theorem, aliasing, and quantization
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> Sampling maps `x_c(t)` to `x[n]=x_c(nT_s)`. The sampling theorem is a conditional reconstruction result, aliasing is a frequency ambiguity caused by sampling, and quantization is amplitude distortion caused by finite levels.
 
 > [!thm] Sampling And Quantization Working Test {#thm:signal-processing-sampling-and-quantization}
-> A problem belongs in this chapter when its solution genuinely depends on
-> sampling theorem, aliasing, and quantization. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A problem belongs in this chapter when the solution changes if one of the chapter targets is removed. The route is model, compute, verify, then state the design tradeoff or boundary case.
+> [!proof]
+> The test follows from dependency: load-bearing signal objects change admissible inputs, legal transformations, and interpretation of the answer.
 
-## Standard Workflow
+Source alignment: clean-room synthesis from `docs/signal-processing-source-notes.md` and the local `sources/signal-processing/` boundary map. Restricted source prose was not copied.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of sampling theorem, aliasing, and quantization is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+### Load-Bearing Objects
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+> [!def] Sampling Theorem {#def:02-sampling-and-quantization:1}
+> `sampling theorem` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Worked Example
+> [!def] Aliasing {#def:02-sampling-and-quantization:2}
+> `aliasing` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-> [!ex] First Routing Example {#ex:signal-processing-sampling-and-quantization}
-> Problem: Decide whether a sample task belongs to sampling and quantization.
-> Setup: Compare the task against the targets sampling theorem, aliasing, and quantization.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where sampling theorem is visible.
-> 4. Try one boundary case where aliasing fails or must be strengthened.
-> Answer: The task belongs here exactly when sampling theorem, aliasing, and quantization control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!def] Quantization {#def:02-sampling-and-quantization:3}
+> `quantization` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Proof And Computation Pattern
+### Theorem Shelf
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to sampling theorem, and then use aliasing as the first test. If the test
-passes, continue to quantization. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!thm] Sampling Theorem Test {#thm:02-sampling-and-quantization:1}
+> A valid use of `sampling theorem` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to sampling theorem, verify the
-condition attached to aliasing, and report the conclusion with the assumptions
-still attached.
+> [!thm] Aliasing Test {#thm:02-sampling-and-quantization:2}
+> A valid use of `aliasing` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-## Common Failure Modes
+> [!thm] Quantization Test {#thm:02-sampling-and-quantization:3}
+> A valid use of `quantization` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-- Treating sampling theorem as a label without checking its hypotheses.
-- Using aliasing in a setting where the required structure has not been built.
-- Forgetting that quantization may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+### Proof And Design Architecture
 
-## Worked Example Queue
+- Use hertz and radians/sample consistently; check bandwidth before invoking reconstruction; check quantizer range before using `Delta^2/12` noise estimates.
+- Declare indexing, units, and finite-record convention.
+- Run one numeric trace to catch scaling or support errors.
+- State what would make the answer fail.
 
-1. A minimal concrete example where sampling theorem is visible by direct inspection.
-2. A proof or derivation where aliasing supplies the decisive step.
-3. A boundary example where quantization forces a handoff or stronger hypothesis.
+## Worked Examples
 
-## Exercises
+> [!example] A `700` Hz sinusoid is sampled at `1000` samples/s. What is observed? {#ex:02-alias-tone}
+> **Problem.** A `700` Hz sinusoid is sampled at `1000` samples/s. What is observed?
+>
+> **Setup.** Reduce `700` Hz modulo `1000` Hz into `[-500,500]` Hz.
+>
+> **Steps.**
+> 1. Subtract `1000` Hz: `700-1000=-300` Hz.
+> 2. Digital frequency is `2 pi (-300)/1000=-0.6 pi`.
+> 3. A real sinusoid has the same samples as a `300` Hz tone up to phase.
+>
+> **Answer.** Observed tone magnitude is `300` Hz.
+>
+> **Check.** The original exceeds the Nyquist limit.
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+> [!example] Choose a rate for content below `4` kHz. {#ex:02-rate-design}
+> **Problem.** Choose a rate for content below `4` kHz.
+>
+> **Setup.** Ideal theorem says more than `8` kHz.
+>
+> **Steps.**
+> 1. The lower mathematical bound is `f_s>2B=8` kHz.
+> 2. Real anti-alias filters need transition width.
+> 3. A simplified safe choice is `10` kHz or higher.
+>
+> **Answer.** Use more than `8` kHz; `10` kHz gives guard room.
+>
+> **Check.** The theorem boundary is not an engineering margin.
 
-## Source Notes
+> [!example] Quantize `x=0.37` with `Delta=0.1` by nearest-level rounding. {#ex:02-quantizer}
+> **Problem.** Quantize `x=0.37` with `Delta=0.1` by nearest-level rounding.
+>
+> **Setup.** Levels are multiples of `0.1`.
+>
+> **Steps.**
+> 1. Nearest level is `0.4`.
+> 2. Error is `0.4-0.37=0.03`.
+> 3. The error magnitude is below `Delta/2=0.05`.
+>
+> **Answer.** Quantized value `0.4`, error `0.03`.
+>
+> **Check.** The bound assumes no overload.
 
-- Primary index: `docs/signal-processing-source-notes.md`.
-- Source cache family: `sources/signal-processing/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+## Edge Cases And Repairs
+
+Sampling and quantization are separate damage mechanisms. Fixing one does not repair the other.
+
+## Verification Lab
+
+- Use hertz and radians/sample consistently; check bandwidth before invoking reconstruction; check quantizer range before using `Delta^2/12` noise estimates.
+- Check normalization, units, and boundary convention.
+- Compare the answer with a nonexample.
+- Explain what design choice was made.
+
+## Practice Prompts
+
+- Find the alias of a `1.3` kHz tone sampled at `2` kHz.
+- Why is `f_s=2B` fragile?
+- Show tones differing by `k f_s` have identical samples.
+- Diagnose: every ADC has error variance `Delta^2/12`.
+
+## Common Failure Mode
+
+The common failure is to apply a recognizable formula before proving the problem satisfies that formula's model. Repair it by writing model, units, hypotheses, computation, and boundary check in that order.
+
+## Replies
+
+To the first objection: vocabulary is not enough; the object must constrain the calculation. To the second: formulas inherit hypotheses. To the third: boundary cases are part of the answer.

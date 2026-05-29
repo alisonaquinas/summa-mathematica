@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-signal-processing-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:11-signal-processing-synthesis:1",
+      "deps": [
+        "def:signal-processing-signal-processing-synthesis"
+      ]
+    },
+    {
+      "id": "def:11-signal-processing-synthesis:2",
+      "deps": [
+        "def:signal-processing-signal-processing-synthesis"
+      ]
+    },
+    {
+      "id": "def:11-signal-processing-synthesis:3",
+      "deps": [
+        "def:signal-processing-signal-processing-synthesis"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-signal-processing-synthesis"
       ]
+    },
+    {
+      "id": "thm:11-signal-processing-synthesis:1",
+      "deps": [
+        "def:signal-processing-signal-processing-synthesis",
+        "def:11-signal-processing-synthesis:1"
+      ]
+    },
+    {
+      "id": "thm:11-signal-processing-synthesis:2",
+      "deps": [
+        "def:signal-processing-signal-processing-synthesis",
+        "def:11-signal-processing-synthesis:2"
+      ]
+    },
+    {
+      "id": "thm:11-signal-processing-synthesis:3",
+      "deps": [
+        "def:signal-processing-signal-processing-synthesis",
+        "def:11-signal-processing-synthesis:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-signal-processing-synthesis",
-    "thm:signal-processing-signal-processing-synthesis"
+    "thm:signal-processing-signal-processing-synthesis",
+    "def:11-signal-processing-synthesis:1",
+    "def:11-signal-processing-synthesis:2",
+    "def:11-signal-processing-synthesis:3",
+    "thm:11-signal-processing-synthesis:1",
+    "thm:11-signal-processing-synthesis:2",
+    "thm:11-signal-processing-synthesis:3"
   ]
 }

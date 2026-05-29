@@ -1,12 +1,58 @@
-[
-  {
-    "id": "exr:signal-processing-sampling-and-quantization-definition",
-    "prompt": "Write the central definition needed for Sampling And Quantization and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:signal-processing-sampling-and-quantization-routing",
-    "prompt": "Give one problem that belongs in Sampling And Quantization and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:02-sampling-and-quantization:1",
+      "difficulty": "routine",
+      "prompt": "Find the alias of a `1.3` kHz tone sampled at `2` kHz.",
+      "originality_signature": "02-sampling-and-quantization-routine-clean-room-signal-processing",
+      "solution_anchor": "sol:02-sampling-and-quantization:1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:02-sampling-and-quantization:2",
+      "difficulty": "medium",
+      "prompt": "Why is `f_s=2B` fragile?",
+      "originality_signature": "02-sampling-and-quantization-conceptual-clean-room-signal-processing",
+      "solution_anchor": "sol:02-sampling-and-quantization:2"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-sampling-and-quantization:3",
+      "difficulty": "medium",
+      "prompt": "Show tones differing by `k f_s` have identical samples.",
+      "originality_signature": "02-sampling-and-quantization-derivation-clean-room-signal-processing",
+      "solution_anchor": "sol:02-sampling-and-quantization:3"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:02-sampling-and-quantization:4",
+      "difficulty": "challenge",
+      "prompt": "Diagnose: every ADC has error variance `Delta^2/12`.",
+      "originality_signature": "02-sampling-and-quantization-error-diagnosis-clean-room-signal-processing",
+      "solution_anchor": "sol:02-sampling-and-quantization:4"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:02-sampling-and-quantization:1",
+      "exercise_anchor": "exr:02-sampling-and-quantization:1",
+      "solution": "It aliases to `-0.7` kHz, observed as `700` Hz for a real tone."
+    },
+    {
+      "anchor": "sol:02-sampling-and-quantization:2",
+      "exercise_anchor": "exr:02-sampling-and-quantization:2",
+      "solution": "It leaves no transition band and boundary frequencies create fragile reconstruction assumptions."
+    },
+    {
+      "anchor": "sol:02-sampling-and-quantization:3",
+      "exercise_anchor": "exr:02-sampling-and-quantization:3",
+      "solution": "`exp(j2pi(f0+kf_s)nT_s)=exp(j2pi f0 nT_s)exp(j2pi k n)`."
+    },
+    {
+      "anchor": "sol:02-sampling-and-quantization:4",
+      "exercise_anchor": "exr:02-sampling-and-quantization:4",
+      "solution": "False. That model needs high resolution, no overload, and decorrelated error."
+    }
+  ]
+}

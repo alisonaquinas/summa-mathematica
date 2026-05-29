@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:signal-processing-fir-and-iir-filter-design",
-    "problem": "Classify a starter task for FIR And IIR Filter Design.",
-    "setup": "The task mentions FIR windows, IIR transforms, filter specs.",
+    "id": "ex:07-moving-average",
+    "problem": "Analyze `h=[1/3,1/3,1/3]`.",
+    "setup": "Compute frequency response.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "`H=(1/3)(1+e^{-jomega}+e^{-j2omega})`.",
+      "Factor as `(1/3)e^{-jomega}(1+2cos omega)`.",
+      "Symmetry gives linear phase delay `1`."
     ],
-    "answer": "The task belongs in FIR And IIR Filter Design when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "It is a stable linear-phase smoother.",
+    "check": "Gain at `omega=0` is `1`."
+  },
+  {
+    "id": "ex:07-choice",
+    "problem": "Choose FIR or IIR for audio equalization where phase matters.",
+    "setup": "Phase distortion is audible and latency budget is moderate.",
+    "steps": [
+      "Symmetric FIR gives linear phase.",
+      "IIR often uses lower order but nonlinear phase.",
+      "If latency is acceptable, FIR is safer."
+    ],
+    "answer": "Choose symmetric FIR first.",
+    "check": "A strict latency budget could reverse the choice."
+  },
+  {
+    "id": "ex:07-poles",
+    "problem": "Check stability of `1/(1-0.7z^{-1}+0.1z^{-2})`.",
+    "setup": "Find denominator roots.",
+    "steps": [
+      "Solve `z^2-0.7z+0.1=0`.",
+      "Roots are `0.5` and `0.2`.",
+      "Both are inside the unit circle."
+    ],
+    "answer": "The causal IIR is stable.",
+    "check": "Pole radius, not coefficient size alone, controls stability."
   }
 ]

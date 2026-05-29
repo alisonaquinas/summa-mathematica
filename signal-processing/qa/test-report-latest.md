@@ -1,6 +1,6 @@
 # Book test report — `signal-processing`
 
-**Generated:** 2026-05-29T15:58:46+00:00
+**Generated:** 2026-05-29T17:25:15+00:00
 
 ## Gate A (build/render)
 

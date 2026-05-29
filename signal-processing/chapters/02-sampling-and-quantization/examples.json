@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:signal-processing-sampling-and-quantization",
-    "problem": "Classify a starter task for Sampling And Quantization.",
-    "setup": "The task mentions sampling theorem, aliasing, quantization.",
+    "id": "ex:02-alias-tone",
+    "problem": "A `700` Hz sinusoid is sampled at `1000` samples/s. What is observed?",
+    "setup": "Reduce `700` Hz modulo `1000` Hz into `[-500,500]` Hz.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Subtract `1000` Hz: `700-1000=-300` Hz.",
+      "Digital frequency is `2 pi (-300)/1000=-0.6 pi`.",
+      "A real sinusoid has the same samples as a `300` Hz tone up to phase."
     ],
-    "answer": "The task belongs in Sampling And Quantization when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Observed tone magnitude is `300` Hz.",
+    "check": "The original exceeds the Nyquist limit."
+  },
+  {
+    "id": "ex:02-rate-design",
+    "problem": "Choose a rate for content below `4` kHz.",
+    "setup": "Ideal theorem says more than `8` kHz.",
+    "steps": [
+      "The lower mathematical bound is `f_s>2B=8` kHz.",
+      "Real anti-alias filters need transition width.",
+      "A simplified safe choice is `10` kHz or higher."
+    ],
+    "answer": "Use more than `8` kHz; `10` kHz gives guard room.",
+    "check": "The theorem boundary is not an engineering margin."
+  },
+  {
+    "id": "ex:02-quantizer",
+    "problem": "Quantize `x=0.37` with `Delta=0.1` by nearest-level rounding.",
+    "setup": "Levels are multiples of `0.1`.",
+    "steps": [
+      "Nearest level is `0.4`.",
+      "Error is `0.4-0.37=0.03`.",
+      "The error magnitude is below `Delta/2=0.05`."
+    ],
+    "answer": "Quantized value `0.4`, error `0.03`.",
+    "check": "The bound assumes no overload."
   }
 ]

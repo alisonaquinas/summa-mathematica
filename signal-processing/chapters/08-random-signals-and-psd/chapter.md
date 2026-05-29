@@ -9,113 +9,127 @@ exports:
   - thm:signal-processing-random-signals-and-psd
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Signal Processing where random signals and psd is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+A random signal is a time-indexed family of random variables. Correlation and covariance describe second-order structure; PSD is frequency-domain power structure for suitable stationary processes.
 
-## Learning Targets
+## Objections
 
-- Use correlation as a load-bearing idea, not just as vocabulary.
-- Use covariance as a load-bearing idea, not just as vocabulary.
-- Use Wiener-Khinchin as a load-bearing idea, not just as vocabulary.
-- Build a worked example around correlation.
-- Explain when a problem involving random signals and psd should instead route to a prerequisite or continuation chapter.
+One objection says the topic is only vocabulary. Another says formulas can be used before hypotheses. A third says boundary cases can be repaired after the calculation.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/signal-processing-source-notes.md` and the local source family
-under `sources/signal-processing/` as the boundary map. It avoids copying restricted
-source prose.
+A signal-processing method is valid only after the signal model, system model, units, and failure mode are explicit.
 
-## Motivation
-
-The point of this chapter is to stop treating random signals and psd as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is correlation, covariance, and Wiener-Khinchin.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of correlation.
-Third, use covariance and Wiener-Khinchin to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Random Signals And PSD Core Object {#def:signal-processing-random-signals-and-psd}
-> The core object of this chapter is the structure that packages correlation, covariance, and Wiener-Khinchin
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> A random signal is a time-indexed family of random variables. Correlation and covariance describe second-order structure; PSD is frequency-domain power structure for suitable stationary processes.
 
 > [!thm] Random Signals And PSD Working Test {#thm:signal-processing-random-signals-and-psd}
-> A problem belongs in this chapter when its solution genuinely depends on
-> correlation, covariance, and Wiener-Khinchin. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A problem belongs in this chapter when the solution changes if one of the chapter targets is removed. The route is model, compute, verify, then state the design tradeoff or boundary case.
+> [!proof]
+> The test follows from dependency: load-bearing signal objects change admissible inputs, legal transformations, and interpretation of the answer.
 
-## Standard Workflow
+Source alignment: clean-room synthesis from `docs/signal-processing-source-notes.md` and the local `sources/signal-processing/` boundary map. Restricted source prose was not copied.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of correlation, covariance, and Wiener-Khinchin is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+### Load-Bearing Objects
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+> [!def] Correlation {#def:08-random-signals-and-psd:1}
+> `correlation` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Worked Example
+> [!def] Covariance {#def:08-random-signals-and-psd:2}
+> `covariance` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-> [!ex] First Routing Example {#ex:signal-processing-random-signals-and-psd}
-> Problem: Decide whether a sample task belongs to random signals and psd.
-> Setup: Compare the task against the targets correlation, covariance, and Wiener-Khinchin.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where correlation is visible.
-> 4. Try one boundary case where covariance fails or must be strengthened.
-> Answer: The task belongs here exactly when correlation, covariance, and Wiener-Khinchin control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!def] Wiener-Khinchin {#def:08-random-signals-and-psd:3}
+> `Wiener-Khinchin` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Proof And Computation Pattern
+### Theorem Shelf
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to correlation, and then use covariance as the first test. If the test
-passes, continue to Wiener-Khinchin. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!thm] Correlation Test {#thm:08-random-signals-and-psd:1}
+> A valid use of `correlation` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to correlation, verify the
-condition attached to covariance, and report the conclusion with the assumptions
-still attached.
+> [!thm] Covariance Test {#thm:08-random-signals-and-psd:2}
+> A valid use of `covariance` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-## Common Failure Modes
+> [!thm] Wiener-Khinchin Test {#thm:08-random-signals-and-psd:3}
+> A valid use of `Wiener-Khinchin` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-- Treating correlation as a label without checking its hypotheses.
-- Using covariance in a setting where the required structure has not been built.
-- Forgetting that Wiener-Khinchin may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+### Proof And Design Architecture
 
-## Worked Example Queue
+- Name the random process and stationarity assumption before computing PSD; separate ensemble expectation from one-record averages; use covariance when means matter.
+- Declare indexing, units, and finite-record convention.
+- Run one numeric trace to catch scaling or support errors.
+- State what would make the answer fail.
 
-1. A minimal concrete example where correlation is visible by direct inspection.
-2. A proof or derivation where covariance supplies the decisive step.
-3. A boundary example where Wiener-Khinchin forces a handoff or stronger hypothesis.
+## Worked Examples
 
-## Exercises
+> [!example] Find autocorrelation and PSD of zero-mean white noise variance `sigma^2`. {#ex:08-white-noise}
+> **Problem.** Find autocorrelation and PSD of zero-mean white noise variance `sigma^2`.
+>
+> **Setup.** Samples are uncorrelated with common variance.
+>
+> **Steps.**
+> 1. At lag `0`, `R_w[0]=sigma^2`.
+> 2. At nonzero lag, correlation is `0`.
+> 3. DTFT of `sigma^2 delta[k]` is constant `sigma^2`.
+>
+> **Answer.** `R_w[k]=sigma^2 delta[k]`; PSD is flat.
+>
+> **Check.** Flat PSD matches the word white.
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+> [!example] Compute autocorrelation of `A cos(omega0 n+Phi)` with uniform phase. {#ex:08-random-phase}
+> **Problem.** Compute autocorrelation of `A cos(omega0 n+Phi)` with uniform phase.
+>
+> **Setup.** Average over random phase.
+>
+> **Steps.**
+> 1. Mean is zero.
+> 2. Use product-to-sum on two cosine terms.
+> 3. The double-frequency phase term averages to zero.
+>
+> **Answer.** `R_x[k]=(A^2/2)cos(omega0 k)`.
+>
+> **Check.** Correlation depends only on lag.
 
-## Source Notes
+> [!example] How does LTI response `H` change PSD `S_x`? {#ex:08-filter-noise}
+> **Problem.** How does LTI response `H` change PSD `S_x`?
+>
+> **Setup.** Assume WSS input and stable LTI filter.
+>
+> **Steps.**
+> 1. Frequency response shapes each frequency component.
+> 2. PSD ignores output phase directly.
+> 3. Use `S_y=|H|^2 S_x`.
+>
+> **Answer.** Output PSD is input PSD times squared gain.
+>
+> **Check.** Low-pass filters reduce high-frequency noise power.
 
-- Primary index: `docs/signal-processing-source-notes.md`.
-- Source cache family: `sources/signal-processing/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+## Edge Cases And Repairs
+
+A periodogram from one finite record estimates PSD. It is not the PSD definition.
+
+## Verification Lab
+
+- Name the random process and stationarity assumption before computing PSD; separate ensemble expectation from one-record averages; use covariance when means matter.
+- Check normalization, units, and boundary convention.
+- Compare the answer with a nonexample.
+- Explain what design choice was made.
+
+## Practice Prompts
+
+- For zero-mean process, relate covariance and autocorrelation.
+- Why can nonzero mean distort autocorrelation?
+- Show white-noise PSD is flat.
+- Diagnose: uncorrelated samples imply Gaussian process.
+
+## Common Failure Mode
+
+The common failure is to apply a recognizable formula before proving the problem satisfies that formula's model. Repair it by writing model, units, hypotheses, computation, and boundary check in that order.
+
+## Replies
+
+To the first objection: vocabulary is not enough; the object must constrain the calculation. To the second: formulas inherit hypotheses. To the third: boundary cases are part of the answer.

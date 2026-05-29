@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:signal-processing-signal-processing-synthesis",
-    "problem": "Classify a starter task for Signal Processing Synthesis.",
-    "setup": "The task mentions time-frequency routing, noise workflow, continuation map.",
+    "id": "ex:11-noisy-tone",
+    "problem": "A finite record has a weak tone in noise. Which chapters are active?",
+    "setup": "Need infer frequency from noisy samples.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "Sampling checks rate and aliasing.",
+      "FFT chapter chooses window and estimator.",
+      "Random-signal and detection chapters state noise model and decision rule."
     ],
-    "answer": "The task belongs in Signal Processing Synthesis when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "Use sampling, FFT estimation, PSD, and detection.",
+    "check": "Largest FFT bin alone is not proof."
+  },
+  {
+    "id": "ex:11-smoother",
+    "problem": "Design a smoother while preserving step timing.",
+    "setup": "Noise reduction conflicts with transient preservation.",
+    "steps": [
+      "Signals/systems identifies causality and delay.",
+      "Filter design compares FIR and IIR.",
+      "Random-signals checks whether noise PSD supports low-pass smoothing."
+    ],
+    "answer": "A short symmetric FIR may work offline; causal low-delay design needs tradeoff.",
+    "check": "Destroying step timing fails the task."
+  },
+  {
+    "id": "ex:11-qam-errors",
+    "problem": "QAM symbols cluster after a band-limited channel.",
+    "setup": "Both modulation and filtering are active.",
+    "steps": [
+      "Modulation gives constellation decisions.",
+      "LTI filtering models channel distortion.",
+      "Estimation supplies equalizer logic if coefficients are unknown."
+    ],
+    "answer": "Route through modulation, filtering, and estimation.",
+    "check": "Changing thresholds alone cannot undo ISI."
   }
 ]

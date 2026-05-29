@@ -1,12 +1,58 @@
-[
-  {
-    "id": "exr:signal-processing-signals-and-systems-definition",
-    "prompt": "Write the central definition needed for Signals And Systems and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:signal-processing-signals-and-systems-routing",
-    "prompt": "Give one problem that belongs in Signals And Systems and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:01-signals-and-systems:1",
+      "difficulty": "routine",
+      "prompt": "Classify `u[n]-u[n-5]` by support, energy, and power.",
+      "originality_signature": "01-signals-and-systems-routine-clean-room-signal-processing",
+      "solution_anchor": "sol:01-signals-and-systems:1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:01-signals-and-systems:2",
+      "difficulty": "medium",
+      "prompt": "Give a causal nonlinear system.",
+      "originality_signature": "01-signals-and-systems-conceptual-clean-room-signal-processing",
+      "solution_anchor": "sol:01-signals-and-systems:2"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:01-signals-and-systems:3",
+      "difficulty": "medium",
+      "prompt": "Prove a nonzero bounded periodic discrete signal has infinite energy.",
+      "originality_signature": "01-signals-and-systems-derivation-clean-room-signal-processing",
+      "solution_anchor": "sol:01-signals-and-systems:3"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:01-signals-and-systems:4",
+      "difficulty": "challenge",
+      "prompt": "Diagnose: `T{x}[n]=x[-n]` is time invariant.",
+      "originality_signature": "01-signals-and-systems-error-diagnosis-clean-room-signal-processing",
+      "solution_anchor": "sol:01-signals-and-systems:4"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:01-signals-and-systems:1",
+      "exercise_anchor": "exr:01-signals-and-systems:1",
+      "solution": "Five nonzero samples, energy `5`, average power `0`."
+    },
+    {
+      "anchor": "sol:01-signals-and-systems:2",
+      "exercise_anchor": "exr:01-signals-and-systems:2",
+      "solution": "`T{x}[n]=x[n]^2` is causal and memoryless but nonlinear."
+    },
+    {
+      "anchor": "sol:01-signals-and-systems:3",
+      "exercise_anchor": "exr:01-signals-and-systems:3",
+      "solution": "Sum equal positive period energies over infinitely many periods."
+    },
+    {
+      "anchor": "sol:01-signals-and-systems:4",
+      "exercise_anchor": "exr:01-signals-and-systems:4",
+      "solution": "False. Shifting and time reversal do not commute."
+    }
+  ]
+}

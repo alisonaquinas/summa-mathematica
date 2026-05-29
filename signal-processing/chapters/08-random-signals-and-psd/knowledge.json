@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-random-signals-and-psd",
       "deps": []
+    },
+    {
+      "id": "def:08-random-signals-and-psd:1",
+      "deps": [
+        "def:signal-processing-random-signals-and-psd"
+      ]
+    },
+    {
+      "id": "def:08-random-signals-and-psd:2",
+      "deps": [
+        "def:signal-processing-random-signals-and-psd"
+      ]
+    },
+    {
+      "id": "def:08-random-signals-and-psd:3",
+      "deps": [
+        "def:signal-processing-random-signals-and-psd"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-random-signals-and-psd"
       ]
+    },
+    {
+      "id": "thm:08-random-signals-and-psd:1",
+      "deps": [
+        "def:signal-processing-random-signals-and-psd",
+        "def:08-random-signals-and-psd:1"
+      ]
+    },
+    {
+      "id": "thm:08-random-signals-and-psd:2",
+      "deps": [
+        "def:signal-processing-random-signals-and-psd",
+        "def:08-random-signals-and-psd:2"
+      ]
+    },
+    {
+      "id": "thm:08-random-signals-and-psd:3",
+      "deps": [
+        "def:signal-processing-random-signals-and-psd",
+        "def:08-random-signals-and-psd:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-random-signals-and-psd",
-    "thm:signal-processing-random-signals-and-psd"
+    "thm:signal-processing-random-signals-and-psd",
+    "def:08-random-signals-and-psd:1",
+    "def:08-random-signals-and-psd:2",
+    "def:08-random-signals-and-psd:3",
+    "thm:08-random-signals-and-psd:1",
+    "thm:08-random-signals-and-psd:2",
+    "thm:08-random-signals-and-psd:3"
   ]
 }

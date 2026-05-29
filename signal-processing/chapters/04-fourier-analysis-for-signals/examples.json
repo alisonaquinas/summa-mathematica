@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:signal-processing-fourier-analysis-for-signals",
-    "problem": "Classify a starter task for Fourier Analysis For Signals.",
-    "setup": "The task mentions DTFT, DFT, frequency response.",
+    "id": "ex:04-dtft",
+    "problem": "Find the DTFT of `a^n u[n]` for `|a|<1`.",
+    "setup": "Use the geometric series.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "`X(e^{j omega})=sum_{n=0}^infty (a e^{-j omega})^n`.",
+      "The series converges because `|a|<1`.",
+      "Sum gives `1/(1-a e^{-j omega})`."
     ],
-    "answer": "The task belongs in Fourier Analysis For Signals when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "`X(e^{j omega})=1/(1-a e^{-j omega})`.",
+    "check": "Same expression appears from z-transform on unit circle."
+  },
+  {
+    "id": "ex:04-dft-bin",
+    "problem": "DFT of `exp(j2pi 2n/8)` for `0<=n<8`.",
+    "setup": "Use unnormalized length-8 DFT.",
+    "steps": [
+      "`X[k]=sum exp(j2pi(2-k)n/8)`.",
+      "The root-of-unity sum is `8` at `k=2`.",
+      "It is zero at other integer bins."
+    ],
+    "answer": "`X[2]=8`, others zero.",
+    "check": "Off-bin tones leak."
+  },
+  {
+    "id": "ex:04-response",
+    "problem": "Evaluate `H(e^{j omega})` for `h=[1,-1]`.",
+    "setup": "`H=1-e^{-j omega}`.",
+    "steps": [
+      "Factor as `e^{-j omega/2}(e^{j omega/2}-e^{-j omega/2})`.",
+      "So `H=2j e^{-j omega/2}sin(omega/2)`.",
+      "Magnitude is `2|sin(omega/2)|`."
+    ],
+    "answer": "It is a high-pass difference filter.",
+    "check": "Gain at `omega=0` is zero."
   }
 ]

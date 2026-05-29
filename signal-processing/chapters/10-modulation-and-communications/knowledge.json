@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-modulation-and-communications",
       "deps": []
+    },
+    {
+      "id": "def:10-modulation-and-communications:1",
+      "deps": [
+        "def:signal-processing-modulation-and-communications"
+      ]
+    },
+    {
+      "id": "def:10-modulation-and-communications:2",
+      "deps": [
+        "def:signal-processing-modulation-and-communications"
+      ]
+    },
+    {
+      "id": "def:10-modulation-and-communications:3",
+      "deps": [
+        "def:signal-processing-modulation-and-communications"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-modulation-and-communications"
       ]
+    },
+    {
+      "id": "thm:10-modulation-and-communications:1",
+      "deps": [
+        "def:signal-processing-modulation-and-communications",
+        "def:10-modulation-and-communications:1"
+      ]
+    },
+    {
+      "id": "thm:10-modulation-and-communications:2",
+      "deps": [
+        "def:signal-processing-modulation-and-communications",
+        "def:10-modulation-and-communications:2"
+      ]
+    },
+    {
+      "id": "thm:10-modulation-and-communications:3",
+      "deps": [
+        "def:signal-processing-modulation-and-communications",
+        "def:10-modulation-and-communications:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-modulation-and-communications",
-    "thm:signal-processing-modulation-and-communications"
+    "thm:signal-processing-modulation-and-communications",
+    "def:10-modulation-and-communications:1",
+    "def:10-modulation-and-communications:2",
+    "def:10-modulation-and-communications:3",
+    "thm:10-modulation-and-communications:1",
+    "thm:10-modulation-and-communications:2",
+    "thm:10-modulation-and-communications:3"
   ]
 }

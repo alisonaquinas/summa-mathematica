@@ -9,113 +9,127 @@ exports:
   - thm:signal-processing-z-transform
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Signal Processing where z transform is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+The z-transform records exponential modes and convergence regions. A rational expression without its ROC is incomplete; the same formula can describe different time-sided sequences.
 
-## Learning Targets
+## Objections
 
-- Use system functions as a load-bearing idea, not just as vocabulary.
-- Use poles as a load-bearing idea, not just as vocabulary.
-- Use regions of convergence as a load-bearing idea, not just as vocabulary.
-- Build a worked example around system functions.
-- Explain when a problem involving z transform should instead route to a prerequisite or continuation chapter.
+One objection says the topic is only vocabulary. Another says formulas can be used before hypotheses. A third says boundary cases can be repaired after the calculation.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/signal-processing-source-notes.md` and the local source family
-under `sources/signal-processing/` as the boundary map. It avoids copying restricted
-source prose.
+A signal-processing method is valid only after the signal model, system model, units, and failure mode are explicit.
 
-## Motivation
-
-The point of this chapter is to stop treating z transform as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is system functions, poles, and regions of convergence.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of system functions.
-Third, use poles and regions of convergence to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Z Transform Core Object {#def:signal-processing-z-transform}
-> The core object of this chapter is the structure that packages system functions, poles, and regions of convergence
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> The z-transform records exponential modes and convergence regions. A rational expression without its ROC is incomplete; the same formula can describe different time-sided sequences.
 
 > [!thm] Z Transform Working Test {#thm:signal-processing-z-transform}
-> A problem belongs in this chapter when its solution genuinely depends on
-> system functions, poles, and regions of convergence. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A problem belongs in this chapter when the solution changes if one of the chapter targets is removed. The route is model, compute, verify, then state the design tradeoff or boundary case.
+> [!proof]
+> The test follows from dependency: load-bearing signal objects change admissible inputs, legal transformations, and interpretation of the answer.
 
-## Standard Workflow
+Source alignment: clean-room synthesis from `docs/signal-processing-source-notes.md` and the local `sources/signal-processing/` boundary map. Restricted source prose was not copied.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of system functions, poles, and regions of convergence is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+### Load-Bearing Objects
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+> [!def] System Functions {#def:05-z-transform:1}
+> `system functions` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Worked Example
+> [!def] Poles {#def:05-z-transform:2}
+> `poles` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-> [!ex] First Routing Example {#ex:signal-processing-z-transform}
-> Problem: Decide whether a sample task belongs to z transform.
-> Setup: Compare the task against the targets system functions, poles, and regions of convergence.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where system functions is visible.
-> 4. Try one boundary case where poles fails or must be strengthened.
-> Answer: The task belongs here exactly when system functions, poles, and regions of convergence control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!def] Regions Of Convergence {#def:05-z-transform:3}
+> `regions of convergence` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Proof And Computation Pattern
+### Theorem Shelf
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to system functions, and then use poles as the first test. If the test
-passes, continue to regions of convergence. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!thm] System Functions Test {#thm:05-z-transform:1}
+> A valid use of `system functions` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to system functions, verify the
-condition attached to poles, and report the conclusion with the assumptions
-still attached.
+> [!thm] Poles Test {#thm:05-z-transform:2}
+> A valid use of `poles` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-## Common Failure Modes
+> [!thm] Regions Of Convergence Test {#thm:05-z-transform:3}
+> A valid use of `regions of convergence` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-- Treating system functions as a label without checking its hypotheses.
-- Using poles in a setting where the required structure has not been built.
-- Forgetting that regions of convergence may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+### Proof And Design Architecture
 
-## Worked Example Queue
+- Compute algebra and ROC together; infer sidedness, causality, and stability from pole locations plus ROC; use DTFT only if the unit circle lies in the ROC.
+- Declare indexing, units, and finite-record convention.
+- Run one numeric trace to catch scaling or support errors.
+- State what would make the answer fail.
 
-1. A minimal concrete example where system functions is visible by direct inspection.
-2. A proof or derivation where poles supplies the decisive step.
-3. A boundary example where regions of convergence forces a handoff or stronger hypothesis.
+## Worked Examples
 
-## Exercises
+> [!example] Find z-transform of `a^n u[n]`. {#ex:05-roc}
+> **Problem.** Find z-transform of `a^n u[n]`.
+>
+> **Setup.** Use a geometric series in `a z^{-1}`.
+>
+> **Steps.**
+> 1. `X(z)=sum_{n=0}^infty (a z^{-1})^n`.
+> 2. Convergence requires `|a z^{-1}|<1`.
+> 3. Therefore ROC is `|z|>|a|`.
+>
+> **Answer.** `X(z)=1/(1-a z^{-1})`, ROC `|z|>|a|`.
+>
+> **Check.** Right-sided signals have outside-pole ROC.
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+> [!example] Is causal `1/(1-1.2z^{-1})` stable? {#ex:05-stability}
+> **Problem.** Is causal `1/(1-1.2z^{-1})` stable?
+>
+> **Setup.** Causal ROC lies outside pole radius.
+>
+> **Steps.**
+> 1. Pole is at `1.2`.
+> 2. Causal ROC is `|z|>1.2`.
+> 3. Unit circle is not in the ROC.
+>
+> **Answer.** Not stable.
+>
+> **Check.** Impulse response grows like `1.2^n u[n]`.
 
-## Source Notes
+> [!example] Find `H(z)` for `y[n]-0.5y[n-1]=x[n]`. {#ex:05-difference}
+> **Problem.** Find `H(z)` for `y[n]-0.5y[n-1]=x[n]`.
+>
+> **Setup.** Assume zero initial state.
+>
+> **Steps.**
+> 1. `Y-0.5z^{-1}Y=X`.
+> 2. Factor `Y(1-0.5z^{-1})=X`.
+> 3. Divide by `X`.
+>
+> **Answer.** `H(z)=1/(1-0.5z^{-1})`.
+>
+> **Check.** Causal ROC `|z|>0.5` is stable.
 
-- Primary index: `docs/signal-processing-source-notes.md`.
-- Source cache family: `sources/signal-processing/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+## Edge Cases And Repairs
+
+Pole-zero plots without ROC invite wrong stability and causality conclusions.
+
+## Verification Lab
+
+- Compute algebra and ROC together; infer sidedness, causality, and stability from pole locations plus ROC; use DTFT only if the unit circle lies in the ROC.
+- Check normalization, units, and boundary convention.
+- Compare the answer with a nonexample.
+- Explain what design choice was made.
+
+## Practice Prompts
+
+- Transform `(-0.3)^n u[n]`.
+- Why does unit circle inclusion matter?
+- Find `H(z)` for `y[n]=x[n]+0.25x[n-1]`.
+- Diagnose: poles inside unit circle always means stable.
+
+## Common Failure Mode
+
+The common failure is to apply a recognizable formula before proving the problem satisfies that formula's model. Repair it by writing model, units, hypotheses, computation, and boundary check in that order.
+
+## Replies
+
+To the first objection: vocabulary is not enough; the object must constrain the calculation. To the second: formulas inherit hypotheses. To the third: boundary cases are part of the answer.

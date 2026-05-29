@@ -1,12 +1,58 @@
-[
-  {
-    "id": "exr:signal-processing-fourier-analysis-for-signals-definition",
-    "prompt": "Write the central definition needed for Fourier Analysis For Signals and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:signal-processing-fourier-analysis-for-signals-routing",
-    "prompt": "Give one problem that belongs in Fourier Analysis For Signals and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:04-fourier-analysis-for-signals:1",
+      "difficulty": "routine",
+      "prompt": "Find DTFT of `delta[n]-delta[n-2]`.",
+      "originality_signature": "04-fourier-analysis-for-signals-routine-clean-room-signal-processing",
+      "solution_anchor": "sol:04-fourier-analysis-for-signals:1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:04-fourier-analysis-for-signals:2",
+      "difficulty": "medium",
+      "prompt": "Why does DFT imply circular assumptions?",
+      "originality_signature": "04-fourier-analysis-for-signals-conceptual-clean-room-signal-processing",
+      "solution_anchor": "sol:04-fourier-analysis-for-signals:2"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-fourier-analysis-for-signals:3",
+      "difficulty": "medium",
+      "prompt": "Prove the integer-bin DFT rule.",
+      "originality_signature": "04-fourier-analysis-for-signals-derivation-clean-room-signal-processing",
+      "solution_anchor": "sol:04-fourier-analysis-for-signals:3"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:04-fourier-analysis-for-signals:4",
+      "difficulty": "challenge",
+      "prompt": "Diagnose: a large DFT bin proves a true sinusoid at that bin.",
+      "originality_signature": "04-fourier-analysis-for-signals-error-diagnosis-clean-room-signal-processing",
+      "solution_anchor": "sol:04-fourier-analysis-for-signals:4"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:04-fourier-analysis-for-signals:1",
+      "exercise_anchor": "exr:04-fourier-analysis-for-signals:1",
+      "solution": "`1-e^{-j2omega}`."
+    },
+    {
+      "anchor": "sol:04-fourier-analysis-for-signals:2",
+      "exercise_anchor": "exr:04-fourier-analysis-for-signals:2",
+      "solution": "Its basis is periodic over length `N`, so shifts and convolution wrap."
+    },
+    {
+      "anchor": "sol:04-fourier-analysis-for-signals:3",
+      "exercise_anchor": "exr:04-fourier-analysis-for-signals:3",
+      "solution": "Use a finite geometric sum over roots of unity."
+    },
+    {
+      "anchor": "sol:04-fourier-analysis-for-signals:4",
+      "exercise_anchor": "exr:04-fourier-analysis-for-signals:4",
+      "solution": "False. Leakage, windows, transients, and nearby tones can create large bins."
+    }
+  ]
+}

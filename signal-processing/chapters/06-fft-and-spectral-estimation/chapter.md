@@ -9,113 +9,127 @@ exports:
   - thm:signal-processing-fft-and-spectral-estimation
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Signal Processing where fft and spectral estimation is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+FFT computes the DFT faster; it does not redefine the spectrum. Windowing changes leakage behavior, and periodograms are estimates with variance and scaling choices.
 
-## Learning Targets
+## Objections
 
-- Use FFT algorithms as a load-bearing idea, not just as vocabulary.
-- Use windowing as a load-bearing idea, not just as vocabulary.
-- Use periodogram as a load-bearing idea, not just as vocabulary.
-- Build a worked example around FFT algorithms.
-- Explain when a problem involving fft and spectral estimation should instead route to a prerequisite or continuation chapter.
+One objection says the topic is only vocabulary. Another says formulas can be used before hypotheses. A third says boundary cases can be repaired after the calculation.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/signal-processing-source-notes.md` and the local source family
-under `sources/signal-processing/` as the boundary map. It avoids copying restricted
-source prose.
+A signal-processing method is valid only after the signal model, system model, units, and failure mode are explicit.
 
-## Motivation
-
-The point of this chapter is to stop treating fft and spectral estimation as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is FFT algorithms, windowing, and periodogram.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of FFT algorithms.
-Third, use windowing and periodogram to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] FFT And Spectral Estimation Core Object {#def:signal-processing-fft-and-spectral-estimation}
-> The core object of this chapter is the structure that packages FFT algorithms, windowing, and periodogram
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> FFT computes the DFT faster; it does not redefine the spectrum. Windowing changes leakage behavior, and periodograms are estimates with variance and scaling choices.
 
 > [!thm] FFT And Spectral Estimation Working Test {#thm:signal-processing-fft-and-spectral-estimation}
-> A problem belongs in this chapter when its solution genuinely depends on
-> FFT algorithms, windowing, and periodogram. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A problem belongs in this chapter when the solution changes if one of the chapter targets is removed. The route is model, compute, verify, then state the design tradeoff or boundary case.
+> [!proof]
+> The test follows from dependency: load-bearing signal objects change admissible inputs, legal transformations, and interpretation of the answer.
 
-## Standard Workflow
+Source alignment: clean-room synthesis from `docs/signal-processing-source-notes.md` and the local `sources/signal-processing/` boundary map. Restricted source prose was not copied.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of FFT algorithms, windowing, and periodogram is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+### Load-Bearing Objects
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+> [!def] Fft Algorithms {#def:06-fft-and-spectral-estimation:1}
+> `FFT algorithms` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Worked Example
+> [!def] Windowing {#def:06-fft-and-spectral-estimation:2}
+> `windowing` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-> [!ex] First Routing Example {#ex:signal-processing-fft-and-spectral-estimation}
-> Problem: Decide whether a sample task belongs to fft and spectral estimation.
-> Setup: Compare the task against the targets FFT algorithms, windowing, and periodogram.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where FFT algorithms is visible.
-> 4. Try one boundary case where windowing fails or must be strengthened.
-> Answer: The task belongs here exactly when FFT algorithms, windowing, and periodogram control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!def] Periodogram {#def:06-fft-and-spectral-estimation:3}
+> `periodogram` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Proof And Computation Pattern
+### Theorem Shelf
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to FFT algorithms, and then use windowing as the first test. If the test
-passes, continue to periodogram. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!thm] Fft Algorithms Test {#thm:06-fft-and-spectral-estimation:1}
+> A valid use of `FFT algorithms` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to FFT algorithms, verify the
-condition attached to windowing, and report the conclusion with the assumptions
-still attached.
+> [!thm] Windowing Test {#thm:06-fft-and-spectral-estimation:2}
+> A valid use of `windowing` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-## Common Failure Modes
+> [!thm] Periodogram Test {#thm:06-fft-and-spectral-estimation:3}
+> A valid use of `periodogram` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-- Treating FFT algorithms as a label without checking its hypotheses.
-- Using windowing in a setting where the required structure has not been built.
-- Forgetting that periodogram may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+### Proof And Design Architecture
 
-## Worked Example Queue
+- Separate exact DFT computation from statistical spectrum estimation; choose record length, window, overlap, and scaling before interpreting peaks.
+- Declare indexing, units, and finite-record convention.
+- Run one numeric trace to catch scaling or support errors.
+- State what would make the answer fail.
 
-1. A minimal concrete example where FFT algorithms is visible by direct inspection.
-2. A proof or derivation where windowing supplies the decisive step.
-3. A boundary example where periodogram forces a handoff or stronger hypothesis.
+## Worked Examples
 
-## Exercises
+> [!example] Compute a length-4 DFT by even-odd splitting. {#ex:06-radix2}
+> **Problem.** Compute a length-4 DFT by even-odd splitting.
+>
+> **Setup.** Let input be `[x0,x1,x2,x3]`.
+>
+> **Steps.**
+> 1. `E0=x0+x2`, `E1=x0-x2`.
+> 2. `O0=x1+x3`, `O1=x1-x3`.
+> 3. Combine `X0=E0+O0`, `X2=E0-O0`, `X1=E1-jO1`, `X3=E1+jO1`.
+>
+> **Answer.** A four-point DFT is built from two two-point DFTs.
+>
+> **Check.** Only arithmetic changed, not the DFT meaning.
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+> [!example] Choose a window for a weak tone near a strong off-bin tone. {#ex:06-window-choice}
+> **Problem.** Choose a window for a weak tone near a strong off-bin tone.
+>
+> **Setup.** Leakage from the strong tone can hide the weak tone.
+>
+> **Steps.**
+> 1. Rectangular windows have narrow main lobes but high side lobes.
+> 2. Hann windows widen the main lobe but lower side lobes.
+> 3. If leakage masking dominates, side-lobe reduction can matter more.
+>
+> **Answer.** Use a Hann-like taper as first repair.
+>
+> **Check.** Very close tones may instead be limited by main-lobe width.
 
-## Source Notes
+> [!example] Form a basic periodogram from windowed samples. {#ex:06-periodogram}
+> **Problem.** Form a basic periodogram from windowed samples.
+>
+> **Setup.** Let `v[n]=w[n]x[n]`.
+>
+> **Steps.**
+> 1. Compute the DFT `V[k]` of `v`.
+> 2. Square magnitudes `|V[k]|^2`.
+> 3. Scale by a stated convention, often using `sum w[n]^2`.
+>
+> **Answer.** A periodogram is a scaled squared-magnitude DFT.
+>
+> **Check.** Without scale convention, values are not comparable.
 
-- Primary index: `docs/signal-processing-source-notes.md`.
-- Source cache family: `sources/signal-processing/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+## Edge Cases And Repairs
+
+Zero padding can make peaks easier to locate visually, but it does not create new measured time support.
+
+## Verification Lab
+
+- Separate exact DFT computation from statistical spectrum estimation; choose record length, window, overlap, and scaling before interpreting peaks.
+- Check normalization, units, and boundary convention.
+- Compare the answer with a nonexample.
+- Explain what design choice was made.
+
+## Practice Prompts
+
+- Write the length-2 DFT of `[a,b]`.
+- Why does FFT not improve resolution by itself?
+- Derive radix-2 even-odd DFT splitting.
+- Diagnose: zero padding doubles data information.
+
+## Common Failure Mode
+
+The common failure is to apply a recognizable formula before proving the problem satisfies that formula's model. Repair it by writing model, units, hypotheses, computation, and boundary check in that order.
+
+## Replies
+
+To the first objection: vocabulary is not enough; the object must constrain the calculation. To the second: formulas inherit hypotheses. To the third: boundary cases are part of the answer.

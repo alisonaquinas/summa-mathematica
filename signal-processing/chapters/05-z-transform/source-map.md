@@ -5,12 +5,18 @@
 - `docs/signal-processing-source-notes.md`
 - `sources/signal-processing/`
 
-## Draft Coverage
+## Replacement Coverage
 
-- `system functions` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
-- `poles` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
-- `regions of convergence` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
+- `system functions` is taught through clean-room explanation, worked traces, and design checks aligned to source notes.
+- `poles` is taught through clean-room explanation, worked traces, and design checks aligned to source notes.
+- `regions of convergence` is taught through clean-room explanation, worked traces, and design checks aligned to source notes.
+
+## Worked Artifacts
+
+- `ex:05-roc`: Find z-transform of `a^n u[n]`.
+- `ex:05-stability`: Is causal `1/(1-1.2z^{-1})` stable?
+- `ex:05-difference`: Find `H(z)` for `y[n]-0.5y[n-1]=x[n]`.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. This chapter uses clean-room synthesis, original numeric traces, and repo-derived routing. Restricted source prose was not copied.

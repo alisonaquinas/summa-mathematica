@@ -9,113 +9,127 @@ exports:
   - thm:signal-processing-modulation-and-communications
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Signal Processing where modulation and communications is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Modulation maps bits to signal points or waveforms. PAM varies amplitude on one axis, PSK varies phase on a circle, and QAM uses in-phase and quadrature dimensions.
 
-## Learning Targets
+## Objections
 
-- Use PAM as a load-bearing idea, not just as vocabulary.
-- Use PSK as a load-bearing idea, not just as vocabulary.
-- Use QAM as a load-bearing idea, not just as vocabulary.
-- Build a worked example around PAM.
-- Explain when a problem involving modulation and communications should instead route to a prerequisite or continuation chapter.
+One objection says the topic is only vocabulary. Another says formulas can be used before hypotheses. A third says boundary cases can be repaired after the calculation.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/signal-processing-source-notes.md` and the local source family
-under `sources/signal-processing/` as the boundary map. It avoids copying restricted
-source prose.
+A signal-processing method is valid only after the signal model, system model, units, and failure mode are explicit.
 
-## Motivation
-
-The point of this chapter is to stop treating modulation and communications as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is PAM, PSK, and QAM.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of PAM.
-Third, use PSK and QAM to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] Modulation And Communications Core Object {#def:signal-processing-modulation-and-communications}
-> The core object of this chapter is the structure that packages PAM, PSK, and QAM
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> Modulation maps bits to signal points or waveforms. PAM varies amplitude on one axis, PSK varies phase on a circle, and QAM uses in-phase and quadrature dimensions.
 
 > [!thm] Modulation And Communications Working Test {#thm:signal-processing-modulation-and-communications}
-> A problem belongs in this chapter when its solution genuinely depends on
-> PAM, PSK, and QAM. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A problem belongs in this chapter when the solution changes if one of the chapter targets is removed. The route is model, compute, verify, then state the design tradeoff or boundary case.
+> [!proof]
+> The test follows from dependency: load-bearing signal objects change admissible inputs, legal transformations, and interpretation of the answer.
 
-## Standard Workflow
+Source alignment: clean-room synthesis from `docs/signal-processing-source-notes.md` and the local `sources/signal-processing/` boundary map. Restricted source prose was not copied.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of PAM, PSK, and QAM is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+### Load-Bearing Objects
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+> [!def] Pam {#def:10-modulation-and-communications:1}
+> `PAM` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Worked Example
+> [!def] Psk {#def:10-modulation-and-communications:2}
+> `PSK` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-> [!ex] First Routing Example {#ex:signal-processing-modulation-and-communications}
-> Problem: Decide whether a sample task belongs to modulation and communications.
-> Setup: Compare the task against the targets PAM, PSK, and QAM.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where PAM is visible.
-> 4. Try one boundary case where PSK fails or must be strengthened.
-> Answer: The task belongs here exactly when PAM, PSK, and QAM control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!def] Qam {#def:10-modulation-and-communications:3}
+> `QAM` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Proof And Computation Pattern
+### Theorem Shelf
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to PAM, and then use PSK as the first test. If the test
-passes, continue to QAM. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!thm] Pam Test {#thm:10-modulation-and-communications:1}
+> A valid use of `PAM` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to PAM, verify the
-condition attached to PSK, and report the conclusion with the assumptions
-still attached.
+> [!thm] Psk Test {#thm:10-modulation-and-communications:2}
+> A valid use of `PSK` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-## Common Failure Modes
+> [!thm] Qam Test {#thm:10-modulation-and-communications:3}
+> A valid use of `QAM` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-- Treating PAM as a label without checking its hypotheses.
-- Using PSK in a setting where the required structure has not been built.
-- Forgetting that QAM may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+### Proof And Design Architecture
 
-## Worked Example Queue
+- Separate waveform, constellation, pulse shape, channel, and receiver; normalize energy before comparing constellations; decide symbols after matched filtering and timing recovery.
+- Declare indexing, units, and finite-record convention.
+- Run one numeric trace to catch scaling or support errors.
+- State what would make the answer fail.
 
-1. A minimal concrete example where PAM is visible by direct inspection.
-2. A proof or derivation where PSK supplies the decisive step.
-3. A boundary example where QAM forces a handoff or stronger hypothesis.
+## Worked Examples
 
-## Exercises
+> [!example] Decode `r=0.2` for 4-PAM `{-3,-1,1,3}`. {#ex:10-pam}
+> **Problem.** Decode `r=0.2` for 4-PAM `{-3,-1,1,3}`.
+>
+> **Setup.** Assume equal priors and AWGN.
+>
+> **Steps.**
+> 1. Distances are `3.2`, `1.2`, `0.8`, `2.8`.
+> 2. Nearest level is `1`.
+> 3. Thresholds are `-2`, `0`, `2`.
+>
+> **Answer.** Decide symbol `1`.
+>
+> **Check.** `0.2` lies between `0` and `2`.
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+> [!example] Decode QPSK point `0.7+0.4j` by quadrant. {#ex:10-qpsk}
+> **Problem.** Decode QPSK point `0.7+0.4j` by quadrant.
+>
+> **Setup.** Assume ideal carrier phase.
+>
+> **Steps.**
+> 1. Real part is positive.
+> 2. Imaginary part is positive.
+> 3. Choose first-quadrant symbol.
+>
+> **Answer.** Positive-I, positive-Q symbol.
+>
+> **Check.** Carrier phase error would break this rule.
 
-## Source Notes
+> [!example] Find one-axis thresholds for 16-QAM levels `{-3,-1,1,3}`. {#ex:10-qam}
+> **Problem.** Find one-axis thresholds for 16-QAM levels `{-3,-1,1,3}`.
+>
+> **Setup.** Each axis is 4-PAM.
+>
+> **Steps.**
+> 1. Midpoint of `-3` and `-1` is `-2`.
+> 2. Midpoint of `-1` and `1` is `0`.
+> 3. Midpoint of `1` and `3` is `2`.
+>
+> **Answer.** Axis thresholds are `-2`, `0`, `2`.
+>
+> **Check.** Rectangular AWGN model makes axes separable.
 
-- Primary index: `docs/signal-processing-source-notes.md`.
-- Source cache family: `sources/signal-processing/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+## Edge Cases And Repairs
+
+A constellation diagram omits synchronization, pulse shaping, equalization, coding, and bandwidth constraints.
+
+## Verification Lab
+
+- Separate waveform, constellation, pulse shape, channel, and receiver; normalize energy before comparing constellations; decide symbols after matched filtering and timing recovery.
+- Check normalization, units, and boundary convention.
+- Compare the answer with a nonexample.
+- Explain what design choice was made.
+
+## Practice Prompts
+
+- Decode 2-PAM `{-1,1}` for `r=-0.3`.
+- Why can QAM carry more bits per symbol than BPSK?
+- Derive 4-PAM thresholds for `{-3,-1,1,3}`.
+- Diagnose: increasing constellation size always improves communication.
+
+## Common Failure Mode
+
+The common failure is to apply a recognizable formula before proving the problem satisfies that formula's model. Repair it by writing model, units, hypotheses, computation, and boundary check in that order.
+
+## Replies
+
+To the first objection: vocabulary is not enough; the object must constrain the calculation. To the second: formulas inherit hypotheses. To the third: boundary cases are part of the answer.

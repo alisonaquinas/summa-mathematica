@@ -5,12 +5,18 @@
 - `docs/signal-processing-source-notes.md`
 - `sources/signal-processing/`
 
-## Draft Coverage
+## Replacement Coverage
 
-- `FIR windows` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
-- `IIR transforms` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
-- `filter specs` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
+- `FIR windows` is taught through clean-room explanation, worked traces, and design checks aligned to source notes.
+- `IIR transforms` is taught through clean-room explanation, worked traces, and design checks aligned to source notes.
+- `filter specs` is taught through clean-room explanation, worked traces, and design checks aligned to source notes.
+
+## Worked Artifacts
+
+- `ex:07-moving-average`: Analyze `h=[1/3,1/3,1/3]`.
+- `ex:07-choice`: Choose FIR or IIR for audio equalization where phase matters.
+- `ex:07-poles`: Check stability of `1/(1-0.7z^{-1}+0.1z^{-2})`.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. This chapter uses clean-room synthesis, original numeric traces, and repo-derived routing. Restricted source prose was not copied.

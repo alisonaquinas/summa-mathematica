@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-fourier-analysis-for-signals",
       "deps": []
+    },
+    {
+      "id": "def:04-fourier-analysis-for-signals:1",
+      "deps": [
+        "def:signal-processing-fourier-analysis-for-signals"
+      ]
+    },
+    {
+      "id": "def:04-fourier-analysis-for-signals:2",
+      "deps": [
+        "def:signal-processing-fourier-analysis-for-signals"
+      ]
+    },
+    {
+      "id": "def:04-fourier-analysis-for-signals:3",
+      "deps": [
+        "def:signal-processing-fourier-analysis-for-signals"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-fourier-analysis-for-signals"
       ]
+    },
+    {
+      "id": "thm:04-fourier-analysis-for-signals:1",
+      "deps": [
+        "def:signal-processing-fourier-analysis-for-signals",
+        "def:04-fourier-analysis-for-signals:1"
+      ]
+    },
+    {
+      "id": "thm:04-fourier-analysis-for-signals:2",
+      "deps": [
+        "def:signal-processing-fourier-analysis-for-signals",
+        "def:04-fourier-analysis-for-signals:2"
+      ]
+    },
+    {
+      "id": "thm:04-fourier-analysis-for-signals:3",
+      "deps": [
+        "def:signal-processing-fourier-analysis-for-signals",
+        "def:04-fourier-analysis-for-signals:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-fourier-analysis-for-signals",
-    "thm:signal-processing-fourier-analysis-for-signals"
+    "thm:signal-processing-fourier-analysis-for-signals",
+    "def:04-fourier-analysis-for-signals:1",
+    "def:04-fourier-analysis-for-signals:2",
+    "def:04-fourier-analysis-for-signals:3",
+    "thm:04-fourier-analysis-for-signals:1",
+    "thm:04-fourier-analysis-for-signals:2",
+    "thm:04-fourier-analysis-for-signals:3"
   ]
 }

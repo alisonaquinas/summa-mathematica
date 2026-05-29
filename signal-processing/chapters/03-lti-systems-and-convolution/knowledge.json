@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-lti-systems-and-convolution",
       "deps": []
+    },
+    {
+      "id": "def:03-lti-systems-and-convolution:1",
+      "deps": [
+        "def:signal-processing-lti-systems-and-convolution"
+      ]
+    },
+    {
+      "id": "def:03-lti-systems-and-convolution:2",
+      "deps": [
+        "def:signal-processing-lti-systems-and-convolution"
+      ]
+    },
+    {
+      "id": "def:03-lti-systems-and-convolution:3",
+      "deps": [
+        "def:signal-processing-lti-systems-and-convolution"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-lti-systems-and-convolution"
       ]
+    },
+    {
+      "id": "thm:03-lti-systems-and-convolution:1",
+      "deps": [
+        "def:signal-processing-lti-systems-and-convolution",
+        "def:03-lti-systems-and-convolution:1"
+      ]
+    },
+    {
+      "id": "thm:03-lti-systems-and-convolution:2",
+      "deps": [
+        "def:signal-processing-lti-systems-and-convolution",
+        "def:03-lti-systems-and-convolution:2"
+      ]
+    },
+    {
+      "id": "thm:03-lti-systems-and-convolution:3",
+      "deps": [
+        "def:signal-processing-lti-systems-and-convolution",
+        "def:03-lti-systems-and-convolution:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-lti-systems-and-convolution",
-    "thm:signal-processing-lti-systems-and-convolution"
+    "thm:signal-processing-lti-systems-and-convolution",
+    "def:03-lti-systems-and-convolution:1",
+    "def:03-lti-systems-and-convolution:2",
+    "def:03-lti-systems-and-convolution:3",
+    "thm:03-lti-systems-and-convolution:1",
+    "thm:03-lti-systems-and-convolution:2",
+    "thm:03-lti-systems-and-convolution:3"
   ]
 }

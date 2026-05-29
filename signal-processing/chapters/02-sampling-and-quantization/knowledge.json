@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-sampling-and-quantization",
       "deps": []
+    },
+    {
+      "id": "def:02-sampling-and-quantization:1",
+      "deps": [
+        "def:signal-processing-sampling-and-quantization"
+      ]
+    },
+    {
+      "id": "def:02-sampling-and-quantization:2",
+      "deps": [
+        "def:signal-processing-sampling-and-quantization"
+      ]
+    },
+    {
+      "id": "def:02-sampling-and-quantization:3",
+      "deps": [
+        "def:signal-processing-sampling-and-quantization"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-sampling-and-quantization"
       ]
+    },
+    {
+      "id": "thm:02-sampling-and-quantization:1",
+      "deps": [
+        "def:signal-processing-sampling-and-quantization",
+        "def:02-sampling-and-quantization:1"
+      ]
+    },
+    {
+      "id": "thm:02-sampling-and-quantization:2",
+      "deps": [
+        "def:signal-processing-sampling-and-quantization",
+        "def:02-sampling-and-quantization:2"
+      ]
+    },
+    {
+      "id": "thm:02-sampling-and-quantization:3",
+      "deps": [
+        "def:signal-processing-sampling-and-quantization",
+        "def:02-sampling-and-quantization:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-sampling-and-quantization",
-    "thm:signal-processing-sampling-and-quantization"
+    "thm:signal-processing-sampling-and-quantization",
+    "def:02-sampling-and-quantization:1",
+    "def:02-sampling-and-quantization:2",
+    "def:02-sampling-and-quantization:3",
+    "thm:02-sampling-and-quantization:1",
+    "thm:02-sampling-and-quantization:2",
+    "thm:02-sampling-and-quantization:3"
   ]
 }

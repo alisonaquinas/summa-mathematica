@@ -9,113 +9,127 @@ exports:
   - thm:signal-processing-lti-systems-and-convolution
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Signal Processing where lti systems and convolution is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+For an LTI system, the impulse response `h[n]=T{delta[n]}` determines the zero-state output by convolution. Stability and causality become properties of `h`.
 
-## Learning Targets
+## Objections
 
-- Use impulse response as a load-bearing idea, not just as vocabulary.
-- Use convolution as a load-bearing idea, not just as vocabulary.
-- Use stability as a load-bearing idea, not just as vocabulary.
-- Build a worked example around impulse response.
-- Explain when a problem involving lti systems and convolution should instead route to a prerequisite or continuation chapter.
+One objection says the topic is only vocabulary. Another says formulas can be used before hypotheses. A third says boundary cases can be repaired after the calculation.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/signal-processing-source-notes.md` and the local source family
-under `sources/signal-processing/` as the boundary map. It avoids copying restricted
-source prose.
+A signal-processing method is valid only after the signal model, system model, units, and failure mode are explicit.
 
-## Motivation
-
-The point of this chapter is to stop treating lti systems and convolution as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is impulse response, convolution, and stability.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of impulse response.
-Third, use convolution and stability to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] LTI Systems And Convolution Core Object {#def:signal-processing-lti-systems-and-convolution}
-> The core object of this chapter is the structure that packages impulse response, convolution, and stability
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> For an LTI system, the impulse response `h[n]=T{delta[n]}` determines the zero-state output by convolution. Stability and causality become properties of `h`.
 
 > [!thm] LTI Systems And Convolution Working Test {#thm:signal-processing-lti-systems-and-convolution}
-> A problem belongs in this chapter when its solution genuinely depends on
-> impulse response, convolution, and stability. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A problem belongs in this chapter when the solution changes if one of the chapter targets is removed. The route is model, compute, verify, then state the design tradeoff or boundary case.
+> [!proof]
+> The test follows from dependency: load-bearing signal objects change admissible inputs, legal transformations, and interpretation of the answer.
 
-## Standard Workflow
+Source alignment: clean-room synthesis from `docs/signal-processing-source-notes.md` and the local `sources/signal-processing/` boundary map. Restricted source prose was not copied.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of impulse response, convolution, and stability is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+### Load-Bearing Objects
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+> [!def] Impulse Response {#def:03-lti-systems-and-convolution:1}
+> `impulse response` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Worked Example
+> [!def] Convolution {#def:03-lti-systems-and-convolution:2}
+> `convolution` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-> [!ex] First Routing Example {#ex:signal-processing-lti-systems-and-convolution}
-> Problem: Decide whether a sample task belongs to lti systems and convolution.
-> Setup: Compare the task against the targets impulse response, convolution, and stability.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where impulse response is visible.
-> 4. Try one boundary case where convolution fails or must be strengthened.
-> Answer: The task belongs here exactly when impulse response, convolution, and stability control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!def] Stability {#def:03-lti-systems-and-convolution:3}
+> `stability` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Proof And Computation Pattern
+### Theorem Shelf
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to impulse response, and then use convolution as the first test. If the test
-passes, continue to stability. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!thm] Impulse Response Test {#thm:03-lti-systems-and-convolution:1}
+> A valid use of `impulse response` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to impulse response, verify the
-condition attached to convolution, and report the conclusion with the assumptions
-still attached.
+> [!thm] Convolution Test {#thm:03-lti-systems-and-convolution:2}
+> A valid use of `convolution` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-## Common Failure Modes
+> [!thm] Stability Test {#thm:03-lti-systems-and-convolution:3}
+> A valid use of `stability` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-- Treating impulse response as a label without checking its hypotheses.
-- Using convolution in a setting where the required structure has not been built.
-- Forgetting that stability may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+### Proof And Design Architecture
 
-## Worked Example Queue
+- Prove LTI first, write convolution support and indexing, then check absolute summability for BIBO stability.
+- Declare indexing, units, and finite-record convention.
+- Run one numeric trace to catch scaling or support errors.
+- State what would make the answer fail.
 
-1. A minimal concrete example where impulse response is visible by direct inspection.
-2. A proof or derivation where convolution supplies the decisive step.
-3. A boundary example where stability forces a handoff or stronger hypothesis.
+## Worked Examples
 
-## Exercises
+> [!example] Compute `[1,2,1]*[1,-1]`, both starting at `0`. {#ex:03-convolution}
+> **Problem.** Compute `[1,2,1]*[1,-1]`, both starting at `0`.
+>
+> **Setup.** Full support is indices `0` through `3`.
+>
+> **Steps.**
+> 1. `y[0]=1`.
+> 2. `y[1]=2-1=1`.
+> 3. `y[2]=1-2=-1`, and `y[3]=-1`.
+>
+> **Answer.** `[1,1,-1,-1]`.
+>
+> **Check.** Length is `3+2-1=4`.
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+> [!example] Filter `[4,6,8]` by `h=[1/2,1/2]`. {#ex:03-moving-average}
+> **Problem.** Filter `[4,6,8]` by `h=[1/2,1/2]`.
+>
+> **Setup.** Use zero outside the finite record.
+>
+> **Steps.**
+> 1. `y[0]=2`.
+> 2. `y[1]=3+2=5`.
+> 3. `y[2]=4+3=7`, `y[3]=4`.
+>
+> **Answer.** Full output is `[2,5,7,4]`.
+>
+> **Check.** Same-length output needs a boundary convention.
 
-## Source Notes
+> [!example] Check `h[n]=0.8^n u[n]` for stability. {#ex:03-stability}
+> **Problem.** Check `h[n]=0.8^n u[n]` for stability.
+>
+> **Setup.** Use the LTI BIBO criterion.
+>
+> **Steps.**
+> 1. `sum |h[n]|=sum_{n=0}^infty 0.8^n`.
+> 2. The sum is `5`.
+> 3. Absolute summability holds.
+>
+> **Answer.** The system is stable and causal.
+>
+> **Check.** `1.1^n u[n]` would be causal but unstable.
 
-- Primary index: `docs/signal-processing-source-notes.md`.
-- Source cache family: `sources/signal-processing/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+## Edge Cases And Repairs
+
+Difference equations need initial-state conventions. Zero-state behavior is convolution; nonzero initial state adds a transient.
+
+## Verification Lab
+
+- Prove LTI first, write convolution support and indexing, then check absolute summability for BIBO stability.
+- Check normalization, units, and boundary convention.
+- Compare the answer with a nonexample.
+- Explain what design choice was made.
+
+## Practice Prompts
+
+- Compute `[1,0,2]*[1,1]`.
+- State the causal LTI impulse-response test.
+- Derive convolution from impulse expansion.
+- Diagnose: every decaying impulse response is stable.
+
+## Common Failure Mode
+
+The common failure is to apply a recognizable formula before proving the problem satisfies that formula's model. Repair it by writing model, units, hypotheses, computation, and boundary check in that order.
+
+## Replies
+
+To the first objection: vocabulary is not enough; the object must constrain the calculation. To the second: formulas inherit hypotheses. To the third: boundary cases are part of the answer.

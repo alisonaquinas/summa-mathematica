@@ -1,12 +1,58 @@
-[
-  {
-    "id": "exr:signal-processing-fft-and-spectral-estimation-definition",
-    "prompt": "Write the central definition needed for FFT And Spectral Estimation and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:signal-processing-fft-and-spectral-estimation-routing",
-    "prompt": "Give one problem that belongs in FFT And Spectral Estimation and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:06-fft-and-spectral-estimation:1",
+      "difficulty": "routine",
+      "prompt": "Write the length-2 DFT of `[a,b]`.",
+      "originality_signature": "06-fft-and-spectral-estimation-routine-clean-room-signal-processing",
+      "solution_anchor": "sol:06-fft-and-spectral-estimation:1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:06-fft-and-spectral-estimation:2",
+      "difficulty": "medium",
+      "prompt": "Why does FFT not improve resolution by itself?",
+      "originality_signature": "06-fft-and-spectral-estimation-conceptual-clean-room-signal-processing",
+      "solution_anchor": "sol:06-fft-and-spectral-estimation:2"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:06-fft-and-spectral-estimation:3",
+      "difficulty": "medium",
+      "prompt": "Derive radix-2 even-odd DFT splitting.",
+      "originality_signature": "06-fft-and-spectral-estimation-derivation-clean-room-signal-processing",
+      "solution_anchor": "sol:06-fft-and-spectral-estimation:3"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:06-fft-and-spectral-estimation:4",
+      "difficulty": "challenge",
+      "prompt": "Diagnose: zero padding doubles data information.",
+      "originality_signature": "06-fft-and-spectral-estimation-error-diagnosis-clean-room-signal-processing",
+      "solution_anchor": "sol:06-fft-and-spectral-estimation:4"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:06-fft-and-spectral-estimation:1",
+      "exercise_anchor": "exr:06-fft-and-spectral-estimation:1",
+      "solution": "`[a+b,a-b]`."
+    },
+    {
+      "anchor": "sol:06-fft-and-spectral-estimation:2",
+      "exercise_anchor": "exr:06-fft-and-spectral-estimation:2",
+      "solution": "It computes the same DFT faster; resolution comes from observation time and windowing."
+    },
+    {
+      "anchor": "sol:06-fft-and-spectral-estimation:3",
+      "exercise_anchor": "exr:06-fft-and-spectral-estimation:3",
+      "solution": "Separate even and odd sample indices and factor the twiddle term."
+    },
+    {
+      "anchor": "sol:06-fft-and-spectral-estimation:4",
+      "exercise_anchor": "exr:06-fft-and-spectral-estimation:4",
+      "solution": "False. It interpolates samples of the same windowed-record spectrum."
+    }
+  ]
+}

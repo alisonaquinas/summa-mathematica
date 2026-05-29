@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:signal-processing-z-transform",
-    "problem": "Classify a starter task for Z Transform.",
-    "setup": "The task mentions system functions, poles, regions of convergence.",
+    "id": "ex:05-roc",
+    "problem": "Find z-transform of `a^n u[n]`.",
+    "setup": "Use a geometric series in `a z^{-1}`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "`X(z)=sum_{n=0}^infty (a z^{-1})^n`.",
+      "Convergence requires `|a z^{-1}|<1`.",
+      "Therefore ROC is `|z|>|a|`."
     ],
-    "answer": "The task belongs in Z Transform when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "`X(z)=1/(1-a z^{-1})`, ROC `|z|>|a|`.",
+    "check": "Right-sided signals have outside-pole ROC."
+  },
+  {
+    "id": "ex:05-stability",
+    "problem": "Is causal `1/(1-1.2z^{-1})` stable?",
+    "setup": "Causal ROC lies outside pole radius.",
+    "steps": [
+      "Pole is at `1.2`.",
+      "Causal ROC is `|z|>1.2`.",
+      "Unit circle is not in the ROC."
+    ],
+    "answer": "Not stable.",
+    "check": "Impulse response grows like `1.2^n u[n]`."
+  },
+  {
+    "id": "ex:05-difference",
+    "problem": "Find `H(z)` for `y[n]-0.5y[n-1]=x[n]`.",
+    "setup": "Assume zero initial state.",
+    "steps": [
+      "`Y-0.5z^{-1}Y=X`.",
+      "Factor `Y(1-0.5z^{-1})=X`.",
+      "Divide by `X`."
+    ],
+    "answer": "`H(z)=1/(1-0.5z^{-1})`.",
+    "check": "Causal ROC `|z|>0.5` is stable."
   }
 ]

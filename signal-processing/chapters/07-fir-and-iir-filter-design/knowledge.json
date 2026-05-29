@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-fir-and-iir-filter-design",
       "deps": []
+    },
+    {
+      "id": "def:07-fir-and-iir-filter-design:1",
+      "deps": [
+        "def:signal-processing-fir-and-iir-filter-design"
+      ]
+    },
+    {
+      "id": "def:07-fir-and-iir-filter-design:2",
+      "deps": [
+        "def:signal-processing-fir-and-iir-filter-design"
+      ]
+    },
+    {
+      "id": "def:07-fir-and-iir-filter-design:3",
+      "deps": [
+        "def:signal-processing-fir-and-iir-filter-design"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-fir-and-iir-filter-design"
       ]
+    },
+    {
+      "id": "thm:07-fir-and-iir-filter-design:1",
+      "deps": [
+        "def:signal-processing-fir-and-iir-filter-design",
+        "def:07-fir-and-iir-filter-design:1"
+      ]
+    },
+    {
+      "id": "thm:07-fir-and-iir-filter-design:2",
+      "deps": [
+        "def:signal-processing-fir-and-iir-filter-design",
+        "def:07-fir-and-iir-filter-design:2"
+      ]
+    },
+    {
+      "id": "thm:07-fir-and-iir-filter-design:3",
+      "deps": [
+        "def:signal-processing-fir-and-iir-filter-design",
+        "def:07-fir-and-iir-filter-design:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-fir-and-iir-filter-design",
-    "thm:signal-processing-fir-and-iir-filter-design"
+    "thm:signal-processing-fir-and-iir-filter-design",
+    "def:07-fir-and-iir-filter-design:1",
+    "def:07-fir-and-iir-filter-design:2",
+    "def:07-fir-and-iir-filter-design:3",
+    "thm:07-fir-and-iir-filter-design:1",
+    "thm:07-fir-and-iir-filter-design:2",
+    "thm:07-fir-and-iir-filter-design:3"
   ]
 }

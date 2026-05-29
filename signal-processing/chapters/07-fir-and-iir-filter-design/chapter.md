@@ -9,113 +9,127 @@ exports:
   - thm:signal-processing-fir-and-iir-filter-design
 ---
 
-<!-- markdownlint-disable MD028 -->
+<!-- markdownlint-disable MD028 MD029 -->
 
 ## Question
 
-How to recognize the part of Signal Processing where fir and iir filter design is the
-right organizing language, and how to move from definitions to a usable proof or
-calculation route.
+Filter design turns passband, stopband, ripple, attenuation, transition width, phase, delay, and implementation constraints into coefficients. FIR and IIR designs trade stability, phase, order, and cost.
 
-## Learning Targets
+## Objections
 
-- Use FIR windows as a load-bearing idea, not just as vocabulary.
-- Use IIR transforms as a load-bearing idea, not just as vocabulary.
-- Use filter specs as a load-bearing idea, not just as vocabulary.
-- Build a worked example around FIR windows.
-- Explain when a problem involving fir and iir filter design should instead route to a prerequisite or continuation chapter.
+One objection says the topic is only vocabulary. Another says formulas can be used before hypotheses. A third says boundary cases can be repaired after the calculation.
 
-## Prerequisites
+## On The Contrary
 
-This chapter assumes the prerequisites listed in `book.json`. The draft uses the
-source index in `docs/signal-processing-source-notes.md` and the local source family
-under `sources/signal-processing/` as the boundary map. It avoids copying restricted
-source prose.
+A signal-processing method is valid only after the signal model, system model, units, and failure mode are explicit.
 
-## Motivation
-
-The point of this chapter is to stop treating fir and iir filter design as a list
-of names. A learner should be able to decide which objects are being studied,
-which invariants or tests control them, and which computations are legitimate in
-the local setting. The central thread is FIR windows, IIR transforms, and filter specs.
-
-The chapter should be read in three passes. First, identify the objects and
-their allowed maps. Second, translate the problem into the language of FIR windows.
-Third, use IIR transforms and filter specs to check whether the proposed argument is valid.
-
-## Core Definitions
+## Main Answer
 
 > [!def] FIR And IIR Filter Design Core Object {#def:signal-processing-fir-and-iir-filter-design}
-> The core object of this chapter is the structure that packages FIR windows, IIR transforms, and filter specs
-> into a reusable mathematical setting. In a finished proof or computation, this
-> object is not decoration: changing it changes the allowed hypotheses,
-> examples, and verification tests.
+> Filter design turns passband, stopband, ripple, attenuation, transition width, phase, delay, and implementation constraints into coefficients. FIR and IIR designs trade stability, phase, order, and cost.
 
 > [!thm] FIR And IIR Filter Design Working Test {#thm:signal-processing-fir-and-iir-filter-design}
-> A problem belongs in this chapter when its solution genuinely depends on
-> FIR windows, IIR transforms, and filter specs. If the solution can be completed without those ideas, then the
-> problem is probably a prerequisite exercise or a later continuation problem.
+> A problem belongs in this chapter when the solution changes if one of the chapter targets is removed. The route is model, compute, verify, then state the design tradeoff or boundary case.
+> [!proof]
+> The test follows from dependency: load-bearing signal objects change admissible inputs, legal transformations, and interpretation of the answer.
 
-## Standard Workflow
+Source alignment: clean-room synthesis from `docs/signal-processing-source-notes.md` and the local `sources/signal-processing/` boundary map. Restricted source prose was not copied.
 
-1. Name the objects and maps.
-2. Record the hypotheses in the chapter's notation.
-3. Decide which of FIR windows, IIR transforms, and filter specs is load-bearing.
-4. Apply the relevant definition, theorem, algorithm, or diagnostic.
-5. Check the result against a nonexample or boundary case.
+### Load-Bearing Objects
 
-This workflow keeps the learner from using a theorem as a slogan. The theorem
-only applies after the objects, hypotheses, and target concept are all visible.
+> [!def] Fir Windows {#def:07-fir-and-iir-filter-design:1}
+> `FIR windows` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Worked Example
+> [!def] Iir Transforms {#def:07-fir-and-iir-filter-design:2}
+> `IIR transforms` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-> [!ex] First Routing Example {#ex:signal-processing-fir-and-iir-filter-design}
-> Problem: Decide whether a sample task belongs to fir and iir filter design.
-> Setup: Compare the task against the targets FIR windows, IIR transforms, and filter specs.
-> Steps:
-> 1. Identify the mathematical objects named in the task.
-> 2. Match each object to a definition or theorem lane in this chapter.
-> 3. Try the simplest example where FIR windows is visible.
-> 4. Try one boundary case where IIR transforms fails or must be strengthened.
-> Answer: The task belongs here exactly when FIR windows, IIR transforms, and filter specs control the route.
-> Check: If the same solution works after deleting the chapter-specific terms,
-> the task is not really testing this chapter.
+> [!def] Filter Specs {#def:07-fir-and-iir-filter-design:3}
+> `filter specs` is a load-bearing object here. State its domain, units, assumptions, and failure mode before using it in a computation.
 
-## Proof And Computation Pattern
+### Theorem Shelf
 
-The proof pattern is deliberately simple. Start with the object, unfold the
-definition tied to FIR windows, and then use IIR transforms as the first test. If the test
-passes, continue to filter specs. If it fails, write the failure explicitly instead
-of forcing a theorem to apply.
+> [!thm] Fir Windows Test {#thm:07-fir-and-iir-filter-design:1}
+> A valid use of `FIR windows` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-For a computational chapter, the same pattern becomes an algorithmic checklist:
-initialize the object, compute the invariant attached to FIR windows, verify the
-condition attached to IIR transforms, and report the conclusion with the assumptions
-still attached.
+> [!thm] Iir Transforms Test {#thm:07-fir-and-iir-filter-design:2}
+> A valid use of `IIR transforms` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-## Common Failure Modes
+> [!thm] Filter Specs Test {#thm:07-fir-and-iir-filter-design:3}
+> A valid use of `filter specs` must expose the hypotheses, perform the calculation in the declared convention, and check one boundary case.
 
-- Treating FIR windows as a label without checking its hypotheses.
-- Using IIR transforms in a setting where the required structure has not been built.
-- Forgetting that filter specs may be a continuation topic rather than a first-step tool.
-- Hiding the boundary between this chapter and its prerequisites.
+### Proof And Design Architecture
 
-## Worked Example Queue
+- Translate words into specs first; choose FIR for linear phase and guaranteed stability, IIR for sharp low-order magnitude response; verify response and pole locations.
+- Declare indexing, units, and finite-record convention.
+- Run one numeric trace to catch scaling or support errors.
+- State what would make the answer fail.
 
-1. A minimal concrete example where FIR windows is visible by direct inspection.
-2. A proof or derivation where IIR transforms supplies the decisive step.
-3. A boundary example where filter specs forces a handoff or stronger hypothesis.
+## Worked Examples
 
-## Exercises
+> [!example] Analyze `h=[1/3,1/3,1/3]`. {#ex:07-moving-average}
+> **Problem.** Analyze `h=[1/3,1/3,1/3]`.
+>
+> **Setup.** Compute frequency response.
+>
+> **Steps.**
+> 1. `H=(1/3)(1+e^{-jomega}+e^{-j2omega})`.
+> 2. Factor as `(1/3)e^{-jomega}(1+2cos omega)`.
+> 3. Symmetry gives linear phase delay `1`.
+>
+> **Answer.** It is a stable linear-phase smoother.
+>
+> **Check.** Gain at `omega=0` is `1`.
 
-1. State the main definition of this chapter in a minimal example.
-2. Prove a basic closure, invariance, optimality, or convergence claim from the chapter target list.
-3. Diagnose a problem whose surface vocabulary suggests this chapter but whose load-bearing concept belongs elsewhere.
-4. Build a two-column table separating examples from nonexamples.
-5. Write a one-paragraph source-map note explaining which indexed source lane supports the chapter.
+> [!example] Choose FIR or IIR for audio equalization where phase matters. {#ex:07-choice}
+> **Problem.** Choose FIR or IIR for audio equalization where phase matters.
+>
+> **Setup.** Phase distortion is audible and latency budget is moderate.
+>
+> **Steps.**
+> 1. Symmetric FIR gives linear phase.
+> 2. IIR often uses lower order but nonlinear phase.
+> 3. If latency is acceptable, FIR is safer.
+>
+> **Answer.** Choose symmetric FIR first.
+>
+> **Check.** A strict latency budget could reverse the choice.
 
-## Source Notes
+> [!example] Check stability of `1/(1-0.7z^{-1}+0.1z^{-2})`. {#ex:07-poles}
+> **Problem.** Check stability of `1/(1-0.7z^{-1}+0.1z^{-2})`.
+>
+> **Setup.** Find denominator roots.
+>
+> **Steps.**
+> 1. Solve `z^2-0.7z+0.1=0`.
+> 2. Roots are `0.5` and `0.2`.
+> 3. Both are inside the unit circle.
+>
+> **Answer.** The causal IIR is stable.
+>
+> **Check.** Pole radius, not coefficient size alone, controls stability.
 
-- Primary index: `docs/signal-processing-source-notes.md`.
-- Source cache family: `sources/signal-processing/`.
-- Draft status: first-pass generated chapter. It is suitable as a table-of-contents and teaching-route draft, but still needs source-specific worked mathematics before replacement-quality release.
+## Edge Cases And Repairs
+
+A filter that meets magnitude specs can still fail because of delay, phase distortion, coefficient quantization, transients, or implementation form.
+
+## Verification Lab
+
+- Translate words into specs first; choose FIR for linear phase and guaranteed stability, IIR for sharp low-order magnitude response; verify response and pole locations.
+- Check normalization, units, and boundary convention.
+- Compare the answer with a nonexample.
+- Explain what design choice was made.
+
+## Practice Prompts
+
+- Show `h=[1/4,1/2,1/4]` has linear phase.
+- Name one reason to prefer IIR.
+- Find response of `[1/2,1/2]`.
+- Diagnose: FIR filters are always better because stable.
+
+## Common Failure Mode
+
+The common failure is to apply a recognizable formula before proving the problem satisfies that formula's model. Repair it by writing model, units, hypotheses, computation, and boundary check in that order.
+
+## Replies
+
+To the first objection: vocabulary is not enough; the object must constrain the calculation. To the second: formulas inherit hypotheses. To the third: boundary cases are part of the answer.

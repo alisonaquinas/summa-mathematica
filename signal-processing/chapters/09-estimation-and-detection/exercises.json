@@ -1,12 +1,58 @@
-[
-  {
-    "id": "exr:signal-processing-estimation-and-detection-definition",
-    "prompt": "Write the central definition needed for Estimation And Detection and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:signal-processing-estimation-and-detection-routing",
-    "prompt": "Give one problem that belongs in Estimation And Detection and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:09-estimation-and-detection:1",
+      "difficulty": "routine",
+      "prompt": "Find ML threshold for scalar signals `0` and `2` with equal priors.",
+      "originality_signature": "09-estimation-and-detection-routine-clean-room-signal-processing",
+      "solution_anchor": "sol:09-estimation-and-detection:1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:09-estimation-and-detection:2",
+      "difficulty": "medium",
+      "prompt": "Why does colored noise change a matched filter?",
+      "originality_signature": "09-estimation-and-detection-conceptual-clean-room-signal-processing",
+      "solution_anchor": "sol:09-estimation-and-detection:2"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:09-estimation-and-detection:3",
+      "difficulty": "medium",
+      "prompt": "Derive scalar Wiener coefficient for `y=x+v`.",
+      "originality_signature": "09-estimation-and-detection-derivation-clean-room-signal-processing",
+      "solution_anchor": "sol:09-estimation-and-detection:3"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:09-estimation-and-detection:4",
+      "difficulty": "challenge",
+      "prompt": "Diagnose: largest correlation always gives ML decision.",
+      "originality_signature": "09-estimation-and-detection-error-diagnosis-clean-room-signal-processing",
+      "solution_anchor": "sol:09-estimation-and-detection:4"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:09-estimation-and-detection:1",
+      "exercise_anchor": "exr:09-estimation-and-detection:1",
+      "solution": "Threshold is `1`."
+    },
+    {
+      "anchor": "sol:09-estimation-and-detection:2",
+      "exercise_anchor": "exr:09-estimation-and-detection:2",
+      "solution": "The metric must weight by inverse noise covariance or whiten data."
+    },
+    {
+      "anchor": "sol:09-estimation-and-detection:3",
+      "exercise_anchor": "exr:09-estimation-and-detection:3",
+      "solution": "Use `E[(x-ay)y]=0`."
+    },
+    {
+      "anchor": "sol:09-estimation-and-detection:4",
+      "exercise_anchor": "exr:09-estimation-and-detection:4",
+      "solution": "False. It needs equal priors, white noise, timing, and energy handling."
+    }
+  ]
+}

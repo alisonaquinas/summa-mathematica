@@ -1,12 +1,58 @@
-[
-  {
-    "id": "exr:signal-processing-random-signals-and-psd-definition",
-    "prompt": "Write the central definition needed for Random Signals And PSD and give one example.",
-    "solution": "Choose a canonical example from the chapter target list and state exactly which hypothesis makes it valid."
-  },
-  {
-    "id": "exr:signal-processing-random-signals-and-psd-routing",
-    "prompt": "Give one problem that belongs in Random Signals And PSD and one that should route elsewhere.",
-    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
-  }
-]
+{
+  "exercises": [
+    {
+      "type": "routine",
+      "anchor": "exr:08-random-signals-and-psd:1",
+      "difficulty": "routine",
+      "prompt": "For zero-mean process, relate covariance and autocorrelation.",
+      "originality_signature": "08-random-signals-and-psd-routine-clean-room-signal-processing",
+      "solution_anchor": "sol:08-random-signals-and-psd:1"
+    },
+    {
+      "type": "conceptual",
+      "anchor": "exr:08-random-signals-and-psd:2",
+      "difficulty": "medium",
+      "prompt": "Why can nonzero mean distort autocorrelation?",
+      "originality_signature": "08-random-signals-and-psd-conceptual-clean-room-signal-processing",
+      "solution_anchor": "sol:08-random-signals-and-psd:2"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-random-signals-and-psd:3",
+      "difficulty": "medium",
+      "prompt": "Show white-noise PSD is flat.",
+      "originality_signature": "08-random-signals-and-psd-derivation-clean-room-signal-processing",
+      "solution_anchor": "sol:08-random-signals-and-psd:3"
+    },
+    {
+      "type": "error-diagnosis",
+      "anchor": "exr:08-random-signals-and-psd:4",
+      "difficulty": "challenge",
+      "prompt": "Diagnose: uncorrelated samples imply Gaussian process.",
+      "originality_signature": "08-random-signals-and-psd-error-diagnosis-clean-room-signal-processing",
+      "solution_anchor": "sol:08-random-signals-and-psd:4"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:08-random-signals-and-psd:1",
+      "exercise_anchor": "exr:08-random-signals-and-psd:1",
+      "solution": "They are equal."
+    },
+    {
+      "anchor": "sol:08-random-signals-and-psd:2",
+      "exercise_anchor": "exr:08-random-signals-and-psd:2",
+      "solution": "It adds deterministic mean product; covariance removes it."
+    },
+    {
+      "anchor": "sol:08-random-signals-and-psd:3",
+      "exercise_anchor": "exr:08-random-signals-and-psd:3",
+      "solution": "Take DTFT of `sigma^2 delta[k]`."
+    },
+    {
+      "anchor": "sol:08-random-signals-and-psd:4",
+      "exercise_anchor": "exr:08-random-signals-and-psd:4",
+      "solution": "False. Gaussianity is distributional, not implied by zero correlation."
+    }
+  ]
+}

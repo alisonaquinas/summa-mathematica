@@ -1,14 +1,38 @@
 [
   {
-    "id": "ex:signal-processing-estimation-and-detection",
-    "problem": "Classify a starter task for Estimation And Detection.",
-    "setup": "The task mentions matched filters, ML detection, Wiener filters.",
+    "id": "ex:09-binary",
+    "problem": "Detect `+A` versus `-A` in equal-prior zero-mean Gaussian noise.",
+    "setup": "Scalar observation `r=s+w`.",
     "steps": [
-      "List the mathematical objects and hypotheses in the task.",
-      "Match each object to one of the chapter targets.",
-      "Route the task here only if the matched target is load-bearing."
+      "ML chooses the closer signal.",
+      "Boundary midpoint is `0`.",
+      "Choose `+A` when `r>0`, otherwise `-A`."
     ],
-    "answer": "The task belongs in Estimation And Detection when the target concepts control the solution.",
-    "check": "This first-pass example checks routing; later replacement work should add source-specific computations or proofs."
+    "answer": "The detector is a sign test.",
+    "check": "Unequal priors shift threshold."
+  },
+  {
+    "id": "ex:09-matched",
+    "problem": "Choose between `s0=[1,1,0]` and `s1=[0,1,1]` for `r=[0.8,1.0,0.2]`.",
+    "setup": "Equal priors, white noise, equal energies.",
+    "steps": [
+      "`<r,s0>=1.8`.",
+      "`<r,s1>=1.2`.",
+      "Larger matched-filter output is for `s0`."
+    ],
+    "answer": "Decide `s0`.",
+    "check": "Different energies need an energy penalty."
+  },
+  {
+    "id": "ex:09-wiener",
+    "problem": "Estimate `x` from `y=x+v` with independent variances.",
+    "setup": "Use linear estimator `a y`.",
+    "steps": [
+      "Orthogonality gives `aE[y^2]=E[xy]`.",
+      "`E[xy]=sigma_x^2`; `E[y^2]=sigma_x^2+sigma_v^2`.",
+      "Solve for `a`."
+    ],
+    "answer": "`hat x=(sigma_x^2/(sigma_x^2+sigma_v^2))y`.",
+    "check": "High noise shrinks the estimate toward zero."
   }
 ]

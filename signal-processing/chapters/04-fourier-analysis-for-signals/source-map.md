@@ -5,12 +5,18 @@
 - `docs/signal-processing-source-notes.md`
 - `sources/signal-processing/`
 
-## Draft Coverage
+## Replacement Coverage
 
-- `DTFT` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
-- `DFT` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
-- `frequency response` maps to `docs/signal-processing-source-notes.md` and `sources/signal-processing/`.
+- `DTFT` is taught through clean-room explanation, worked traces, and design checks aligned to source notes.
+- `DFT` is taught through clean-room explanation, worked traces, and design checks aligned to source notes.
+- `frequency response` is taught through clean-room explanation, worked traces, and design checks aligned to source notes.
+
+## Worked Artifacts
+
+- `ex:04-dtft`: Find the DTFT of `a^n u[n]` for `|a|<1`.
+- `ex:04-dft-bin`: DFT of `exp(j2pi 2n/8)` for `0<=n<8`.
+- `ex:04-response`: Evaluate `H(e^{j omega})` for `h=[1,-1]`.
 
 ## Rights Posture
 
-Use these indexed sources as boundary and planning evidence. Do not copy restricted source prose into the book. Replacement chapters must be clean-room synthesis or based on explicitly open/repo-derived material.
+Indexed sources are boundary and planning evidence only. This chapter uses clean-room synthesis, original numeric traces, and repo-derived routing. Restricted source prose was not copied.

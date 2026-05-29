@@ -4,6 +4,24 @@
     {
       "id": "def:signal-processing-z-transform",
       "deps": []
+    },
+    {
+      "id": "def:05-z-transform:1",
+      "deps": [
+        "def:signal-processing-z-transform"
+      ]
+    },
+    {
+      "id": "def:05-z-transform:2",
+      "deps": [
+        "def:signal-processing-z-transform"
+      ]
+    },
+    {
+      "id": "def:05-z-transform:3",
+      "deps": [
+        "def:signal-processing-z-transform"
+      ]
     }
   ],
   "theorems": [
@@ -12,10 +30,37 @@
       "deps": [
         "def:signal-processing-z-transform"
       ]
+    },
+    {
+      "id": "thm:05-z-transform:1",
+      "deps": [
+        "def:signal-processing-z-transform",
+        "def:05-z-transform:1"
+      ]
+    },
+    {
+      "id": "thm:05-z-transform:2",
+      "deps": [
+        "def:signal-processing-z-transform",
+        "def:05-z-transform:2"
+      ]
+    },
+    {
+      "id": "thm:05-z-transform:3",
+      "deps": [
+        "def:signal-processing-z-transform",
+        "def:05-z-transform:3"
+      ]
     }
   ],
   "exports": [
     "def:signal-processing-z-transform",
-    "thm:signal-processing-z-transform"
+    "thm:signal-processing-z-transform",
+    "def:05-z-transform:1",
+    "def:05-z-transform:2",
+    "def:05-z-transform:3",
+    "thm:05-z-transform:1",
+    "thm:05-z-transform:2",
+    "thm:05-z-transform:3"
   ]
 }

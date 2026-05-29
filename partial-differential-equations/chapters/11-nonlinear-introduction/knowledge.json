@@ -1,9 +1,44 @@
 {
   "chapter": "11-nonlinear-introduction",
+  "prerequisites": [
+    "First-order characteristics",
+    "Weak conservation form",
+    "Parabolic smoothing from the heat equation"
+  ],
   "definitions": [
     {
       "id": "def:partial-differential-equations-nonlinear-introduction",
       "deps": []
+    },
+    {
+      "id": "def:nonlinear-conservation-law",
+      "deps": [
+        "def:partial-differential-equations-nonlinear-introduction"
+      ]
+    },
+    {
+      "id": "def:entropy-condition",
+      "deps": [
+        "def:nonlinear-conservation-law"
+      ]
+    },
+    {
+      "id": "def:rarefaction-fan",
+      "deps": [
+        "def:nonlinear-conservation-law"
+      ]
+    },
+    {
+      "id": "def:viscous-burgers-boundary-route",
+      "deps": [
+        "def:partial-differential-equations-nonlinear-introduction"
+      ]
+    },
+    {
+      "id": "def:navier-stokes-survey-boundary",
+      "deps": [
+        "def:partial-differential-equations-nonlinear-introduction"
+      ]
     }
   ],
   "theorems": [
@@ -16,8 +51,15 @@
   ],
   "exports": [
     "def:partial-differential-equations-nonlinear-introduction",
+    "def:nonlinear-conservation-law",
+    "def:entropy-condition",
+    "def:rarefaction-fan",
+    "def:viscous-burgers-boundary-route",
+    "def:navier-stokes-survey-boundary",
     "thm:partial-differential-equations-nonlinear-introduction-test",
     "ex:burgers-characteristics",
-    "ex:rankine-hugoniot"
+    "ex:rankine-hugoniot",
+    "ex:burgers-rarefaction-fan",
+    "ex:viscous-burgers-routing"
   ]
 }

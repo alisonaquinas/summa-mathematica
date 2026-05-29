@@ -1,9 +1,26 @@
 {
   "chapter": "01-first-order-pdes",
+  "prerequisites": [
+    "Partial derivative notation",
+    "Ordinary differential equations",
+    "Implicit differentiation"
+  ],
   "definitions": [
     {
       "id": "def:first-order-pde",
       "deps": []
+    },
+    {
+      "id": "def:first-order-classification",
+      "deps": [
+        "def:first-order-pde"
+      ]
+    },
+    {
+      "id": "def:cauchy-data-curve",
+      "deps": [
+        "def:first-order-pde"
+      ]
     },
     {
       "id": "def:characteristic-curve",
@@ -21,6 +38,12 @@
       "id": "def:nonlinear-integrals",
       "deps": [
         "def:first-order-pde"
+      ]
+    },
+    {
+      "id": "def:first-order-standard-forms",
+      "deps": [
+        "def:nonlinear-integrals"
       ]
     }
   ],
@@ -40,12 +63,17 @@
   ],
   "exports": [
     "def:first-order-pde",
+    "def:first-order-classification",
+    "def:cauchy-data-curve",
     "def:characteristic-curve",
     "def:lagrange-auxiliary-equations",
     "def:nonlinear-integrals",
+    "def:first-order-standard-forms",
     "thm:lagrange-characteristic-solution-test",
     "thm:charpit-equations",
     "ex:lagrange-two-integrals",
-    "ex:clairaut-nonlinear-integral"
+    "ex:cauchy-curve-characteristics",
+    "ex:clairaut-nonlinear-integral",
+    "ex:charpit-computation"
   ]
 }

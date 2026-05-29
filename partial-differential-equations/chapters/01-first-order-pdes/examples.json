@@ -12,6 +12,18 @@
     "check": "z_x=2xf' and z_y=-2yf', so yz_x+xz_y=0."
   },
   {
+    "id": "ex:cauchy-curve-characteristics",
+    "problem": "Solve z_x + z_y = 0 with Cauchy data z(r,0)=r^2.",
+    "setup": "Propagate the initial curve (x,y,z)=(r,0,r^2) by dx/ds=1, dy/ds=1, dz/ds=0.",
+    "steps": [
+      "Integrate to get x=r+s, y=s, z=r^2.",
+      "Eliminate parameters: s=y and r=x-y.",
+      "Substitute r into z=r^2."
+    ],
+    "answer": "z=(x-y)^2.",
+    "check": "z_x=2(x-y), z_y=-2(x-y), so z_x+z_y=0 and z(r,0)=r^2."
+  },
+  {
     "id": "ex:clairaut-nonlinear-integral",
     "problem": "Find a complete integral and singular envelope for z=px+qy+p^2+q^2.",
     "setup": "This is Clairaut form z=px+qy+f(p,q). Set p=a and q=b.",
@@ -22,5 +34,17 @@
     ],
     "answer": "Complete integral z=ax+by+a^2+b^2; singular integral z=-(x^2+y^2)/4.",
     "check": "Substitution gives an identity for the complete integral and for the envelope."
+  },
+  {
+    "id": "ex:charpit-computation",
+    "problem": "Find a complete integral for pq=1.",
+    "setup": "Use F=pq-1, so F_p=q, F_q=p, and F_x=F_y=F_z=0.",
+    "steps": [
+      "Charpit gives dp=0 and dq=0, so p=a and q=b.",
+      "The constraint gives ab=1, so b=1/a.",
+      "Integrate z_x=a and z_y=1/a."
+    ],
+    "answer": "z=ax+y/a+c with a nonzero.",
+    "check": "p=a and q=1/a, hence pq=1; parameters a and c give a complete integral."
   }
 ]

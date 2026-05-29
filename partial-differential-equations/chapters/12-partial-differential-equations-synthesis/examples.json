@@ -4,9 +4,9 @@
     "problem": "Select a method from problem features rather than chapter title.",
     "setup": "Use equation type, domain, boundary data, regularity, and linearity.",
     "steps": [
-      "Identify the problem signal.",
-      "Choose the method whose hypotheses match.",
-      "Name the verification principle."
+      "Identify the problem signal from equation type, domain, boundary data, regularity, and linearity.",
+      "Choose the method whose hypotheses match those signals instead of relying on the chapter title.",
+      "Name the verification principle before computation so the final answer has a concrete check."
     ],
     "answer": "Characteristics, separation/Fourier, Green/weak, variational, or nonlinear entropy methods are chosen by data and hypotheses.",
     "check": "Every method choice includes a verification test."
@@ -22,5 +22,42 @@
     ],
     "answer": "The method changes with domain, regularity, and linearity.",
     "check": "Each case states how the candidate answer is verified."
+  },
+  {
+    "id": "ex:synthesis-operator-canonical-transform",
+    "problem": "Route (D_x-D_y)u=e^x and u_xx-u_yy=0.",
+    "setup": "Compare constant-coefficient operator and hyperbolic canonical-form routes.",
+    "steps": [
+      "Solve the first by complementary function F(x+y) plus particular solution e^x.",
+      "Set xi=x+y and eta=x-y for the second equation.",
+      "Reduce u_xx-u_yy=0 to u_xi_eta=0."
+    ],
+    "answer": "u=F(x+y)+e^x for the first; u=A(x+y)+B(x-y) for the second.",
+    "check": "Substitution verifies both equations and shows why one method label is insufficient."
+  },
+  {
+    "id": "ex:synthesis-laplace-transform-bvp",
+    "problem": "Route u_t=u_xx on x>0 with zero initial data, boundary value g(t), and decay as x goes to infinity.",
+    "setup": "Use a Laplace transform in time because boundary forcing is time data.",
+    "steps": [
+      "Transform to sU=U_xx.",
+      "Use U(0,s)=G(s).",
+      "Select U=G(s) exp(-sqrt(s)x) by decay."
+    ],
+    "answer": "Solve transformed ODE first, then invert after g is specified.",
+    "check": "Boundary recovery and spatial decay are built into U."
+  },
+  {
+    "id": "ex:synthesis-special-spectrum",
+    "problem": "Route -Delta u=lambda u in the unit disk with zero boundary values.",
+    "setup": "Disk geometry and eigenvalue data imply polar Sturm-Liouville routing.",
+    "steps": [
+      "Separate into radial and angular factors.",
+      "Use periodic angular modes.",
+      "Use Bessel J_n radial functions and reject singular Y_n.",
+      "Impose J_n(sqrt(lambda))=0 at r=1."
+    ],
+    "answer": "Eigenvalues are squares of Bessel zeros; eigenfunctions use J_n radial modes times sine/cosine angular modes.",
+    "check": "Allowed eigenvalues come from regularity and boundary conditions."
   }
 ]

@@ -5,17 +5,38 @@ sources:
   - partial-differential-equations-repo-derived §11
 kg_deps:
   def:partial-differential-equations-nonlinear-introduction: []
+  def:nonlinear-conservation-law:
+    - def:partial-differential-equations-nonlinear-introduction
+  def:entropy-condition:
+    - def:nonlinear-conservation-law
+  def:rarefaction-fan:
+    - def:nonlinear-conservation-law
+  def:viscous-burgers-boundary-route:
+    - def:partial-differential-equations-nonlinear-introduction
+  def:navier-stokes-survey-boundary:
+    - def:partial-differential-equations-nonlinear-introduction
   thm:partial-differential-equations-nonlinear-introduction-test:
     - def:partial-differential-equations-nonlinear-introduction
   ex:burgers-characteristics:
     - thm:partial-differential-equations-nonlinear-introduction-test
   ex:rankine-hugoniot:
-    - def:partial-differential-equations-nonlinear-introduction
+    - def:entropy-condition
+  ex:burgers-rarefaction-fan:
+    - def:rarefaction-fan
+  ex:viscous-burgers-routing:
+    - def:viscous-burgers-boundary-route
 exports:
   - def:partial-differential-equations-nonlinear-introduction
+  - def:nonlinear-conservation-law
+  - def:entropy-condition
+  - def:rarefaction-fan
+  - def:viscous-burgers-boundary-route
+  - def:navier-stokes-survey-boundary
   - thm:partial-differential-equations-nonlinear-introduction-test
   - ex:burgers-characteristics
   - ex:rankine-hugoniot
+  - ex:burgers-rarefaction-fan
+  - ex:viscous-burgers-routing
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -40,6 +61,42 @@ Nonlinear equations can create new behavior: characteristics depend on the solut
 > u_t+f(u)_x=0.
 > $$
 > For inviscid Burgers, $f(u)=u^2/2$, so $u_t+u u_x=0$.
+
+> [!def] Nonlinear conservation law {#def:nonlinear-conservation-law}
+> A scalar conservation law has the form $u_t+f(u)_x=0$. Smooth solutions also satisfy $u_t+f'(u)u_x=0$, so characteristics travel with speed $f'(u)$.
+
+> [!def] Entropy condition {#def:entropy-condition}
+> A weak solution of a conservation law is not unique without an admissibility rule. For convex flux, a shock from $u_L$ to $u_R$ is entropy-admissible when characteristics enter the shock:
+> $$
+> f'(u_L)>s>f'(u_R),
+> \qquad
+> s=\frac{f(u_R)-f(u_L)}{u_R-u_L}.
+> $$
+
+> [!def] Rarefaction fan {#def:rarefaction-fan}
+> For convex flux and Riemann data with $u_L<u_R$, characteristics spread apart instead of colliding. The entropy solution is a fan, and for Burgers it is
+> $$
+> u(x,t)=
+> \begin{cases}
+> u_L,&x/t<u_L,\\
+> x/t,&u_L\le x/t\le u_R,\\
+> u_R,&x/t>u_R.
+> \end{cases}
+> $$
+
+> [!def] Viscous Burgers boundary route {#def:viscous-burgers-boundary-route}
+> Viscous Burgers adds diffusion:
+> $$
+> u_t+u u_x=\nu u_{xx},\qquad \nu>0.
+> $$
+> It smooths shocks over a thin layer and can be transformed by the Cole-Hopf substitution into a heat-type equation. In this book it is a route marker, not a full replacement for the heat chapter.
+
+> [!def] Navier-Stokes survey boundary {#def:navier-stokes-survey-boundary}
+> Incompressible Navier-Stokes couples nonlinear transport, pressure, viscosity, and incompressibility:
+> $$
+> u_t+(u\cdot\nabla)u+\nabla p=\nu\Delta u,\qquad \nabla\cdot u=0.
+> $$
+> This chapter only identifies the PDE family and the role of nonlinearity; existence, uniqueness, and turbulence are outside its teaching scope.
 
 > [!thm] Nonlinear introduction test {#thm:partial-differential-equations-nonlinear-introduction-test}
 > For smooth inviscid Burgers solutions, $u$ is constant along curves satisfying $x'(t)=u$. If characteristics carrying larger left values catch slower right values, a shock forms and a weak entropy solution is needed.
@@ -78,6 +135,55 @@ Nonlinear equations can create new behavior: characteristics depend on the solut
 > **Answer.** The shock moves with speed $1$.
 >
 > **Check.** The entropy condition for convex flux requires $u_L>u_R$, which holds.
+
+> [!example] Burgers rarefaction fan {#ex:burgers-rarefaction-fan}
+> **Problem.** Solve Burgers Riemann data $u_L=0$, $u_R=2$ in entropy form.
+>
+> **Setup.** Since $u_L<u_R$, characteristics spread apart. Use the self-similar variable $\xi=x/t$.
+>
+> **Steps.**
+>
+> 1. Left characteristics have speed $0$.
+> 2. Right characteristics have speed $2$.
+> 3. Between them, set $u=\xi=x/t$ so the characteristic speed matches position.
+>
+> **Answer.**
+> $$
+> u(x,t)=
+> \begin{cases}
+> 0,&x/t<0,\\
+> x/t,&0\le x/t\le2,\\
+> 2,&x/t>2.
+> \end{cases}
+> $$
+>
+> **Check.** The fan is continuous and characteristics leave the initial jump instead of entering a shock.
+
+> [!example] Viscous Burgers routing {#ex:viscous-burgers-routing}
+> **Problem.** Choose a method for $u_t+u u_x=\nu u_{xx}$ with small $\nu>0$.
+>
+> **Setup.** This is not solved by linear superposition and not by inviscid shocks alone.
+>
+> **Steps.**
+>
+> 1. Characteristics explain the steepening tendency from $u u_x$.
+> 2. Diffusion $\nu u_{xx}$ smooths gradients and prevents a true jump for $\nu>0$.
+> 3. For explicit analysis, route to the Cole-Hopf substitution and heat-equation tools.
+> 4. For the inviscid limit $\nu\downarrow0$, compare with entropy solutions.
+>
+> **Answer.** Use viscous regularization/Cole-Hopf when $\nu>0$; use Rankine-Hugoniot plus entropy after taking the inviscid limit.
+>
+> **Check.** The selected route names both nonlinear transport and diffusion, so it does not confuse viscous and inviscid Burgers.
+
+Nonlinear routing table:
+
+| Signal | Behavior | Tool |
+| --- | --- | --- |
+| smooth Burgers before crossing | solution rides characteristics | characteristic map |
+| $u_L>u_R$ for convex flux | compression | entropy shock |
+| $u_L<u_R$ for convex flux | spreading | rarefaction fan |
+| $\nu u_{xx}$ present | shocks smoothed | viscous/Cole-Hopf route |
+| vector incompressible flow | coupled system | Navier-Stokes survey boundary |
 
 ## Working Method
 

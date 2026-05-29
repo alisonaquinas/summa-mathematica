@@ -12,6 +12,41 @@
     "check": "u_t and 4u_xx both equal -48 exp(-16t) sin(2x)."
   },
   {
+    "id": "ex:heat-multimode-coefficients",
+    "problem": "Solve u_t=u_xx on 0<x<pi with zero endpoints and u(x,0)=x(pi-x).",
+    "setup": "Use sine coefficients b_n=(2/pi) integral_0^pi x(pi-x) sin(nx) dx.",
+    "steps": [
+      "Integrate by parts twice to get integral_0^pi x(pi-x) sin(nx) dx = 2(1-(-1)^n)/n^3.",
+      "Compute b_n=4(1-(-1)^n)/(pi n^3).",
+      "Attach exp(-n^2 t) to each sine mode."
+    ],
+    "answer": "u(x,t)=sum over odd n of 8 exp(-n^2 t) sin(nx)/(pi n^3).",
+    "check": "At t=0 the sine series recovers x(pi-x); each term solves the PDE and zero endpoint conditions."
+  },
+  {
+    "id": "ex:heat-neumann-zero-mode",
+    "problem": "Solve u_t=u_xx on 0<x<pi with u_x(0,t)=u_x(pi,t)=0 and u(x,0)=2+cos(3x).",
+    "setup": "Use Neumann cosine modes, including the constant zero mode.",
+    "steps": [
+      "Keep the constant part because its eigenvalue is 0 and therefore its decay factor is exp(0t)=1.",
+      "Attach exp(-9t) to cos(3x) because the third cosine mode has eigenvalue 9."
+    ],
+    "answer": "u(x,t)=2+exp(-9t)cos(3x).",
+    "check": "Endpoint derivatives vanish and the average temperature stays 2."
+  },
+  {
+    "id": "ex:heat-steady-subtraction",
+    "problem": "Solve u_t=u_xx on 0<x<1 with u(0,t)=1, u(1,t)=3, and u(x,0)=1+2x+sin(pi x).",
+    "setup": "Subtract the steady state s(x)=1+2x.",
+    "steps": [
+      "Set v=u-s so v has zero endpoint data.",
+      "Use v(x,0)=sin(pi x).",
+      "Attach exp(-pi^2 t) to the one sine mode."
+    ],
+    "answer": "u(x,t)=1+2x+exp(-pi^2 t)sin(pi x).",
+    "check": "Boundary and initial data are recovered exactly."
+  },
+  {
     "id": "ex:heat-kernel-line",
     "problem": "Write the whole-line solution of u_t=k u_xx, u(x,0)=f(x).",
     "setup": "Transform in x, solve the resulting time ODE, then invert.",

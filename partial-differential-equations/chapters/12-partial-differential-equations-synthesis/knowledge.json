@@ -1,9 +1,44 @@
 {
   "chapter": "12-partial-differential-equations-synthesis",
+  "prerequisites": [
+    "PDE classification by type",
+    "Boundary and initial data",
+    "Weak, transform, Green, and spectral verification principles"
+  ],
   "definitions": [
     {
       "id": "def:partial-differential-equations-partial-differential-equations-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:synthesis-method-selection",
+      "deps": [
+        "def:partial-differential-equations-partial-differential-equations-synthesis"
+      ]
+    },
+    {
+      "id": "def:constant-coefficient-handoff",
+      "deps": [
+        "def:synthesis-method-selection"
+      ]
+    },
+    {
+      "id": "def:canonical-form-handoff",
+      "deps": [
+        "def:synthesis-method-selection"
+      ]
+    },
+    {
+      "id": "def:special-function-bvp-routing",
+      "deps": [
+        "def:synthesis-method-selection"
+      ]
+    },
+    {
+      "id": "def:spectrum-routing",
+      "deps": [
+        "def:synthesis-method-selection"
+      ]
     }
   ],
   "theorems": [
@@ -16,8 +51,16 @@
   ],
   "exports": [
     "def:partial-differential-equations-partial-differential-equations-synthesis",
+    "def:synthesis-method-selection",
+    "def:constant-coefficient-handoff",
+    "def:canonical-form-handoff",
+    "def:special-function-bvp-routing",
+    "def:spectrum-routing",
     "thm:partial-differential-equations-partial-differential-equations-synthesis-test",
     "ex:synthesis-method-table",
-    "ex:synthesis-integrated-cases"
+    "ex:synthesis-integrated-cases",
+    "ex:synthesis-operator-canonical-transform",
+    "ex:synthesis-laplace-transform-bvp",
+    "ex:synthesis-special-spectrum"
   ]
 }

@@ -1,9 +1,32 @@
 {
   "chapter": "04-laplace-equation",
+  "prerequisites": [
+    "Boundary-value problems",
+    "Separation of variables",
+    "Fourier series in rectangular and polar coordinates"
+  ],
   "definitions": [
     {
       "id": "def:partial-differential-equations-laplace-equation",
       "deps": []
+    },
+    {
+      "id": "def:laplace-boundary-problems",
+      "deps": [
+        "def:partial-differential-equations-laplace-equation"
+      ]
+    },
+    {
+      "id": "def:laplace-polar-separation",
+      "deps": [
+        "def:partial-differential-equations-laplace-equation"
+      ]
+    },
+    {
+      "id": "def:laplace-green-potential-bridge",
+      "deps": [
+        "def:partial-differential-equations-laplace-equation"
+      ]
     }
   ],
   "theorems": [
@@ -12,12 +35,24 @@
       "deps": [
         "def:partial-differential-equations-laplace-equation"
       ]
+    },
+    {
+      "id": "thm:laplace-mean-value-property",
+      "deps": [
+        "def:partial-differential-equations-laplace-equation"
+      ]
     }
   ],
   "exports": [
     "def:partial-differential-equations-laplace-equation",
+    "def:laplace-boundary-problems",
+    "def:laplace-polar-separation",
+    "def:laplace-green-potential-bridge",
     "thm:partial-differential-equations-laplace-equation-test",
+    "thm:laplace-mean-value-property",
     "ex:laplace-rectangle",
+    "ex:laplace-disk-poisson-mode",
+    "ex:laplace-neumann-compatibility",
     "ex:laplace-maximum-principle"
   ]
 }

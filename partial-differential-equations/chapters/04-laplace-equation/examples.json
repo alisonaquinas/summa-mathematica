@@ -12,13 +12,37 @@
     "check": "Each term is harmonic and the boundary values match."
   },
   {
+    "id": "ex:laplace-disk-poisson-mode",
+    "problem": "Solve Delta u=0 in the unit disk with boundary data 2+cos(3theta)-4sin(2theta).",
+    "setup": "Use regular polar harmonic modes.",
+    "steps": [
+      "Keep the constant boundary mode as 2.",
+      "Extend cos(3theta) as r^3 cos(3theta).",
+      "Extend sin(2theta) as r^2 sin(2theta)."
+    ],
+    "answer": "u(r,theta)=2+r^3 cos(3theta)-4r^2 sin(2theta).",
+    "check": "The expression is bounded at r=0, harmonic termwise, and matches the boundary at r=1."
+  },
+  {
+    "id": "ex:laplace-neumann-compatibility",
+    "problem": "Decide whether Delta u=0 in the unit disk can satisfy normal derivative 1+cos(theta) on the boundary.",
+    "setup": "Use the zero net flux condition for harmonic Neumann data.",
+    "steps": [
+      "Integrate 1+cos(theta) from 0 to 2pi.",
+      "The integral is 2pi, not zero.",
+      "Reject the data as incompatible."
+    ],
+    "answer": "No harmonic solution exists.",
+    "check": "The divergence theorem would force the boundary flux integral to equal integral Delta u = 0."
+  },
+  {
     "id": "ex:laplace-maximum-principle",
     "problem": "Use the maximum principle to prove uniqueness for a Dirichlet problem.",
     "setup": "Subtract two solutions to get a harmonic function with zero boundary values.",
     "steps": [
-      "Let w=u-v.",
-      "Apply the maximum principle to w and -w.",
-      "Conclude w=0."
+      "Let w=u-v, so w is harmonic and has zero boundary values on the whole boundary.",
+      "Apply the maximum principle to w and to -w to get both upper and lower bounds.",
+      "Conclude w=0 everywhere, so the two proposed Dirichlet solutions are identical."
     ],
     "answer": "The Dirichlet solution is unique.",
     "check": "The proof uses boundary values on the whole boundary."

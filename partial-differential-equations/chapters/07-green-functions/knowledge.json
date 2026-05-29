@@ -1,9 +1,32 @@
 {
   "chapter": "07-green-functions",
+  "prerequisites": [
+    "Linear boundary-value problems",
+    "Distributional delta sources",
+    "Integration by parts and self-adjointness"
+  ],
   "definitions": [
     {
       "id": "def:partial-differential-equations-green-functions",
       "deps": []
+    },
+    {
+      "id": "def:green-jump-condition",
+      "deps": [
+        "def:partial-differential-equations-green-functions"
+      ]
+    },
+    {
+      "id": "def:green-boundary-correction",
+      "deps": [
+        "def:partial-differential-equations-green-functions"
+      ]
+    },
+    {
+      "id": "def:green-free-space-fundamental-solution",
+      "deps": [
+        "def:partial-differential-equations-green-functions"
+      ]
     }
   ],
   "theorems": [
@@ -12,12 +35,23 @@
       "deps": [
         "def:partial-differential-equations-green-functions"
       ]
+    },
+    {
+      "id": "thm:green-self-adjoint-symmetry",
+      "deps": [
+        "def:partial-differential-equations-green-functions"
+      ]
     }
   ],
   "exports": [
     "def:partial-differential-equations-green-functions",
+    "def:green-jump-condition",
+    "def:green-boundary-correction",
+    "def:green-free-space-fundamental-solution",
     "thm:partial-differential-equations-green-functions-test",
+    "thm:green-self-adjoint-symmetry",
     "ex:green-interval-dirichlet",
+    "ex:green-half-line-image",
     "ex:green-free-space-poisson"
   ]
 }

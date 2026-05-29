@@ -4,9 +4,9 @@
     "problem": "Solve inviscid Burgers with u(x,0)=1-x before characteristic crossing.",
     "setup": "A characteristic starting at xi has speed 1-xi.",
     "steps": [
-      "Write x=t+xi(1-t).",
-      "Solve xi=(x-t)/(1-t).",
-      "Set u=1-xi."
+      "Write the characteristic map x=t+xi(1-t) using the carried value u=1-xi as speed.",
+      "Solve xi=(x-t)/(1-t) while the map remains invertible before t=1.",
+      "Set u=1-xi and substitute the recovered xi to express the solution in x,t."
     ],
     "answer": "u(x,t)=(1-x)/(1-t) for t<1.",
     "check": "The characteristic map degenerates at t=1."
@@ -22,5 +22,29 @@
     ],
     "answer": "s=1.",
     "check": "The shock is entropy-admissible for convex Burgers flux."
+  },
+  {
+    "id": "ex:burgers-rarefaction-fan",
+    "problem": "Solve Burgers Riemann data u_L=0, u_R=2 in entropy form.",
+    "setup": "Because u_L<u_R, characteristics spread and form a rarefaction fan.",
+    "steps": [
+      "Use xi=x/t.",
+      "Set u=0 for xi<0 and u=2 for xi>2.",
+      "Set u=xi between 0 and 2."
+    ],
+    "answer": "u=0 for x/t<0, u=x/t for 0<=x/t<=2, and u=2 for x/t>2.",
+    "check": "The solution is continuous inside the fan and characteristics leave the jump."
+  },
+  {
+    "id": "ex:viscous-burgers-routing",
+    "problem": "Choose a method for u_t+u u_x=nu u_xx with nu>0.",
+    "setup": "The equation has nonlinear transport and diffusion.",
+    "steps": [
+      "Use characteristics to understand steepening.",
+      "Use viscosity to understand smoothing.",
+      "Route explicit work to Cole-Hopf and heat-equation tools."
+    ],
+    "answer": "For nu>0 use viscous/Cole-Hopf routing; compare with entropy solutions only in the inviscid limit.",
+    "check": "The route keeps viscous and inviscid Burgers distinct."
   }
 ]

@@ -1,9 +1,32 @@
 {
   "chapter": "02-heat-equation",
+  "prerequisites": [
+    "Fourier sine and cosine series",
+    "Separated eigenvalue problems",
+    "Initial and boundary value data"
+  ],
   "definitions": [
     {
       "id": "def:partial-differential-equations-heat-equation",
       "deps": []
+    },
+    {
+      "id": "def:heat-boundary-modes",
+      "deps": [
+        "def:partial-differential-equations-heat-equation"
+      ]
+    },
+    {
+      "id": "def:heat-steady-state-subtraction",
+      "deps": [
+        "def:partial-differential-equations-heat-equation"
+      ]
+    },
+    {
+      "id": "def:heat-kernel-initial-limit",
+      "deps": [
+        "def:partial-differential-equations-heat-equation"
+      ]
     }
   ],
   "theorems": [
@@ -16,8 +39,14 @@
   ],
   "exports": [
     "def:partial-differential-equations-heat-equation",
+    "def:heat-boundary-modes",
+    "def:heat-steady-state-subtraction",
+    "def:heat-kernel-initial-limit",
     "thm:partial-differential-equations-heat-equation-test",
     "ex:heat-separated-bar",
+    "ex:heat-multimode-coefficients",
+    "ex:heat-neumann-zero-mode",
+    "ex:heat-steady-subtraction",
     "ex:heat-kernel-line"
   ]
 }

@@ -4,21 +4,33 @@
     "problem": "Use the Dirichlet Green function on (0,1) to solve -u''=1.",
     "setup": "Integrate G(x,y) against f(y)=1.",
     "steps": [
-      "Split the integral at y=x.",
-      "Compute the two polynomial pieces.",
-      "Simplify."
+      "Split the representation integral at y=x because the Green kernel has different formulas on the two sides.",
+      "Compute the two polynomial integrals with x fixed as the observation point.",
+      "Simplify the sum and then differentiate twice to check the source equation."
     ],
     "answer": "u(x)=x(1-x)/2.",
     "check": "-u''=1 and the endpoint values are zero."
+  },
+  {
+    "id": "ex:green-half-line-image",
+    "problem": "Build the Dirichlet Green function for -u''=f on x>0 with u(0)=0.",
+    "setup": "Subtract an image source from a line fundamental solution.",
+    "steps": [
+      "Use G(x,y)=0.5(|x+y|-|x-y|).",
+      "Check G(0,y)=0.",
+      "Check the derivative jump at x=y is -1."
+    ],
+    "answer": "G(x,y)=min(x,y) for x,y>0.",
+    "check": "The image correction enforces the boundary condition."
   },
   {
     "id": "ex:green-free-space-poisson",
     "problem": "State the free-space fundamental solution for -Delta in R^3.",
     "setup": "Use the radial kernel Gamma(x)=1/(4 pi |x|).",
     "steps": [
-      "Check harmonicity away from 0.",
-      "Use the distributional identity -Delta Gamma=delta_0.",
-      "Convolve with f when allowed."
+      "Check that the radial kernel is harmonic away from the singular point 0.",
+      "Use the distributional identity -Delta Gamma=delta_0 to encode the point source.",
+      "Convolve with f only when decay and integrability hypotheses make the integral meaningful."
     ],
     "answer": "Gamma(x)=1/(4 pi |x|).",
     "check": "A bounded-domain problem still needs boundary correction."

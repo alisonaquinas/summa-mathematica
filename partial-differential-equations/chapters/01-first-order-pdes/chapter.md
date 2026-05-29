@@ -5,12 +5,18 @@ sources:
   - partial-differential-equations-repo-derived §1
 kg_deps:
   def:first-order-pde: []
+  def:first-order-classification:
+    - def:first-order-pde
+  def:cauchy-data-curve:
+    - def:first-order-pde
   def:characteristic-curve:
     - def:first-order-pde
   def:lagrange-auxiliary-equations:
     - def:first-order-pde
   def:nonlinear-integrals:
     - def:first-order-pde
+  def:first-order-standard-forms:
+    - def:nonlinear-integrals
   thm:lagrange-characteristic-solution-test:
     - def:lagrange-auxiliary-equations
   thm:charpit-equations:
@@ -19,15 +25,24 @@ kg_deps:
     - thm:lagrange-characteristic-solution-test
   ex:clairaut-nonlinear-integral:
     - thm:charpit-equations
+  ex:cauchy-curve-characteristics:
+    - def:cauchy-data-curve
+  ex:charpit-computation:
+    - thm:charpit-equations
 exports:
   - def:first-order-pde
+  - def:first-order-classification
+  - def:cauchy-data-curve
   - def:characteristic-curve
   - def:lagrange-auxiliary-equations
   - thm:lagrange-characteristic-solution-test
   - def:nonlinear-integrals
+  - def:first-order-standard-forms
   - thm:charpit-equations
   - ex:lagrange-two-integrals
   - ex:clairaut-nonlinear-integral
+  - ex:cauchy-curve-characteristics
+  - ex:charpit-computation
 ---
 
 <!-- markdownlint-disable MD028 MD029 -->
@@ -52,6 +67,23 @@ For a surface $z=u(x,y)$, first derivatives $p=u_x$ and $q=u_y$ describe tangent
 > P(x,y,z)p+Q(x,y,z)q=R(x,y,z).
 > $$
 
+> [!def] First-order classification {#def:first-order-classification}
+> Classification starts before solving. The order is the highest derivative present. The degree is the power of the highest derivative only when the equation is polynomial in derivatives. A first-order equation is linear if $p,q,z$ appear linearly with coefficients depending only on $x,y$; it is quasilinear if it is linear in $p,q$ but the coefficients may depend on $z$; it is nonlinear if the derivative dependence itself is nonlinear.
+>
+> | Equation | Classification | First route |
+> | --- | --- | --- |
+> | $y p+x q=0$ | linear homogeneous | Lagrange characteristics |
+> | $z p+x q=y$ | quasilinear | Lagrange characteristics in $(x,y,z)$ |
+> | $p^2+q^2=1$ | nonlinear | complete integral or Charpit |
+> | $z=px+qy+p^2+q^2$ | nonlinear Clairaut type | parameter complete integral |
+
+> [!def] Cauchy data through a curve {#def:cauchy-data-curve}
+> A first-order Cauchy problem prescribes an initial curve on the integral surface, for example
+> $$
+> x=x_0(r),\qquad y=y_0(r),\qquad z=z_0(r).
+> $$
+> The characteristic ODEs then propagate this curve in a second parameter $s$. The data are usable only where the initial curve is noncharacteristic, meaning the characteristic direction is not tangent to the data curve in the projection.
+
 > [!def] Characteristic Curve {#def:characteristic-curve}
 > A characteristic curve is a curve $(x(s),y(s),z(s))$ on the integral surface whose tangent vector is forced by the PDE. For $Pp+Qq=R$, the characteristic system is
 > $$
@@ -70,6 +102,16 @@ For a surface $z=u(x,y)$, first derivatives $p=u_x$ and $q=u_y$ describe tangent
 
 > [!def] Nonlinear Integrals {#def:nonlinear-integrals}
 > For a nonlinear equation $F(x,y,z,p,q)=0$, a complete integral is a two-parameter family $z=\phi(x,y,a,b)$. A general integral relates the parameters, a particular integral fixes them, and a singular integral is an envelope obtained by eliminating the parameters with derivative conditions.
+
+> [!def] Standard nonlinear first-order forms {#def:first-order-standard-forms}
+> Before using full Charpit equations, check standard forms.
+>
+> | Form | Teaching move |
+> | --- | --- |
+> | $F(p,q)=0$ | seek planes $z=ax+by+c$ with $F(a,b)=0$ |
+> | $z=px+qy+f(p,q)$ | Clairaut complete integral and envelope |
+> | $F(x,p,q)=0$ or $F(y,p,q)=0$ | reduce by treating missing variables as parameters |
+> | general $F(x,y,z,p,q)=0$ | use Charpit compatibility equations |
 
 > [!thm] Lagrange Characteristic Solution Test {#thm:lagrange-characteristic-solution-test}
 > If $U$ and $V$ are independent first integrals of $dx/P=dy/Q=dz/R$, then every differentiable relation $\Phi(U,V)=0$ solves $Pz_x+Qz_y=R$ where the implicit surface is regular.
@@ -104,6 +146,24 @@ For a surface $z=u(x,y)$, first derivatives $p=u_x$ and $q=u_y$ describe tangent
 >
 > **Check.** $z_x=2xf'(x^2-y^2)$ and $z_y=-2yf'(x^2-y^2)$, so $yz_x+xz_y=2xyf'-2xyf'=0$.
 
+> [!example] Cauchy curve by characteristics {#ex:cauchy-curve-characteristics}
+> **Problem.** Solve $z_x+z_y=0$ with Cauchy data $z(r,0)=r^2$.
+>
+> **Setup.** The initial curve is $(x,y,z)=(r,0,r^2)$. The characteristic system is
+> $$
+> \frac{dx}{ds}=1,\qquad \frac{dy}{ds}=1,\qquad \frac{dz}{ds}=0.
+> $$
+>
+> **Steps.**
+>
+> 1. Propagate the data: $x=r+s$, $y=s$, and $z=r^2$.
+> 2. Eliminate parameters: $s=y$ and $r=x-y$.
+> 3. Substitute into $z=r^2$.
+>
+> **Answer.** $z=(x-y)^2$.
+>
+> **Check.** $z_x=2(x-y)$ and $z_y=-2(x-y)$, so $z_x+z_y=0$. Also $z(r,0)=r^2$.
+
 > [!example] Clairaut nonlinear integral {#ex:clairaut-nonlinear-integral}
 > **Problem.** Solve the Clairaut-type equation $z=px+qy+p^2+q^2$.
 >
@@ -120,13 +180,33 @@ For a surface $z=u(x,y)$, first derivatives $p=u_x$ and $q=u_y$ describe tangent
 >
 > **Check.** For the complete integral, $p=a$, $q=b$, so the equation is an identity. For the envelope, $p=-x/2$, $q=-y/2$, and $px+qy+p^2+q^2=-(x^2+y^2)/4=z$.
 
+> [!example] Charpit computation {#ex:charpit-computation}
+> **Problem.** Find a complete integral for $F=pq-1=0$.
+>
+> **Setup.** Here $F_p=q$, $F_q=p$, and $F_x=F_y=F_z=0$. Charpit gives
+> $$
+> \frac{dx}{q}=\frac{dy}{p}=\frac{dz}{2pq}
+> =\frac{-dp}{0}=\frac{-dq}{0}.
+> $$
+>
+> **Steps.**
+>
+> 1. Since $dp=dq=0$, take $p=a$ and $q=b$ along a characteristic.
+> 2. The constraint $pq=1$ gives $ab=1$, so $b=1/a$.
+> 3. Integrate $z_x=a$ and $z_y=1/a$ to get $z=ax+y/a+c$.
+>
+> **Answer.** $z=ax+y/a+c$, with parameters $a\ne0$ and $c$.
+>
+> **Check.** $p=a$ and $q=1/a$, so $pq=1$. This is a complete integral because two independent parameters remain.
+
 ## Working Method
 
-1. Classify the equation: linear Lagrange form, standard nonlinear form, or a general $F(x,y,z,p,q)=0$.
-2. For $Pp+Qq=R$, write $dx/P=dy/Q=dz/R$ before integrating anything.
-3. Find two independent first integrals and verify independence.
-4. Build $\Phi(U,V)=0$ or an explicit $z=f(\cdot)$ form.
-5. Differentiate the answer and substitute into the original PDE.
+1. Classify the equation: linear, quasilinear, standard nonlinear form, or general $F(x,y,z,p,q)=0$.
+2. If Cauchy data are given, parameterize the initial curve and check that it is not characteristic.
+3. For $Pp+Qq=R$, write $dx/P=dy/Q=dz/R$ before integrating anything.
+4. Find two independent first integrals or propagate the initial curve by the characteristic system.
+5. For nonlinear equations, check standard forms before using full Charpit.
+6. Differentiate the answer and substitute into the original PDE.
 
 ## Common Failure Mode
 

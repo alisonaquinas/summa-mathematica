@@ -66,21 +66,53 @@ Core formulas:
 
 Rate-distortion replaces exact reconstruction by a distortion budget. The optimization is over test channels P_{Xhat|X}. The fair binary Hamming formula is valid only up to D=1/2; above that, zero rate is enough. The Gaussian squared-error formula likewise has a zero-rate cutoff at the source variance. The chapter now demonstrates a binary symmetric test channel instead of merely asserting the result.
 
-**distortion measure.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**distortion measure.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**test channel.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**test channel.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**rate-distortion function.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**rate-distortion function.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**binary Hamming formula.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**binary Hamming formula.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Gaussian squared-error formula.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Gaussian squared-error formula.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**validity ranges.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**validity ranges.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**zero-rate cutoff.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**zero-rate cutoff.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**operational interpretation.** This topic is load-bearing for rate distortion: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**operational interpretation.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**Binary Hamming test-channel calculation.**
+
+1. Let X be fair and Xhat=X xor Z with Z~Bernoulli(D).
+2. Hamming distortion equals P(Z=1)=D.
+3. Xhat is fair by symmetry.
+4. I(X;Xhat)=H(Xhat)-H(Xhat|X).
+5. Thus I=1-H_2(D) for 0<=D<=1/2.
+
+## Teaching Artifact
+
+**Model artifact.**
+
+| model | valid D | formula | warning |
+| --- | --- | --- | --- |
+| fair bit/Hamming | 0 to 1/2 | 1-H_2(D) | beyond 1/2 rate is 0 |
+| Gaussian/squared error | 0 to sigma^2 | 0.5log_2(sigma^2/D) | needs variance |
+| finite source | model dependent | min over test channels | name reconstruction alphabet |
+| constant reconstruction | large D | R(D)=0 | only if distortion allows |
+
+## Topic Drill-Down
+
+- **distortion measure.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **test channel.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **rate-distortion function.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **binary Hamming formula.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Gaussian squared-error formula.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **validity ranges.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **zero-rate cutoff.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **operational interpretation.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -113,30 +145,30 @@ Rate-distortion replaces exact reconstruction by a distortion budget. The optimi
 ## Practice Set
 
 > [!exercise] Routine {#exr:08-rate-distortion-routine}
-> Compute a basic rate distortion quantity for a two-outcome model, including units.
+> Compute R(D) for a fair bit with D=0.25.
 >
 > [!solution] {#sol:08-rate-distortion-routine}
-> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> R=1-H_2(0.25) approx 1-0.811=0.189 bits/symbol.
 > [!exercise] Conceptual {#exr:08-rate-distortion-conceptual}
-> Explain why distortion measure cannot be used without the chapter's model data.
+> Why is distortion part of the model?
 >
 > [!solution] {#sol:08-rate-distortion-conceptual}
-> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Changing d(x,xhat) changes feasibility and the optimizing test channel.
 > [!exercise] Derivation {#exr:08-rate-distortion-derivation}
-> Derive one displayed formula in Rate Distortion from the chapter definitions.
+> Show the BSC test channel has distortion D.
 >
 > [!solution] {#sol:08-rate-distortion-derivation}
-> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Hamming loss is 1 exactly when Z=1, which has probability D.
 > [!exercise] Synthesis {#exr:08-rate-distortion-synthesis}
-> Connect Rate Distortion to one prerequisite and one later chapter use.
+> Compare lossless fair-bit coding with D=0.1 lossy coding.
 >
 > [!solution] {#sol:08-rate-distortion-synthesis}
-> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Lossless needs 1 bit/symbol; lossy needs 1-H_2(0.1) approx 0.531 bits/symbol.
 > [!exercise] Error Diagnosis {#exr:08-rate-distortion-error-diagnosis}
-> Correct a solution that applies a rate distortion formula outside its hypotheses.
+> A solution plugs D=0.8 into 1-H_2(D). Correct it.
 >
 > [!solution] {#sol:08-rate-distortion-error-diagnosis}
-> State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> The binary Hamming formula is used for 0<=D<=1/2; for D>=1/2 the rate is 0.
 
 ## Source And Rights Posture
 

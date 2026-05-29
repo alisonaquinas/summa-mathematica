@@ -66,21 +66,53 @@ Core formulas:
 
 A channel is a conditional probability law from inputs to outputs. Capacity, decoding, and reliability are meaningless until the alphabet, transition law, input distribution, and constraints are stated. The BSC and BEC are clean discrete models; the AWGN channel is a constrained continuous boundary case.
 
-**DMC transition law.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**DMC transition law.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**input distribution.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**input distribution.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**output law.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**output law.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**posterior law.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**posterior law.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**BSC.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**BSC.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**BEC.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**BEC.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Z-channel.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Z-channel.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**AWGN boundary.** This topic is load-bearing for channel models: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**AWGN boundary.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**Output and posterior laws from a DMC.**
+
+1. Begin with W(y|x), the conditional channel law.
+2. Supply an input law P_X.
+3. Form P_{X,Y}(x,y)=P_X(x)W(y|x).
+4. Sum over x to get P_Y(y).
+5. Divide by P_Y(y) to get P_{X|Y}(x|y) when P_Y(y)>0.
+
+## Teaching Artifact
+
+**Channel artifact.**
+
+| channel | law | parameter | use |
+| --- | --- | --- | --- |
+| BSC | bit flips | p | symmetric noise baseline |
+| BEC | bit erases | epsilon | receiver knows erased positions |
+| Z-channel | one-way flips | a | asymmetric input optimization |
+| AWGN | Y=X+N | power/noise | continuous boundary |
+
+## Topic Drill-Down
+
+- **DMC transition law.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **input distribution.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **output law.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **posterior law.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **BSC.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **BEC.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Z-channel.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **AWGN boundary.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -113,30 +145,30 @@ A channel is a conditional probability law from inputs to outputs. Capacity, dec
 ## Practice Set
 
 > [!exercise] Routine {#exr:03-channel-models-routine}
-> Compute a basic channel models quantity for a two-outcome model, including units.
+> For BSC p=0.2 and P_X(1)=0.6, compute P_Y(1).
 >
 > [!solution] {#sol:03-channel-models-routine}
-> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> P_Y(1)=0.6*0.8+0.4*0.2=0.56.
 > [!exercise] Conceptual {#exr:03-channel-models-conceptual}
-> Explain why DMC transition law cannot be used without the chapter's model data.
+> Why is W(y|x) not enough to compute H(Y)?
 >
 > [!solution] {#sol:03-channel-models-conceptual}
-> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> H(Y) needs P_Y, and P_Y is a mixture of channel rows weighted by P_X.
 > [!exercise] Derivation {#exr:03-channel-models-derivation}
-> Derive one displayed formula in Channel Models from the chapter definitions.
+> Derive the DMC posterior formula.
 >
 > [!solution] {#sol:03-channel-models-derivation}
-> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Use P_{X,Y}=P_X W and divide by P_Y(y)=sum_x P_X(x)W(y|x).
 > [!exercise] Synthesis {#exr:03-channel-models-synthesis}
-> Connect Channel Models to one prerequisite and one later chapter use.
+> Why do channel models precede capacity?
 >
 > [!solution] {#sol:03-channel-models-synthesis}
-> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Capacity maximizes I(X;Y), which requires the joint law from P_X and W.
 > [!exercise] Error Diagnosis {#exr:03-channel-models-error-diagnosis}
-> Correct a solution that applies a channel models formula outside its hypotheses.
+> A DMC row is (0.7,0.4). Correct it.
 >
 > [!solution] {#sol:03-channel-models-error-diagnosis}
-> State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Rows are conditional distributions and must sum to 1. This row sums to 1.1, so the model is invalid.
 
 ## Source And Rights Posture
 

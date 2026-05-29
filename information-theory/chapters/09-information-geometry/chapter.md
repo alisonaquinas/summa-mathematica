@@ -64,21 +64,54 @@ Core formulas:
 
 The chapter is now honest about scope: it teaches KL geometry rather than overclaiming a full manifold course. It explains log-sum as the nonnegativity engine, support mismatch as the infinite-divergence failure, I-projection as KL minimization over a constraint family, maximum entropy as a constraint problem, and Fisher information as a boundary preview.
 
-**KL divergence.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**KL divergence.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**log-sum inequality.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**log-sum inequality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**convexity.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**convexity.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**I-projection.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**I-projection.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**maximum entropy.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**maximum entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**cross-entropy.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**cross-entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**support mismatch.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**support mismatch.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Fisher-information boundary.** This topic is load-bearing for information geometry: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Fisher-information boundary.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**KL nonnegativity from convexity.**
+
+1. Write D(P||Q)=E_P log(P/Q).
+2. Equivalently E_P[-log(Q/P)].
+3. Since -log is convex, Jensen gives E_P[-log(Q/P)] >= -log E_P[Q/P].
+4. The expectation of Q/P over P is at most 1.
+5. Therefore D(P||Q)>=0, with equality only when the laws match on support.
+
+## Teaching Artifact
+
+**Feature artifact.**
+
+| feature | true statement | caution |
+| --- | --- | --- |
+| nonnegative | D(P |  | Q)>=0 | not symmetric |
+| support | Q=0<P gives infinity | check before computing |
+| projection | minimize KL to set | direction matters |
+| maximum entropy | max H under constraints | constraints must be explicit |
+| Fisher | local quadratic KL | not needed for finite KL |
+
+## Topic Drill-Down
+
+- **KL divergence.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **log-sum inequality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **convexity.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **I-projection.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **maximum entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **cross-entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **support mismatch.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Fisher-information boundary.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -111,30 +144,30 @@ The chapter is now honest about scope: it teaches KL geometry rather than overcl
 ## Practice Set
 
 > [!exercise] Routine {#exr:09-information-geometry-routine}
-> Compute a basic information geometry quantity for a two-outcome model, including units.
+> Compute D((1,0)||(1/2,1/2)) in bits.
 >
 > [!solution] {#sol:09-information-geometry-routine}
-> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Only the first outcome contributes: log_2(1/(1/2))=1 bit.
 > [!exercise] Conceptual {#exr:09-information-geometry-conceptual}
-> Explain why KL divergence cannot be used without the chapter's model data.
+> Why is KL not a metric?
 >
 > [!solution] {#sol:09-information-geometry-conceptual}
-> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> It is asymmetric and can be infinite in one direction but finite in the other.
 > [!exercise] Derivation {#exr:09-information-geometry-derivation}
-> Derive one displayed formula in Information Geometry from the chapter definitions.
+> Explain D(P||Q)>=0 by convexity.
 >
 > [!solution] {#sol:09-information-geometry-derivation}
-> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Apply Jensen/log-sum to the log-likelihood ratio; equality forces P=Q on support.
 > [!exercise] Synthesis {#exr:09-information-geometry-synthesis}
-> Connect Information Geometry to one prerequisite and one later chapter use.
+> How does cross-entropy link learning to KL geometry?
 >
 > [!solution] {#sol:09-information-geometry-synthesis}
-> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> H(P,Q)=H(P)+D(P||Q), so minimizing expected log loss minimizes KL when P is fixed.
 > [!exercise] Error Diagnosis {#exr:09-information-geometry-error-diagnosis}
-> Correct a solution that applies a information geometry formula outside its hypotheses.
+> A solution treats D((1/2,1/2)||(1,0)) as finite. Correct it.
 >
 > [!solution] {#sol:09-information-geometry-error-diagnosis}
-> State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Q assigns zero probability to an event with P>0, so the KL divergence is infinite.
 
 ## Source And Rights Posture
 

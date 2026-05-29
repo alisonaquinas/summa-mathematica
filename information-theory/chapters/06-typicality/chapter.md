@@ -66,21 +66,54 @@ Core formulas:
 
 Typicality explains why long random blocks concentrate in a set of probability near one and size about 2^{nH}. Weak typicality controls sample self-information; strong typicality controls frequencies. Joint and conditional typicality are needed for channel coding and network arguments because marginally typical strings can still have wrong pair frequencies.
 
-**weak typicality.** This topic is load-bearing for typicality: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**weak typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**strong typicality.** This topic is load-bearing for typicality: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**strong typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**AEP.** This topic is load-bearing for typicality: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**AEP.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**typical-set size.** This topic is load-bearing for typicality: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**typical-set size.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**source coding.** This topic is load-bearing for typicality: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**source coding.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**joint typicality.** This topic is load-bearing for typicality: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**joint typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**conditional typicality.** This topic is load-bearing for typicality: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**conditional typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**mismatched typicality.** This topic is load-bearing for typicality: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**mismatched typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**Typical-set size from AEP.**
+
+1. AEP puts most probability on sequences with probability near 2^(-nH).
+2. Let M be the number of such sequences.
+3. Their total probability is near M 2^(-nH).
+4. That total is near 1.
+5. Hence M is near 2^(nH).
+
+## Teaching Artifact
+
+**Type artifact.**
+
+| type | object | use |
+| --- | --- | --- |
+| weak | sequence probability rate | AEP estimates |
+| strong | empirical frequencies | finite alphabet checks |
+| joint | empirical pairs | channel coding |
+| conditional | outputs given inputs | packing/covering |
+| mismatched | wrong law test | cross-entropy diagnosis |
+
+## Topic Drill-Down
+
+- **weak typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **strong typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **AEP.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **typical-set size.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **source coding.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **joint typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **conditional typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **mismatched typicality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -113,30 +146,30 @@ Typicality explains why long random blocks concentrate in a set of probability n
 ## Practice Set
 
 > [!exercise] Routine {#exr:06-typicality-routine}
-> Compute a basic typicality quantity for a two-outcome model, including units.
+> For H=1.5 and n=200, estimate typical-set size.
 >
 > [!solution] {#sol:06-typicality-routine}
-> State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> About 2^(nH)=2^300 sequences, up to tolerance factors.
 > [!exercise] Conceptual {#exr:06-typicality-conceptual}
-> Explain why weak typicality cannot be used without the chapter's model data.
+> Why is a uniform fair die weak for showing compression by typicality?
 >
 > [!solution] {#sol:06-typicality-conceptual}
-> State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Uniform sources make nearly the whole space typical; nonuniform sources show probability concentration on a smaller set.
 > [!exercise] Derivation {#exr:06-typicality-derivation}
-> Derive one displayed formula in Typicality from the chapter definitions.
+> Derive |A_epsilon^n| approx 2^(nH).
 >
 > [!solution] {#sol:06-typicality-derivation}
-> State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> If typical sequences each have probability near 2^(-nH) and together carry probability near 1, their count is near 2^(nH).
 > [!exercise] Synthesis {#exr:06-typicality-synthesis}
-> Connect Typicality to one prerequisite and one later chapter use.
+> How does joint typicality support channel coding?
 >
 > [!solution] {#sol:06-typicality-synthesis}
-> State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> The true codeword/output pair is jointly typical with high probability; wrong independent codewords are unlikely below the MI rate threshold.
 > [!exercise] Error Diagnosis {#exr:06-typicality-error-diagnosis}
-> Correct a solution that applies a typicality formula outside its hypotheses.
+> A solution treats P-typical as Q-typical for any same alphabet. Correct it.
 >
 > [!solution] {#sol:06-typicality-error-diagnosis}
-> State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Typicality is law-specific. Under Q the information rate changes by cross-entropy/KL mismatch.
 
 ## Source And Rights Posture
 

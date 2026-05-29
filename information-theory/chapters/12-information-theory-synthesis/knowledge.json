@@ -51,5 +51,31 @@
     "network regions",
     "learning boundary"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "Routing inequality for source over channel",
+      "steps": [
+        "A length-n source with entropy H needs about nH lossless bits.",
+        "A channel with capacity C carries at most C reliable bits/use.",
+        "m channel uses carry at most mC bits.",
+        "Reliable separated transmission requires mC>=nH.",
+        "For lossy coding replace H by R(D); for network coding use region inequalities."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "problem signal|route|required data|output",
+        "compression|entropy/source coding|P_X and decodability|bits/symbol",
+        "transmission|channel capacity|W and constraints|bits/use",
+        "dependence|MI/KL|joint law|bits/divergence",
+        "lossy|rate-distortion|distortion and D|bits/symbol",
+        "multi-user|network regions|rate tuple and law|feasibility",
+        "learning|log loss/MDL/evidence|data/model convention|risk or codelength"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

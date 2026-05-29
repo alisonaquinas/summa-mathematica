@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room gate source: `information-theory-repo-derived` §7.
-- Boundary source checks: MacKay supplies code practice; Shannon and Kramer supply the theorem posture.
+- Clean-room gate source: `information-theory-repo-derived` section 7.
+- Derivation block: Minimum distance and correction radius.
+- Teaching artifact: Error artifact table.
 - Load-bearing topics: block-code parameters, Hamming distance, detection and correction, linear codes, parity checks, syndrome decoding, BSC error probability, distance-rate tradeoff.
-- Metadata alignment: chapter frontmatter, `coverage-matrix.yaml`, and `docs/summa-information-theory-source-notes.md` all use `information-theory-repo-derived` §7 as the auditable source token.
-- Rights status: repository-owned synthesis. Shannon, MacKay, Kramer, and Mezard-Montanari references remain boundary checks through local notes/PDF presence. No restricted prose cache is claimed.
+- Exercise repair: five chapter-specific problems and worked solutions replace the prior generic solution template.
+- Metadata alignment: chapter frontmatter, `coverage-matrix.yaml`, `docs/summa-information-theory-source-notes.md`, and the expanded repo-derived cache all point to section 7.
+- Boundary checks: Shannon, MacKay, Kramer, and Mezard-Montanari are coverage checks only; no restricted prose is copied.
+- Rights status: repository-owned synthesis; no restricted prose, examples, or normalized third-party source cache claimed.

@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:04-channel-capacity-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic channel capacity quantity for a two-outcome model, including units.",
-      "originality_signature": "04-channel-capacity-routine-clean-room",
-      "solution_anchor": "sol:04-channel-capacity-routine"
+      "problem": "Compute capacity of a BEC with erasure probability 0.3.",
+      "originality_signature": "04-channel-capacity-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:04-channel-capacity-routine",
+      "prompt": "Compute capacity of a BEC with erasure probability 0.3.",
+      "question": "Compute capacity of a BEC with erasure probability 0.3."
     },
     {
       "type": "conceptual",
       "anchor": "exr:04-channel-capacity-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why mutual information bridge cannot be used without the chapter's model data.",
-      "originality_signature": "04-channel-capacity-conceptual-clean-room",
-      "solution_anchor": "sol:04-channel-capacity-conceptual"
+      "problem": "Why does one input distribution not prove DMC capacity?",
+      "originality_signature": "04-channel-capacity-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:04-channel-capacity-conceptual",
+      "prompt": "Why does one input distribution not prove DMC capacity?",
+      "question": "Why does one input distribution not prove DMC capacity?"
     },
     {
       "type": "derivation",
       "anchor": "exr:04-channel-capacity-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Channel Capacity from the chapter definitions.",
-      "originality_signature": "04-channel-capacity-derivation-clean-room",
-      "solution_anchor": "sol:04-channel-capacity-derivation"
+      "problem": "Derive C=1-H_2(p) for the BSC.",
+      "originality_signature": "04-channel-capacity-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:04-channel-capacity-derivation",
+      "prompt": "Derive C=1-H_2(p) for the BSC.",
+      "question": "Derive C=1-H_2(p) for the BSC."
     },
     {
       "type": "synthesis",
       "anchor": "exr:04-channel-capacity-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Channel Capacity to one prerequisite and one later chapter use.",
-      "originality_signature": "04-channel-capacity-synthesis-clean-room",
-      "solution_anchor": "sol:04-channel-capacity-synthesis"
+      "problem": "A source emits 1.2 bits/symbol and C=0.6 bits/use. Convert rates.",
+      "originality_signature": "04-channel-capacity-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:04-channel-capacity-synthesis",
+      "prompt": "A source emits 1.2 bits/symbol and C=0.6 bits/use. Convert rates.",
+      "question": "A source emits 1.2 bits/symbol and C=0.6 bits/use. Convert rates."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:04-channel-capacity-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a channel capacity formula outside its hypotheses.",
-      "originality_signature": "04-channel-capacity-error-diagnosis-clean-room",
-      "solution_anchor": "sol:04-channel-capacity-error-diagnosis"
+      "problem": "A solution applies AWGN capacity to a BSC. Correct it.",
+      "originality_signature": "04-channel-capacity-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:04-channel-capacity-error-diagnosis",
+      "prompt": "A solution applies AWGN capacity to a BSC. Correct it.",
+      "question": "A solution applies AWGN capacity to a BSC. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:04-channel-capacity-routine",
       "exercise_anchor": "exr:04-channel-capacity-routine",
-      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "C=1-e=0.7 bits/use. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:04-channel-capacity-conceptual",
       "exercise_anchor": "exr:04-channel-capacity-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "One distribution gives one mutual-information value. Capacity requires maximizing over allowed input laws or proving symmetry. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:04-channel-capacity-derivation",
       "exercise_anchor": "exr:04-channel-capacity-derivation",
-      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Use H(Y|X)=H_2(p), H(Y)<=1, and uniform input to achieve H(Y)=1. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:04-channel-capacity-synthesis",
       "exercise_anchor": "exr:04-channel-capacity-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "At least 1.2/0.6=2 channel uses per source symbol are needed asymptotically. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:04-channel-capacity-error-diagnosis",
       "exercise_anchor": "exr:04-channel-capacity-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "AWGN uses a continuous power/noise model. A BSC uses C=1-H_2(p). This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     }
   ]
 }

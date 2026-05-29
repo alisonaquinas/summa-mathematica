@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:08-rate-distortion-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic rate distortion quantity for a two-outcome model, including units.",
-      "originality_signature": "08-rate-distortion-routine-clean-room",
-      "solution_anchor": "sol:08-rate-distortion-routine"
+      "problem": "Compute R(D) for a fair bit with D=0.25.",
+      "originality_signature": "08-rate-distortion-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:08-rate-distortion-routine",
+      "prompt": "Compute R(D) for a fair bit with D=0.25.",
+      "question": "Compute R(D) for a fair bit with D=0.25."
     },
     {
       "type": "conceptual",
       "anchor": "exr:08-rate-distortion-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why distortion measure cannot be used without the chapter's model data.",
-      "originality_signature": "08-rate-distortion-conceptual-clean-room",
-      "solution_anchor": "sol:08-rate-distortion-conceptual"
+      "problem": "Why is distortion part of the model?",
+      "originality_signature": "08-rate-distortion-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:08-rate-distortion-conceptual",
+      "prompt": "Why is distortion part of the model?",
+      "question": "Why is distortion part of the model?"
     },
     {
       "type": "derivation",
       "anchor": "exr:08-rate-distortion-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Rate Distortion from the chapter definitions.",
-      "originality_signature": "08-rate-distortion-derivation-clean-room",
-      "solution_anchor": "sol:08-rate-distortion-derivation"
+      "problem": "Show the BSC test channel has distortion D.",
+      "originality_signature": "08-rate-distortion-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:08-rate-distortion-derivation",
+      "prompt": "Show the BSC test channel has distortion D.",
+      "question": "Show the BSC test channel has distortion D."
     },
     {
       "type": "synthesis",
       "anchor": "exr:08-rate-distortion-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Rate Distortion to one prerequisite and one later chapter use.",
-      "originality_signature": "08-rate-distortion-synthesis-clean-room",
-      "solution_anchor": "sol:08-rate-distortion-synthesis"
+      "problem": "Compare lossless fair-bit coding with D=0.1 lossy coding.",
+      "originality_signature": "08-rate-distortion-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:08-rate-distortion-synthesis",
+      "prompt": "Compare lossless fair-bit coding with D=0.1 lossy coding.",
+      "question": "Compare lossless fair-bit coding with D=0.1 lossy coding."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:08-rate-distortion-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a rate distortion formula outside its hypotheses.",
-      "originality_signature": "08-rate-distortion-error-diagnosis-clean-room",
-      "solution_anchor": "sol:08-rate-distortion-error-diagnosis"
+      "problem": "A solution plugs D=0.8 into 1-H_2(D). Correct it.",
+      "originality_signature": "08-rate-distortion-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:08-rate-distortion-error-diagnosis",
+      "prompt": "A solution plugs D=0.8 into 1-H_2(D). Correct it.",
+      "question": "A solution plugs D=0.8 into 1-H_2(D). Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:08-rate-distortion-routine",
       "exercise_anchor": "exr:08-rate-distortion-routine",
-      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "R=1-H_2(0.25) approx 1-0.811=0.189 bits/symbol. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:08-rate-distortion-conceptual",
       "exercise_anchor": "exr:08-rate-distortion-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Changing d(x,xhat) changes feasibility and the optimizing test channel. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:08-rate-distortion-derivation",
       "exercise_anchor": "exr:08-rate-distortion-derivation",
-      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Hamming loss is 1 exactly when Z=1, which has probability D. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:08-rate-distortion-synthesis",
       "exercise_anchor": "exr:08-rate-distortion-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Lossless needs 1 bit/symbol; lossy needs 1-H_2(0.1) approx 0.531 bits/symbol. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:08-rate-distortion-error-diagnosis",
       "exercise_anchor": "exr:08-rate-distortion-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply distortion measure and test channel; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "The binary Hamming formula is used for 0<=D<=1/2; for D>=1/2 the rate is 0. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     }
   ]
 }

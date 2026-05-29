@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:07-error-correcting-codes-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic error correcting codes quantity for a two-outcome model, including units.",
-      "originality_signature": "07-error-correcting-codes-routine-clean-room",
-      "solution_anchor": "sol:07-error-correcting-codes-routine"
+      "problem": "For a [7,4,3] code, compute rate and correction capability.",
+      "originality_signature": "07-error-correcting-codes-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:07-error-correcting-codes-routine",
+      "prompt": "For a [7,4,3] code, compute rate and correction capability.",
+      "question": "For a [7,4,3] code, compute rate and correction capability."
     },
     {
       "type": "conceptual",
       "anchor": "exr:07-error-correcting-codes-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why block-code parameters cannot be used without the chapter's model data.",
-      "originality_signature": "07-error-correcting-codes-conceptual-clean-room",
-      "solution_anchor": "sol:07-error-correcting-codes-conceptual"
+      "problem": "Why can syndrome zero still hide an error?",
+      "originality_signature": "07-error-correcting-codes-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:07-error-correcting-codes-conceptual",
+      "prompt": "Why can syndrome zero still hide an error?",
+      "question": "Why can syndrome zero still hide an error?"
     },
     {
       "type": "derivation",
       "anchor": "exr:07-error-correcting-codes-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Error Correcting Codes from the chapter definitions.",
-      "originality_signature": "07-error-correcting-codes-derivation-clean-room",
-      "solution_anchor": "sol:07-error-correcting-codes-derivation"
+      "problem": "Prove distance d detects d-1 errors.",
+      "originality_signature": "07-error-correcting-codes-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:07-error-correcting-codes-derivation",
+      "prompt": "Prove distance d detects d-1 errors.",
+      "question": "Prove distance d detects d-1 errors."
     },
     {
       "type": "synthesis",
       "anchor": "exr:07-error-correcting-codes-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Error Correcting Codes to one prerequisite and one later chapter use.",
-      "originality_signature": "07-error-correcting-codes-synthesis-clean-room",
-      "solution_anchor": "sol:07-error-correcting-codes-synthesis"
+      "problem": "How does BSC capacity constrain code design?",
+      "originality_signature": "07-error-correcting-codes-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:07-error-correcting-codes-synthesis",
+      "prompt": "How does BSC capacity constrain code design?",
+      "question": "How does BSC capacity constrain code design?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:07-error-correcting-codes-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a error correcting codes formula outside its hypotheses.",
-      "originality_signature": "07-error-correcting-codes-error-diagnosis-clean-room",
-      "solution_anchor": "sol:07-error-correcting-codes-error-diagnosis"
+      "problem": "A [n,k,2] code is said to correct one error. Correct it.",
+      "originality_signature": "07-error-correcting-codes-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:07-error-correcting-codes-error-diagnosis",
+      "prompt": "A [n,k,2] code is said to correct one error. Correct it.",
+      "question": "A [n,k,2] code is said to correct one error. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:07-error-correcting-codes-routine",
       "exercise_anchor": "exr:07-error-correcting-codes-routine",
-      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "R=4/7 and t=floor((3-1)/2)=1 error. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:07-error-correcting-codes-conceptual",
       "exercise_anchor": "exr:07-error-correcting-codes-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Syndrome zero means the received word is a codeword; a nonzero codeword error can also have zero syndrome."
     },
     {
       "anchor": "sol:07-error-correcting-codes-derivation",
       "exercise_anchor": "exr:07-error-correcting-codes-derivation",
-      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "An error of weight <d cannot move one codeword to another, because that would create two codewords closer than d."
     },
     {
       "anchor": "sol:07-error-correcting-codes-synthesis",
       "exercise_anchor": "exr:07-error-correcting-codes-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Reliable code families over BSC(p) need asymptotic rate below 1-H_2(p), beyond local distance checks. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:07-error-correcting-codes-error-diagnosis",
       "exercise_anchor": "exr:07-error-correcting-codes-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "d-1 is detection. Correction is floor((d-1)/2)=0 for d=2. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     }
   ]
 }

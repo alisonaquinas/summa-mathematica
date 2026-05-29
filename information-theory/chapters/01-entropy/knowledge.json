@@ -36,5 +36,29 @@
     "units",
     "zero-probability convention"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "Chain rule from the joint law",
+      "steps": [
+        "Start from H(X,Y)=-sum p(x,y)log_2 p(x,y).",
+        "Factor p(x,y)=p(x)p(y|x) on positive-probability pairs.",
+        "Split log p(x,y) into log p(x)+log p(y|x).",
+        "The first sum is H(X); the second is H(Y|X).",
+        "Use 0 log 0=0 by limit."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "object|model input|unit|error",
+        "self-information|event probability|bits/event|using event outside support",
+        "entropy|distribution|bits/draw|using alphabet size alone",
+        "conditional entropy|joint law|bits after side information|conditioning on wrong law",
+        "entropy rate|process law|bits/symbol|using one-symbol entropy for dependence"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

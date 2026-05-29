@@ -47,5 +47,30 @@
     "table computation",
     "independence checks"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "KL form equals uncertainty reduction",
+      "steps": [
+        "Start with D(P_{X,Y}||P_XP_Y).",
+        "Expand log[p(x,y)/(p(x)p(y))].",
+        "Rewrite as log[p(x|y)/p(x)].",
+        "Average to get -H(X|Y)+H(X).",
+        "Thus I(X;Y)=H(X)-H(X|Y)."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "form|requires|use",
+        "H(X)-H(X|Y)|joint law|uncertainty reduction",
+        "H(Y)-H(Y|X)|same joint law|channel calculation",
+        "KL to product marginals|support check|independence test",
+        "I(X;Y|Z)|triple law|conditional dependence",
+        "data processing|Markov order|feature/channel checks"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

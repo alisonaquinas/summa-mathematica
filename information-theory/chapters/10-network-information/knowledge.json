@@ -47,5 +47,30 @@
     "time sharing",
     "network-model discipline"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "Slepian-Wolf region from conditional uncertainty",
+      "steps": [
+        "Joint decoding of separately encoded sources needs enough bits for each missing part.",
+        "If Y is known, X needs about H(X|Y) bits.",
+        "If X is known, Y needs about H(Y|X) bits.",
+        "Together they cannot beat H(X,Y).",
+        "The feasible set is the intersection of these half-planes, not one scalar."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "region|inequality|meaning",
+        "Slepian-Wolf X|R_X>=H(X|Y)|X bits with Y side info",
+        "Slepian-Wolf Y|R_Y>=H(Y|X)|Y bits with X side info",
+        "Slepian-Wolf sum|R_X+R_Y>=H(X,Y)|joint bottleneck",
+        "MAC user 1|R1<=I(X1;Y|X2)|decode user 1 with user 2 known",
+        "MAC sum|R1+R2<=I(X1,X2;Y)|shared output bottleneck"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

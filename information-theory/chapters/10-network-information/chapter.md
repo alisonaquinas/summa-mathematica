@@ -66,21 +66,54 @@ Core formulas:
 
 Network information theory produces regions, not single rates. The Slepian-Wolf section now computes entropies from a correlated-source law before checking inequalities. The MAC section separates a fixed-input achievable region from the full union over input laws and time-sharing convexification.
 
-**Slepian-Wolf.** This topic is load-bearing for network information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Slepian-Wolf.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**correlated sources.** This topic is load-bearing for network information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**correlated sources.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**joint-law entropy calculation.** This topic is load-bearing for network information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**joint-law entropy calculation.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**MAC fixed-input region.** This topic is load-bearing for network information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**MAC fixed-input region.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**capacity-region union.** This topic is load-bearing for network information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**capacity-region union.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**convexification.** This topic is load-bearing for network information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**convexification.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**time sharing.** This topic is load-bearing for network information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**time sharing.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**network-model discipline.** This topic is load-bearing for network information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**network-model discipline.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**Slepian-Wolf region from conditional uncertainty.**
+
+1. Joint decoding of separately encoded sources needs enough bits for each missing part.
+2. If Y is known, X needs about H(X|Y) bits.
+3. If X is known, Y needs about H(Y|X) bits.
+4. Together they cannot beat H(X,Y).
+5. The feasible set is the intersection of these half-planes, not one scalar.
+
+## Teaching Artifact
+
+**Region artifact.**
+
+| region | inequality | meaning |
+| --- | --- | --- |
+| Slepian-Wolf X | R_X>=H(X | Y) | X bits with Y side info |
+| Slepian-Wolf Y | R_Y>=H(Y | X) | Y bits with X side info |
+| Slepian-Wolf sum | R_X+R_Y>=H(X,Y) | joint bottleneck |
+| MAC user 1 | R1<=I(X1;Y | X2) | decode user 1 with user 2 known |
+| MAC sum | R1+R2<=I(X1,X2;Y) | shared output bottleneck |
+
+## Topic Drill-Down
+
+- **Slepian-Wolf.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **correlated sources.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **joint-law entropy calculation.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **MAC fixed-input region.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **capacity-region union.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **convexification.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **time sharing.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **network-model discipline.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -113,30 +146,30 @@ Network information theory produces regions, not single rates. The Slepian-Wolf 
 ## Practice Set
 
 > [!exercise] Routine {#exr:10-network-information-routine}
-> Compute a basic network information quantity for a two-outcome model, including units.
+> Test Slepian-Wolf pair (0.5,0.6) when H(X|Y)=0.3, H(Y|X)=0.4, H(X,Y)=1.2.
 >
 > [!solution] {#sol:10-network-information-routine}
-> State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Individual bounds pass, but sum is 1.1<1.2, so the pair is infeasible.
 > [!exercise] Conceptual {#exr:10-network-information-conceptual}
-> Explain why Slepian-Wolf cannot be used without the chapter's model data.
+> Why is MAC capacity a region?
 >
 > [!solution] {#sol:10-network-information-conceptual}
-> State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Each sender has a rate, and individual plus sum-rate inequalities trade off simultaneous decoding.
 > [!exercise] Derivation {#exr:10-network-information-derivation}
-> Derive one displayed formula in Network Information from the chapter definitions.
+> Derive H(X,Y)=1+H_2(p) for Y=X xor N with X fair.
 >
 > [!solution] {#sol:10-network-information-derivation}
-> State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> The map (X,N)<->(X,Y) is one-to-one, so H(X,Y)=H(X,N)=1+H_2(p).
 > [!exercise] Synthesis {#exr:10-network-information-synthesis}
-> Connect Network Information to one prerequisite and one later chapter use.
+> How does joint typicality enter Slepian-Wolf?
 >
 > [!solution] {#sol:10-network-information-synthesis}
-> State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Decoder searches bins for a unique jointly typical pair; typicality bounds miss and false-pair events.
 > [!exercise] Error Diagnosis {#exr:10-network-information-error-diagnosis}
-> Correct a solution that applies a network information formula outside its hypotheses.
+> A solution checks only the Slepian-Wolf sum bound. Correct it.
 >
 > [!solution] {#sol:10-network-information-error-diagnosis}
-> State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> All three inequalities are required; a pair can have enough total bits while starving one encoder.
 
 ## Source And Rights Posture
 

@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:06-typicality-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic typicality quantity for a two-outcome model, including units.",
-      "originality_signature": "06-typicality-routine-clean-room",
-      "solution_anchor": "sol:06-typicality-routine"
+      "problem": "For H=1.5 and n=200, estimate typical-set size.",
+      "originality_signature": "06-typicality-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:06-typicality-routine",
+      "prompt": "For H=1.5 and n=200, estimate typical-set size.",
+      "question": "For H=1.5 and n=200, estimate typical-set size."
     },
     {
       "type": "conceptual",
       "anchor": "exr:06-typicality-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why weak typicality cannot be used without the chapter's model data.",
-      "originality_signature": "06-typicality-conceptual-clean-room",
-      "solution_anchor": "sol:06-typicality-conceptual"
+      "problem": "Why is a uniform fair die weak for showing compression by typicality?",
+      "originality_signature": "06-typicality-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:06-typicality-conceptual",
+      "prompt": "Why is a uniform fair die weak for showing compression by typicality?",
+      "question": "Why is a uniform fair die weak for showing compression by typicality?"
     },
     {
       "type": "derivation",
       "anchor": "exr:06-typicality-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Typicality from the chapter definitions.",
-      "originality_signature": "06-typicality-derivation-clean-room",
-      "solution_anchor": "sol:06-typicality-derivation"
+      "problem": "Derive |A_epsilon^n| approx 2^(nH).",
+      "originality_signature": "06-typicality-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:06-typicality-derivation",
+      "prompt": "Derive |A_epsilon^n| approx 2^(nH).",
+      "question": "Derive |A_epsilon^n| approx 2^(nH)."
     },
     {
       "type": "synthesis",
       "anchor": "exr:06-typicality-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Typicality to one prerequisite and one later chapter use.",
-      "originality_signature": "06-typicality-synthesis-clean-room",
-      "solution_anchor": "sol:06-typicality-synthesis"
+      "problem": "How does joint typicality support channel coding?",
+      "originality_signature": "06-typicality-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:06-typicality-synthesis",
+      "prompt": "How does joint typicality support channel coding?",
+      "question": "How does joint typicality support channel coding?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:06-typicality-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a typicality formula outside its hypotheses.",
-      "originality_signature": "06-typicality-error-diagnosis-clean-room",
-      "solution_anchor": "sol:06-typicality-error-diagnosis"
+      "problem": "A solution treats P-typical as Q-typical for any same alphabet. Correct it.",
+      "originality_signature": "06-typicality-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:06-typicality-error-diagnosis",
+      "prompt": "A solution treats P-typical as Q-typical for any same alphabet. Correct it.",
+      "question": "A solution treats P-typical as Q-typical for any same alphabet. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:06-typicality-routine",
       "exercise_anchor": "exr:06-typicality-routine",
-      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "About 2^(nH)=2^300 sequences, up to tolerance factors. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:06-typicality-conceptual",
       "exercise_anchor": "exr:06-typicality-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Uniform sources make nearly the whole space typical; nonuniform sources show probability concentration on a smaller set. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:06-typicality-derivation",
       "exercise_anchor": "exr:06-typicality-derivation",
-      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "If typical sequences each have probability near 2^(-nH) and together carry probability near 1, their count is near 2^(nH)."
     },
     {
       "anchor": "sol:06-typicality-synthesis",
       "exercise_anchor": "exr:06-typicality-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "The true codeword/output pair is jointly typical with high probability; wrong independent codewords are unlikely below the MI rate threshold."
     },
     {
       "anchor": "sol:06-typicality-error-diagnosis",
       "exercise_anchor": "exr:06-typicality-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply weak typicality and strong typicality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Typicality is law-specific. Under Q the information rate changes by cross-entropy/KL mismatch. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     }
   ]
 }

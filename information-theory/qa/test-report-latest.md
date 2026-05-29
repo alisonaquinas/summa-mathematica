@@ -1,6 +1,6 @@
 # Book test report — `information-theory`
 
-**Generated:** 2026-05-26T14:18:32+00:00
+**Generated:** 2026-05-28T23:59:57+00:00
 
 ## Gate A (build/render)
 
@@ -97,7 +97,7 @@ All checks passed.
 
 | source | listed in book? | referenced by chapters | load-bearing covered? |
 |--------|----------------|----------------------|----------------------|
-| information-theory-repo-derived | yes | yes | yes |
+| information-theory-repo-derived | yes | yes | n/a |
 
 All checks passed.
 ```

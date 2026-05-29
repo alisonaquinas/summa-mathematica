@@ -47,5 +47,29 @@
     "Z-channel",
     "AWGN boundary"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "Output and posterior laws from a DMC",
+      "steps": [
+        "Begin with W(y|x), the conditional channel law.",
+        "Supply an input law P_X.",
+        "Form P_{X,Y}(x,y)=P_X(x)W(y|x).",
+        "Sum over x to get P_Y(y).",
+        "Divide by P_Y(y) to get P_{X|Y}(x|y) when P_Y(y)>0."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "channel|law|parameter|use",
+        "BSC|bit flips|p|symmetric noise baseline",
+        "BEC|bit erases|epsilon|receiver knows erased positions",
+        "Z-channel|one-way flips|a|asymmetric input optimization",
+        "AWGN|Y=X+N|power/noise|continuous boundary"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

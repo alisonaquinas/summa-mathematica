@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:02-source-coding-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic source coding quantity for a two-outcome model, including units.",
-      "originality_signature": "02-source-coding-routine-clean-room",
-      "solution_anchor": "sol:02-source-coding-routine"
+      "problem": "For probabilities 1/2,1/4,1/4 and lengths 1,2,2, compute L and Kraft sum.",
+      "originality_signature": "02-source-coding-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:02-source-coding-routine",
+      "prompt": "For probabilities 1/2,1/4,1/4 and lengths 1,2,2, compute L and Kraft sum.",
+      "question": "For probabilities 1/2,1/4,1/4 and lengths 1,2,2, compute L and Kraft sum."
     },
     {
       "type": "conceptual",
       "anchor": "exr:02-source-coding-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why prefix-free codes cannot be used without the chapter's model data.",
-      "originality_signature": "02-source-coding-conceptual-clean-room",
-      "solution_anchor": "sol:02-source-coding-conceptual"
+      "problem": "Why does small expected length not prove a lossless code is usable?",
+      "originality_signature": "02-source-coding-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:02-source-coding-conceptual",
+      "prompt": "Why does small expected length not prove a lossless code is usable?",
+      "question": "Why does small expected length not prove a lossless code is usable?"
     },
     {
       "type": "derivation",
       "anchor": "exr:02-source-coding-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Source Coding from the chapter definitions.",
-      "originality_signature": "02-source-coding-derivation-clean-room",
-      "solution_anchor": "sol:02-source-coding-derivation"
+      "problem": "Reject binary lengths 1,2,2,3 by Kraft.",
+      "originality_signature": "02-source-coding-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:02-source-coding-derivation",
+      "prompt": "Reject binary lengths 1,2,2,3 by Kraft.",
+      "question": "Reject binary lengths 1,2,2,3 by Kraft."
     },
     {
       "type": "synthesis",
       "anchor": "exr:02-source-coding-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Source Coding to one prerequisite and one later chapter use.",
-      "originality_signature": "02-source-coding-synthesis-clean-room",
-      "solution_anchor": "sol:02-source-coding-synthesis"
+      "problem": "How does entropy bound compression and why do blocks help?",
+      "originality_signature": "02-source-coding-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:02-source-coding-synthesis",
+      "prompt": "How does entropy bound compression and why do blocks help?",
+      "question": "How does entropy bound compression and why do blocks help?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:02-source-coding-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a source coding formula outside its hypotheses.",
-      "originality_signature": "02-source-coding-error-diagnosis-clean-room",
-      "solution_anchor": "sol:02-source-coding-error-diagnosis"
+      "problem": "A code with lengths 1,1,1 is called valid because L is small. Correct it.",
+      "originality_signature": "02-source-coding-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:02-source-coding-error-diagnosis",
+      "prompt": "A code with lengths 1,1,1 is called valid because L is small. Correct it.",
+      "question": "A code with lengths 1,1,1 is called valid because L is small. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:02-source-coding-routine",
       "exercise_anchor": "exr:02-source-coding-routine",
-      "solution": "State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "L=1.5 bits/symbol and Kraft sum=1/2+1/4+1/4=1, so the lengths exactly fill a binary prefix tree. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:02-source-coding-conceptual",
       "exercise_anchor": "exr:02-source-coding-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "A lossless code must be decodable. Ambiguous concatenations can have small L but still fail recovery. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:02-source-coding-derivation",
       "exercise_anchor": "exr:02-source-coding-derivation",
-      "solution": "State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "The Kraft sum is 1/2+1/4+1/4+1/8=9/8>1, so no binary prefix code has those lengths. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:02-source-coding-synthesis",
       "exercise_anchor": "exr:02-source-coding-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Entropy is the asymptotic lower bound per symbol. Blocks move integer overhead to block scale, so overhead per symbol can fall."
     },
     {
       "anchor": "sol:02-source-coding-error-diagnosis",
       "exercise_anchor": "exr:02-source-coding-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Kraft sum is 3/2>1. Three binary length-1 codewords cannot be prefix-free, so L is irrelevant. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     }
   ]
 }

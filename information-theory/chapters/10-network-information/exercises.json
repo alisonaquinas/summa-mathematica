@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:10-network-information-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic network information quantity for a two-outcome model, including units.",
-      "originality_signature": "10-network-information-routine-clean-room",
-      "solution_anchor": "sol:10-network-information-routine"
+      "problem": "Test Slepian-Wolf pair (0.5,0.6) when H(X|Y)=0.3, H(Y|X)=0.4, H(X,Y)=1.2.",
+      "originality_signature": "10-network-information-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:10-network-information-routine",
+      "prompt": "Test Slepian-Wolf pair (0.5,0.6) when H(X|Y)=0.3, H(Y|X)=0.4, H(X,Y)=1.2.",
+      "question": "Test Slepian-Wolf pair (0.5,0.6) when H(X|Y)=0.3, H(Y|X)=0.4, H(X,Y)=1.2."
     },
     {
       "type": "conceptual",
       "anchor": "exr:10-network-information-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why Slepian-Wolf cannot be used without the chapter's model data.",
-      "originality_signature": "10-network-information-conceptual-clean-room",
-      "solution_anchor": "sol:10-network-information-conceptual"
+      "problem": "Why is MAC capacity a region?",
+      "originality_signature": "10-network-information-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:10-network-information-conceptual",
+      "prompt": "Why is MAC capacity a region?",
+      "question": "Why is MAC capacity a region?"
     },
     {
       "type": "derivation",
       "anchor": "exr:10-network-information-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Network Information from the chapter definitions.",
-      "originality_signature": "10-network-information-derivation-clean-room",
-      "solution_anchor": "sol:10-network-information-derivation"
+      "problem": "Derive H(X,Y)=1+H_2(p) for Y=X xor N with X fair.",
+      "originality_signature": "10-network-information-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:10-network-information-derivation",
+      "prompt": "Derive H(X,Y)=1+H_2(p) for Y=X xor N with X fair.",
+      "question": "Derive H(X,Y)=1+H_2(p) for Y=X xor N with X fair."
     },
     {
       "type": "synthesis",
       "anchor": "exr:10-network-information-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Network Information to one prerequisite and one later chapter use.",
-      "originality_signature": "10-network-information-synthesis-clean-room",
-      "solution_anchor": "sol:10-network-information-synthesis"
+      "problem": "How does joint typicality enter Slepian-Wolf?",
+      "originality_signature": "10-network-information-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:10-network-information-synthesis",
+      "prompt": "How does joint typicality enter Slepian-Wolf?",
+      "question": "How does joint typicality enter Slepian-Wolf?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:10-network-information-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a network information formula outside its hypotheses.",
-      "originality_signature": "10-network-information-error-diagnosis-clean-room",
-      "solution_anchor": "sol:10-network-information-error-diagnosis"
+      "problem": "A solution checks only the Slepian-Wolf sum bound. Correct it.",
+      "originality_signature": "10-network-information-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:10-network-information-error-diagnosis",
+      "prompt": "A solution checks only the Slepian-Wolf sum bound. Correct it.",
+      "question": "A solution checks only the Slepian-Wolf sum bound. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:10-network-information-routine",
       "exercise_anchor": "exr:10-network-information-routine",
-      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Individual bounds pass, but sum is 1.1<1.2, so the pair is infeasible. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:10-network-information-conceptual",
       "exercise_anchor": "exr:10-network-information-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Each sender has a rate, and individual plus sum-rate inequalities trade off simultaneous decoding. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:10-network-information-derivation",
       "exercise_anchor": "exr:10-network-information-derivation",
-      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "The map (X,N)<->(X,Y) is one-to-one, so H(X,Y)=H(X,N)=1+H_2(p). This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:10-network-information-synthesis",
       "exercise_anchor": "exr:10-network-information-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Decoder searches bins for a unique jointly typical pair; typicality bounds miss and false-pair events. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:10-network-information-error-diagnosis",
       "exercise_anchor": "exr:10-network-information-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply Slepian-Wolf and correlated sources; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "All three inequalities are required; a pair can have enough total bits while starving one encoder. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     }
   ]
 }

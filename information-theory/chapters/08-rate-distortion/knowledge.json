@@ -47,5 +47,29 @@
     "zero-rate cutoff",
     "operational interpretation"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "Binary Hamming test-channel calculation",
+      "steps": [
+        "Let X be fair and Xhat=X xor Z with Z~Bernoulli(D).",
+        "Hamming distortion equals P(Z=1)=D.",
+        "Xhat is fair by symmetry.",
+        "I(X;Xhat)=H(Xhat)-H(Xhat|X).",
+        "Thus I=1-H_2(D) for 0<=D<=1/2."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "model|valid D|formula|warning",
+        "fair bit/Hamming|0 to 1/2|1-H_2(D)|beyond 1/2 rate is 0",
+        "Gaussian/squared error|0 to sigma^2|0.5log_2(sigma^2/D)|needs variance",
+        "finite source|model dependent|min over test channels|name reconstruction alphabet",
+        "constant reconstruction|large D|R(D)=0|only if distortion allows"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

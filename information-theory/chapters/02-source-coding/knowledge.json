@@ -43,5 +43,29 @@
     "arithmetic coding posture",
     "source coding theorem"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "Kraft inequality from binary-tree capacity",
+      "steps": [
+        "Put binary codewords as leaves in a tree.",
+        "A length-l codeword reserves 2^(m-l) leaves at depth m.",
+        "Prefix-free leaves reserve disjoint sets.",
+        "The reserved leaves cannot exceed 2^m.",
+        "Divide by 2^m to get sum 2^(-l_i)<=1."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "check|compute|meaning",
+        "prefix-free|no codeword is prefix of another|instant parsing",
+        "Kraft|sum 2^(-l_i)|binary tree feasibility",
+        "expected length|sum p_i l_i|average bits/symbol",
+        "block code|rate per source symbol|integer overhead can shrink"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

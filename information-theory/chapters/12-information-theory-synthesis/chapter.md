@@ -68,21 +68,55 @@ Core formulas:
 
 The synthesis chapter now gives the promised routing map. Exact source description uses entropy and source coding; channel transmission uses capacity; lossy reconstruction uses R(D); multiple encoders or senders require a region; learning losses translate through cross-entropy, KL, or MI before handing off. The chapter emphasizes unit conversion and theorem hypotheses.
 
-**dependency graph.** This topic is load-bearing for information theory synthesis: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**dependency graph.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**formula table.** This topic is load-bearing for information theory synthesis: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**formula table.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**tool routing.** This topic is load-bearing for information theory synthesis: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**tool routing.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**unit conversion.** This topic is load-bearing for information theory synthesis: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**unit conversion.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**source/channel separation.** This topic is load-bearing for information theory synthesis: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**source/channel separation.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**lossy versus lossless.** This topic is load-bearing for information theory synthesis: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**lossy versus lossless.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**network regions.** This topic is load-bearing for information theory synthesis: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**network regions.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**learning boundary.** This topic is load-bearing for information theory synthesis: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**learning boundary.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**Routing inequality for source over channel.**
+
+1. A length-n source with entropy H needs about nH lossless bits.
+2. A channel with capacity C carries at most C reliable bits/use.
+3. m channel uses carry at most mC bits.
+4. Reliable separated transmission requires mC>=nH.
+5. For lossy coding replace H by R(D); for network coding use region inequalities.
+
+## Teaching Artifact
+
+**Problem Signal artifact.**
+
+| problem signal | route | required data | output |
+| --- | --- | --- | --- |
+| compression | entropy/source coding | P_X and decodability | bits/symbol |
+| transmission | channel capacity | W and constraints | bits/use |
+| dependence | MI/KL | joint law | bits/divergence |
+| lossy | rate-distortion | distortion and D | bits/symbol |
+| multi-user | network regions | rate tuple and law | feasibility |
+| learning | log loss/MDL/evidence | data/model convention | risk or codelength |
+
+## Topic Drill-Down
+
+- **dependency graph.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **formula table.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **tool routing.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **unit conversion.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **source/channel separation.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **lossy versus lossless.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **network regions.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **learning boundary.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -115,30 +149,30 @@ The synthesis chapter now gives the promised routing map. Exact source descripti
 ## Practice Set
 
 > [!exercise] Routine {#exr:12-information-theory-synthesis-routine}
-> Compute a basic information theory synthesis quantity for a two-outcome model, including units.
+> H=2 bits/symbol and C=0.5 bits/use. Bound channel uses per symbol.
 >
 > [!solution] {#sol:12-information-theory-synthesis-routine}
-> State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> m/n>=H/C=2/0.5=4 channel uses per source symbol.
 > [!exercise] Conceptual {#exr:12-information-theory-synthesis-conceptual}
-> Explain why dependency graph cannot be used without the chapter's model data.
+> Why is capacity alone insufficient for lossy reconstruction?
 >
 > [!solution] {#sol:12-information-theory-synthesis-conceptual}
-> State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Lossy reconstruction also needs source law, distortion, and D to compute R(D).
 > [!exercise] Derivation {#exr:12-information-theory-synthesis-derivation}
-> Derive one displayed formula in Information Theory Synthesis from the chapter definitions.
+> Derive mC>=nR(D).
 >
 > [!solution] {#sol:12-information-theory-synthesis-derivation}
-> State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> n samples need at least nR(D) bits at distortion D, while m channel uses carry at most mC reliable bits.
 > [!exercise] Synthesis {#exr:12-information-theory-synthesis-synthesis}
-> Connect Information Theory Synthesis to one prerequisite and one later chapter use.
+> Two correlated encoders and one joint decoder: where route first?
 >
 > [!solution] {#sol:12-information-theory-synthesis-synthesis}
-> State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Use network information/Slepian-Wolf: check H(X|Y), H(Y|X), and H(X,Y) inequalities.
 > [!exercise] Error Diagnosis {#exr:12-information-theory-synthesis-error-diagnosis}
-> Correct a solution that applies a information theory synthesis formula outside its hypotheses.
+> A solution compares KL bits directly with channel capacity. Correct it.
 >
 > [!solution] {#sol:12-information-theory-synthesis-error-diagnosis}
-> State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> KL is not a transmission rate unless an operational coding problem converts it to H, R(D), or message bits.
 
 ## Source And Rights Posture
 

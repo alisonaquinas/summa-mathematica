@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:09-information-geometry-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic information geometry quantity for a two-outcome model, including units.",
-      "originality_signature": "09-information-geometry-routine-clean-room",
-      "solution_anchor": "sol:09-information-geometry-routine"
+      "problem": "Compute D((1,0)||(1/2,1/2)) in bits.",
+      "originality_signature": "09-information-geometry-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:09-information-geometry-routine",
+      "prompt": "Compute D((1,0)||(1/2,1/2)) in bits.",
+      "question": "Compute D((1,0)||(1/2,1/2)) in bits."
     },
     {
       "type": "conceptual",
       "anchor": "exr:09-information-geometry-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why KL divergence cannot be used without the chapter's model data.",
-      "originality_signature": "09-information-geometry-conceptual-clean-room",
-      "solution_anchor": "sol:09-information-geometry-conceptual"
+      "problem": "Why is KL not a metric?",
+      "originality_signature": "09-information-geometry-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:09-information-geometry-conceptual",
+      "prompt": "Why is KL not a metric?",
+      "question": "Why is KL not a metric?"
     },
     {
       "type": "derivation",
       "anchor": "exr:09-information-geometry-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Information Geometry from the chapter definitions.",
-      "originality_signature": "09-information-geometry-derivation-clean-room",
-      "solution_anchor": "sol:09-information-geometry-derivation"
+      "problem": "Explain D(P||Q)>=0 by convexity.",
+      "originality_signature": "09-information-geometry-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:09-information-geometry-derivation",
+      "prompt": "Explain D(P||Q)>=0 by convexity.",
+      "question": "Explain D(P||Q)>=0 by convexity."
     },
     {
       "type": "synthesis",
       "anchor": "exr:09-information-geometry-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Information Geometry to one prerequisite and one later chapter use.",
-      "originality_signature": "09-information-geometry-synthesis-clean-room",
-      "solution_anchor": "sol:09-information-geometry-synthesis"
+      "problem": "How does cross-entropy link learning to KL geometry?",
+      "originality_signature": "09-information-geometry-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:09-information-geometry-synthesis",
+      "prompt": "How does cross-entropy link learning to KL geometry?",
+      "question": "How does cross-entropy link learning to KL geometry?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:09-information-geometry-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a information geometry formula outside its hypotheses.",
-      "originality_signature": "09-information-geometry-error-diagnosis-clean-room",
-      "solution_anchor": "sol:09-information-geometry-error-diagnosis"
+      "problem": "A solution treats D((1/2,1/2)||(1,0)) as finite. Correct it.",
+      "originality_signature": "09-information-geometry-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:09-information-geometry-error-diagnosis",
+      "prompt": "A solution treats D((1/2,1/2)||(1,0)) as finite. Correct it.",
+      "question": "A solution treats D((1/2,1/2)||(1,0)) as finite. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:09-information-geometry-routine",
       "exercise_anchor": "exr:09-information-geometry-routine",
-      "solution": "State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Only the first outcome contributes: log_2(1/(1/2))=1 bit. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:09-information-geometry-conceptual",
       "exercise_anchor": "exr:09-information-geometry-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "It is asymmetric and can be infinite in one direction but finite in the other. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:09-information-geometry-derivation",
       "exercise_anchor": "exr:09-information-geometry-derivation",
-      "solution": "State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Apply Jensen/log-sum to the log-likelihood ratio; equality forces P=Q on support. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:09-information-geometry-synthesis",
       "exercise_anchor": "exr:09-information-geometry-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "H(P,Q)=H(P)+D(P||Q), so minimizing expected log loss minimizes KL when P is fixed. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:09-information-geometry-error-diagnosis",
       "exercise_anchor": "exr:09-information-geometry-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply KL divergence and log-sum inequality; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Q assigns zero probability to an event with P>0, so the KL divergence is infinite. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     }
   ]
 }

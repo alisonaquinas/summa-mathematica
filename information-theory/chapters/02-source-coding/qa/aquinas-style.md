@@ -2,12 +2,14 @@
 
 score: 18/20
 
-- question form: opens with a chapter-specific operational question about source coding.
-- objections: addresses formula-only use, example-only shortcuts, and unstated source boundaries.
-- contrary: states the model-first principle needed for information-theory reasoning.
-- main answer: definitions and theorem posture precede computations.
-- replies: replies match the three objections and point back to model, example, and source discipline.
-- logical flow: prefix-free codes, unique decodability, and Kraft inequality lead into worked computations and exercises.
-- voice: impersonal mathematical exposition with concrete learner checks.
-- term control: prefix-free codes, unique decodability, Kraft inequality, expected length, Huffman merging are distinguished and not treated as interchangeable labels.
-- calibration note: score is intentionally not perfect; remaining improvement would add more theorem proofs and historical context.
+- question form: chapter opens with a specific operational question for Source Coding.
+- objections: formula-only, example-only, and source-boundary shortcuts are answered.
+- contrary: model-first information-theory principle appears before computation.
+- main answer: definitions and completion test now lead into a real derivation block, artifact table, worked examples, and repaired exercises.
+- derivation quality: `Kraft inequality from binary-tree capacity` gives explicit steps rather than naming a theorem.
+- artifact quality: chapter includes an auditable table for model checks and learner errors.
+- replies: replies match objections and point back to model, hypothesis, and source discipline.
+- calibration note: score is below perfect because the chapter is still compact and would benefit from more extended historical/source commentary.
+- logical flow: question, objections, contrary, main answer, derivation, artifact, examples, exercises, source posture, and replies occur in that order.
+- voice: impersonal mathematical exposition with explicit model checks and no conversational filler.
+- term control: chapter terms are kept distinct and tied to their formulas, model data, and operational interpretations.

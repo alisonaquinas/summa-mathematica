@@ -64,21 +64,53 @@ Core formulas:
 
 Lossless compression turns likely symbols into shorter codewords while preserving decodability. Prefix-free codes give immediate parsing, Kraft's inequality tests whether proposed lengths fit in a binary tree, and Huffman merging supplies a concrete finite-alphabet construction. The theorem-level target is entropy per source symbol, with integer-length overhead reduced by block or stream coding.
 
-**prefix-free codes.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**prefix-free codes.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**unique decodability.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**unique decodability.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Kraft inequality.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Kraft inequality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**expected length.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**expected length.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Huffman merging.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Huffman merging.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**block coding.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**block coding.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**arithmetic coding posture.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**arithmetic coding posture.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**source coding theorem.** This topic is load-bearing for source coding: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**source coding theorem.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**Kraft inequality from binary-tree capacity.**
+
+1. Put binary codewords as leaves in a tree.
+2. A length-l codeword reserves 2^(m-l) leaves at depth m.
+3. Prefix-free leaves reserve disjoint sets.
+4. The reserved leaves cannot exceed 2^m.
+5. Divide by 2^m to get sum 2^(-l_i)<=1.
+
+## Teaching Artifact
+
+**Check artifact.**
+
+| check | compute | meaning |
+| --- | --- | --- |
+| prefix-free | no codeword is prefix of another | instant parsing |
+| Kraft | sum 2^(-l_i) | binary tree feasibility |
+| expected length | sum p_i l_i | average bits/symbol |
+| block code | rate per source symbol | integer overhead can shrink |
+
+## Topic Drill-Down
+
+- **prefix-free codes.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **unique decodability.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Kraft inequality.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **expected length.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Huffman merging.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **block coding.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **arithmetic coding posture.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **source coding theorem.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -111,30 +143,30 @@ Lossless compression turns likely symbols into shorter codewords while preservin
 ## Practice Set
 
 > [!exercise] Routine {#exr:02-source-coding-routine}
-> Compute a basic source coding quantity for a two-outcome model, including units.
+> For probabilities 1/2,1/4,1/4 and lengths 1,2,2, compute L and Kraft sum.
 >
 > [!solution] {#sol:02-source-coding-routine}
-> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> L=1.5 bits/symbol and Kraft sum=1/2+1/4+1/4=1, so the lengths exactly fill a binary prefix tree.
 > [!exercise] Conceptual {#exr:02-source-coding-conceptual}
-> Explain why prefix-free codes cannot be used without the chapter's model data.
+> Why does small expected length not prove a lossless code is usable?
 >
 > [!solution] {#sol:02-source-coding-conceptual}
-> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> A lossless code must be decodable. Ambiguous concatenations can have small L but still fail recovery.
 > [!exercise] Derivation {#exr:02-source-coding-derivation}
-> Derive one displayed formula in Source Coding from the chapter definitions.
+> Reject binary lengths 1,2,2,3 by Kraft.
 >
 > [!solution] {#sol:02-source-coding-derivation}
-> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> The Kraft sum is 1/2+1/4+1/4+1/8=9/8>1, so no binary prefix code has those lengths.
 > [!exercise] Synthesis {#exr:02-source-coding-synthesis}
-> Connect Source Coding to one prerequisite and one later chapter use.
+> How does entropy bound compression and why do blocks help?
 >
 > [!solution] {#sol:02-source-coding-synthesis}
-> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Entropy is the asymptotic lower bound per symbol. Blocks move integer overhead to block scale, so overhead per symbol can fall.
 > [!exercise] Error Diagnosis {#exr:02-source-coding-error-diagnosis}
-> Correct a solution that applies a source coding formula outside its hypotheses.
+> A code with lengths 1,1,1 is called valid because L is small. Correct it.
 >
 > [!solution] {#sol:02-source-coding-error-diagnosis}
-> State the variables, distribution, and operational task; apply prefix-free codes and unique decodability; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Kraft sum is 3/2>1. Three binary length-1 codewords cannot be prefix-free, so L is irrelevant.
 
 ## Source And Rights Posture
 

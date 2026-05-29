@@ -43,5 +43,29 @@
     "AWGN constrained capacity",
     "converse posture"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "BSC capacity from symmetry",
+      "steps": [
+        "Write Y=X xor Z with Z~Bernoulli(p).",
+        "I(X;Y)=H(Y)-H(Y|X).",
+        "Given X, the only uncertainty is Z, so H(Y|X)=H_2(p).",
+        "Binary H(Y)<=1.",
+        "Uniform X makes Y uniform, so C=1-H_2(p)."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "model|objective|constraint|warning",
+        "BSC|max H(Y)-H_2(p)|input law|uniform works by symmetry",
+        "BEC|non-erased information|erasure e|erased outputs carry no bit",
+        "Z-channel|max H_2(q(1-a))-qH_2(a)|input mass q|uniform may not optimize",
+        "AWGN|max differential rate|power/noise|not a DMC formula"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

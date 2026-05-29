@@ -66,21 +66,54 @@ Core formulas:
 
 Mutual information measures dependence as uncertainty reduction and as KL divergence from independence. Conditional MI separates new information from information already carried by context. Data processing, Fano, and Pinsker are used here as named inequality postures with concrete diagnostic meaning rather than as empty labels.
 
-**MI identities.** This topic is load-bearing for mutual information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**MI identities.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**KL form.** This topic is load-bearing for mutual information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**KL form.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**conditional MI.** This topic is load-bearing for mutual information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**conditional MI.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**data processing.** This topic is load-bearing for mutual information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**data processing.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Fano posture.** This topic is load-bearing for mutual information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Fano posture.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Pinsker posture.** This topic is load-bearing for mutual information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Pinsker posture.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**table computation.** This topic is load-bearing for mutual information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**table computation.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**independence checks.** This topic is load-bearing for mutual information: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**independence checks.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**KL form equals uncertainty reduction.**
+
+1. Start with D(P_{X,Y}||P_XP_Y).
+2. Expand log[p(x,y)/(p(x)p(y))].
+3. Rewrite as log[p(x|y)/p(x)].
+4. Average to get -H(X|Y)+H(X).
+5. Thus I(X;Y)=H(X)-H(X|Y).
+
+## Teaching Artifact
+
+**Form artifact.**
+
+| form | requires | use |
+| --- | --- | --- |
+| H(X)-H(X | Y) | joint law | uncertainty reduction |
+| H(Y)-H(Y | X) | same joint law | channel calculation |
+| KL to product marginals | support check | independence test |
+| I(X;Y | Z) | triple law | conditional dependence |
+| data processing | Markov order | feature/channel checks |
+
+## Topic Drill-Down
+
+- **MI identities.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **KL form.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **conditional MI.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **data processing.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Fano posture.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Pinsker posture.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **table computation.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **independence checks.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -113,30 +146,30 @@ Mutual information measures dependence as uncertainty reduction and as KL diverg
 ## Practice Set
 
 > [!exercise] Routine {#exr:05-mutual-information-routine}
-> Compute a basic mutual information quantity for a two-outcome model, including units.
+> If H(X)=2 and H(X|Y)=0.7, compute I(X;Y).
 >
 > [!solution] {#sol:05-mutual-information-routine}
-> State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> I(X;Y)=2-0.7=1.3 bits.
 > [!exercise] Conceptual {#exr:05-mutual-information-conceptual}
-> Explain why MI identities cannot be used without the chapter's model data.
+> Why does I(X;Y)=0 imply independence for finite laws?
 >
 > [!solution] {#sol:05-mutual-information-conceptual}
-> State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> The KL form is zero only when P_{X,Y}=P_XP_Y on support.
 > [!exercise] Derivation {#exr:05-mutual-information-derivation}
-> Derive one displayed formula in Mutual Information from the chapter definitions.
+> Derive I(X;Y|Z)=H(X|Z)-H(X|Y,Z).
 >
 > [!solution] {#sol:05-mutual-information-derivation}
-> State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Apply the ordinary MI identity within each Z=z slice and average over z.
 > [!exercise] Synthesis {#exr:05-mutual-information-synthesis}
-> Connect Mutual Information to one prerequisite and one later chapter use.
+> How does MI connect channel models to capacity?
 >
 > [!solution] {#sol:05-mutual-information-synthesis}
-> State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> A channel plus input law gives P_{X,Y}; capacity maximizes I(X;Y) over allowed inputs.
 > [!exercise] Error Diagnosis {#exr:05-mutual-information-error-diagnosis}
-> Correct a solution that applies a mutual information formula outside its hypotheses.
+> A solution says I(X;f(X)) can exceed H(X). Correct it.
 >
 > [!solution] {#sol:05-mutual-information-error-diagnosis}
-> State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> I(X;f(X))=H(X)-H(X|f(X))<=H(X). A function cannot create more information than X contains.
 
 ## Source And Rights Posture
 

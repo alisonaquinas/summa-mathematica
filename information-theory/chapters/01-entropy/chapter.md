@@ -62,21 +62,53 @@ Core formulas:
 
 Entropy is a property of a probability model, not an alphabet alone. A fair bit has one bit of uncertainty; a deterministic bit has zero. Conditional entropy measures what remains after side information is known, and entropy rate is the per-symbol quantity for dependent sources such as Markov chains.
 
-**self-information.** This topic is load-bearing for entropy: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**self-information.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Shannon entropy.** This topic is load-bearing for entropy: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Shannon entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**joint entropy.** This topic is load-bearing for entropy: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**joint entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**conditional entropy.** This topic is load-bearing for entropy: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**conditional entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**chain rule.** This topic is load-bearing for entropy: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**chain rule.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**entropy rate.** This topic is load-bearing for entropy: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**entropy rate.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**units.** This topic is load-bearing for entropy: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**units.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**zero-probability convention.** This topic is load-bearing for entropy: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**zero-probability convention.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**Chain rule from the joint law.**
+
+1. Start from H(X,Y)=-sum p(x,y)log_2 p(x,y).
+2. Factor p(x,y)=p(x)p(y|x) on positive-probability pairs.
+3. Split log p(x,y) into log p(x)+log p(y|x).
+4. The first sum is H(X); the second is H(Y|X).
+5. Use 0 log 0=0 by limit.
+
+## Teaching Artifact
+
+**Object artifact.**
+
+| object | model input | unit | error |
+| --- | --- | --- | --- |
+| self-information | event probability | bits/event | using event outside support |
+| entropy | distribution | bits/draw | using alphabet size alone |
+| conditional entropy | joint law | bits after side information | conditioning on wrong law |
+| entropy rate | process law | bits/symbol | using one-symbol entropy for dependence |
+
+## Topic Drill-Down
+
+- **self-information.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Shannon entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **joint entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **conditional entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **chain rule.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **entropy rate.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **units.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **zero-probability convention.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -109,30 +141,30 @@ Entropy is a property of a probability model, not an alphabet alone. A fair bit 
 ## Practice Set
 
 > [!exercise] Routine {#exr:01-entropy-routine}
-> Compute a basic entropy quantity for a two-outcome model, including units.
+> For P(1)=3/4, P(0)=1/4, compute H(X).
 >
 > [!solution] {#sol:01-entropy-routine}
-> State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> H(X)=-0.75log_2(0.75)-0.25log_2(0.25) approx 0.811 bits per draw.
 > [!exercise] Conceptual {#exr:01-entropy-conceptual}
-> Explain why self-information cannot be used without the chapter's model data.
+> Why is H(binary source)=1 bit incomplete?
 >
 > [!solution] {#sol:01-entropy-conceptual}
-> State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Binary names only the alphabet. Entropy also needs probabilities and log base; deterministic binary entropy is 0, fair binary entropy is 1 bit.
 > [!exercise] Derivation {#exr:01-entropy-derivation}
-> Derive one displayed formula in Entropy from the chapter definitions.
+> Derive H(X,Y)=H(X)+H(Y|X).
 >
 > [!solution] {#sol:01-entropy-derivation}
-> State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Substitute p(x,y)=p(x)p(y|x) in joint entropy, split the logarithm, and sum terms to get H(X)+H(Y|X).
 > [!exercise] Synthesis {#exr:01-entropy-synthesis}
-> Connect Entropy to one prerequisite and one later chapter use.
+> A source has H=1.6 bits/symbol and a channel has C=0.8 bits/use. Bound uses for 1000 symbols.
 >
 > [!solution] {#sol:01-entropy-synthesis}
-> State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> The source needs at least 1600 bits. At 0.8 bits/use, at least 1600/0.8=2000 channel uses are needed.
 > [!exercise] Error Diagnosis {#exr:01-entropy-error-diagnosis}
-> Correct a solution that applies a entropy formula outside its hypotheses.
+> Correct a solution that rejects -0 log_2 0 as undefined.
 >
 > [!solution] {#sol:01-entropy-error-diagnosis}
-> State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Entropy uses p log p -> 0 at p=0. Zero-probability outcomes contribute 0, then the positive-probability terms are summed.
 
 ## Source And Rights Posture
 

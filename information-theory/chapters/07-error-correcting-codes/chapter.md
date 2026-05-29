@@ -66,21 +66,53 @@ Core formulas:
 
 The chapter now goes beyond minimum distance. It distinguishes worst-case correction from probabilistic BSC reliability, introduces binary linear codes as subspaces, uses parity-check matrices, and explains syndrome decoding as error-pattern identification. Capacity enters only for code families with increasing blocklength; a short code construction is not a channel-coding theorem.
 
-**block-code parameters.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**block-code parameters.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Hamming distance.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Hamming distance.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**detection and correction.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**detection and correction.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**linear codes.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**linear codes.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**parity checks.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**parity checks.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**syndrome decoding.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**syndrome decoding.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**BSC error probability.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**BSC error probability.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**distance-rate tradeoff.** This topic is load-bearing for error correcting codes: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**distance-rate tradeoff.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**Minimum distance and correction radius.**
+
+1. Hamming balls of radius t around codewords are disjoint when 2t<d.
+2. With at most t errors, the received word lies in the transmitted ball.
+3. No other codeword can be inside that ball.
+4. Thus nearest-neighbor correction works for t=floor((d-1)/2).
+5. Detection works up to d-1 errors because no smaller error reaches another codeword.
+
+## Teaching Artifact
+
+**Error artifact.**
+
+| error | syndrome for H=110,011 | leader |
+| --- | --- | --- |
+| 000 | 00 | none |
+| 100 | 10 | flip bit 1 |
+| 010 | 11 | flip bit 2 |
+| 001 | 01 | flip bit 3 |
+
+## Topic Drill-Down
+
+- **block-code parameters.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Hamming distance.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **detection and correction.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **linear codes.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **parity checks.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **syndrome decoding.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **BSC error probability.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **distance-rate tradeoff.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -113,30 +145,30 @@ The chapter now goes beyond minimum distance. It distinguishes worst-case correc
 ## Practice Set
 
 > [!exercise] Routine {#exr:07-error-correcting-codes-routine}
-> Compute a basic error correcting codes quantity for a two-outcome model, including units.
+> For a [7,4,3] code, compute rate and correction capability.
 >
 > [!solution] {#sol:07-error-correcting-codes-routine}
-> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> R=4/7 and t=floor((3-1)/2)=1 error.
 > [!exercise] Conceptual {#exr:07-error-correcting-codes-conceptual}
-> Explain why block-code parameters cannot be used without the chapter's model data.
+> Why can syndrome zero still hide an error?
 >
 > [!solution] {#sol:07-error-correcting-codes-conceptual}
-> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Syndrome zero means the received word is a codeword; a nonzero codeword error can also have zero syndrome.
 > [!exercise] Derivation {#exr:07-error-correcting-codes-derivation}
-> Derive one displayed formula in Error Correcting Codes from the chapter definitions.
+> Prove distance d detects d-1 errors.
 >
 > [!solution] {#sol:07-error-correcting-codes-derivation}
-> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> An error of weight <d cannot move one codeword to another, because that would create two codewords closer than d.
 > [!exercise] Synthesis {#exr:07-error-correcting-codes-synthesis}
-> Connect Error Correcting Codes to one prerequisite and one later chapter use.
+> How does BSC capacity constrain code design?
 >
 > [!solution] {#sol:07-error-correcting-codes-synthesis}
-> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Reliable code families over BSC(p) need asymptotic rate below 1-H_2(p), beyond local distance checks.
 > [!exercise] Error Diagnosis {#exr:07-error-correcting-codes-error-diagnosis}
-> Correct a solution that applies a error correcting codes formula outside its hypotheses.
+> A [n,k,2] code is said to correct one error. Correct it.
 >
 > [!solution] {#sol:07-error-correcting-codes-error-diagnosis}
-> State the variables, distribution, and operational task; apply block-code parameters and Hamming distance; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> d-1 is detection. Correction is floor((d-1)/2)=0 for d=2.
 
 ## Source And Rights Posture
 

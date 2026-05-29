@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:01-entropy-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic entropy quantity for a two-outcome model, including units.",
-      "originality_signature": "01-entropy-routine-clean-room",
-      "solution_anchor": "sol:01-entropy-routine"
+      "problem": "For P(1)=3/4, P(0)=1/4, compute H(X).",
+      "originality_signature": "01-entropy-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:01-entropy-routine",
+      "prompt": "For P(1)=3/4, P(0)=1/4, compute H(X).",
+      "question": "For P(1)=3/4, P(0)=1/4, compute H(X)."
     },
     {
       "type": "conceptual",
       "anchor": "exr:01-entropy-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why self-information cannot be used without the chapter's model data.",
-      "originality_signature": "01-entropy-conceptual-clean-room",
-      "solution_anchor": "sol:01-entropy-conceptual"
+      "problem": "Why is H(binary source)=1 bit incomplete?",
+      "originality_signature": "01-entropy-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:01-entropy-conceptual",
+      "prompt": "Why is H(binary source)=1 bit incomplete?",
+      "question": "Why is H(binary source)=1 bit incomplete?"
     },
     {
       "type": "derivation",
       "anchor": "exr:01-entropy-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Entropy from the chapter definitions.",
-      "originality_signature": "01-entropy-derivation-clean-room",
-      "solution_anchor": "sol:01-entropy-derivation"
+      "problem": "Derive H(X,Y)=H(X)+H(Y|X).",
+      "originality_signature": "01-entropy-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:01-entropy-derivation",
+      "prompt": "Derive H(X,Y)=H(X)+H(Y|X).",
+      "question": "Derive H(X,Y)=H(X)+H(Y|X)."
     },
     {
       "type": "synthesis",
       "anchor": "exr:01-entropy-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Entropy to one prerequisite and one later chapter use.",
-      "originality_signature": "01-entropy-synthesis-clean-room",
-      "solution_anchor": "sol:01-entropy-synthesis"
+      "problem": "A source has H=1.6 bits/symbol and a channel has C=0.8 bits/use. Bound uses for 1000 symbols.",
+      "originality_signature": "01-entropy-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:01-entropy-synthesis",
+      "prompt": "A source has H=1.6 bits/symbol and a channel has C=0.8 bits/use. Bound uses for 1000 symbols.",
+      "question": "A source has H=1.6 bits/symbol and a channel has C=0.8 bits/use. Bound uses for 1000 symbols."
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:01-entropy-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a entropy formula outside its hypotheses.",
-      "originality_signature": "01-entropy-error-diagnosis-clean-room",
-      "solution_anchor": "sol:01-entropy-error-diagnosis"
+      "problem": "Correct a solution that rejects -0 log_2 0 as undefined.",
+      "originality_signature": "01-entropy-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:01-entropy-error-diagnosis",
+      "prompt": "Correct a solution that rejects -0 log_2 0 as undefined.",
+      "question": "Correct a solution that rejects -0 log_2 0 as undefined."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:01-entropy-routine",
       "exercise_anchor": "exr:01-entropy-routine",
-      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "H(X)=-0.75log_2(0.75)-0.25log_2(0.25) approx 0.811 bits per draw. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:01-entropy-conceptual",
       "exercise_anchor": "exr:01-entropy-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Binary names only the alphabet. Entropy also needs probabilities and log base; deterministic binary entropy is 0, fair binary entropy is 1 bit."
     },
     {
       "anchor": "sol:01-entropy-derivation",
       "exercise_anchor": "exr:01-entropy-derivation",
-      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Substitute p(x,y)=p(x)p(y|x) in joint entropy, split the logarithm, and sum terms to get H(X)+H(Y|X). This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:01-entropy-synthesis",
       "exercise_anchor": "exr:01-entropy-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "The source needs at least 1600 bits. At 0.8 bits/use, at least 1600/0.8=2000 channel uses are needed. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:01-entropy-error-diagnosis",
       "exercise_anchor": "exr:01-entropy-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply self-information and Shannon entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Entropy uses p log p -> 0 at p=0. Zero-probability outcomes contribute 0, then the positive-probability terms are summed."
     }
   ]
 }

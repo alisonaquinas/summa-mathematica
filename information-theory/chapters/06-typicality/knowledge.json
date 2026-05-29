@@ -47,5 +47,30 @@
     "conditional typicality",
     "mismatched typicality"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "Typical-set size from AEP",
+      "steps": [
+        "AEP puts most probability on sequences with probability near 2^(-nH).",
+        "Let M be the number of such sequences.",
+        "Their total probability is near M 2^(-nH).",
+        "That total is near 1.",
+        "Hence M is near 2^(nH)."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "type|object|use",
+        "weak|sequence probability rate|AEP estimates",
+        "strong|empirical frequencies|finite alphabet checks",
+        "joint|empirical pairs|channel coding",
+        "conditional|outputs given inputs|packing/covering",
+        "mismatched|wrong law test|cross-entropy diagnosis"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

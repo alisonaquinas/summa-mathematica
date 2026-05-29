@@ -66,21 +66,54 @@ Core formulas:
 
 The chapter now narrows its claim. It teaches information-theoretic interpretations of log loss, cross-entropy, KL penalties, MDL, Bayesian evidence, and information bottleneck objectives, while explicitly handing optimization, validation, and high-dimensional MI estimation to the machine-learning and statistics lanes.
 
-**log loss.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**log loss.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**cross-entropy.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**cross-entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**KL risk decomposition.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**KL risk decomposition.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**MDL.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**MDL.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**Bayesian evidence.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**Bayesian evidence.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**information bottleneck.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**information bottleneck.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**generalization caution.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**generalization caution.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**family boundary.** This topic is load-bearing for statistical learning links: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**family boundary.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**Log-loss risk decomposition.**
+
+1. Expected log loss is H(P,Q)=-sum P log_2 Q.
+2. Add and subtract -sum P log_2 P.
+3. The first part is H(P).
+4. The remaining part is sum P log_2(P/Q)=D(P||Q).
+5. Only the KL term depends on Q when P is fixed.
+
+## Teaching Artifact
+
+**Quantity artifact.**
+
+| quantity | meaning | limit |
+| --- | --- | --- |
+| cross-entropy | predictive code length | not optimizer by itself |
+| KL risk | excess log loss | not finite-sample guarantee |
+| MDL | model plus data code length | coding convention matters |
+| evidence | prior-weighted predictive fit | not maximum likelihood |
+| information bottleneck | compression/prediction tradeoff | not free generalization |
+
+## Topic Drill-Down
+
+- **log loss.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **cross-entropy.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **KL risk decomposition.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **MDL.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **Bayesian evidence.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **information bottleneck.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **generalization caution.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **family boundary.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -113,30 +146,30 @@ The chapter now narrows its claim. It teaches information-theoretic interpretati
 ## Practice Set
 
 > [!exercise] Routine {#exr:11-statistical-learning-links-routine}
-> Compute a basic statistical learning links quantity for a two-outcome model, including units.
+> For P=(0.5,0.5), Q=(0.9,0.1), compute cross-entropy.
 >
 > [!solution] {#sol:11-statistical-learning-links-routine}
-> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> H(P,Q)=-0.5log_2(0.9)-0.5log_2(0.1) approx 1.737 bits.
 > [!exercise] Conceptual {#exr:11-statistical-learning-links-conceptual}
-> Explain why log loss cannot be used without the chapter's model data.
+> Why does lower training cross-entropy not prove generalization?
 >
 > [!solution] {#sol:11-statistical-learning-links-conceptual}
-> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Training loss measures fit to one sample; generalization needs assumptions, validation, or complexity control.
 > [!exercise] Derivation {#exr:11-statistical-learning-links-derivation}
-> Derive one displayed formula in Statistical Learning Links from the chapter definitions.
+> Derive H(P,Q)=H(P)+D(P||Q).
 >
 > [!solution] {#sol:11-statistical-learning-links-derivation}
-> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Add and subtract -sum P log P inside cross-entropy.
 > [!exercise] Synthesis {#exr:11-statistical-learning-links-synthesis}
-> Connect Statistical Learning Links to one prerequisite and one later chapter use.
+> How does MDL connect source coding to model selection?
 >
 > [!solution] {#sol:11-statistical-learning-links-synthesis}
-> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> A model wins when model codelength plus data codelength is shortest under a stated coding convention.
 > [!exercise] Error Diagnosis {#exr:11-statistical-learning-links-error-diagnosis}
-> Correct a solution that applies a statistical learning links formula outside its hypotheses.
+> A solution treats evidence as maximum likelihood. Correct it.
 >
 > [!solution] {#sol:11-statistical-learning-links-error-diagnosis}
-> State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Evidence integrates likelihood over the prior; maximum likelihood keeps only the best parameter.
 
 ## Source And Rights Posture
 

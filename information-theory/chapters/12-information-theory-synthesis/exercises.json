@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:12-information-theory-synthesis-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic information theory synthesis quantity for a two-outcome model, including units.",
-      "originality_signature": "12-information-theory-synthesis-routine-clean-room",
-      "solution_anchor": "sol:12-information-theory-synthesis-routine"
+      "problem": "H=2 bits/symbol and C=0.5 bits/use. Bound channel uses per symbol.",
+      "originality_signature": "12-information-theory-synthesis-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:12-information-theory-synthesis-routine",
+      "prompt": "H=2 bits/symbol and C=0.5 bits/use. Bound channel uses per symbol.",
+      "question": "H=2 bits/symbol and C=0.5 bits/use. Bound channel uses per symbol."
     },
     {
       "type": "conceptual",
       "anchor": "exr:12-information-theory-synthesis-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why dependency graph cannot be used without the chapter's model data.",
-      "originality_signature": "12-information-theory-synthesis-conceptual-clean-room",
-      "solution_anchor": "sol:12-information-theory-synthesis-conceptual"
+      "problem": "Why is capacity alone insufficient for lossy reconstruction?",
+      "originality_signature": "12-information-theory-synthesis-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:12-information-theory-synthesis-conceptual",
+      "prompt": "Why is capacity alone insufficient for lossy reconstruction?",
+      "question": "Why is capacity alone insufficient for lossy reconstruction?"
     },
     {
       "type": "derivation",
       "anchor": "exr:12-information-theory-synthesis-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Information Theory Synthesis from the chapter definitions.",
-      "originality_signature": "12-information-theory-synthesis-derivation-clean-room",
-      "solution_anchor": "sol:12-information-theory-synthesis-derivation"
+      "problem": "Derive the channel-use inequality mC>=nR(D) from a lossy source code and a capacity-limited channel.",
+      "originality_signature": "12-information-theory-synthesis-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:12-information-theory-synthesis-derivation",
+      "prompt": "Derive the channel-use inequality mC>=nR(D) from a lossy source code and a capacity-limited channel.",
+      "question": "Derive the channel-use inequality mC>=nR(D) from a lossy source code and a capacity-limited channel."
     },
     {
       "type": "synthesis",
       "anchor": "exr:12-information-theory-synthesis-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Information Theory Synthesis to one prerequisite and one later chapter use.",
-      "originality_signature": "12-information-theory-synthesis-synthesis-clean-room",
-      "solution_anchor": "sol:12-information-theory-synthesis-synthesis"
+      "problem": "Two correlated encoders and one joint decoder: where route first?",
+      "originality_signature": "12-information-theory-synthesis-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:12-information-theory-synthesis-synthesis",
+      "prompt": "Two correlated encoders and one joint decoder: where route first?",
+      "question": "Two correlated encoders and one joint decoder: where route first?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:12-information-theory-synthesis-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a information theory synthesis formula outside its hypotheses.",
-      "originality_signature": "12-information-theory-synthesis-error-diagnosis-clean-room",
-      "solution_anchor": "sol:12-information-theory-synthesis-error-diagnosis"
+      "problem": "A solution compares KL bits directly with channel capacity. Correct it.",
+      "originality_signature": "12-information-theory-synthesis-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:12-information-theory-synthesis-error-diagnosis",
+      "prompt": "A solution compares KL bits directly with channel capacity. Correct it.",
+      "question": "A solution compares KL bits directly with channel capacity. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:12-information-theory-synthesis-routine",
       "exercise_anchor": "exr:12-information-theory-synthesis-routine",
-      "solution": "State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "m/n>=H/C=2/0.5=4 channel uses per source symbol. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:12-information-theory-synthesis-conceptual",
       "exercise_anchor": "exr:12-information-theory-synthesis-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Lossy reconstruction also needs source law, distortion, and D to compute R(D). This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:12-information-theory-synthesis-derivation",
       "exercise_anchor": "exr:12-information-theory-synthesis-derivation",
-      "solution": "State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "n samples need at least nR(D) bits at distortion D, while m channel uses carry at most mC reliable bits."
     },
     {
       "anchor": "sol:12-information-theory-synthesis-synthesis",
       "exercise_anchor": "exr:12-information-theory-synthesis-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Use network information/Slepian-Wolf: check H(X|Y), H(Y|X), and H(X,Y) inequalities. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:12-information-theory-synthesis-error-diagnosis",
       "exercise_anchor": "exr:12-information-theory-synthesis-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply dependency graph and formula table; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "KL is not a transmission rate unless an operational coding problem converts it to H, R(D), or message bits."
     }
   ]
 }

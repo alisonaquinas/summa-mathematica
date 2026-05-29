@@ -47,5 +47,29 @@
     "BSC error probability",
     "distance-rate tradeoff"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "Minimum distance and correction radius",
+      "steps": [
+        "Hamming balls of radius t around codewords are disjoint when 2t<d.",
+        "With at most t errors, the received word lies in the transmitted ball.",
+        "No other codeword can be inside that ball.",
+        "Thus nearest-neighbor correction works for t=floor((d-1)/2).",
+        "Detection works up to d-1 errors because no smaller error reaches another codeword."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "error|syndrome for H=110,011|leader",
+        "000|00|none",
+        "100|10|flip bit 1",
+        "010|11|flip bit 2",
+        "001|01|flip bit 3"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

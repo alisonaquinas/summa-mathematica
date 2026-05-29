@@ -47,5 +47,30 @@
     "generalization caution",
     "family boundary"
   ],
-  "sidecar_alignment": "Matches remediated chapter.md, examples.json, exercises.json, outline.md, source-map.md, and chapter-specific Aquinas review."
+  "sidecar_alignment": "Aligned with expanded derivation/artifact chapter.md, exercises.json, source-map.md, and Aquinas review.",
+  "derivation_blocks": [
+    {
+      "title": "Log-loss risk decomposition",
+      "steps": [
+        "Expected log loss is H(P,Q)=-sum P log_2 Q.",
+        "Add and subtract -sum P log_2 P.",
+        "The first part is H(P).",
+        "The remaining part is sum P log_2(P/Q)=D(P||Q).",
+        "Only the KL term depends on Q when P is fixed."
+      ]
+    }
+  ],
+  "teaching_artifacts": [
+    {
+      "rows": [
+        "quantity|meaning|limit",
+        "cross-entropy|predictive code length|not optimizer by itself",
+        "KL risk|excess log loss|not finite-sample guarantee",
+        "MDL|model plus data code length|coding convention matters",
+        "evidence|prior-weighted predictive fit|not maximum likelihood",
+        "information bottleneck|compression/prediction tradeoff|not free generalization"
+      ]
+    }
+  ],
+  "exercise_solution_status": "chapter-specific worked solutions installed on 2026-05-28"
 }

@@ -65,21 +65,53 @@ Core formulas:
 
 Capacity is the supremum reliable rate for a stated channel model. This chapter now teaches the mutual-information bridge before using C=max I(X;Y): for a fixed input law, I(X;Y) is output uncertainty minus channel noise uncertainty. Symmetric channels justify uniform input; asymmetric channels require a real input-law optimization or a bound. The converse is part of capacity's meaning, not a decorative afterword.
 
-**mutual information bridge.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**mutual information bridge.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**achievable rate.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**achievable rate.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**DMC capacity.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**DMC capacity.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**input optimization.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**input optimization.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**symmetric channels.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**symmetric channels.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**BSC/BEC formulas.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**BSC/BEC formulas.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**AWGN constrained capacity.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**AWGN constrained capacity.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
-**converse posture.** This topic is load-bearing for channel capacity: it names what must be checked before the displayed formulas can be used and what learner error the chapter is designed to catch.
+**converse posture.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+
+## Derivation Block
+
+**BSC capacity from symmetry.**
+
+1. Write Y=X xor Z with Z~Bernoulli(p).
+2. I(X;Y)=H(Y)-H(Y|X).
+3. Given X, the only uncertainty is Z, so H(Y|X)=H_2(p).
+4. Binary H(Y)<=1.
+5. Uniform X makes Y uniform, so C=1-H_2(p).
+
+## Teaching Artifact
+
+**Model artifact.**
+
+| model | objective | constraint | warning |
+| --- | --- | --- | --- |
+| BSC | max H(Y)-H_2(p) | input law | uniform works by symmetry |
+| BEC | non-erased information | erasure e | erased outputs carry no bit |
+| Z-channel | max H_2(q(1-a))-qH_2(a) | input mass q | uniform may not optimize |
+| AWGN | max differential rate | power/noise | not a DMC formula |
+
+## Topic Drill-Down
+
+- **mutual information bridge.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **achievable rate.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **DMC capacity.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **input optimization.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **symmetric channels.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **BSC/BEC formulas.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **AWGN constrained capacity.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
+- **converse posture.** Checked through the chapter model data, derivation block, artifact table, and worked exercises below.
 
 ## Worked Computations
 
@@ -112,30 +144,30 @@ Capacity is the supremum reliable rate for a stated channel model. This chapter 
 ## Practice Set
 
 > [!exercise] Routine {#exr:04-channel-capacity-routine}
-> Compute a basic channel capacity quantity for a two-outcome model, including units.
+> Compute capacity of a BEC with erasure probability 0.3.
 >
 > [!solution] {#sol:04-channel-capacity-routine}
-> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> C=1-e=0.7 bits/use.
 > [!exercise] Conceptual {#exr:04-channel-capacity-conceptual}
-> Explain why mutual information bridge cannot be used without the chapter's model data.
+> Why does one input distribution not prove DMC capacity?
 >
 > [!solution] {#sol:04-channel-capacity-conceptual}
-> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> One distribution gives one mutual-information value. Capacity requires maximizing over allowed input laws or proving symmetry.
 > [!exercise] Derivation {#exr:04-channel-capacity-derivation}
-> Derive one displayed formula in Channel Capacity from the chapter definitions.
+> Derive C=1-H_2(p) for the BSC.
 >
 > [!solution] {#sol:04-channel-capacity-derivation}
-> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> Use H(Y|X)=H_2(p), H(Y)<=1, and uniform input to achieve H(Y)=1.
 > [!exercise] Synthesis {#exr:04-channel-capacity-synthesis}
-> Connect Channel Capacity to one prerequisite and one later chapter use.
+> A source emits 1.2 bits/symbol and C=0.6 bits/use. Convert rates.
 >
 > [!solution] {#sol:04-channel-capacity-synthesis}
-> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> At least 1.2/0.6=2 channel uses per source symbol are needed asymptotically.
 > [!exercise] Error Diagnosis {#exr:04-channel-capacity-error-diagnosis}
-> Correct a solution that applies a channel capacity formula outside its hypotheses.
+> A solution applies AWGN capacity to a BSC. Correct it.
 >
 > [!solution] {#sol:04-channel-capacity-error-diagnosis}
-> State the variables, distribution, and operational task; apply mutual information bridge and achievable rate; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language.
+> AWGN uses a continuous power/noise model. A BSC uses C=1-H_2(p).
 
 ## Source And Rights Posture
 

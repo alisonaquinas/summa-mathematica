@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:10-network-information-slepian-wolf",
-    "problem": "Let Y be fair and X=Y xor Z with Z~Bernoulli(0.1). Give Slepian-Wolf bounds.",
-    "setup": "State the model and use the chapter's declared units.",
+    "id": "ex:10-network-information-sw-region",
+    "problem": "For X fair and Y=X xor N with N~Bernoulli(0.1), compute the Slepian-Wolf bounds.",
+    "setup": "Use H_2(0.1) as the conditional entropy in both directions.",
     "steps": [
-      "H(X|Y)=H_2(0.1).",
-      "H(Y|X)=H_2(0.1).",
-      "H(X,Y)=1+H_2(0.1)."
+      "Because X is fair and N is independent, H(X)=1 bit and H(Y|X)=H_2(0.1) about 0.469 bits.",
+      "The one-to-one map between (X,N) and (X,Y) gives H(X,Y)=1+H_2(0.1) about 1.469 bits.",
+      "Thus the rate region is R_X>=0.469, R_Y>=0.469, and R_X+R_Y>=1.469 bits per source pair."
     ],
-    "answer": "R1>=0.469, R2>=0.469, R1+R2>=1.469.",
-    "check": "The computation names the model before interpreting the number."
+    "answer": "The Slepian-Wolf region is the intersection of those three half-planes.",
+    "check": "The sum bound is stronger than simply adding the two conditional lower bounds."
   },
   {
-    "id": "ex:10-network-information-mac",
-    "problem": "A fixed-input MAC has R1<=0.7, R2<=0.5, R1+R2<=0.9. Is (0.6,0.4) inside?",
-    "setup": "State the model and use the chapter's declared units.",
+    "id": "ex:10-network-information-mac-region",
+    "problem": "For a noiseless binary adder Y=X1+X2 with independent fair inputs, compute the fixed-input MAC region.",
+    "setup": "The output distribution is P(Y=0,1,2)=(1/4,1/2,1/4).",
     "steps": [
-      "0.6<=0.7.",
-      "0.4<=0.5.",
-      "0.6+0.4=1.0>0.9."
+      "Given X2, the output Y determines X1, so I(X1;Y|X2)=1 bit.",
+      "By symmetry I(X2;Y|X1)=1 bit.",
+      "The channel is deterministic and H(Y)=1.5 bits, so I(X1,X2;Y)=1.5 bits."
     ],
-    "answer": "The point is outside this fixed-input region.",
-    "check": "The computation names the model before interpreting the number."
+    "answer": "R1<=1, R2<=1, and R1+R2<=1.5 bits/use.",
+    "check": "The sum-rate bound prevents both users from sending at 1 bit/use simultaneously."
   }
 ]

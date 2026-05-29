@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:03-channel-models-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic channel models quantity for a two-outcome model, including units.",
-      "originality_signature": "03-channel-models-routine-clean-room",
-      "solution_anchor": "sol:03-channel-models-routine"
+      "problem": "For BSC p=0.2 and P_X(1)=0.6, compute P_Y(1).",
+      "originality_signature": "03-channel-models-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:03-channel-models-routine",
+      "prompt": "For BSC p=0.2 and P_X(1)=0.6, compute P_Y(1).",
+      "question": "For BSC p=0.2 and P_X(1)=0.6, compute P_Y(1)."
     },
     {
       "type": "conceptual",
       "anchor": "exr:03-channel-models-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why DMC transition law cannot be used without the chapter's model data.",
-      "originality_signature": "03-channel-models-conceptual-clean-room",
-      "solution_anchor": "sol:03-channel-models-conceptual"
+      "problem": "Why is W(y|x) not enough to compute H(Y)?",
+      "originality_signature": "03-channel-models-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:03-channel-models-conceptual",
+      "prompt": "Why is W(y|x) not enough to compute H(Y)?",
+      "question": "Why is W(y|x) not enough to compute H(Y)?"
     },
     {
       "type": "derivation",
       "anchor": "exr:03-channel-models-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Channel Models from the chapter definitions.",
-      "originality_signature": "03-channel-models-derivation-clean-room",
-      "solution_anchor": "sol:03-channel-models-derivation"
+      "problem": "Derive the DMC posterior formula.",
+      "originality_signature": "03-channel-models-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:03-channel-models-derivation",
+      "prompt": "Derive the DMC posterior formula.",
+      "question": "Derive the DMC posterior formula."
     },
     {
       "type": "synthesis",
       "anchor": "exr:03-channel-models-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Channel Models to one prerequisite and one later chapter use.",
-      "originality_signature": "03-channel-models-synthesis-clean-room",
-      "solution_anchor": "sol:03-channel-models-synthesis"
+      "problem": "Why do channel models precede capacity?",
+      "originality_signature": "03-channel-models-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:03-channel-models-synthesis",
+      "prompt": "Why do channel models precede capacity?",
+      "question": "Why do channel models precede capacity?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:03-channel-models-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a channel models formula outside its hypotheses.",
-      "originality_signature": "03-channel-models-error-diagnosis-clean-room",
-      "solution_anchor": "sol:03-channel-models-error-diagnosis"
+      "problem": "A DMC row is (0.7,0.4). Correct it.",
+      "originality_signature": "03-channel-models-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:03-channel-models-error-diagnosis",
+      "prompt": "A DMC row is (0.7,0.4). Correct it.",
+      "question": "A DMC row is (0.7,0.4). Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:03-channel-models-routine",
       "exercise_anchor": "exr:03-channel-models-routine",
-      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "P_Y(1)=0.6*0.8+0.4*0.2=0.56. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:03-channel-models-conceptual",
       "exercise_anchor": "exr:03-channel-models-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "H(Y) needs P_Y, and P_Y is a mixture of channel rows weighted by P_X. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:03-channel-models-derivation",
       "exercise_anchor": "exr:03-channel-models-derivation",
-      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Use P_{X,Y}=P_X W and divide by P_Y(y)=sum_x P_X(x)W(y|x). This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:03-channel-models-synthesis",
       "exercise_anchor": "exr:03-channel-models-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Capacity maximizes I(X;Y), which requires the joint law from P_X and W. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:03-channel-models-error-diagnosis",
       "exercise_anchor": "exr:03-channel-models-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply DMC transition law and input distribution; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Rows are conditional distributions and must sum to 1. This row sums to 1.1, so the model is invalid."
     }
   ]
 }

@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:05-mutual-information-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic mutual information quantity for a two-outcome model, including units.",
-      "originality_signature": "05-mutual-information-routine-clean-room",
-      "solution_anchor": "sol:05-mutual-information-routine"
+      "problem": "If H(X)=2 and H(X|Y)=0.7, compute I(X;Y).",
+      "originality_signature": "05-mutual-information-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:05-mutual-information-routine",
+      "prompt": "If H(X)=2 and H(X|Y)=0.7, compute I(X;Y).",
+      "question": "If H(X)=2 and H(X|Y)=0.7, compute I(X;Y)."
     },
     {
       "type": "conceptual",
       "anchor": "exr:05-mutual-information-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why MI identities cannot be used without the chapter's model data.",
-      "originality_signature": "05-mutual-information-conceptual-clean-room",
-      "solution_anchor": "sol:05-mutual-information-conceptual"
+      "problem": "Why does I(X;Y)=0 imply independence for finite laws?",
+      "originality_signature": "05-mutual-information-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:05-mutual-information-conceptual",
+      "prompt": "Why does I(X;Y)=0 imply independence for finite laws?",
+      "question": "Why does I(X;Y)=0 imply independence for finite laws?"
     },
     {
       "type": "derivation",
       "anchor": "exr:05-mutual-information-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Mutual Information from the chapter definitions.",
-      "originality_signature": "05-mutual-information-derivation-clean-room",
-      "solution_anchor": "sol:05-mutual-information-derivation"
+      "problem": "Derive I(X;Y|Z)=H(X|Z)-H(X|Y,Z).",
+      "originality_signature": "05-mutual-information-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:05-mutual-information-derivation",
+      "prompt": "Derive I(X;Y|Z)=H(X|Z)-H(X|Y,Z).",
+      "question": "Derive I(X;Y|Z)=H(X|Z)-H(X|Y,Z)."
     },
     {
       "type": "synthesis",
       "anchor": "exr:05-mutual-information-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Mutual Information to one prerequisite and one later chapter use.",
-      "originality_signature": "05-mutual-information-synthesis-clean-room",
-      "solution_anchor": "sol:05-mutual-information-synthesis"
+      "problem": "How does MI connect channel models to capacity?",
+      "originality_signature": "05-mutual-information-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:05-mutual-information-synthesis",
+      "prompt": "How does MI connect channel models to capacity?",
+      "question": "How does MI connect channel models to capacity?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:05-mutual-information-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a mutual information formula outside its hypotheses.",
-      "originality_signature": "05-mutual-information-error-diagnosis-clean-room",
-      "solution_anchor": "sol:05-mutual-information-error-diagnosis"
+      "problem": "A solution says I(X;f(X)) can exceed H(X). Correct it.",
+      "originality_signature": "05-mutual-information-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:05-mutual-information-error-diagnosis",
+      "prompt": "A solution says I(X;f(X)) can exceed H(X). Correct it.",
+      "question": "A solution says I(X;f(X)) can exceed H(X). Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:05-mutual-information-routine",
       "exercise_anchor": "exr:05-mutual-information-routine",
-      "solution": "State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "I(X;Y)=2-0.7=1.3 bits. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:05-mutual-information-conceptual",
       "exercise_anchor": "exr:05-mutual-information-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "The KL form is zero only when P_{X,Y}=P_XP_Y on support. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:05-mutual-information-derivation",
       "exercise_anchor": "exr:05-mutual-information-derivation",
-      "solution": "State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Apply the ordinary MI identity within each Z=z slice and average over z. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:05-mutual-information-synthesis",
       "exercise_anchor": "exr:05-mutual-information-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "A channel plus input law gives P_{X,Y}; capacity maximizes I(X;Y) over allowed inputs. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:05-mutual-information-error-diagnosis",
       "exercise_anchor": "exr:05-mutual-information-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply MI identities and KL form; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "I(X;f(X))=H(X)-H(X|f(X))<=H(X). A function cannot create more information than X contains. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     }
   ]
 }

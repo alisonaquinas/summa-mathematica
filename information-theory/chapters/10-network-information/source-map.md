@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room gate source: `information-theory-repo-derived` §10.
-- Boundary source checks: Kramer chapters 6 and 7 are the boundary source for Slepian-Wolf and MAC regions.
+- Clean-room gate source: `information-theory-repo-derived` section 10.
+- Derivation block: Slepian-Wolf region from conditional uncertainty.
+- Teaching artifact: Region artifact table.
 - Load-bearing topics: Slepian-Wolf, correlated sources, joint-law entropy calculation, MAC fixed-input region, capacity-region union, convexification, time sharing, network-model discipline.
-- Metadata alignment: chapter frontmatter, `coverage-matrix.yaml`, and `docs/summa-information-theory-source-notes.md` all use `information-theory-repo-derived` §10 as the auditable source token.
-- Rights status: repository-owned synthesis. Shannon, MacKay, Kramer, and Mezard-Montanari references remain boundary checks through local notes/PDF presence. No restricted prose cache is claimed.
+- Exercise repair: five chapter-specific problems and worked solutions replace the prior generic solution template.
+- Metadata alignment: chapter frontmatter, `coverage-matrix.yaml`, `docs/summa-information-theory-source-notes.md`, and the expanded repo-derived cache all point to section 10.
+- Boundary checks: Shannon, MacKay, Kramer, and Mezard-Montanari are coverage checks only; no restricted prose is copied.
+- Rights status: repository-owned synthesis; no restricted prose, examples, or normalized third-party source cache claimed.

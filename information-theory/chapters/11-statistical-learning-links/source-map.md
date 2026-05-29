@@ -1,7 +1,10 @@
 # Source Map
 
-- Clean-room gate source: `information-theory-repo-derived` §11.
-- Boundary source checks: MacKay is the learning/inference bridge; Kramer and Mezard-Montanari support KL and MI identities.
+- Clean-room gate source: `information-theory-repo-derived` section 11.
+- Derivation block: Log-loss risk decomposition.
+- Teaching artifact: Quantity artifact table.
 - Load-bearing topics: log loss, cross-entropy, KL risk decomposition, MDL, Bayesian evidence, information bottleneck, generalization caution, family boundary.
-- Metadata alignment: chapter frontmatter, `coverage-matrix.yaml`, and `docs/summa-information-theory-source-notes.md` all use `information-theory-repo-derived` §11 as the auditable source token.
-- Rights status: repository-owned synthesis. Shannon, MacKay, Kramer, and Mezard-Montanari references remain boundary checks through local notes/PDF presence. No restricted prose cache is claimed.
+- Exercise repair: five chapter-specific problems and worked solutions replace the prior generic solution template.
+- Metadata alignment: chapter frontmatter, `coverage-matrix.yaml`, `docs/summa-information-theory-source-notes.md`, and the expanded repo-derived cache all point to section 11.
+- Boundary checks: Shannon, MacKay, Kramer, and Mezard-Montanari are coverage checks only; no restricted prose is copied.
+- Rights status: repository-owned synthesis; no restricted prose, examples, or normalized third-party source cache claimed.

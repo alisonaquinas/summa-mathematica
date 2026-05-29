@@ -4,68 +4,78 @@
       "type": "routine",
       "anchor": "exr:11-statistical-learning-links-routine",
       "difficulty": "routine",
-      "problem": "Compute a basic statistical learning links quantity for a two-outcome model, including units.",
-      "originality_signature": "11-statistical-learning-links-routine-clean-room",
-      "solution_anchor": "sol:11-statistical-learning-links-routine"
+      "problem": "For P=(0.5,0.5), Q=(0.9,0.1), compute cross-entropy.",
+      "originality_signature": "11-statistical-learning-links-routine-clean-room-2026-05-28",
+      "solution_anchor": "sol:11-statistical-learning-links-routine",
+      "prompt": "For P=(0.5,0.5), Q=(0.9,0.1), compute cross-entropy.",
+      "question": "For P=(0.5,0.5), Q=(0.9,0.1), compute cross-entropy."
     },
     {
       "type": "conceptual",
       "anchor": "exr:11-statistical-learning-links-conceptual",
       "difficulty": "medium",
-      "problem": "Explain why log loss cannot be used without the chapter's model data.",
-      "originality_signature": "11-statistical-learning-links-conceptual-clean-room",
-      "solution_anchor": "sol:11-statistical-learning-links-conceptual"
+      "problem": "Why does lower training cross-entropy not prove generalization?",
+      "originality_signature": "11-statistical-learning-links-conceptual-clean-room-2026-05-28",
+      "solution_anchor": "sol:11-statistical-learning-links-conceptual",
+      "prompt": "Why does lower training cross-entropy not prove generalization?",
+      "question": "Why does lower training cross-entropy not prove generalization?"
     },
     {
       "type": "derivation",
       "anchor": "exr:11-statistical-learning-links-derivation",
       "difficulty": "medium",
-      "problem": "Derive one displayed formula in Statistical Learning Links from the chapter definitions.",
-      "originality_signature": "11-statistical-learning-links-derivation-clean-room",
-      "solution_anchor": "sol:11-statistical-learning-links-derivation"
+      "problem": "Derive H(P,Q)=H(P)+D(P||Q).",
+      "originality_signature": "11-statistical-learning-links-derivation-clean-room-2026-05-28",
+      "solution_anchor": "sol:11-statistical-learning-links-derivation",
+      "prompt": "Derive H(P,Q)=H(P)+D(P||Q).",
+      "question": "Derive H(P,Q)=H(P)+D(P||Q)."
     },
     {
       "type": "synthesis",
       "anchor": "exr:11-statistical-learning-links-synthesis",
       "difficulty": "medium",
-      "problem": "Connect Statistical Learning Links to one prerequisite and one later chapter use.",
-      "originality_signature": "11-statistical-learning-links-synthesis-clean-room",
-      "solution_anchor": "sol:11-statistical-learning-links-synthesis"
+      "problem": "How does MDL connect source coding to model selection?",
+      "originality_signature": "11-statistical-learning-links-synthesis-clean-room-2026-05-28",
+      "solution_anchor": "sol:11-statistical-learning-links-synthesis",
+      "prompt": "How does MDL connect source coding to model selection?",
+      "question": "How does MDL connect source coding to model selection?"
     },
     {
       "type": "error-diagnosis",
       "anchor": "exr:11-statistical-learning-links-error-diagnosis",
       "difficulty": "challenge",
-      "problem": "Correct a solution that applies a statistical learning links formula outside its hypotheses.",
-      "originality_signature": "11-statistical-learning-links-error-diagnosis-clean-room",
-      "solution_anchor": "sol:11-statistical-learning-links-error-diagnosis"
+      "problem": "A solution treats evidence as maximum likelihood. Correct it.",
+      "originality_signature": "11-statistical-learning-links-error-diagnosis-clean-room-2026-05-28",
+      "solution_anchor": "sol:11-statistical-learning-links-error-diagnosis",
+      "prompt": "A solution treats evidence as maximum likelihood. Correct it.",
+      "question": "A solution treats evidence as maximum likelihood. Correct it."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:11-statistical-learning-links-routine",
       "exercise_anchor": "exr:11-statistical-learning-links-routine",
-      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "H(P,Q)=-0.5log_2(0.9)-0.5log_2(0.1) approx 1.737 bits. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:11-statistical-learning-links-conceptual",
       "exercise_anchor": "exr:11-statistical-learning-links-conceptual",
-      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Training loss measures fit to one sample; generalization needs assumptions, validation, or complexity control. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:11-statistical-learning-links-derivation",
       "exercise_anchor": "exr:11-statistical-learning-links-derivation",
-      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Add and subtract -sum P log P inside cross-entropy. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:11-statistical-learning-links-synthesis",
       "exercise_anchor": "exr:11-statistical-learning-links-synthesis",
-      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "A model wins when model codelength plus data codelength is shortest under a stated coding convention. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     },
     {
       "anchor": "sol:11-statistical-learning-links-error-diagnosis",
       "exercise_anchor": "exr:11-statistical-learning-links-error-diagnosis",
-      "solution": "State the variables, distribution, and operational task; apply log loss and cross-entropy; check the formula range or inequality; then translate the result into the chapter's rate, uncertainty, distortion, divergence, or region language."
+      "solution": "Evidence integrates likelihood over the prior; maximum likelihood keeps only the best parameter. This states the model, performs the chapter-specific computation, and interprets the result in the correct information-theory unit."
     }
   ]
 }

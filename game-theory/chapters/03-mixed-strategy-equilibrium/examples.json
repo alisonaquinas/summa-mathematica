@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:mixed-strategy-equilibrium-routing",
+      "problem": "Route a Mixed Strategy Equilibrium task by naming the object and certificate.",
+      "setup": "Object: players, actions, payoff functions, and best-response correspondences. Method: write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses.",
+      "steps": [
+        "Write the chapter object explicitly: players, actions, payoff functions, and best-response correspondences.",
+        "Carry out the chapter method: write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses.",
+        "Compare against the boundary case: Choosing the action with highest payoff in one cell is not an equilibrium calculation."
+      ],
+      "answer": "In matching pennies, if column plays Heads with probability q, row is indifferent when q=1/2; symmetry gives the mixed Nash equilibrium (1/2,1/2).",
+      "check": "Choosing the action with highest payoff in one cell is not an equilibrium calculation."
+    },
+    {
+      "id": "ex:mixed-strategy-equilibrium-calculation",
+      "problem": "Compute or prove the core Mixed Strategy Equilibrium certificate on a small case.",
+      "setup": "In matching pennies, if column plays Heads with probability q, row is indifferent when q=1/2; symmetry gives the mixed Nash equilibrium (1/2,1/2).",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses.",
+      "check": "The boundary check is: Choosing the action with highest payoff in one cell is not an equilibrium calculation."
+    }
+  ]
+}

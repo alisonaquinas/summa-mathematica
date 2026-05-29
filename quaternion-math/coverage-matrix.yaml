@@ -1,0 +1,90 @@
+sources:
+- key: quaternion-math-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-quaternion-algebra
+  source: quaternion-math-repo-derived
+  source_note: Quaternion Algebra closes part of the quaternion-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-quaternion-algebra#def:quaternion-math-quaternion-algebra
+  - 01-quaternion-algebra#thm:quaternion-math-quaternion-algebra-test
+- id: topic-quaternion-geometry
+  source: quaternion-math-repo-derived
+  source_note: Quaternion Geometry closes part of the quaternion-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-quaternion-geometry#def:quaternion-math-quaternion-geometry
+  - 02-quaternion-geometry#thm:quaternion-math-quaternion-geometry-test
+- id: topic-rotations-and-su2-so3
+  source: quaternion-math-repo-derived
+  source_note: Rotations And Su2 So3 closes part of the quaternion-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-rotations-and-su2-so3#def:quaternion-math-rotations-and-su2-so3
+  - 03-rotations-and-su2-so3#thm:quaternion-math-rotations-and-su2-so3-test
+- id: topic-rigid-body-kinematics
+  source: quaternion-math-repo-derived
+  source_note: Rigid Body Kinematics closes part of the quaternion-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-rigid-body-kinematics#def:quaternion-math-rigid-body-kinematics
+  - 04-rigid-body-kinematics#thm:quaternion-math-rigid-body-kinematics-test
+- id: topic-quaternionic-linear-algebra
+  source: quaternion-math-repo-derived
+  source_note: Quaternionic Linear Algebra closes part of the quaternion-math source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-quaternionic-linear-algebra#def:quaternion-math-quaternionic-linear-algebra
+  - 05-quaternionic-linear-algebra#thm:quaternion-math-quaternionic-linear-algebra-test
+- id: topic-fueter-analysis
+  source: quaternion-math-repo-derived
+  source_note: Fueter Analysis closes part of the quaternion-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-fueter-analysis#def:quaternion-math-fueter-analysis
+  - 06-fueter-analysis#thm:quaternion-math-fueter-analysis-test
+- id: topic-quaternion-algebras-and-orders
+  source: quaternion-math-repo-derived
+  source_note: Quaternion Algebras And Orders closes part of the quaternion-math source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-quaternion-algebras-and-orders#def:quaternion-math-quaternion-algebras-and-orders
+  - 07-quaternion-algebras-and-orders#thm:quaternion-math-quaternion-algebras-and-orders-test
+- id: topic-arithmetic-and-norm-forms
+  source: quaternion-math-repo-derived
+  source_note: Arithmetic And Norm Forms closes part of the quaternion-math source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-arithmetic-and-norm-forms#def:quaternion-math-arithmetic-and-norm-forms
+  - 08-arithmetic-and-norm-forms#thm:quaternion-math-arithmetic-and-norm-forms-test
+- id: topic-applications-and-synthesis
+  source: quaternion-math-repo-derived
+  source_note: Applications And Synthesis closes part of the quaternion-math source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-applications-and-synthesis#def:quaternion-math-applications-and-synthesis
+  - 09-applications-and-synthesis#thm:quaternion-math-applications-and-synthesis-test

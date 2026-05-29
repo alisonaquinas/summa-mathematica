@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:deep-learning-reconstruction-concept",
+      "prompt": "State the Deep Learning Reconstruction object in this form: a learned reconstruction map combining measurement data, forward model, training loss, and task metric. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "deep-learning-reconstruction-concept-repo-authored",
+      "solution_anchor": "sol:deep-learning-reconstruction-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deep-learning-reconstruction-method",
+      "prompt": "Use this method in a small case: unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "deep-learning-reconstruction-method-repo-authored",
+      "solution_anchor": "sol:deep-learning-reconstruction-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deep-learning-reconstruction-boundary",
+      "prompt": "Explain why this case is outside the chapter: A visually sharp reconstruction can hallucinate structure if data consistency is not checked.",
+      "difficulty": "medium",
+      "originality_signature": "deep-learning-reconstruction-boundary-repo-authored",
+      "solution_anchor": "sol:deep-learning-reconstruction-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:deep-learning-reconstruction-concept",
+      "exercise_anchor": "exr:deep-learning-reconstruction-concept",
+      "solution": "A complete Deep Learning Reconstruction solution starts with a learned reconstruction map combining measurement data, forward model, training loss, and task metric. It then uses unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts. The check is the chapter boundary: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+    },
+    {
+      "anchor": "sol:deep-learning-reconstruction-method",
+      "exercise_anchor": "exr:deep-learning-reconstruction-method",
+      "solution": "A complete Deep Learning Reconstruction solution starts with a learned reconstruction map combining measurement data, forward model, training loss, and task metric. It then uses unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts. The check is the chapter boundary: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+    },
+    {
+      "anchor": "sol:deep-learning-reconstruction-boundary",
+      "exercise_anchor": "exr:deep-learning-reconstruction-boundary",
+      "solution": "A complete Deep Learning Reconstruction solution starts with a learned reconstruction map combining measurement data, forward model, training loss, and task metric. It then uses unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts. The check is the chapter boundary: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+    }
+  ]
+}

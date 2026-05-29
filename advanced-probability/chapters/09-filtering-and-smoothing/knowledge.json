@@ -1,0 +1,26 @@
+{
+  "chapter": "filtering-and-smoothing",
+  "definitions": [
+    {
+      "id": "def:advanced-probability-filtering-and-smoothing",
+      "term": "Filtering And Smoothing working object"
+    },
+    {
+      "id": "def:advanced-probability-filtering-and-smoothing-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-probability-filtering-and-smoothing-test",
+      "term": "Filtering And Smoothing coverage test",
+      "deps": [
+        "def:advanced-probability-filtering-and-smoothing"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-probability-filtering-and-smoothing",
+    "thm:advanced-probability-filtering-and-smoothing-test"
+  ]
+}

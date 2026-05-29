@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-reinforcement-learning-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-11-reinforcement-learning-synthesis-qa-2",
+      "term": "Reinforcement Learning Synthesis QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-reinforcement-learning-synthesis",
-    "thm:reinforcement-learning-reinforcement-learning-synthesis"
+    "thm:reinforcement-learning-reinforcement-learning-synthesis",
+    "def:reinforcement-learning-11-reinforcement-learning-synthesis-qa-2"
   ]
 }

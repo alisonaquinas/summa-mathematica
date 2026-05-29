@@ -1,0 +1,26 @@
+{
+  "chapter": "resampling-and-experiments",
+  "definitions": [
+    {
+      "id": "def:data-science-resampling-and-experiments",
+      "term": "Resampling And Experiments working object"
+    },
+    {
+      "id": "def:data-science-resampling-and-experiments-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-resampling-and-experiments-test",
+      "term": "Resampling And Experiments coverage test",
+      "deps": [
+        "def:data-science-resampling-and-experiments"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-resampling-and-experiments",
+    "thm:data-science-resampling-and-experiments-test"
+  ]
+}

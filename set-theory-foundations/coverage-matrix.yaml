@@ -1,0 +1,86 @@
+sources:
+- key: set-theory-foundations-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-axioms-and-classes
+  source: set-theory-foundations-repo-derived
+  source_note: Axioms And Classes closes part of the proof source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-axioms-and-classes#def:set-theory-foundations-axioms-and-classes
+  - 01-axioms-and-classes#thm:set-theory-foundations-axioms-and-classes-test
+- id: topic-ordinals
+  source: set-theory-foundations-repo-derived
+  source_note: Ordinals closes part of the proof source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-ordinals#def:set-theory-foundations-ordinals
+  - 02-ordinals#thm:set-theory-foundations-ordinals-test
+- id: topic-transfinite-induction
+  source: set-theory-foundations-repo-derived
+  source_note: Transfinite Induction closes part of the proof source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-transfinite-induction#def:set-theory-foundations-transfinite-induction
+  - 03-transfinite-induction#thm:set-theory-foundations-transfinite-induction-test
+- id: topic-transfinite-recursion
+  source: set-theory-foundations-repo-derived
+  source_note: Transfinite Recursion closes part of the proof source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-transfinite-recursion#def:set-theory-foundations-transfinite-recursion
+  - 04-transfinite-recursion#thm:set-theory-foundations-transfinite-recursion-test
+- id: topic-cardinal-arithmetic
+  source: set-theory-foundations-repo-derived
+  source_note: Cardinal Arithmetic closes part of the proof source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-cardinal-arithmetic#def:set-theory-foundations-cardinal-arithmetic
+  - 05-cardinal-arithmetic#thm:set-theory-foundations-cardinal-arithmetic-test
+- id: topic-choice-and-zorns-lemma
+  source: set-theory-foundations-repo-derived
+  source_note: Choice And Zorns Lemma closes part of the proof source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-choice-and-zorns-lemma#def:set-theory-foundations-choice-and-zorns-lemma
+  - 06-choice-and-zorns-lemma#thm:set-theory-foundations-choice-and-zorns-lemma-test
+- id: topic-replacement-and-rank
+  source: set-theory-foundations-repo-derived
+  source_note: Replacement And Rank closes part of the proof source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-replacement-and-rank#def:set-theory-foundations-replacement-and-rank
+  - 07-replacement-and-rank#thm:set-theory-foundations-replacement-and-rank-test
+- id: topic-zf-zfc-and-independence
+  source: set-theory-foundations-repo-derived
+  source_note: Zf Zfc And Independence closes part of the proof source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-zf-zfc-and-independence#def:set-theory-foundations-zf-zfc-and-independence
+  - 08-zf-zfc-and-independence#thm:set-theory-foundations-zf-zfc-and-independence-test
+- id: topic-set-theory-synthesis
+  source: set-theory-foundations-repo-derived
+  source_note: Set Theory Synthesis closes part of the proof source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-set-theory-synthesis#def:set-theory-foundations-set-theory-synthesis
+  - 09-set-theory-synthesis#thm:set-theory-foundations-set-theory-synthesis-test

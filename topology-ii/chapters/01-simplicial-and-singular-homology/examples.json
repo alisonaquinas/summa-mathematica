@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:simplicial-and-singular-homology-routing",
+      "problem": "Route a Simplicial And Singular Homology task by naming the object and certificate.",
+      "setup": "Object: chains, cycles, boundaries, and quotient groups H_n=Z_n/B_n. Method: compute kernels and images of boundary maps.",
+      "steps": [
+        "Write the chapter object explicitly: chains, cycles, boundaries, and quotient groups H_n=Z_n/B_n.",
+        "Carry out the chapter method: compute kernels and images of boundary maps.",
+        "Compare against the boundary case: Counting holes by drawing alone fails when boundary maps identify cycles."
+      ],
+      "answer": "For a circle with one vertex and one edge, the edge is a 1-cycle and there is no 2-boundary, so H_1 is Z.",
+      "check": "Counting holes by drawing alone fails when boundary maps identify cycles."
+    },
+    {
+      "id": "ex:simplicial-and-singular-homology-calculation",
+      "problem": "Compute or prove the core Simplicial And Singular Homology certificate on a small case.",
+      "setup": "For a circle with one vertex and one edge, the edge is a 1-cycle and there is no 2-boundary, so H_1 is Z.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute kernels and images of boundary maps.",
+      "check": "The boundary check is: Counting holes by drawing alone fails when boundary maps identify cycles."
+    }
+  ]
+}

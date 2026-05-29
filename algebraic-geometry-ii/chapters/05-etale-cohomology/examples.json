@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:etale-cohomology-routing",
+      "problem": "Route a Etale Cohomology task by naming the object and certificate.",
+      "setup": "Object: sheaves on the etale site and their cohomology groups. Method: replace open covers by etale covers, define sections on the site, and compute cohomology through compatible descent data.",
+      "steps": [
+        "Write the chapter object explicitly: sheaves on the etale site and their cohomology groups.",
+        "Carry out the chapter method: replace open covers by etale covers, define sections on the site, and compute cohomology through compatible descent data.",
+        "Compare against the boundary case: Singular homology chains on a topological space are not the objects of etale cohomology."
+      ],
+      "answer": "A finite etale cover behaves like a locally constant finite-sheeted cover, so etale cohomology can detect arithmetic monodromy invisible to Zariski opens.",
+      "check": "Singular homology chains on a topological space are not the objects of etale cohomology."
+    },
+    {
+      "id": "ex:etale-cohomology-calculation",
+      "problem": "Compute or prove the core Etale Cohomology certificate on a small case.",
+      "setup": "A finite etale cover behaves like a locally constant finite-sheeted cover, so etale cohomology can detect arithmetic monodromy invisible to Zariski opens.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses replace open covers by etale covers, define sections on the site, and compute cohomology through compatible descent data.",
+      "check": "The boundary check is: Singular homology chains on a topological space are not the objects of etale cohomology."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "topology-ii",
+  "title": "Topology II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing algebraic topology gaps beyond fundamental groups.",
+  "prerequisites": [
+    "topology"
+  ],
+  "sources": [
+    "topology-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-simplicial-and-singular-homology",
+      "title": "Simplicial And Singular Homology",
+      "status": "tested"
+    },
+    {
+      "id": "02-exact-sequences-in-homology",
+      "title": "Exact Sequences In Homology",
+      "status": "tested"
+    },
+    {
+      "id": "03-cohomology-and-cup-products",
+      "title": "Cohomology And Cup Products",
+      "status": "tested"
+    },
+    {
+      "id": "04-poincare-duality",
+      "title": "Poincare Duality",
+      "status": "tested"
+    },
+    {
+      "id": "05-higher-homotopy-groups",
+      "title": "Higher Homotopy Groups",
+      "status": "tested"
+    },
+    {
+      "id": "06-hurewicz-and-whitehead",
+      "title": "Hurewicz And Whitehead",
+      "status": "tested"
+    },
+    {
+      "id": "07-surface-classification",
+      "title": "Surface Classification",
+      "status": "tested"
+    },
+    {
+      "id": "08-knot-invariants",
+      "title": "Knot Invariants",
+      "status": "tested"
+    },
+    {
+      "id": "09-topology-ii-synthesis",
+      "title": "Topology Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Topology II closes the source coverage gap recorded for topology."
+}

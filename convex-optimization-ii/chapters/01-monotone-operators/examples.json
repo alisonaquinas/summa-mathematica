@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:monotone-operators-routing",
+      "problem": "Route a Monotone Operators task by naming the object and certificate.",
+      "setup": "Object: operators or convex functions split into pieces with resolvents or proximal maps. Method: derive the proximal updates and monitor primal and dual residuals.",
+      "steps": [
+        "Write the chapter object explicitly: operators or convex functions split into pieces with resolvents or proximal maps.",
+        "Carry out the chapter method: derive the proximal updates and monitor primal and dual residuals.",
+        "Compare against the boundary case: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+      ],
+      "answer": "ADMM for min f(x)+g(z) subject to Ax+Bz=c alternates x-minimization, z-minimization, and multiplier updates.",
+      "check": "Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    },
+    {
+      "id": "ex:monotone-operators-calculation",
+      "problem": "Compute or prove the core Monotone Operators certificate on a small case.",
+      "setup": "ADMM for min f(x)+g(z) subject to Ax+Bz=c alternates x-minimization, z-minimization, and multiplier updates.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses derive the proximal updates and monitor primal and dual residuals.",
+      "check": "The boundary check is: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    }
+  ]
+}

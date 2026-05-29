@@ -29,17 +29,17 @@
     {
       "anchor": "sol:mathematical-physics-spacetime-manifolds-model-data",
       "exercise_anchor": "exr:mathematical-physics-spacetime-manifolds-model-data",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "Use a smooth manifold `M`, a Lorentzian metric `g` of signature `(-,+,+,+)`, and a time-oriented causal cone as the model data. The generator is not a Hamiltonian operator but the geometric rule that curves, observers, and field equations must be written using `g`. A boundary case is a Riemannian metric, which has no null cones and therefore cannot model causal propagation."
     },
     {
       "anchor": "sol:mathematical-physics-spacetime-manifolds-derivation",
       "exercise_anchor": "exr:mathematical-physics-spacetime-manifolds-derivation",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "Start with a curve `gamma(t)` and compute its squared interval through `g(gamma',gamma')`. The Lorentzian metric becomes load-bearing when this sign separates timelike, null, and spacelike curves. The derivation is incomplete if it only uses a topological manifold, because topology alone cannot distinguish lightlike from timelike directions."
     },
     {
       "anchor": "sol:mathematical-physics-spacetime-manifolds-routing",
       "exercise_anchor": "exr:mathematical-physics-spacetime-manifolds-routing",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A nearby problem about geodesics on a sphere routes to Riemannian geometry, not spacetime manifolds, because the metric is positive definite and has no causal cone. A nearby problem about wave equations on flat space routes here only after the Minkowski metric or Lorentzian causal structure is named as part of the model."
     }
   ]
 }

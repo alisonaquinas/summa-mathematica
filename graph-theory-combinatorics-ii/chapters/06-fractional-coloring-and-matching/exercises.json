@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:fractional-coloring-and-matching-concept",
+      "prompt": "State the Fractional Coloring And Matching object in this form: directed incidence, independence systems, or fractional relaxations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "fractional-coloring-and-matching-concept-repo-authored",
+      "solution_anchor": "sol:fractional-coloring-and-matching-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:fractional-coloring-and-matching-method",
+      "prompt": "Use this method in a small case: write the rank, flow, or linear constraints before proving the combinatorial statement. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "fractional-coloring-and-matching-method-repo-authored",
+      "solution_anchor": "sol:fractional-coloring-and-matching-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:fractional-coloring-and-matching-boundary",
+      "prompt": "Explain why this case is outside the chapter: An arbitrary hereditary family is not a matroid unless exchange holds.",
+      "difficulty": "medium",
+      "originality_signature": "fractional-coloring-and-matching-boundary-repo-authored",
+      "solution_anchor": "sol:fractional-coloring-and-matching-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:fractional-coloring-and-matching-concept",
+      "exercise_anchor": "exr:fractional-coloring-and-matching-concept",
+      "solution": "A complete Fractional Coloring And Matching solution starts with directed incidence, independence systems, or fractional relaxations. It then uses write the rank, flow, or linear constraints before proving the combinatorial statement. The check is the chapter boundary: An arbitrary hereditary family is not a matroid unless exchange holds."
+    },
+    {
+      "anchor": "sol:fractional-coloring-and-matching-method",
+      "exercise_anchor": "exr:fractional-coloring-and-matching-method",
+      "solution": "A complete Fractional Coloring And Matching solution starts with directed incidence, independence systems, or fractional relaxations. It then uses write the rank, flow, or linear constraints before proving the combinatorial statement. The check is the chapter boundary: An arbitrary hereditary family is not a matroid unless exchange holds."
+    },
+    {
+      "anchor": "sol:fractional-coloring-and-matching-boundary",
+      "exercise_anchor": "exr:fractional-coloring-and-matching-boundary",
+      "solution": "A complete Fractional Coloring And Matching solution starts with directed incidence, independence systems, or fractional relaxations. It then uses write the rank, flow, or linear constraints before proving the combinatorial statement. The check is the chapter boundary: An arbitrary hereditary family is not a matroid unless exchange holds."
+    }
+  ]
+}

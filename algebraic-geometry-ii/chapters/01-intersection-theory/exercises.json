@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:intersection-theory-concept",
+      "prompt": "State the Intersection Theory object in this form: cycles modulo rational equivalence and their intersection products. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "intersection-theory-concept-repo-authored",
+      "solution_anchor": "sol:intersection-theory-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:intersection-theory-method",
+      "prompt": "Use this method in a small case: represent cycles, move them when needed, and compute product classes. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "intersection-theory-method-repo-authored",
+      "solution_anchor": "sol:intersection-theory-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:intersection-theory-boundary",
+      "prompt": "Explain why this case is outside the chapter: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product.",
+      "difficulty": "medium",
+      "originality_signature": "intersection-theory-boundary-repo-authored",
+      "solution_anchor": "sol:intersection-theory-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:intersection-theory-concept",
+      "exercise_anchor": "exr:intersection-theory-concept",
+      "solution": "A complete Intersection Theory solution starts with cycles modulo rational equivalence and their intersection products. It then uses represent cycles, move them when needed, and compute product classes. The check is the chapter boundary: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product."
+    },
+    {
+      "anchor": "sol:intersection-theory-method",
+      "exercise_anchor": "exr:intersection-theory-method",
+      "solution": "A complete Intersection Theory solution starts with cycles modulo rational equivalence and their intersection products. It then uses represent cycles, move them when needed, and compute product classes. The check is the chapter boundary: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product."
+    },
+    {
+      "anchor": "sol:intersection-theory-boundary",
+      "exercise_anchor": "exr:intersection-theory-boundary",
+      "solution": "A complete Intersection Theory solution starts with cycles modulo rational equivalence and their intersection products. It then uses represent cycles, move them when needed, and compute product classes. The check is the chapter boundary: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product."
+    }
+  ]
+}

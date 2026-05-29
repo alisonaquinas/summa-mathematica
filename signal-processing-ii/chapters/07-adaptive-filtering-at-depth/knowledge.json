@@ -1,0 +1,26 @@
+{
+  "chapter": "adaptive-filtering-at-depth",
+  "definitions": [
+    {
+      "id": "def:signal-processing-ii-adaptive-filtering-at-depth",
+      "term": "Adaptive Filtering At Depth working object"
+    },
+    {
+      "id": "def:signal-processing-ii-adaptive-filtering-at-depth-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-ii-adaptive-filtering-at-depth-test",
+      "term": "Adaptive Filtering At Depth coverage test",
+      "deps": [
+        "def:signal-processing-ii-adaptive-filtering-at-depth"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-ii-adaptive-filtering-at-depth",
+    "thm:signal-processing-ii-adaptive-filtering-at-depth-test"
+  ]
+}

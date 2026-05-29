@@ -9,6 +9,11 @@
         "de Rham cohomology"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-07-integration-and-de-rham-qa-2",
+      "term": "Integration And De Rham QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-integration-and-de-rham",
-    "thm:differential-geometry-integration-and-de-rham"
+    "thm:differential-geometry-integration-and-de-rham",
+    "def:differential-geometry-07-integration-and-de-rham-qa-2"
   ]
 }

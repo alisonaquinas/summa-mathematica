@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:secant-varieties-preview-concept",
+      "prompt": "State the Secant Varieties Preview object in this form: multilinear maps, tensor products, index positions, and decompositions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "secant-varieties-preview-concept-repo-authored",
+      "solution_anchor": "sol:secant-varieties-preview-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:secant-varieties-preview-method",
+      "prompt": "Use this method in a small case: state the variance of each slot, transform bases correctly, and compute contractions or ranks. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "secant-varieties-preview-method-repo-authored",
+      "solution_anchor": "sol:secant-varieties-preview-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:secant-varieties-preview-boundary",
+      "prompt": "Explain why this case is outside the chapter: Treating every indexed array as a tensor ignores transformation laws.",
+      "difficulty": "medium",
+      "originality_signature": "secant-varieties-preview-boundary-repo-authored",
+      "solution_anchor": "sol:secant-varieties-preview-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:secant-varieties-preview-concept",
+      "exercise_anchor": "exr:secant-varieties-preview-concept",
+      "solution": "A complete Secant Varieties Preview solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:secant-varieties-preview-method",
+      "exercise_anchor": "exr:secant-varieties-preview-method",
+      "solution": "A complete Secant Varieties Preview solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:secant-varieties-preview-boundary",
+      "exercise_anchor": "exr:secant-varieties-preview-boundary",
+      "solution": "A complete Secant Varieties Preview solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    }
+  ]
+}

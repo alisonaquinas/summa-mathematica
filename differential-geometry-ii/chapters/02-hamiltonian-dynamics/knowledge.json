@@ -1,0 +1,26 @@
+{
+  "chapter": "hamiltonian-dynamics",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-ii-hamiltonian-dynamics",
+      "term": "Hamiltonian Dynamics working object"
+    },
+    {
+      "id": "def:differential-geometry-ii-hamiltonian-dynamics-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-ii-hamiltonian-dynamics-test",
+      "term": "Hamiltonian Dynamics coverage test",
+      "deps": [
+        "def:differential-geometry-ii-hamiltonian-dynamics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-ii-hamiltonian-dynamics",
+    "thm:differential-geometry-ii-hamiltonian-dynamics-test"
+  ]
+}

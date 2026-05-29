@@ -1,0 +1,26 @@
+{
+  "chapter": "tokenization-and-normalization",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-tokenization-and-normalization",
+      "term": "Tokenization And Normalization working object"
+    },
+    {
+      "id": "def:natural-language-processing-tokenization-and-normalization-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-tokenization-and-normalization-test",
+      "term": "Tokenization And Normalization coverage test",
+      "deps": [
+        "def:natural-language-processing-tokenization-and-normalization"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-tokenization-and-normalization",
+    "thm:natural-language-processing-tokenization-and-normalization-test"
+  ]
+}

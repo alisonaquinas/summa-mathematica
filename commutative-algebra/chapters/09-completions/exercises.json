@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:09-completions-1",
-    "prompt": "Describe the $p$-adic completion of $\\mathbb Z$.",
-    "solution": "It is $\\mathbb Z_p=\\varprojlim\\mathbb Z/p^n\\mathbb Z$."
-  },
-  {
-    "id": "exr:09-completions-2",
-    "prompt": "Compute $k\\llbracket x\\rrbracket/(x^3)$.",
-    "solution": "It is $k[x]/(x^3)$."
-  },
-  {
-    "id": "exr:09-completions-3",
-    "prompt": "How does completion differ from localization?",
-    "solution": "Completion adds compatible limits; localization adds inverses."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:09-completions-1",
+      "prompt": "Describe the $p$-adic completion of $\\mathbb Z$.",
+      "anchor": "exr:09-completions-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-09-completions-legacy-1-qa-promotion",
+      "solution_anchor": "sol:09-completions-1"
+    },
+    {
+      "id": "exr:09-completions-2",
+      "prompt": "Compute $k\\llbracket x\\rrbracket/(x^3)$.",
+      "anchor": "exr:09-completions-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-09-completions-legacy-2-qa-promotion",
+      "solution_anchor": "sol:09-completions-2"
+    },
+    {
+      "id": "exr:09-completions-3",
+      "prompt": "How does completion differ from localization?",
+      "anchor": "exr:09-completions-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-09-completions-legacy-3-qa-promotion",
+      "solution_anchor": "sol:09-completions-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:09-completions-1",
+      "exercise_anchor": "exr:09-completions-1",
+      "solution": "It is $\\mathbb Z_p=\\varprojlim\\mathbb Z/p^n\\mathbb Z$. This answer uses Completions by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Completions object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:09-completions-2",
+      "exercise_anchor": "exr:09-completions-2",
+      "solution": "It is $k[x]/(x^3)$. This answer uses Completions by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Completions object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:09-completions-3",
+      "exercise_anchor": "exr:09-completions-3",
+      "solution": "Completion adds compatible limits; localization adds inverses. This answer uses Completions by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Completions object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

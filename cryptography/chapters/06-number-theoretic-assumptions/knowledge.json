@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-number-theoretic-assumptions",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-06-number-theoretic-assumptions-qa-2",
+      "term": "Number Theoretic Assumptions QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-number-theoretic-assumptions",
-    "thm:cryptography-number-theoretic-assumptions"
+    "thm:cryptography-number-theoretic-assumptions",
+    "def:cryptography-06-number-theoretic-assumptions-qa-2"
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "chapter": "local-fields",
+  "definitions": [
+    {
+      "id": "def:number-theory-ii-local-fields",
+      "term": "Local Fields working object"
+    },
+    {
+      "id": "def:number-theory-ii-local-fields-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-ii-local-fields-test",
+      "term": "Local Fields coverage test",
+      "deps": [
+        "def:number-theory-ii-local-fields"
+      ]
+    }
+  ],
+  "exports": [
+    "def:number-theory-ii-local-fields",
+    "thm:number-theory-ii-local-fields-test"
+  ]
+}

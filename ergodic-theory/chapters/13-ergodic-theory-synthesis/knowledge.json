@@ -1,0 +1,26 @@
+{
+  "chapter": "ergodic-theory-synthesis",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-ergodic-theory-synthesis",
+      "term": "Ergodic Theory Synthesis working object"
+    },
+    {
+      "id": "def:ergodic-theory-ergodic-theory-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-ergodic-theory-synthesis-test",
+      "term": "Ergodic Theory Synthesis coverage test",
+      "deps": [
+        "def:ergodic-theory-ergodic-theory-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-ergodic-theory-synthesis",
+    "thm:ergodic-theory-ergodic-theory-synthesis-test"
+  ]
+}

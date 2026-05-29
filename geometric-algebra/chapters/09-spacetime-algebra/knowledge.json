@@ -1,0 +1,26 @@
+{
+  "chapter": "spacetime-algebra",
+  "definitions": [
+    {
+      "id": "def:geometric-algebra-spacetime-algebra",
+      "term": "Spacetime Algebra working object"
+    },
+    {
+      "id": "def:geometric-algebra-spacetime-algebra-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometric-algebra-spacetime-algebra-test",
+      "term": "Spacetime Algebra coverage test",
+      "deps": [
+        "def:geometric-algebra-spacetime-algebra"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometric-algebra-spacetime-algebra",
+    "thm:geometric-algebra-spacetime-algebra-test"
+  ]
+}

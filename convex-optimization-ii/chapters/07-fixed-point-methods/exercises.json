@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:fixed-point-methods-concept",
+      "prompt": "State the Fixed Point Methods object in this form: operators or convex functions split into pieces with resolvents or proximal maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "fixed-point-methods-concept-repo-authored",
+      "solution_anchor": "sol:fixed-point-methods-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:fixed-point-methods-method",
+      "prompt": "Use this method in a small case: derive the proximal updates and monitor primal and dual residuals. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "fixed-point-methods-method-repo-authored",
+      "solution_anchor": "sol:fixed-point-methods-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:fixed-point-methods-boundary",
+      "prompt": "Explain why this case is outside the chapter: Alternating minimization without an augmented Lagrangian is not automatically ADMM.",
+      "difficulty": "medium",
+      "originality_signature": "fixed-point-methods-boundary-repo-authored",
+      "solution_anchor": "sol:fixed-point-methods-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:fixed-point-methods-concept",
+      "exercise_anchor": "exr:fixed-point-methods-concept",
+      "solution": "A complete Fixed Point Methods solution starts with operators or convex functions split into pieces with resolvents or proximal maps. It then uses derive the proximal updates and monitor primal and dual residuals. The check is the chapter boundary: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    },
+    {
+      "anchor": "sol:fixed-point-methods-method",
+      "exercise_anchor": "exr:fixed-point-methods-method",
+      "solution": "A complete Fixed Point Methods solution starts with operators or convex functions split into pieces with resolvents or proximal maps. It then uses derive the proximal updates and monitor primal and dual residuals. The check is the chapter boundary: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    },
+    {
+      "anchor": "sol:fixed-point-methods-boundary",
+      "exercise_anchor": "exr:fixed-point-methods-boundary",
+      "solution": "A complete Fixed Point Methods solution starts with operators or convex functions split into pieces with resolvents or proximal maps. It then uses derive the proximal updates and monitor primal and dual residuals. The check is the chapter boundary: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    }
+  ]
+}

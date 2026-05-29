@@ -1,0 +1,26 @@
+{
+  "chapter": "higher-genus-and-k3-calabi-yau-boundaries",
+  "definitions": [
+    {
+      "id": "def:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries",
+      "term": "Higher Genus And K3 Calabi Yau Boundaries working object"
+    },
+    {
+      "id": "def:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries-test",
+      "term": "Higher Genus And K3 Calabi Yau Boundaries coverage test",
+      "deps": [
+        "def:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries"
+      ]
+    }
+  ],
+  "exports": [
+    "def:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries",
+    "thm:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries-test"
+  ]
+}

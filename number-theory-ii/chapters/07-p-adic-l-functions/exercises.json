@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:p-adic-l-functions-concept",
+      "prompt": "State the P Adic L Functions object in this form: q-series, Hecke eigenvalues, L-functions, and arithmetic invariants. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "p-adic-l-functions-concept-repo-authored",
+      "solution_anchor": "sol:p-adic-l-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:p-adic-l-functions-method",
+      "prompt": "Use this method in a small case: connect Fourier coefficients to Euler products and arithmetic data. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "p-adic-l-functions-method-repo-authored",
+      "solution_anchor": "sol:p-adic-l-functions-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:p-adic-l-functions-boundary",
+      "prompt": "Explain why this case is outside the chapter: An arbitrary power series in q is not a modular form without transformation and growth conditions.",
+      "difficulty": "medium",
+      "originality_signature": "p-adic-l-functions-boundary-repo-authored",
+      "solution_anchor": "sol:p-adic-l-functions-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:p-adic-l-functions-concept",
+      "exercise_anchor": "exr:p-adic-l-functions-concept",
+      "solution": "A complete P Adic L Functions solution starts with q-series, Hecke eigenvalues, L-functions, and arithmetic invariants. It then uses connect Fourier coefficients to Euler products and arithmetic data. The check is the chapter boundary: An arbitrary power series in q is not a modular form without transformation and growth conditions."
+    },
+    {
+      "anchor": "sol:p-adic-l-functions-method",
+      "exercise_anchor": "exr:p-adic-l-functions-method",
+      "solution": "A complete P Adic L Functions solution starts with q-series, Hecke eigenvalues, L-functions, and arithmetic invariants. It then uses connect Fourier coefficients to Euler products and arithmetic data. The check is the chapter boundary: An arbitrary power series in q is not a modular form without transformation and growth conditions."
+    },
+    {
+      "anchor": "sol:p-adic-l-functions-boundary",
+      "exercise_anchor": "exr:p-adic-l-functions-boundary",
+      "solution": "A complete P Adic L Functions solution starts with q-series, Hecke eigenvalues, L-functions, and arithmetic invariants. It then uses connect Fourier coefficients to Euler products and arithmetic data. The check is the chapter boundary: An arbitrary power series in q is not a modular form without transformation and growth conditions."
+    }
+  ]
+}

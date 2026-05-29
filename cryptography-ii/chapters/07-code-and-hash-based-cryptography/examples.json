@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:code-and-hash-based-cryptography-routing",
+      "problem": "Route a Code And Hash Based Cryptography task by naming the object and certificate.",
+      "setup": "Object: a hardness assumption and a concrete key, ciphertext, or signature workflow. Method: map security to LWE, decoding, or hash assumptions and track parameter sizes.",
+      "steps": [
+        "Write the chapter object explicitly: a hardness assumption and a concrete key, ciphertext, or signature workflow.",
+        "Carry out the chapter method: map security to LWE, decoding, or hash assumptions and track parameter sizes.",
+        "Compare against the boundary case: Using large numbers alone does not make a scheme post-quantum secure."
+      ],
+      "answer": "An LWE sample has form (a, <a,s>+e mod q); decryption works because the error e is small enough to round away.",
+      "check": "Using large numbers alone does not make a scheme post-quantum secure."
+    },
+    {
+      "id": "ex:code-and-hash-based-cryptography-calculation",
+      "problem": "Compute or prove the core Code And Hash Based Cryptography certificate on a small case.",
+      "setup": "An LWE sample has form (a, <a,s>+e mod q); decryption works because the error e is small enough to round away.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses map security to LWE, decoding, or hash assumptions and track parameter sizes.",
+      "check": "The boundary check is: Using large numbers alone does not make a scheme post-quantum secure."
+    }
+  ]
+}

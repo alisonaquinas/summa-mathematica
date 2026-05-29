@@ -1,0 +1,26 @@
+{
+  "chapter": "chunking-and-named-entities",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-chunking-and-named-entities",
+      "term": "Chunking And Named Entities working object"
+    },
+    {
+      "id": "def:natural-language-processing-chunking-and-named-entities-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-chunking-and-named-entities-test",
+      "term": "Chunking And Named Entities coverage test",
+      "deps": [
+        "def:natural-language-processing-chunking-and-named-entities"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-chunking-and-named-entities",
+    "thm:natural-language-processing-chunking-and-named-entities-test"
+  ]
+}

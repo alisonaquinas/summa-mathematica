@@ -1,0 +1,26 @@
+{
+  "chapter": "post-quantum-protocols",
+  "definitions": [
+    {
+      "id": "def:cryptography-ii-post-quantum-protocols",
+      "term": "Post Quantum Protocols working object"
+    },
+    {
+      "id": "def:cryptography-ii-post-quantum-protocols-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-ii-post-quantum-protocols-test",
+      "term": "Post Quantum Protocols coverage test",
+      "deps": [
+        "def:cryptography-ii-post-quantum-protocols"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-ii-post-quantum-protocols",
+    "thm:cryptography-ii-post-quantum-protocols-test"
+  ]
+}

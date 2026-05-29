@@ -1,0 +1,26 @@
+{
+  "chapter": "sturm-comparison",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-sturm-comparison",
+      "term": "Sturm Comparison working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-sturm-comparison-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-sturm-comparison-test",
+      "term": "Sturm Comparison coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-sturm-comparison"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-sturm-comparison",
+    "thm:advanced-ode-special-functions-sturm-comparison-test"
+  ]
+}

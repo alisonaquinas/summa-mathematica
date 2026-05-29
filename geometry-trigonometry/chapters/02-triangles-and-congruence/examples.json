@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:triangles-and-congruence-routing",
+      "problem": "Route a Triangles And Congruence task by naming the object and certificate.",
+      "setup": "Object: a geometric figure, measurement relation, or trigonometric model with stated givens. Method: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities.",
+      "steps": [
+        "Write the chapter object explicitly: a geometric figure, measurement relation, or trigonometric model with stated givens.",
+        "Carry out the chapter method: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities.",
+        "Compare against the boundary case: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+      ],
+      "answer": "In a right triangle with hypotenuse 10 and angle 30 degrees, the opposite side is 5 by the sine ratio.",
+      "check": "Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "id": "ex:triangles-and-congruence-calculation",
+      "problem": "Compute or prove the core Triangles And Congruence certificate on a small case.",
+      "setup": "In a right triangle with hypotenuse 10 and angle 30 degrees, the opposite side is 5 by the sine ratio.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities.",
+      "check": "The boundary check is: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    }
+  ]
+}

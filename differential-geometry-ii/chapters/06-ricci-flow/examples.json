@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:ricci-flow-routing",
+      "problem": "Route a Ricci Flow task by naming the object and certificate.",
+      "setup": "Object: a time-dependent Riemannian metric satisfying d g/dt = -2 Ric(g). Method: track curvature and volume normalization while identifying singularity formation.",
+      "steps": [
+        "Write the chapter object explicitly: a time-dependent Riemannian metric satisfying d g/dt = -2 Ric(g).",
+        "Carry out the chapter method: track curvature and volume normalization while identifying singularity formation.",
+        "Compare against the boundary case: Heat flow of a scalar function is not Ricci flow of a metric."
+      ],
+      "answer": "A round sphere remains round under Ricci flow and shrinks because Ric is a positive multiple of the metric.",
+      "check": "Heat flow of a scalar function is not Ricci flow of a metric."
+    },
+    {
+      "id": "ex:ricci-flow-calculation",
+      "problem": "Compute or prove the core Ricci Flow certificate on a small case.",
+      "setup": "A round sphere remains round under Ricci flow and shrinks because Ric is a positive multiple of the metric.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses track curvature and volume normalization while identifying singularity formation.",
+      "check": "The boundary check is: Heat flow of a scalar function is not Ricci flow of a metric."
+    }
+  ]
+}

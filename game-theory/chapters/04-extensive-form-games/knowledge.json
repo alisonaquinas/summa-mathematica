@@ -1,0 +1,26 @@
+{
+  "chapter": "extensive-form-games",
+  "definitions": [
+    {
+      "id": "def:game-theory-extensive-form-games",
+      "term": "Extensive Form Games working object"
+    },
+    {
+      "id": "def:game-theory-extensive-form-games-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-extensive-form-games-test",
+      "term": "Extensive Form Games coverage test",
+      "deps": [
+        "def:game-theory-extensive-form-games"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-extensive-form-games",
+    "thm:game-theory-extensive-form-games-test"
+  ]
+}

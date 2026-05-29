@@ -1,0 +1,73 @@
+{
+  "slug": "convex-optimization-ii",
+  "title": "Convex Optimization II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing conic, monotone, VI, and robust optimization gaps.",
+  "prerequisites": [
+    "convex-optimization"
+  ],
+  "sources": [
+    "convex-optimization-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-monotone-operators",
+      "title": "Monotone Operators",
+      "status": "tested"
+    },
+    {
+      "id": "02-admm-and-operator-splitting",
+      "title": "Admm And Operator Splitting",
+      "status": "tested"
+    },
+    {
+      "id": "03-conic-optimization",
+      "title": "Conic Optimization",
+      "status": "tested"
+    },
+    {
+      "id": "04-semidefinite-programming",
+      "title": "Semidefinite Programming",
+      "status": "tested"
+    },
+    {
+      "id": "05-variational-inequalities",
+      "title": "Variational Inequalities",
+      "status": "tested"
+    },
+    {
+      "id": "06-complementarity-problems",
+      "title": "Complementarity Problems",
+      "status": "tested"
+    },
+    {
+      "id": "07-fixed-point-methods",
+      "title": "Fixed Point Methods",
+      "status": "tested"
+    },
+    {
+      "id": "08-robust-optimization",
+      "title": "Robust Optimization",
+      "status": "tested"
+    },
+    {
+      "id": "09-chance-constrained-optimization",
+      "title": "Chance Constrained Optimization",
+      "status": "tested"
+    },
+    {
+      "id": "10-convex-optimization-ii-synthesis",
+      "title": "Convex Optimization Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Convex Optimization II closes the source coverage gap recorded for convex-optimization."
+}

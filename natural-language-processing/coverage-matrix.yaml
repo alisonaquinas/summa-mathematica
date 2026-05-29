@@ -1,0 +1,114 @@
+sources:
+- key: natural-language-processing-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-corpora-and-lexical-resources
+  source: natural-language-processing-repo-derived
+  source_note: Corpora And Lexical Resources closes part of the natural-language-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-corpora-and-lexical-resources#def:natural-language-processing-corpora-and-lexical-resources
+  - 01-corpora-and-lexical-resources#thm:natural-language-processing-corpora-and-lexical-resources-test
+- id: topic-tokenization-and-normalization
+  source: natural-language-processing-repo-derived
+  source_note: Tokenization And Normalization closes part of the natural-language-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-tokenization-and-normalization#def:natural-language-processing-tokenization-and-normalization
+  - 02-tokenization-and-normalization#thm:natural-language-processing-tokenization-and-normalization-test
+- id: topic-regular-expressions-and-text-cleaning
+  source: natural-language-processing-repo-derived
+  source_note: Regular Expressions And Text Cleaning closes part of the natural-language-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-regular-expressions-and-text-cleaning#def:natural-language-processing-regular-expressions-and-text-cleaning
+  - 03-regular-expressions-and-text-cleaning#thm:natural-language-processing-regular-expressions-and-text-cleaning-test
+- id: topic-feature-extraction
+  source: natural-language-processing-repo-derived
+  source_note: Feature Extraction closes part of the natural-language-processing source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-feature-extraction#def:natural-language-processing-feature-extraction
+  - 04-feature-extraction#thm:natural-language-processing-feature-extraction-test
+- id: topic-tagging
+  source: natural-language-processing-repo-derived
+  source_note: Tagging closes part of the natural-language-processing source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-tagging#def:natural-language-processing-tagging
+  - 05-tagging#thm:natural-language-processing-tagging-test
+- id: topic-text-classification
+  source: natural-language-processing-repo-derived
+  source_note: Text Classification closes part of the natural-language-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-text-classification#def:natural-language-processing-text-classification
+  - 06-text-classification#thm:natural-language-processing-text-classification-test
+- id: topic-information-extraction
+  source: natural-language-processing-repo-derived
+  source_note: Information Extraction closes part of the natural-language-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-information-extraction#def:natural-language-processing-information-extraction
+  - 07-information-extraction#thm:natural-language-processing-information-extraction-test
+- id: topic-chunking-and-named-entities
+  source: natural-language-processing-repo-derived
+  source_note: Chunking And Named Entities closes part of the natural-language-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-chunking-and-named-entities#def:natural-language-processing-chunking-and-named-entities
+  - 08-chunking-and-named-entities#thm:natural-language-processing-chunking-and-named-entities-test
+- id: topic-context-free-parsing
+  source: natural-language-processing-repo-derived
+  source_note: Context Free Parsing closes part of the natural-language-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-context-free-parsing#def:natural-language-processing-context-free-parsing
+  - 09-context-free-parsing#thm:natural-language-processing-context-free-parsing-test
+- id: topic-feature-grammars-and-semantics
+  source: natural-language-processing-repo-derived
+  source_note: Feature Grammars And Semantics closes part of the natural-language-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-feature-grammars-and-semantics#def:natural-language-processing-feature-grammars-and-semantics
+  - 10-feature-grammars-and-semantics#thm:natural-language-processing-feature-grammars-and-semantics-test
+- id: topic-nlp-synthesis
+  source: natural-language-processing-repo-derived
+  source_note: Nlp Synthesis closes part of the natural-language-processing source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-nlp-synthesis#def:natural-language-processing-nlp-synthesis
+  - 11-nlp-synthesis#thm:natural-language-processing-nlp-synthesis-test

@@ -1,6 +1,6 @@
 # Book test report — `reinforcement-learning`
 
-**Generated:** 2026-05-29T17:23:10+00:00
+**Generated:** 2026-05-29T21:49:42+00:00
 
 ## Gate A (build/render)
 
@@ -53,13 +53,7 @@ LaTeX balance: OK
 
 **Book:** `reinforcement-learning`
 
-## Warnings
-
-- WARNING: source-reinforcement-learning-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\reinforcement-learning-source-notes.txt, skipping
-
 **Result: PASS** — no n-gram matches found.
-
-WARNING: source-reinforcement-learning-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\reinforcement-learning-source-notes.txt, skipping
 ```
 
 ## Gate E (coverage)
@@ -77,11 +71,11 @@ WARNING: source-reinforcement-learning-source-notes has no normalized text compa
 | reinforcement-learning-source-notes | yes | yes | n/a |
 
 ## Warnings
-- WARNING: could not resolve family for source 'reinforcement-learning-source-notes'; skipping load-bearing check
+- WARNING: no source-notes file found for family 'summa-reinforcement-learning' (expected summa-reinforcement-learning-source-notes.md); skipping load-bearing check
 
 All checks passed.
 
-WARNING: could not resolve family for source 'reinforcement-learning-source-notes'; skipping load-bearing check
+WARNING: no source-notes file found for family 'summa-reinforcement-learning' (expected summa-reinforcement-learning-source-notes.md); skipping load-bearing check
 ```
 
 ## Summary

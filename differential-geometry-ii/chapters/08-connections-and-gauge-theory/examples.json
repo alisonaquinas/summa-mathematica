@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:connections-and-gauge-theory-routing",
+      "problem": "Route a Connections And Gauge Theory task by naming the object and certificate.",
+      "setup": "Object: a connection on a bundle with curvature and gauge transformations. Method: compute the connection form, curvature F=dA+A wedge A, and check gauge covariance.",
+      "steps": [
+        "Write the chapter object explicitly: a connection on a bundle with curvature and gauge transformations.",
+        "Carry out the chapter method: compute the connection form, curvature F=dA+A wedge A, and check gauge covariance.",
+        "Compare against the boundary case: Changing a trivialization is not a physical change of curvature."
+      ],
+      "answer": "For a U(1) connection, curvature is dA and changes by an exact gauge term in the potential, not in F.",
+      "check": "Changing a trivialization is not a physical change of curvature."
+    },
+    {
+      "id": "ex:connections-and-gauge-theory-calculation",
+      "problem": "Compute or prove the core Connections And Gauge Theory certificate on a small case.",
+      "setup": "For a U(1) connection, curvature is dA and changes by an exact gauge term in the potential, not in F.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute the connection form, curvature F=dA+A wedge A, and check gauge covariance.",
+      "check": "The boundary check is: Changing a trivialization is not a physical change of curvature."
+    }
+  ]
+}

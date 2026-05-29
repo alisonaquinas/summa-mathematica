@@ -1,0 +1,26 @@
+{
+  "chapter": "langevin-dynamics",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-langevin-dynamics",
+      "term": "Langevin Dynamics working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-langevin-dynamics-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-langevin-dynamics-test",
+      "term": "Langevin Dynamics coverage test",
+      "deps": [
+        "def:stochastic-dynamics-langevin-dynamics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-langevin-dynamics",
+    "thm:stochastic-dynamics-langevin-dynamics-test"
+  ]
+}

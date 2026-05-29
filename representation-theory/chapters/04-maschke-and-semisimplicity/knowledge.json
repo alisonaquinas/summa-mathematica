@@ -1,0 +1,26 @@
+{
+  "chapter": "maschke-and-semisimplicity",
+  "definitions": [
+    {
+      "id": "def:representation-theory-maschke-and-semisimplicity",
+      "term": "Maschke And Semisimplicity working object"
+    },
+    {
+      "id": "def:representation-theory-maschke-and-semisimplicity-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:representation-theory-maschke-and-semisimplicity-test",
+      "term": "Maschke And Semisimplicity coverage test",
+      "deps": [
+        "def:representation-theory-maschke-and-semisimplicity"
+      ]
+    }
+  ],
+  "exports": [
+    "def:representation-theory-maschke-and-semisimplicity",
+    "thm:representation-theory-maschke-and-semisimplicity-test"
+  ]
+}

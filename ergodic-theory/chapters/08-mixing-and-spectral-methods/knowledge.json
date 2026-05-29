@@ -1,0 +1,26 @@
+{
+  "chapter": "mixing-and-spectral-methods",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-mixing-and-spectral-methods",
+      "term": "Mixing And Spectral Methods working object"
+    },
+    {
+      "id": "def:ergodic-theory-mixing-and-spectral-methods-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-mixing-and-spectral-methods-test",
+      "term": "Mixing And Spectral Methods coverage test",
+      "deps": [
+        "def:ergodic-theory-mixing-and-spectral-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-mixing-and-spectral-methods",
+    "thm:ergodic-theory-mixing-and-spectral-methods-test"
+  ]
+}

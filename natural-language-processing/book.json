@@ -1,0 +1,79 @@
+{
+  "slug": "natural-language-processing",
+  "title": "Natural Language Processing",
+  "version": "1.0.0",
+  "scope_statement": "P0 missing direct book for classical corpus and linguistic NLP workflows.",
+  "prerequisites": [
+    "machine-learning",
+    "information-theory"
+  ],
+  "sources": [
+    "natural-language-processing-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-corpora-and-lexical-resources",
+      "title": "Corpora And Lexical Resources",
+      "status": "tested"
+    },
+    {
+      "id": "02-tokenization-and-normalization",
+      "title": "Tokenization And Normalization",
+      "status": "tested"
+    },
+    {
+      "id": "03-regular-expressions-and-text-cleaning",
+      "title": "Regular Expressions And Text Cleaning",
+      "status": "tested"
+    },
+    {
+      "id": "04-feature-extraction",
+      "title": "Feature Extraction",
+      "status": "tested"
+    },
+    {
+      "id": "05-tagging",
+      "title": "Tagging",
+      "status": "tested"
+    },
+    {
+      "id": "06-text-classification",
+      "title": "Text Classification",
+      "status": "tested"
+    },
+    {
+      "id": "07-information-extraction",
+      "title": "Information Extraction",
+      "status": "tested"
+    },
+    {
+      "id": "08-chunking-and-named-entities",
+      "title": "Chunking And Named Entities",
+      "status": "tested"
+    },
+    {
+      "id": "09-context-free-parsing",
+      "title": "Context Free Parsing",
+      "status": "tested"
+    },
+    {
+      "id": "10-feature-grammars-and-semantics",
+      "title": "Feature Grammars And Semantics",
+      "status": "tested"
+    },
+    {
+      "id": "11-nlp-synthesis",
+      "title": "Nlp Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Natural Language Processing closes the source coverage gap recorded for natural-language-processing."
+}

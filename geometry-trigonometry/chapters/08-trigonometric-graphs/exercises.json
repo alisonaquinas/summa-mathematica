@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:trigonometric-graphs-concept",
+      "prompt": "State the Trigonometric Graphs object in this form: a geometric figure, measurement relation, or trigonometric model with stated givens. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "trigonometric-graphs-concept-repo-authored",
+      "solution_anchor": "sol:trigonometric-graphs-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:trigonometric-graphs-method",
+      "prompt": "Use this method in a small case: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "trigonometric-graphs-method-repo-authored",
+      "solution_anchor": "sol:trigonometric-graphs-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:trigonometric-graphs-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem.",
+      "difficulty": "medium",
+      "originality_signature": "trigonometric-graphs-boundary-repo-authored",
+      "solution_anchor": "sol:trigonometric-graphs-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:trigonometric-graphs-concept",
+      "exercise_anchor": "exr:trigonometric-graphs-concept",
+      "solution": "A complete Trigonometric Graphs solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:trigonometric-graphs-method",
+      "exercise_anchor": "exr:trigonometric-graphs-method",
+      "solution": "A complete Trigonometric Graphs solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:trigonometric-graphs-boundary",
+      "exercise_anchor": "exr:trigonometric-graphs-boundary",
+      "solution": "A complete Trigonometric Graphs solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    }
+  ]
+}

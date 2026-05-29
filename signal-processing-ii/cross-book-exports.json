@@ -1,0 +1,95 @@
+{
+  "book": "signal-processing-ii",
+  "exports": [
+    {
+      "anchor": "def:signal-processing-ii-multirate-dsp",
+      "chapter": "01-multirate-dsp",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:signal-processing-ii-multirate-dsp-test",
+      "chapter": "01-multirate-dsp",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:signal-processing-ii-filter-banks",
+      "chapter": "02-filter-banks",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:signal-processing-ii-filter-banks-test",
+      "chapter": "02-filter-banks",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:signal-processing-ii-wavelet-filtering",
+      "chapter": "03-wavelet-filtering",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:signal-processing-ii-wavelet-filtering-test",
+      "chapter": "03-wavelet-filtering",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:signal-processing-ii-array-processing",
+      "chapter": "04-array-processing",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:signal-processing-ii-array-processing-test",
+      "chapter": "04-array-processing",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:signal-processing-ii-beamforming",
+      "chapter": "05-beamforming",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:signal-processing-ii-beamforming-test",
+      "chapter": "05-beamforming",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:signal-processing-ii-synthetic-aperture-processing",
+      "chapter": "06-synthetic-aperture-processing",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:signal-processing-ii-synthetic-aperture-processing-test",
+      "chapter": "06-synthetic-aperture-processing",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:signal-processing-ii-adaptive-filtering-at-depth",
+      "chapter": "07-adaptive-filtering-at-depth",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:signal-processing-ii-adaptive-filtering-at-depth-test",
+      "chapter": "07-adaptive-filtering-at-depth",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:signal-processing-ii-color-science-and-icc",
+      "chapter": "08-color-science-and-icc",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:signal-processing-ii-color-science-and-icc-test",
+      "chapter": "08-color-science-and-icc",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:signal-processing-ii-signal-processing-ii-synthesis",
+      "chapter": "09-signal-processing-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:signal-processing-ii-signal-processing-ii-synthesis-test",
+      "chapter": "09-signal-processing-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

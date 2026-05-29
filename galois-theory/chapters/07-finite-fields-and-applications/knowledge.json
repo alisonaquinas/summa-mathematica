@@ -1,0 +1,26 @@
+{
+  "chapter": "finite-fields-and-applications",
+  "definitions": [
+    {
+      "id": "def:galois-theory-finite-fields-and-applications",
+      "term": "Finite Fields And Applications working object"
+    },
+    {
+      "id": "def:galois-theory-finite-fields-and-applications-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-finite-fields-and-applications-test",
+      "term": "Finite Fields And Applications coverage test",
+      "deps": [
+        "def:galois-theory-finite-fields-and-applications"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-finite-fields-and-applications",
+    "thm:galois-theory-finite-fields-and-applications-test"
+  ]
+}

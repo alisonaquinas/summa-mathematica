@@ -1,0 +1,26 @@
+{
+  "chapter": "galois-groups",
+  "definitions": [
+    {
+      "id": "def:galois-theory-galois-groups",
+      "term": "Galois Groups working object"
+    },
+    {
+      "id": "def:galois-theory-galois-groups-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-galois-groups-test",
+      "term": "Galois Groups coverage test",
+      "deps": [
+        "def:galois-theory-galois-groups"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-galois-groups",
+    "thm:galois-theory-galois-groups-test"
+  ]
+}

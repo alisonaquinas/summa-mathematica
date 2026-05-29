@@ -1,0 +1,95 @@
+{
+  "book": "set-theory-foundations",
+  "exports": [
+    {
+      "anchor": "def:set-theory-foundations-axioms-and-classes",
+      "chapter": "01-axioms-and-classes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-theory-foundations-axioms-and-classes-test",
+      "chapter": "01-axioms-and-classes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set-theory-foundations-ordinals",
+      "chapter": "02-ordinals",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-theory-foundations-ordinals-test",
+      "chapter": "02-ordinals",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set-theory-foundations-transfinite-induction",
+      "chapter": "03-transfinite-induction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-theory-foundations-transfinite-induction-test",
+      "chapter": "03-transfinite-induction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set-theory-foundations-transfinite-recursion",
+      "chapter": "04-transfinite-recursion",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-theory-foundations-transfinite-recursion-test",
+      "chapter": "04-transfinite-recursion",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set-theory-foundations-cardinal-arithmetic",
+      "chapter": "05-cardinal-arithmetic",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-theory-foundations-cardinal-arithmetic-test",
+      "chapter": "05-cardinal-arithmetic",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set-theory-foundations-choice-and-zorns-lemma",
+      "chapter": "06-choice-and-zorns-lemma",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-theory-foundations-choice-and-zorns-lemma-test",
+      "chapter": "06-choice-and-zorns-lemma",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set-theory-foundations-replacement-and-rank",
+      "chapter": "07-replacement-and-rank",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-theory-foundations-replacement-and-rank-test",
+      "chapter": "07-replacement-and-rank",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set-theory-foundations-zf-zfc-and-independence",
+      "chapter": "08-zf-zfc-and-independence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-theory-foundations-zf-zfc-and-independence-test",
+      "chapter": "08-zf-zfc-and-independence",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:set-theory-foundations-set-theory-synthesis",
+      "chapter": "09-set-theory-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:set-theory-foundations-set-theory-synthesis-test",
+      "chapter": "09-set-theory-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

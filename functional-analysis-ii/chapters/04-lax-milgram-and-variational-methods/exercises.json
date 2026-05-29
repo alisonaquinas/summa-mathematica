@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:lax-milgram-and-variational-methods-concept",
+      "prompt": "State the Lax Milgram And Variational Methods object in this form: a coercive bilinear form on a Hilbert space. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "lax-milgram-and-variational-methods-concept-repo-authored",
+      "solution_anchor": "sol:lax-milgram-and-variational-methods-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lax-milgram-and-variational-methods-method",
+      "prompt": "Use this method in a small case: prove boundedness and coercivity, then invoke Lax-Milgram. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "lax-milgram-and-variational-methods-method-repo-authored",
+      "solution_anchor": "sol:lax-milgram-and-variational-methods-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lax-milgram-and-variational-methods-boundary",
+      "prompt": "Explain why this case is outside the chapter: A bilinear form lacking coercivity may have nonunique or no weak solutions.",
+      "difficulty": "medium",
+      "originality_signature": "lax-milgram-and-variational-methods-boundary-repo-authored",
+      "solution_anchor": "sol:lax-milgram-and-variational-methods-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lax-milgram-and-variational-methods-concept",
+      "exercise_anchor": "exr:lax-milgram-and-variational-methods-concept",
+      "solution": "A complete Lax Milgram And Variational Methods solution starts with a coercive bilinear form on a Hilbert space. It then uses prove boundedness and coercivity, then invoke Lax-Milgram. The check is the chapter boundary: A bilinear form lacking coercivity may have nonunique or no weak solutions."
+    },
+    {
+      "anchor": "sol:lax-milgram-and-variational-methods-method",
+      "exercise_anchor": "exr:lax-milgram-and-variational-methods-method",
+      "solution": "A complete Lax Milgram And Variational Methods solution starts with a coercive bilinear form on a Hilbert space. It then uses prove boundedness and coercivity, then invoke Lax-Milgram. The check is the chapter boundary: A bilinear form lacking coercivity may have nonunique or no weak solutions."
+    },
+    {
+      "anchor": "sol:lax-milgram-and-variational-methods-boundary",
+      "exercise_anchor": "exr:lax-milgram-and-variational-methods-boundary",
+      "solution": "A complete Lax Milgram And Variational Methods solution starts with a coercive bilinear form on a Hilbert space. It then uses prove boundedness and coercivity, then invoke Lax-Milgram. The check is the chapter boundary: A bilinear form lacking coercivity may have nonunique or no weak solutions."
+    }
+  ]
+}

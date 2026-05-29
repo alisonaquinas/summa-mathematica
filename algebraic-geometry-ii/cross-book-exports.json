@@ -1,0 +1,95 @@
+{
+  "book": "algebraic-geometry-ii",
+  "exports": [
+    {
+      "anchor": "def:algebraic-geometry-ii-intersection-theory",
+      "chapter": "01-intersection-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-geometry-ii-intersection-theory-test",
+      "chapter": "01-intersection-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-geometry-ii-chow-rings",
+      "chapter": "02-chow-rings",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-geometry-ii-chow-rings-test",
+      "chapter": "02-chow-rings",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-geometry-ii-moduli-spaces",
+      "chapter": "03-moduli-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-geometry-ii-moduli-spaces-test",
+      "chapter": "03-moduli-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-geometry-ii-hilbert-and-quot-schemes",
+      "chapter": "04-hilbert-and-quot-schemes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-geometry-ii-hilbert-and-quot-schemes-test",
+      "chapter": "04-hilbert-and-quot-schemes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-geometry-ii-etale-cohomology",
+      "chapter": "05-etale-cohomology",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-geometry-ii-etale-cohomology-test",
+      "chapter": "05-etale-cohomology",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-geometry-ii-weil-conjectures-orientation",
+      "chapter": "06-weil-conjectures-orientation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-geometry-ii-weil-conjectures-orientation-test",
+      "chapter": "06-weil-conjectures-orientation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-geometry-ii-derived-categories-in-ag",
+      "chapter": "07-derived-categories-in-ag",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-geometry-ii-derived-categories-in-ag-test",
+      "chapter": "07-derived-categories-in-ag",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-geometry-ii-hodge-theory-and-gaga",
+      "chapter": "08-hodge-theory-and-gaga",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-geometry-ii-hodge-theory-and-gaga-test",
+      "chapter": "08-hodge-theory-and-gaga",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-geometry-ii-algebraic-geometry-ii-synthesis",
+      "chapter": "09-algebraic-geometry-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-geometry-ii-algebraic-geometry-ii-synthesis-test",
+      "chapter": "09-algebraic-geometry-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

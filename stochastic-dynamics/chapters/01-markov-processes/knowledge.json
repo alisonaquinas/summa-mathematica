@@ -1,0 +1,26 @@
+{
+  "chapter": "markov-processes",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-markov-processes",
+      "term": "Markov Processes working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-markov-processes-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-markov-processes-test",
+      "term": "Markov Processes coverage test",
+      "deps": [
+        "def:stochastic-dynamics-markov-processes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-markov-processes",
+    "thm:stochastic-dynamics-markov-processes-test"
+  ]
+}

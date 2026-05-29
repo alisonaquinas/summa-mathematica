@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:finite-element-methods-concept",
+      "prompt": "State the Finite Element Methods object in this form: a variational problem on a finite-dimensional trial space. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "finite-element-methods-concept-repo-authored",
+      "solution_anchor": "sol:finite-element-methods-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:finite-element-methods-method",
+      "prompt": "Use this method in a small case: choose basis functions, assemble stiffness and mass matrices, and enforce boundary data. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "finite-element-methods-method-repo-authored",
+      "solution_anchor": "sol:finite-element-methods-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:finite-element-methods-boundary",
+      "prompt": "Explain why this case is outside the chapter: Using arbitrary interpolation nodes without the weak form is not a finite-element method.",
+      "difficulty": "medium",
+      "originality_signature": "finite-element-methods-boundary-repo-authored",
+      "solution_anchor": "sol:finite-element-methods-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:finite-element-methods-concept",
+      "exercise_anchor": "exr:finite-element-methods-concept",
+      "solution": "A complete Finite Element Methods solution starts with a variational problem on a finite-dimensional trial space. It then uses choose basis functions, assemble stiffness and mass matrices, and enforce boundary data. The check is the chapter boundary: Using arbitrary interpolation nodes without the weak form is not a finite-element method."
+    },
+    {
+      "anchor": "sol:finite-element-methods-method",
+      "exercise_anchor": "exr:finite-element-methods-method",
+      "solution": "A complete Finite Element Methods solution starts with a variational problem on a finite-dimensional trial space. It then uses choose basis functions, assemble stiffness and mass matrices, and enforce boundary data. The check is the chapter boundary: Using arbitrary interpolation nodes without the weak form is not a finite-element method."
+    },
+    {
+      "anchor": "sol:finite-element-methods-boundary",
+      "exercise_anchor": "exr:finite-element-methods-boundary",
+      "solution": "A complete Finite Element Methods solution starts with a variational problem on a finite-dimensional trial space. It then uses choose basis functions, assemble stiffness and mass matrices, and enforce boundary data. The check is the chapter boundary: Using arbitrary interpolation nodes without the weak form is not a finite-element method."
+    }
+  ]
+}

@@ -15,57 +15,57 @@
     {
       "id": "01-agent-environment-loop",
       "title": "Agent Environment Loop",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "02-markov-decision-processes",
       "title": "Markov Decision Processes",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "03-bellman-equations",
       "title": "Bellman Equations",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "04-dynamic-programming",
       "title": "Dynamic Programming",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "05-monte-carlo-and-td-prediction",
       "title": "Monte Carlo And TD Prediction",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "06-q-learning-and-sarsa",
       "title": "Q Learning And SARSA",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "07-function-approximation",
       "title": "Function Approximation",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "08-actor-critic-and-policy-gradient",
       "title": "Actor Critic And Policy Gradient",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "09-exploration-and-regret",
       "title": "Exploration And Regret",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "10-batch-offline-and-deep-rl-preview",
       "title": "Batch Offline And Deep RL Preview",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "11-reinforcement-learning-synthesis",
       "title": "Reinforcement Learning Synthesis",
-      "status": "drafted"
+      "status": "tested"
     }
   ],
   "originality": {
@@ -74,5 +74,6 @@
   },
   "exports": [
     "book:reinforcement-learning"
-  ]
+  ],
+  "replacement_value": "Reinforcement Learning now provides tested clean-room Summa coverage with source-backed chapters, examples, exercises, knowledge anchors, and audit-ready metadata."
 }

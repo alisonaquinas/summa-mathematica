@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:symplectic-manifolds-routing",
+      "problem": "Route a Symplectic Manifolds task by naming the object and certificate.",
+      "setup": "Object: a closed nondegenerate 2-form omega on an even-dimensional manifold. Method: check d omega=0 and nondegeneracy, then use Darboux or Hamiltonian coordinates.",
+      "steps": [
+        "Write the chapter object explicitly: a closed nondegenerate 2-form omega on an even-dimensional manifold.",
+        "Carry out the chapter method: check d omega=0 and nondegeneracy, then use Darboux or Hamiltonian coordinates.",
+        "Compare against the boundary case: A closed 2-form with a kernel is presymplectic, not symplectic."
+      ],
+      "answer": "On R^{2n}, omega=sum dq_i wedge dp_i is closed and nondegenerate, giving canonical phase-space coordinates.",
+      "check": "A closed 2-form with a kernel is presymplectic, not symplectic."
+    },
+    {
+      "id": "ex:symplectic-manifolds-calculation",
+      "problem": "Compute or prove the core Symplectic Manifolds certificate on a small case.",
+      "setup": "On R^{2n}, omega=sum dq_i wedge dp_i is closed and nondegenerate, giving canonical phase-space coordinates.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses check d omega=0 and nondegeneracy, then use Darboux or Hamiltonian coordinates.",
+      "check": "The boundary check is: A closed 2-form with a kernel is presymplectic, not symplectic."
+    }
+  ]
+}

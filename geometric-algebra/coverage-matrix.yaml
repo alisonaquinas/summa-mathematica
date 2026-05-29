@@ -1,0 +1,101 @@
+sources:
+- key: geometric-algebra-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-quadratic-forms-and-clifford-algebras
+  source: geometric-algebra-repo-derived
+  source_note: Quadratic Forms And Clifford Algebras closes part of the geometric-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-quadratic-forms-and-clifford-algebras#def:geometric-algebra-quadratic-forms-and-clifford-algebras
+  - 01-quadratic-forms-and-clifford-algebras#thm:geometric-algebra-quadratic-forms-and-clifford-algebras-test
+- id: topic-vectors-bivectors-and-multivectors
+  source: geometric-algebra-repo-derived
+  source_note: Vectors Bivectors And Multivectors closes part of the geometric-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-vectors-bivectors-and-multivectors#def:geometric-algebra-vectors-bivectors-and-multivectors
+  - 02-vectors-bivectors-and-multivectors#thm:geometric-algebra-vectors-bivectors-and-multivectors-test
+- id: topic-geometric-product
+  source: geometric-algebra-repo-derived
+  source_note: Geometric Product closes part of the geometric-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-geometric-product#def:geometric-algebra-geometric-product
+  - 03-geometric-product#thm:geometric-algebra-geometric-product-test
+- id: topic-outer-product-and-duality
+  source: geometric-algebra-repo-derived
+  source_note: Outer Product And Duality closes part of the geometric-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-outer-product-and-duality#def:geometric-algebra-outer-product-and-duality
+  - 04-outer-product-and-duality#thm:geometric-algebra-outer-product-and-duality-test
+- id: topic-rotors-and-reflections
+  source: geometric-algebra-repo-derived
+  source_note: Rotors And Reflections closes part of the geometric-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-rotors-and-reflections#def:geometric-algebra-rotors-and-reflections
+  - 05-rotors-and-reflections#thm:geometric-algebra-rotors-and-reflections-test
+- id: topic-pin-and-spin-groups
+  source: geometric-algebra-repo-derived
+  source_note: Pin And Spin Groups closes part of the geometric-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-pin-and-spin-groups#def:geometric-algebra-pin-and-spin-groups
+  - 06-pin-and-spin-groups#thm:geometric-algebra-pin-and-spin-groups-test
+- id: topic-conformal-geometric-algebra
+  source: geometric-algebra-repo-derived
+  source_note: Conformal Geometric Algebra closes part of the geometric-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-conformal-geometric-algebra#def:geometric-algebra-conformal-geometric-algebra
+  - 07-conformal-geometric-algebra#thm:geometric-algebra-conformal-geometric-algebra-test
+- id: topic-geometric-calculus
+  source: geometric-algebra-repo-derived
+  source_note: Geometric Calculus closes part of the geometric-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-geometric-calculus#def:geometric-algebra-geometric-calculus
+  - 08-geometric-calculus#thm:geometric-algebra-geometric-calculus-test
+- id: topic-spacetime-algebra
+  source: geometric-algebra-repo-derived
+  source_note: Spacetime Algebra closes part of the geometric-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-spacetime-algebra#def:geometric-algebra-spacetime-algebra
+  - 09-spacetime-algebra#thm:geometric-algebra-spacetime-algebra-test
+- id: topic-geometric-algebra-synthesis
+  source: geometric-algebra-repo-derived
+  source_note: Geometric Algebra Synthesis closes part of the geometric-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-geometric-algebra-synthesis#def:geometric-algebra-geometric-algebra-synthesis
+  - 10-geometric-algebra-synthesis#thm:geometric-algebra-geometric-algebra-synthesis-test

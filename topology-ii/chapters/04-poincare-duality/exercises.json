@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:poincare-duality-concept",
+      "prompt": "State the Poincare Duality object in this form: paired homology and cohomology groups of an oriented closed manifold. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "poincare-duality-concept-repo-authored",
+      "solution_anchor": "sol:poincare-duality-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:poincare-duality-method",
+      "prompt": "Use this method in a small case: cap with the fundamental class and check orientability and boundary hypotheses. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "poincare-duality-method-repo-authored",
+      "solution_anchor": "sol:poincare-duality-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:poincare-duality-boundary",
+      "prompt": "Explain why this case is outside the chapter: A nonorientable or noncompact space needs modified duality statements.",
+      "difficulty": "medium",
+      "originality_signature": "poincare-duality-boundary-repo-authored",
+      "solution_anchor": "sol:poincare-duality-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:poincare-duality-concept",
+      "exercise_anchor": "exr:poincare-duality-concept",
+      "solution": "A complete Poincare Duality solution starts with paired homology and cohomology groups of an oriented closed manifold. It then uses cap with the fundamental class and check orientability and boundary hypotheses. The check is the chapter boundary: A nonorientable or noncompact space needs modified duality statements."
+    },
+    {
+      "anchor": "sol:poincare-duality-method",
+      "exercise_anchor": "exr:poincare-duality-method",
+      "solution": "A complete Poincare Duality solution starts with paired homology and cohomology groups of an oriented closed manifold. It then uses cap with the fundamental class and check orientability and boundary hypotheses. The check is the chapter boundary: A nonorientable or noncompact space needs modified duality statements."
+    },
+    {
+      "anchor": "sol:poincare-duality-boundary",
+      "exercise_anchor": "exr:poincare-duality-boundary",
+      "solution": "A complete Poincare Duality solution starts with paired homology and cohomology groups of an oriented closed manifold. It then uses cap with the fundamental class and check orientability and boundary hypotheses. The check is the chapter boundary: A nonorientable or noncompact space needs modified duality statements."
+    }
+  ]
+}

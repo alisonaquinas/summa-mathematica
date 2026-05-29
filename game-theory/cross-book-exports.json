@@ -1,0 +1,105 @@
+{
+  "book": "game-theory",
+  "exports": [
+    {
+      "anchor": "def:game-theory-strategic-form-games",
+      "chapter": "01-strategic-form-games",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-strategic-form-games-test",
+      "chapter": "01-strategic-form-games",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:game-theory-dominance-and-best-responses",
+      "chapter": "02-dominance-and-best-responses",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-dominance-and-best-responses-test",
+      "chapter": "02-dominance-and-best-responses",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:game-theory-mixed-strategy-equilibrium",
+      "chapter": "03-mixed-strategy-equilibrium",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-mixed-strategy-equilibrium-test",
+      "chapter": "03-mixed-strategy-equilibrium",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:game-theory-extensive-form-games",
+      "chapter": "04-extensive-form-games",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-extensive-form-games-test",
+      "chapter": "04-extensive-form-games",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:game-theory-bargaining-and-cooperative-games",
+      "chapter": "05-bargaining-and-cooperative-games",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-bargaining-and-cooperative-games-test",
+      "chapter": "05-bargaining-and-cooperative-games",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:game-theory-shapley-value",
+      "chapter": "06-shapley-value",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-shapley-value-test",
+      "chapter": "06-shapley-value",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:game-theory-bayesian-games",
+      "chapter": "07-bayesian-games",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-bayesian-games-test",
+      "chapter": "07-bayesian-games",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:game-theory-auctions-and-mechanism-design",
+      "chapter": "08-auctions-and-mechanism-design",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-auctions-and-mechanism-design-test",
+      "chapter": "08-auctions-and-mechanism-design",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:game-theory-repeated-and-evolutionary-games",
+      "chapter": "09-repeated-and-evolutionary-games",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-repeated-and-evolutionary-games-test",
+      "chapter": "09-repeated-and-evolutionary-games",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:game-theory-game-theory-synthesis",
+      "chapter": "10-game-theory-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:game-theory-game-theory-synthesis-test",
+      "chapter": "10-game-theory-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

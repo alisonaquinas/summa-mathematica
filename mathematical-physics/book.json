@@ -16,62 +16,62 @@
     {
       "id": "01-classical-to-quantum-models",
       "title": "Classical To Quantum Models",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "02-hilbert-space-quantum-mechanics",
       "title": "Hilbert Space Quantum Mechanics",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "03-unbounded-operators",
       "title": "Unbounded Operators",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "04-schrodinger-evolution",
       "title": "Schrodinger Evolution",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "05-fourier-and-spectral-methods",
       "title": "Fourier And Spectral Methods",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "06-canonical-commutation-and-spin",
       "title": "Canonical Commutation And Spin",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "07-oscillator-and-hydrogen",
       "title": "Oscillator And Hydrogen",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "08-spacetime-manifolds",
       "title": "Spacetime Manifolds",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "09-einstein-equations",
       "title": "Einstein Equations",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "10-black-holes-and-cosmology",
       "title": "Black Holes And Cosmology",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "11-qft-and-scattering-preview",
       "title": "QFT And Scattering Preview",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "12-mathematical-physics-synthesis",
       "title": "Mathematical Physics Synthesis",
-      "status": "drafted"
+      "status": "tested"
     }
   ],
   "originality": {
@@ -80,5 +80,6 @@
   },
   "exports": [
     "book:mathematical-physics"
-  ]
+  ],
+  "replacement_value": "Mathematical Physics now provides tested clean-room Summa coverage with source-backed chapters, examples, exercises, knowledge anchors, and audit-ready metadata."
 }

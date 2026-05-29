@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:lowenheim-skolem-and-models-concept",
+      "prompt": "State the Lowenheim Skolem And Models object in this form: formal languages, structures, proof systems, and satisfaction relations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "lowenheim-skolem-and-models-concept-repo-authored",
+      "solution_anchor": "sol:lowenheim-skolem-and-models-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lowenheim-skolem-and-models-method",
+      "prompt": "Use this method in a small case: separate syntax from semantics, then prove derivability or model existence with the relevant theorem. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "lowenheim-skolem-and-models-method-repo-authored",
+      "solution_anchor": "sol:lowenheim-skolem-and-models-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lowenheim-skolem-and-models-boundary",
+      "prompt": "Explain why this case is outside the chapter: A true statement in one intended model is not automatically derivable from the axioms.",
+      "difficulty": "medium",
+      "originality_signature": "lowenheim-skolem-and-models-boundary-repo-authored",
+      "solution_anchor": "sol:lowenheim-skolem-and-models-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lowenheim-skolem-and-models-concept",
+      "exercise_anchor": "exr:lowenheim-skolem-and-models-concept",
+      "solution": "A complete Lowenheim Skolem And Models solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:lowenheim-skolem-and-models-method",
+      "exercise_anchor": "exr:lowenheim-skolem-and-models-method",
+      "solution": "A complete Lowenheim Skolem And Models solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:lowenheim-skolem-and-models-boundary",
+      "exercise_anchor": "exr:lowenheim-skolem-and-models-boundary",
+      "solution": "A complete Lowenheim Skolem And Models solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    }
+  ]
+}

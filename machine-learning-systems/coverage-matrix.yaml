@@ -1,0 +1,115 @@
+sources:
+- key: machine-learning-systems-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-ml-system-lifecycle
+  source: machine-learning-systems-repo-derived
+  source_note: Ml System Lifecycle closes part of the machine-learning-systems source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-ml-system-lifecycle#def:machine-learning-systems-ml-system-lifecycle
+  - 01-ml-system-lifecycle#thm:machine-learning-systems-ml-system-lifecycle-test
+- id: topic-data-pipelines-and-feature-stores
+  source: machine-learning-systems-repo-derived
+  source_note: Data Pipelines And Feature Stores closes part of the machine-learning-systems
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-data-pipelines-and-feature-stores#def:machine-learning-systems-data-pipelines-and-feature-stores
+  - 02-data-pipelines-and-feature-stores#thm:machine-learning-systems-data-pipelines-and-feature-stores-test
+- id: topic-frameworks-and-computation-graphs
+  source: machine-learning-systems-repo-derived
+  source_note: Frameworks And Computation Graphs closes part of the machine-learning-systems
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-frameworks-and-computation-graphs#def:machine-learning-systems-frameworks-and-computation-graphs
+  - 03-frameworks-and-computation-graphs#thm:machine-learning-systems-frameworks-and-computation-graphs-test
+- id: topic-distributed-training
+  source: machine-learning-systems-repo-derived
+  source_note: Distributed Training closes part of the machine-learning-systems source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-distributed-training#def:machine-learning-systems-distributed-training
+  - 04-distributed-training#thm:machine-learning-systems-distributed-training-test
+- id: topic-model-compression-and-acceleration
+  source: machine-learning-systems-repo-derived
+  source_note: Model Compression And Acceleration closes part of the machine-learning-systems
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-model-compression-and-acceleration#def:machine-learning-systems-model-compression-and-acceleration
+  - 05-model-compression-and-acceleration#thm:machine-learning-systems-model-compression-and-acceleration-test
+- id: topic-benchmarking-and-evaluation-ops
+  source: machine-learning-systems-repo-derived
+  source_note: Benchmarking And Evaluation Ops closes part of the machine-learning-systems
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-benchmarking-and-evaluation-ops#def:machine-learning-systems-benchmarking-and-evaluation-ops
+  - 06-benchmarking-and-evaluation-ops#thm:machine-learning-systems-benchmarking-and-evaluation-ops-test
+- id: topic-deployment-and-serving
+  source: machine-learning-systems-repo-derived
+  source_note: Deployment And Serving closes part of the machine-learning-systems
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-deployment-and-serving#def:machine-learning-systems-deployment-and-serving
+  - 07-deployment-and-serving#thm:machine-learning-systems-deployment-and-serving-test
+- id: topic-monitoring-drift-and-rollbacks
+  source: machine-learning-systems-repo-derived
+  source_note: Monitoring Drift And Rollbacks closes part of the machine-learning-systems
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-monitoring-drift-and-rollbacks#def:machine-learning-systems-monitoring-drift-and-rollbacks
+  - 08-monitoring-drift-and-rollbacks#thm:machine-learning-systems-monitoring-drift-and-rollbacks-test
+- id: topic-privacy-security-and-robustness
+  source: machine-learning-systems-repo-derived
+  source_note: Privacy Security And Robustness closes part of the machine-learning-systems
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-privacy-security-and-robustness#def:machine-learning-systems-privacy-security-and-robustness
+  - 09-privacy-security-and-robustness#thm:machine-learning-systems-privacy-security-and-robustness-test
+- id: topic-sustainable-and-governed-ml-systems
+  source: machine-learning-systems-repo-derived
+  source_note: Sustainable And Governed Ml Systems closes part of the machine-learning-systems
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-sustainable-and-governed-ml-systems#def:machine-learning-systems-sustainable-and-governed-ml-systems
+  - 10-sustainable-and-governed-ml-systems#thm:machine-learning-systems-sustainable-and-governed-ml-systems-test
+- id: topic-ml-systems-synthesis
+  source: machine-learning-systems-repo-derived
+  source_note: Ml Systems Synthesis closes part of the machine-learning-systems source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-ml-systems-synthesis#def:machine-learning-systems-ml-systems-synthesis
+  - 11-ml-systems-synthesis#thm:machine-learning-systems-ml-systems-synthesis-test

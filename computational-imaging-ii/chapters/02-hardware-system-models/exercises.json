@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hardware-system-models-concept",
+      "prompt": "State the Hardware System Models object in this form: formal languages, structures, proof systems, and satisfaction relations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "hardware-system-models-concept-repo-authored",
+      "solution_anchor": "sol:hardware-system-models-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hardware-system-models-method",
+      "prompt": "Use this method in a small case: separate syntax from semantics, then prove derivability or model existence with the relevant theorem. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "hardware-system-models-method-repo-authored",
+      "solution_anchor": "sol:hardware-system-models-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hardware-system-models-boundary",
+      "prompt": "Explain why this case is outside the chapter: A true statement in one intended model is not automatically derivable from the axioms.",
+      "difficulty": "medium",
+      "originality_signature": "hardware-system-models-boundary-repo-authored",
+      "solution_anchor": "sol:hardware-system-models-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hardware-system-models-concept",
+      "exercise_anchor": "exr:hardware-system-models-concept",
+      "solution": "A complete Hardware System Models solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:hardware-system-models-method",
+      "exercise_anchor": "exr:hardware-system-models-method",
+      "solution": "A complete Hardware System Models solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:hardware-system-models-boundary",
+      "exercise_anchor": "exr:hardware-system-models-boundary",
+      "solution": "A complete Hardware System Models solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    }
+  ]
+}

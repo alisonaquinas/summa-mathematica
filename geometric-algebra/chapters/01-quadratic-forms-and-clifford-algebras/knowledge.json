@@ -1,0 +1,26 @@
+{
+  "chapter": "quadratic-forms-and-clifford-algebras",
+  "definitions": [
+    {
+      "id": "def:geometric-algebra-quadratic-forms-and-clifford-algebras",
+      "term": "Quadratic Forms And Clifford Algebras working object"
+    },
+    {
+      "id": "def:geometric-algebra-quadratic-forms-and-clifford-algebras-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometric-algebra-quadratic-forms-and-clifford-algebras-test",
+      "term": "Quadratic Forms And Clifford Algebras coverage test",
+      "deps": [
+        "def:geometric-algebra-quadratic-forms-and-clifford-algebras"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometric-algebra-quadratic-forms-and-clifford-algebras",
+    "thm:geometric-algebra-quadratic-forms-and-clifford-algebras-test"
+  ]
+}

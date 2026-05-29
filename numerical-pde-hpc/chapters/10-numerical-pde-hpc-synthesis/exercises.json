@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:numerical-pde-hpc-synthesis-concept",
+      "prompt": "State the Numerical Pde Hpc Synthesis object in this form: a capstone problem combining at least two named tools from Numerical PDE And HPC. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "numerical-pde-hpc-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:numerical-pde-hpc-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-pde-hpc-synthesis-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "numerical-pde-hpc-synthesis-method-repo-authored",
+      "solution_anchor": "sol:numerical-pde-hpc-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:numerical-pde-hpc-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "numerical-pde-hpc-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:numerical-pde-hpc-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:numerical-pde-hpc-synthesis-concept",
+      "exercise_anchor": "exr:numerical-pde-hpc-synthesis-concept",
+      "solution": "A complete Numerical Pde Hpc Synthesis solution starts with a capstone problem combining at least two named tools from Numerical PDE And HPC. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:numerical-pde-hpc-synthesis-method",
+      "exercise_anchor": "exr:numerical-pde-hpc-synthesis-method",
+      "solution": "A complete Numerical Pde Hpc Synthesis solution starts with a capstone problem combining at least two named tools from Numerical PDE And HPC. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:numerical-pde-hpc-synthesis-boundary",
+      "exercise_anchor": "exr:numerical-pde-hpc-synthesis-boundary",
+      "solution": "A complete Numerical Pde Hpc Synthesis solution starts with a capstone problem combining at least two named tools from Numerical PDE And HPC. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

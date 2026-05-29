@@ -1,0 +1,26 @@
+{
+  "chapter": "higher-homotopy-groups",
+  "definitions": [
+    {
+      "id": "def:topology-ii-higher-homotopy-groups",
+      "term": "Higher Homotopy Groups working object"
+    },
+    {
+      "id": "def:topology-ii-higher-homotopy-groups-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-ii-higher-homotopy-groups-test",
+      "term": "Higher Homotopy Groups coverage test",
+      "deps": [
+        "def:topology-ii-higher-homotopy-groups"
+      ]
+    }
+  ],
+  "exports": [
+    "def:topology-ii-higher-homotopy-groups",
+    "thm:topology-ii-higher-homotopy-groups-test"
+  ]
+}

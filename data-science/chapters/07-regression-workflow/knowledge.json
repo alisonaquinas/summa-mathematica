@@ -1,0 +1,26 @@
+{
+  "chapter": "regression-workflow",
+  "definitions": [
+    {
+      "id": "def:data-science-regression-workflow",
+      "term": "Regression Workflow working object"
+    },
+    {
+      "id": "def:data-science-regression-workflow-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-regression-workflow-test",
+      "term": "Regression Workflow coverage test",
+      "deps": [
+        "def:data-science-regression-workflow"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-regression-workflow",
+    "thm:data-science-regression-workflow-test"
+  ]
+}

@@ -1,0 +1,93 @@
+sources:
+- key: machine-learning-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-structured-prediction
+  source: machine-learning-ii-repo-derived
+  source_note: Structured Prediction closes part of the machine-learning source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-structured-prediction#def:machine-learning-ii-structured-prediction
+  - 01-structured-prediction#thm:machine-learning-ii-structured-prediction-test
+- id: topic-sequence-labeling
+  source: machine-learning-ii-repo-derived
+  source_note: Sequence Labeling closes part of the machine-learning source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-sequence-labeling#def:machine-learning-ii-sequence-labeling
+  - 02-sequence-labeling#thm:machine-learning-ii-sequence-labeling-test
+- id: topic-graphical-models-for-structure
+  source: machine-learning-ii-repo-derived
+  source_note: Graphical Models For Structure closes part of the machine-learning
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-graphical-models-for-structure#def:machine-learning-ii-graphical-models-for-structure
+  - 03-graphical-models-for-structure#thm:machine-learning-ii-graphical-models-for-structure-test
+- id: topic-ranking-and-recommendation
+  source: machine-learning-ii-repo-derived
+  source_note: Ranking And Recommendation closes part of the machine-learning source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-ranking-and-recommendation#def:machine-learning-ii-ranking-and-recommendation
+  - 04-ranking-and-recommendation#thm:machine-learning-ii-ranking-and-recommendation-test
+- id: topic-causal-inference-for-ml
+  source: machine-learning-ii-repo-derived
+  source_note: Causal Inference For Ml closes part of the machine-learning source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-causal-inference-for-ml#def:machine-learning-ii-causal-inference-for-ml
+  - 05-causal-inference-for-ml#thm:machine-learning-ii-causal-inference-for-ml-test
+- id: topic-decision-focused-learning
+  source: machine-learning-ii-repo-derived
+  source_note: Decision Focused Learning closes part of the machine-learning source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-decision-focused-learning#def:machine-learning-ii-decision-focused-learning
+  - 06-decision-focused-learning#thm:machine-learning-ii-decision-focused-learning-test
+- id: topic-offline-policy-evaluation
+  source: machine-learning-ii-repo-derived
+  source_note: Offline Policy Evaluation closes part of the machine-learning source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-offline-policy-evaluation#def:machine-learning-ii-offline-policy-evaluation
+  - 07-offline-policy-evaluation#thm:machine-learning-ii-offline-policy-evaluation-test
+- id: topic-deployment-boundary-routing
+  source: machine-learning-ii-repo-derived
+  source_note: Deployment Boundary Routing closes part of the machine-learning source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-deployment-boundary-routing#def:machine-learning-ii-deployment-boundary-routing
+  - 08-deployment-boundary-routing#thm:machine-learning-ii-deployment-boundary-routing-test
+- id: topic-machine-learning-ii-synthesis
+  source: machine-learning-ii-repo-derived
+  source_note: Machine Learning Ii Synthesis closes part of the machine-learning source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-machine-learning-ii-synthesis#def:machine-learning-ii-machine-learning-ii-synthesis
+  - 09-machine-learning-ii-synthesis#thm:machine-learning-ii-machine-learning-ii-synthesis-test

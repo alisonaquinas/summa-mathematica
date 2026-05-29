@@ -1,0 +1,26 @@
+{
+  "chapter": "picard-theorems",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-ii-picard-theorems",
+      "term": "Picard Theorems working object"
+    },
+    {
+      "id": "def:complex-analysis-ii-picard-theorems-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-ii-picard-theorems-test",
+      "term": "Picard Theorems coverage test",
+      "deps": [
+        "def:complex-analysis-ii-picard-theorems"
+      ]
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-ii-picard-theorems",
+    "thm:complex-analysis-ii-picard-theorems-test"
+  ]
+}

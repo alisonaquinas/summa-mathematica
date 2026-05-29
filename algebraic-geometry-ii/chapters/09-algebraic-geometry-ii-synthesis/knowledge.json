@@ -1,0 +1,26 @@
+{
+  "chapter": "algebraic-geometry-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-ii-algebraic-geometry-ii-synthesis",
+      "term": "Algebraic Geometry Ii Synthesis working object"
+    },
+    {
+      "id": "def:algebraic-geometry-ii-algebraic-geometry-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-ii-algebraic-geometry-ii-synthesis-test",
+      "term": "Algebraic Geometry Ii Synthesis coverage test",
+      "deps": [
+        "def:algebraic-geometry-ii-algebraic-geometry-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-ii-algebraic-geometry-ii-synthesis",
+    "thm:algebraic-geometry-ii-algebraic-geometry-ii-synthesis-test"
+  ]
+}

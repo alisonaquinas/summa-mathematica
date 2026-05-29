@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-block-ciphers-and-modes",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-03-block-ciphers-and-modes-qa-2",
+      "term": "Block Ciphers And Modes QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-block-ciphers-and-modes",
-    "thm:cryptography-block-ciphers-and-modes"
+    "thm:cryptography-block-ciphers-and-modes",
+    "def:cryptography-03-block-ciphers-and-modes-qa-2"
   ]
 }

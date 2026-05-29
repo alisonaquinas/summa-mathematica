@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:sheaves-of-germs-routing",
+      "problem": "Route a Sheaves Of Germs task by naming the object and certificate.",
+      "setup": "Object: a sheaf assigning local holomorphic data to open sets with restriction and gluing maps. Method: check locality and gluing, then compute whether compatible germs patch to a global section.",
+      "steps": [
+        "Write the chapter object explicitly: a sheaf assigning local holomorphic data to open sets with restriction and gluing maps.",
+        "Carry out the chapter method: check locality and gluing, then compute whether compatible germs patch to a global section.",
+        "Compare against the boundary case: A presheaf without the gluing axiom is not enough for sheaf cohomology."
+      ],
+      "answer": "Holomorphic functions form a sheaf because functions that agree on overlaps glue uniquely to a holomorphic function.",
+      "check": "A presheaf without the gluing axiom is not enough for sheaf cohomology."
+    },
+    {
+      "id": "ex:sheaves-of-germs-calculation",
+      "problem": "Compute or prove the core Sheaves Of Germs certificate on a small case.",
+      "setup": "Holomorphic functions form a sheaf because functions that agree on overlaps glue uniquely to a holomorphic function.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses check locality and gluing, then compute whether compatible germs patch to a global section.",
+      "check": "The boundary check is: A presheaf without the gluing axiom is not enough for sheaf cohomology."
+    }
+  ]
+}

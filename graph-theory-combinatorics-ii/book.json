@@ -1,0 +1,79 @@
+{
+  "slug": "graph-theory-combinatorics-ii",
+  "title": "Graph Theory And Combinatorics II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing spectral, directed, matroid, algorithmic, and analytic combinatorics gaps.",
+  "prerequisites": [
+    "graph-theory-combinatorics",
+    "linear-algebra"
+  ],
+  "sources": [
+    "graph-theory-combinatorics-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-spectral-graph-theory",
+      "title": "Spectral Graph Theory",
+      "status": "tested"
+    },
+    {
+      "id": "02-laplacians-and-random-walks",
+      "title": "Laplacians And Random Walks",
+      "status": "tested"
+    },
+    {
+      "id": "03-expanders-and-sparsification",
+      "title": "Expanders And Sparsification",
+      "status": "tested"
+    },
+    {
+      "id": "04-directed-graphs-and-tournaments",
+      "title": "Directed Graphs And Tournaments",
+      "status": "tested"
+    },
+    {
+      "id": "05-matroids-and-arboricity",
+      "title": "Matroids And Arboricity",
+      "status": "tested"
+    },
+    {
+      "id": "06-fractional-coloring-and-matching",
+      "title": "Fractional Coloring And Matching",
+      "status": "tested"
+    },
+    {
+      "id": "07-algorithmic-enumeration",
+      "title": "Algorithmic Enumeration",
+      "status": "tested"
+    },
+    {
+      "id": "08-sat-csp-and-exact-cover",
+      "title": "Sat Csp And Exact Cover",
+      "status": "tested"
+    },
+    {
+      "id": "09-analytic-combinatorics",
+      "title": "Analytic Combinatorics",
+      "status": "tested"
+    },
+    {
+      "id": "10-ramsey-and-hypergraph-methods",
+      "title": "Ramsey And Hypergraph Methods",
+      "status": "tested"
+    },
+    {
+      "id": "11-graph-combinatorics-ii-synthesis",
+      "title": "Graph Combinatorics Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Graph Theory And Combinatorics II closes the source coverage gap recorded for graph-theory."
+}

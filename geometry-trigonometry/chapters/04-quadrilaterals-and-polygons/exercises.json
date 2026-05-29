@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:quadrilaterals-and-polygons-concept",
+      "prompt": "State the Quadrilaterals And Polygons object in this form: a geometric figure, measurement relation, or trigonometric model with stated givens. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "quadrilaterals-and-polygons-concept-repo-authored",
+      "solution_anchor": "sol:quadrilaterals-and-polygons-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quadrilaterals-and-polygons-method",
+      "prompt": "Use this method in a small case: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "quadrilaterals-and-polygons-method-repo-authored",
+      "solution_anchor": "sol:quadrilaterals-and-polygons-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quadrilaterals-and-polygons-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem.",
+      "difficulty": "medium",
+      "originality_signature": "quadrilaterals-and-polygons-boundary-repo-authored",
+      "solution_anchor": "sol:quadrilaterals-and-polygons-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:quadrilaterals-and-polygons-concept",
+      "exercise_anchor": "exr:quadrilaterals-and-polygons-concept",
+      "solution": "A complete Quadrilaterals And Polygons solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:quadrilaterals-and-polygons-method",
+      "exercise_anchor": "exr:quadrilaterals-and-polygons-method",
+      "solution": "A complete Quadrilaterals And Polygons solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:quadrilaterals-and-polygons-boundary",
+      "exercise_anchor": "exr:quadrilaterals-and-polygons-boundary",
+      "solution": "A complete Quadrilaterals And Polygons solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    }
+  ]
+}

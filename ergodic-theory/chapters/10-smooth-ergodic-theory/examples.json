@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:smooth-ergodic-theory-routing",
+      "problem": "Route a Smooth Ergodic Theory task by naming the object and certificate.",
+      "setup": "Object: a differentiable map preserving a smooth measure or symplectic volume. Method: combine invariant measure checks with derivative growth or stable/unstable splitting.",
+      "steps": [
+        "Write the chapter object explicitly: a differentiable map preserving a smooth measure or symplectic volume.",
+        "Carry out the chapter method: combine invariant measure checks with derivative growth or stable/unstable splitting.",
+        "Compare against the boundary case: A smooth map with determinant different from 1 is not automatically volume-preserving."
+      ],
+      "answer": "A hyperbolic toral automorphism preserves area because its integer matrix has determinant 1 and expands one eigendirection while contracting the other.",
+      "check": "A smooth map with determinant different from 1 is not automatically volume-preserving."
+    },
+    {
+      "id": "ex:smooth-ergodic-theory-calculation",
+      "problem": "Compute or prove the core Smooth Ergodic Theory certificate on a small case.",
+      "setup": "A hyperbolic toral automorphism preserves area because its integer matrix has determinant 1 and expands one eigendirection while contracting the other.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses combine invariant measure checks with derivative growth or stable/unstable splitting.",
+      "check": "The boundary check is: A smooth map with determinant different from 1 is not automatically volume-preserving."
+    }
+  ]
+}

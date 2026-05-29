@@ -1,0 +1,26 @@
+{
+  "chapter": "number-theory-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:number-theory-ii-number-theory-ii-synthesis",
+      "term": "Number Theory Ii Synthesis working object"
+    },
+    {
+      "id": "def:number-theory-ii-number-theory-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-ii-number-theory-ii-synthesis-test",
+      "term": "Number Theory Ii Synthesis coverage test",
+      "deps": [
+        "def:number-theory-ii-number-theory-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:number-theory-ii-number-theory-ii-synthesis",
+    "thm:number-theory-ii-number-theory-ii-synthesis-test"
+  ]
+}

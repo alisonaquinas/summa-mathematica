@@ -1,0 +1,26 @@
+{
+  "chapter": "finite-automata-and-regular-languages",
+  "definitions": [
+    {
+      "id": "def:algebraic-automata-theory-finite-automata-and-regular-languages",
+      "term": "Finite Automata And Regular Languages working object"
+    },
+    {
+      "id": "def:algebraic-automata-theory-finite-automata-and-regular-languages-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-automata-theory-finite-automata-and-regular-languages-test",
+      "term": "Finite Automata And Regular Languages coverage test",
+      "deps": [
+        "def:algebraic-automata-theory-finite-automata-and-regular-languages"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-automata-theory-finite-automata-and-regular-languages",
+    "thm:algebraic-automata-theory-finite-automata-and-regular-languages-test"
+  ]
+}

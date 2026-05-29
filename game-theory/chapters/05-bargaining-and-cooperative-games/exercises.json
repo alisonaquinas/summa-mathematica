@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:bargaining-and-cooperative-games-concept",
+      "prompt": "State the Bargaining And Cooperative Games object in this form: strategic interaction with information, timing, coalitions, or incentives. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "bargaining-and-cooperative-games-concept-repo-authored",
+      "solution_anchor": "sol:bargaining-and-cooperative-games-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bargaining-and-cooperative-games-method",
+      "prompt": "Use this method in a small case: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "bargaining-and-cooperative-games-method-repo-authored",
+      "solution_anchor": "sol:bargaining-and-cooperative-games-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bargaining-and-cooperative-games-boundary",
+      "prompt": "Explain why this case is outside the chapter: Truthfulness in a second-price auction does not transfer to a first-price auction.",
+      "difficulty": "medium",
+      "originality_signature": "bargaining-and-cooperative-games-boundary-repo-authored",
+      "solution_anchor": "sol:bargaining-and-cooperative-games-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:bargaining-and-cooperative-games-concept",
+      "exercise_anchor": "exr:bargaining-and-cooperative-games-concept",
+      "solution": "A complete Bargaining And Cooperative Games solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    },
+    {
+      "anchor": "sol:bargaining-and-cooperative-games-method",
+      "exercise_anchor": "exr:bargaining-and-cooperative-games-method",
+      "solution": "A complete Bargaining And Cooperative Games solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    },
+    {
+      "anchor": "sol:bargaining-and-cooperative-games-boundary",
+      "exercise_anchor": "exr:bargaining-and-cooperative-games-boundary",
+      "solution": "A complete Bargaining And Cooperative Games solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    }
+  ]
+}

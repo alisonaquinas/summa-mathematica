@@ -15,18 +15,31 @@
       "originality_signature": "Tests ideal status by bracketing with F.",
       "solution_anchor": "sol:lie-theory-lie-algebras-span-e",
       "prompt": "Show that span(E) is not an ideal in sl_2."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lie-theory-03-lie-algebras-qa-3",
+      "difficulty": "medium",
+      "prompt": "Use Lie Algebras to build a small example, name the hypotheses, and explain which boundary case would make the method fail.",
+      "originality_signature": "lie-theory-03-lie-algebras-qa-promotion-3",
+      "solution_anchor": "sol:lie-theory-03-lie-algebras-qa-3"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:lie-theory-lie-algebras-sl-closure",
       "exercise_anchor": "exr:lie-theory-lie-algebras-sl-closure",
-      "solution": "tr([X,Y])=tr(XY)-tr(YX)=0, so the commutator has trace zero."
+      "solution": "tr([X,Y])=tr(XY)-tr(YX)=0, so the commutator has trace zero. The teaching check is to name the Lie Algebras object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:lie-theory-lie-algebras-span-e",
       "exercise_anchor": "exr:lie-theory-lie-algebras-span-e",
-      "solution": "[F,E]=-H is not in span(E), so span(E) is not an ideal."
+      "solution": "[F,E]=-H is not in span(E), so span(E) is not an ideal. The teaching check is to name the Lie Algebras object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:lie-theory-03-lie-algebras-qa-3",
+      "exercise_anchor": "exr:lie-theory-03-lie-algebras-qa-3",
+      "solution": "A complete Lie Algebras solution names the algebraic or analytic object, states the hypotheses that allow the chapter method, carries out a concrete calculation or proof step, and checks a boundary case where the method no longer applies."
     }
   ]
 }

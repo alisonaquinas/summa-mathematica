@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-agent-environment-loop",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-01-agent-environment-loop-qa-2",
+      "term": "Agent Environment Loop QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-agent-environment-loop",
-    "thm:reinforcement-learning-agent-environment-loop"
+    "thm:reinforcement-learning-agent-environment-loop",
+    "def:reinforcement-learning-01-agent-environment-loop-qa-2"
   ]
 }

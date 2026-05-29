@@ -1,0 +1,115 @@
+{
+  "book": "natural-language-processing",
+  "exports": [
+    {
+      "anchor": "def:natural-language-processing-corpora-and-lexical-resources",
+      "chapter": "01-corpora-and-lexical-resources",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-corpora-and-lexical-resources-test",
+      "chapter": "01-corpora-and-lexical-resources",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-tokenization-and-normalization",
+      "chapter": "02-tokenization-and-normalization",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-tokenization-and-normalization-test",
+      "chapter": "02-tokenization-and-normalization",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-regular-expressions-and-text-cleaning",
+      "chapter": "03-regular-expressions-and-text-cleaning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-regular-expressions-and-text-cleaning-test",
+      "chapter": "03-regular-expressions-and-text-cleaning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-feature-extraction",
+      "chapter": "04-feature-extraction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-feature-extraction-test",
+      "chapter": "04-feature-extraction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-tagging",
+      "chapter": "05-tagging",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-tagging-test",
+      "chapter": "05-tagging",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-text-classification",
+      "chapter": "06-text-classification",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-text-classification-test",
+      "chapter": "06-text-classification",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-information-extraction",
+      "chapter": "07-information-extraction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-information-extraction-test",
+      "chapter": "07-information-extraction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-chunking-and-named-entities",
+      "chapter": "08-chunking-and-named-entities",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-chunking-and-named-entities-test",
+      "chapter": "08-chunking-and-named-entities",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-context-free-parsing",
+      "chapter": "09-context-free-parsing",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-context-free-parsing-test",
+      "chapter": "09-context-free-parsing",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-feature-grammars-and-semantics",
+      "chapter": "10-feature-grammars-and-semantics",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-feature-grammars-and-semantics-test",
+      "chapter": "10-feature-grammars-and-semantics",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:natural-language-processing-nlp-synthesis",
+      "chapter": "11-nlp-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:natural-language-processing-nlp-synthesis-test",
+      "chapter": "11-nlp-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

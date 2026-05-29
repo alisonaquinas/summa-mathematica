@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:sobolev-spaces-routing",
+      "problem": "Route a Sobolev Spaces task by naming the object and certificate.",
+      "setup": "Object: functions with weak derivatives controlled in L^p. Method: test derivatives against compactly supported smooth functions and use norm estimates.",
+      "steps": [
+        "Write the chapter object explicitly: functions with weak derivatives controlled in L^p.",
+        "Carry out the chapter method: test derivatives against compactly supported smooth functions and use norm estimates.",
+        "Compare against the boundary case: Pointwise differentiability everywhere is not required for Sobolev membership."
+      ],
+      "answer": "u(x)=|x| on (-1,1) has weak derivative sign(x) in L^2, so u lies in H^1 though not classically differentiable at 0.",
+      "check": "Pointwise differentiability everywhere is not required for Sobolev membership."
+    },
+    {
+      "id": "ex:sobolev-spaces-calculation",
+      "problem": "Compute or prove the core Sobolev Spaces certificate on a small case.",
+      "setup": "u(x)=|x| on (-1,1) has weak derivative sign(x) in L^2, so u lies in H^1 though not classically differentiable at 0.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses test derivatives against compactly supported smooth functions and use norm estimates.",
+      "check": "The boundary check is: Pointwise differentiability everywhere is not required for Sobolev membership."
+    }
+  ]
+}

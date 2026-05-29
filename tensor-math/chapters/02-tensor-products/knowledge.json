@@ -1,0 +1,26 @@
+{
+  "chapter": "tensor-products",
+  "definitions": [
+    {
+      "id": "def:tensor-math-tensor-products",
+      "term": "Tensor Products working object"
+    },
+    {
+      "id": "def:tensor-math-tensor-products-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-tensor-products-test",
+      "term": "Tensor Products coverage test",
+      "deps": [
+        "def:tensor-math-tensor-products"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-tensor-products",
+    "thm:tensor-math-tensor-products-test"
+  ]
+}

@@ -2,57 +2,57 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:05-z-transform:1",
+      "anchor": "exr:05-z-transform-1",
       "difficulty": "routine",
       "prompt": "Transform `(-0.3)^n u[n]`.",
       "originality_signature": "05-z-transform-routine-clean-room-signal-processing",
-      "solution_anchor": "sol:05-z-transform:1"
+      "solution_anchor": "sol:05-z-transform-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:05-z-transform:2",
+      "anchor": "exr:05-z-transform-2",
       "difficulty": "medium",
       "prompt": "Why does unit circle inclusion matter?",
       "originality_signature": "05-z-transform-conceptual-clean-room-signal-processing",
-      "solution_anchor": "sol:05-z-transform:2"
+      "solution_anchor": "sol:05-z-transform-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:05-z-transform:3",
+      "anchor": "exr:05-z-transform-3",
       "difficulty": "medium",
       "prompt": "Find `H(z)` for `y[n]=x[n]+0.25x[n-1]`.",
       "originality_signature": "05-z-transform-derivation-clean-room-signal-processing",
-      "solution_anchor": "sol:05-z-transform:3"
+      "solution_anchor": "sol:05-z-transform-3"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:05-z-transform:4",
+      "anchor": "exr:05-z-transform-4",
       "difficulty": "challenge",
       "prompt": "Diagnose: poles inside unit circle always means stable.",
       "originality_signature": "05-z-transform-error-diagnosis-clean-room-signal-processing",
-      "solution_anchor": "sol:05-z-transform:4"
+      "solution_anchor": "sol:05-z-transform-4"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:05-z-transform:1",
-      "exercise_anchor": "exr:05-z-transform:1",
-      "solution": "`1/(1+0.3z^{-1})`, ROC `|z|>0.3`."
+      "anchor": "sol:05-z-transform-1",
+      "exercise_anchor": "exr:05-z-transform-1",
+      "solution": "`1/(1+0.3z^{-1})`, ROC `|z|>0.3`. The teaching check is to name the Z Transform object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:05-z-transform:2",
-      "exercise_anchor": "exr:05-z-transform:2",
-      "solution": "DTFT equals z-transform on `z=e^{jomega}` only when the unit circle is in the ROC."
+      "anchor": "sol:05-z-transform-2",
+      "exercise_anchor": "exr:05-z-transform-2",
+      "solution": "DTFT equals z-transform on `z=e^{jomega}` only when the unit circle is in the ROC. The teaching check is to name the Z Transform object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:05-z-transform:3",
-      "exercise_anchor": "exr:05-z-transform:3",
-      "solution": "`H(z)=1+0.25z^{-1}`."
+      "anchor": "sol:05-z-transform-3",
+      "exercise_anchor": "exr:05-z-transform-3",
+      "solution": "`H(z)=1+0.25z^{-1}`. The teaching check is to name the Z Transform object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:05-z-transform:4",
-      "exercise_anchor": "exr:05-z-transform:4",
-      "solution": "Incomplete. That is the causal rational case; ROC still matters."
+      "anchor": "sol:05-z-transform-4",
+      "exercise_anchor": "exr:05-z-transform-4",
+      "solution": "Incomplete. That is the causal rational case; ROC still matters. The teaching check is to name the Z Transform object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

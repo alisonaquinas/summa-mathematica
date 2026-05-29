@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:choice-and-zorns-lemma-concept",
+      "prompt": "State the Choice And Zorns Lemma object in this form: sets, classes, ordinals, cardinals, and axiom schemes. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "choice-and-zorns-lemma-concept-repo-authored",
+      "solution_anchor": "sol:choice-and-zorns-lemma-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:choice-and-zorns-lemma-method",
+      "prompt": "Use this method in a small case: state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "choice-and-zorns-lemma-method-repo-authored",
+      "solution_anchor": "sol:choice-and-zorns-lemma-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:choice-and-zorns-lemma-boundary",
+      "prompt": "Explain why this case is outside the chapter: Ordinary induction on natural numbers does not prove a statement for every ordinal.",
+      "difficulty": "medium",
+      "originality_signature": "choice-and-zorns-lemma-boundary-repo-authored",
+      "solution_anchor": "sol:choice-and-zorns-lemma-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:choice-and-zorns-lemma-concept",
+      "exercise_anchor": "exr:choice-and-zorns-lemma-concept",
+      "solution": "A complete Choice And Zorns Lemma solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    },
+    {
+      "anchor": "sol:choice-and-zorns-lemma-method",
+      "exercise_anchor": "exr:choice-and-zorns-lemma-method",
+      "solution": "A complete Choice And Zorns Lemma solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    },
+    {
+      "anchor": "sol:choice-and-zorns-lemma-boundary",
+      "exercise_anchor": "exr:choice-and-zorns-lemma-boundary",
+      "solution": "A complete Choice And Zorns Lemma solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    }
+  ]
+}

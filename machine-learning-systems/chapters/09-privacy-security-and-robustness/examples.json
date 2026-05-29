@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:privacy-security-and-robustness-routing",
+      "problem": "Route a Privacy Security And Robustness task by naming the object and certificate.",
+      "setup": "Object: a deployed ML system with attack surface, private data, and robustness requirements. Method: threat-model training and serving, test adversarial or drift cases, and enforce privacy/security controls.",
+      "steps": [
+        "Write the chapter object explicitly: a deployed ML system with attack surface, private data, and robustness requirements.",
+        "Carry out the chapter method: threat-model training and serving, test adversarial or drift cases, and enforce privacy/security controls.",
+        "Compare against the boundary case: Encrypting storage does not address adversarial examples or training-data leakage by itself."
+      ],
+      "answer": "A membership-inference risk review compares model confidence on training and holdout records before release.",
+      "check": "Encrypting storage does not address adversarial examples or training-data leakage by itself."
+    },
+    {
+      "id": "ex:privacy-security-and-robustness-calculation",
+      "problem": "Compute or prove the core Privacy Security And Robustness certificate on a small case.",
+      "setup": "A membership-inference risk review compares model confidence on training and holdout records before release.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses threat-model training and serving, test adversarial or drift cases, and enforce privacy/security controls.",
+      "check": "The boundary check is: Encrypting storage does not address adversarial examples or training-data leakage by itself."
+    }
+  ]
+}

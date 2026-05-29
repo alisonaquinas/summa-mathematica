@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:data-pipelines-and-feature-stores-routing",
+      "problem": "Route a Data Pipelines And Feature Stores task by naming the object and certificate.",
+      "setup": "Object: versioned training data, feature definitions, freshness rules, and point-in-time joins. Method: trace raw data to online and offline feature values, then test leakage, freshness, and serving parity.",
+      "steps": [
+        "Write the chapter object explicitly: versioned training data, feature definitions, freshness rules, and point-in-time joins.",
+        "Carry out the chapter method: trace raw data to online and offline feature values, then test leakage, freshness, and serving parity.",
+        "Compare against the boundary case: Joining with future transactions creates label leakage even if the feature code runs successfully."
+      ],
+      "answer": "A fraud model feature store must compute a user's 30-day transaction count using only events available before the prediction time.",
+      "check": "Joining with future transactions creates label leakage even if the feature code runs successfully."
+    },
+    {
+      "id": "ex:data-pipelines-and-feature-stores-calculation",
+      "problem": "Compute or prove the core Data Pipelines And Feature Stores certificate on a small case.",
+      "setup": "A fraud model feature store must compute a user's 30-day transaction count using only events available before the prediction time.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses trace raw data to online and offline feature values, then test leakage, freshness, and serving parity.",
+      "check": "The boundary check is: Joining with future transactions creates label leakage even if the feature code runs successfully."
+    }
+  ]
+}

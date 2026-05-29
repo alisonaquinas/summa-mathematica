@@ -1,0 +1,26 @@
+{
+  "chapter": "causal-inference-for-ml",
+  "definitions": [
+    {
+      "id": "def:machine-learning-ii-causal-inference-for-ml",
+      "term": "Causal Inference For Ml working object"
+    },
+    {
+      "id": "def:machine-learning-ii-causal-inference-for-ml-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-ii-causal-inference-for-ml-test",
+      "term": "Causal Inference For Ml coverage test",
+      "deps": [
+        "def:machine-learning-ii-causal-inference-for-ml"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-ii-causal-inference-for-ml",
+    "thm:machine-learning-ii-causal-inference-for-ml-test"
+  ]
+}

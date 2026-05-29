@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:riemann-surfaces-concept",
+      "prompt": "State the Riemann Surfaces object in this form: one-dimensional complex manifolds with holomorphic transition maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "riemann-surfaces-concept-repo-authored",
+      "solution_anchor": "sol:riemann-surfaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:riemann-surfaces-method",
+      "prompt": "Use this method in a small case: move local analytic data through charts and track global topology. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "riemann-surfaces-method-repo-authored",
+      "solution_anchor": "sol:riemann-surfaces-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:riemann-surfaces-boundary",
+      "prompt": "Explain why this case is outside the chapter: Choosing a branch cut in the plane is not the same as constructing the global surface.",
+      "difficulty": "medium",
+      "originality_signature": "riemann-surfaces-boundary-repo-authored",
+      "solution_anchor": "sol:riemann-surfaces-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:riemann-surfaces-concept",
+      "exercise_anchor": "exr:riemann-surfaces-concept",
+      "solution": "A complete Riemann Surfaces solution starts with one-dimensional complex manifolds with holomorphic transition maps. It then uses move local analytic data through charts and track global topology. The check is the chapter boundary: Choosing a branch cut in the plane is not the same as constructing the global surface."
+    },
+    {
+      "anchor": "sol:riemann-surfaces-method",
+      "exercise_anchor": "exr:riemann-surfaces-method",
+      "solution": "A complete Riemann Surfaces solution starts with one-dimensional complex manifolds with holomorphic transition maps. It then uses move local analytic data through charts and track global topology. The check is the chapter boundary: Choosing a branch cut in the plane is not the same as constructing the global surface."
+    },
+    {
+      "anchor": "sol:riemann-surfaces-boundary",
+      "exercise_anchor": "exr:riemann-surfaces-boundary",
+      "solution": "A complete Riemann Surfaces solution starts with one-dimensional complex manifolds with holomorphic transition maps. It then uses move local analytic data through charts and track global topology. The check is the chapter boundary: Choosing a branch cut in the plane is not the same as constructing the global surface."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "fractional-coloring-and-matching",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-fractional-coloring-and-matching",
+      "term": "Fractional Coloring And Matching working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-fractional-coloring-and-matching-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-fractional-coloring-and-matching-test",
+      "term": "Fractional Coloring And Matching coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-fractional-coloring-and-matching"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-fractional-coloring-and-matching",
+    "thm:graph-theory-combinatorics-ii-fractional-coloring-and-matching-test"
+  ]
+}

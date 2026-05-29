@@ -1,0 +1,26 @@
+{
+  "chapter": "symbolic-dynamics",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-symbolic-dynamics",
+      "term": "Symbolic Dynamics working object"
+    },
+    {
+      "id": "def:ergodic-theory-symbolic-dynamics-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-symbolic-dynamics-test",
+      "term": "Symbolic Dynamics coverage test",
+      "deps": [
+        "def:ergodic-theory-symbolic-dynamics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-symbolic-dynamics",
+    "thm:ergodic-theory-symbolic-dynamics-test"
+  ]
+}

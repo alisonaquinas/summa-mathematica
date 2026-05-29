@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:chance-constrained-optimization-concept",
+      "prompt": "State the Chance Constrained Optimization object in this form: cone constraints, uncertainty sets, or variational inequality maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "chance-constrained-optimization-concept-repo-authored",
+      "solution_anchor": "sol:chance-constrained-optimization-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:chance-constrained-optimization-method",
+      "prompt": "Use this method in a small case: write primal feasibility, dual cone conditions, and KKT or probability constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "chance-constrained-optimization-method-repo-authored",
+      "solution_anchor": "sol:chance-constrained-optimization-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:chance-constrained-optimization-boundary",
+      "prompt": "Explain why this case is outside the chapter: Elementwise nonnegative entries do not imply a matrix is positive semidefinite.",
+      "difficulty": "medium",
+      "originality_signature": "chance-constrained-optimization-boundary-repo-authored",
+      "solution_anchor": "sol:chance-constrained-optimization-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:chance-constrained-optimization-concept",
+      "exercise_anchor": "exr:chance-constrained-optimization-concept",
+      "solution": "A complete Chance Constrained Optimization solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    },
+    {
+      "anchor": "sol:chance-constrained-optimization-method",
+      "exercise_anchor": "exr:chance-constrained-optimization-method",
+      "solution": "A complete Chance Constrained Optimization solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    },
+    {
+      "anchor": "sol:chance-constrained-optimization-boundary",
+      "exercise_anchor": "exr:chance-constrained-optimization-boundary",
+      "solution": "A complete Chance Constrained Optimization solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:image-based-rendering-concept",
+      "prompt": "State the Image Based Rendering object in this form: rays, scene radiance, visibility, and image formation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "image-based-rendering-concept-repo-authored",
+      "solution_anchor": "sol:image-based-rendering-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:image-based-rendering-method",
+      "prompt": "Use this method in a small case: integrate color and density along camera rays and validate synthesized views. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "image-based-rendering-method-repo-authored",
+      "solution_anchor": "sol:image-based-rendering-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:image-based-rendering-boundary",
+      "prompt": "Explain why this case is outside the chapter: A 2D texture warp is not a volumetric rendering model.",
+      "difficulty": "medium",
+      "originality_signature": "image-based-rendering-boundary-repo-authored",
+      "solution_anchor": "sol:image-based-rendering-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:image-based-rendering-concept",
+      "exercise_anchor": "exr:image-based-rendering-concept",
+      "solution": "A complete Image Based Rendering solution starts with rays, scene radiance, visibility, and image formation. It then uses integrate color and density along camera rays and validate synthesized views. The check is the chapter boundary: A 2D texture warp is not a volumetric rendering model."
+    },
+    {
+      "anchor": "sol:image-based-rendering-method",
+      "exercise_anchor": "exr:image-based-rendering-method",
+      "solution": "A complete Image Based Rendering solution starts with rays, scene radiance, visibility, and image formation. It then uses integrate color and density along camera rays and validate synthesized views. The check is the chapter boundary: A 2D texture warp is not a volumetric rendering model."
+    },
+    {
+      "anchor": "sol:image-based-rendering-boundary",
+      "exercise_anchor": "exr:image-based-rendering-boundary",
+      "solution": "A complete Image Based Rendering solution starts with rays, scene radiance, visibility, and image formation. It then uses integrate color and density along camera rays and validate synthesized views. The check is the chapter boundary: A 2D texture warp is not a volumetric rendering model."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "array-processing",
+  "definitions": [
+    {
+      "id": "def:signal-processing-ii-array-processing",
+      "term": "Array Processing working object"
+    },
+    {
+      "id": "def:signal-processing-ii-array-processing-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-ii-array-processing-test",
+      "term": "Array Processing coverage test",
+      "deps": [
+        "def:signal-processing-ii-array-processing"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-ii-array-processing",
+    "thm:signal-processing-ii-array-processing-test"
+  ]
+}

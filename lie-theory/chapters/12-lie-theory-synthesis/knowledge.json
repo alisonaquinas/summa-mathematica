@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-lie-theory-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-12-lie-theory-synthesis-qa-2",
+      "term": "Lie Theory Synthesis QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-lie-theory-synthesis",
-    "thm:lie-theory-lie-theory-synthesis"
+    "thm:lie-theory-lie-theory-synthesis",
+    "def:lie-theory-12-lie-theory-synthesis-qa-2"
   ]
 }

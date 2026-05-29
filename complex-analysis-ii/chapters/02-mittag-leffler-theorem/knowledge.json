@@ -1,0 +1,26 @@
+{
+  "chapter": "mittag-leffler-theorem",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-ii-mittag-leffler-theorem",
+      "term": "Mittag Leffler Theorem working object"
+    },
+    {
+      "id": "def:complex-analysis-ii-mittag-leffler-theorem-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-ii-mittag-leffler-theorem-test",
+      "term": "Mittag Leffler Theorem coverage test",
+      "deps": [
+        "def:complex-analysis-ii-mittag-leffler-theorem"
+      ]
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-ii-mittag-leffler-theorem",
+    "thm:complex-analysis-ii-mittag-leffler-theorem-test"
+  ]
+}

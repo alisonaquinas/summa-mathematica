@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:differential-geometry-submanifolds-and-regular-values-definition",
-    "prompt": "State the central definition behind Submanifolds And Regular Values and identify one hypothesis that cannot be dropped.",
-    "solution": "Use the chapter definition for immersions, submersions, regular value theorem; the non-droppable hypothesis is visible in the worked example check."
-  },
-  {
-    "id": "exr:differential-geometry-submanifolds-and-regular-values-worked-computation",
-    "prompt": "Reproduce the worked computation for sphere from a regular value and explain the geometric meaning.",
-    "solution": "S^n is an n-dimensional embedded submanifold and T_xS^n={v: x dot v=0}."
-  },
-  {
-    "id": "exr:differential-geometry-submanifolds-and-regular-values-routing",
-    "prompt": "Give one problem that belongs in Submanifolds And Regular Values and one nearby problem that requires a later chapter.",
-    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:differential-geometry-submanifolds-and-regular-values-definition",
+      "prompt": "State the central definition behind Submanifolds And Regular Values and identify one hypothesis that cannot be dropped.",
+      "anchor": "exr:differential-geometry-submanifolds-and-regular-values-definition",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-02-submanifolds-and-regular-values-legacy-1-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-submanifolds-and-regular-values-definition"
+    },
+    {
+      "id": "exr:differential-geometry-submanifolds-and-regular-values-worked-computation",
+      "prompt": "Reproduce the worked computation for sphere from a regular value and explain the geometric meaning.",
+      "anchor": "exr:differential-geometry-submanifolds-and-regular-values-worked-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-02-submanifolds-and-regular-values-legacy-2-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-submanifolds-and-regular-values-worked-computation"
+    },
+    {
+      "id": "exr:differential-geometry-submanifolds-and-regular-values-routing",
+      "prompt": "Give one problem that belongs in Submanifolds And Regular Values and one nearby problem that requires a later chapter.",
+      "anchor": "exr:differential-geometry-submanifolds-and-regular-values-routing",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-02-submanifolds-and-regular-values-legacy-3-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-submanifolds-and-regular-values-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differential-geometry-submanifolds-and-regular-values-definition",
+      "exercise_anchor": "exr:differential-geometry-submanifolds-and-regular-values-definition",
+      "solution": "Use the chapter definition for immersions, submersions, regular value theorem; the non-droppable hypothesis is visible in the worked example check. This answer uses Submanifolds And Regular Values by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-submanifolds-and-regular-values-worked-computation",
+      "exercise_anchor": "exr:differential-geometry-submanifolds-and-regular-values-worked-computation",
+      "solution": "S^n is an n-dimensional embedded submanifold and T_xS^n={v: x dot v=0}. This answer uses Submanifolds And Regular Values by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-submanifolds-and-regular-values-routing",
+      "exercise_anchor": "exr:differential-geometry-submanifolds-and-regular-values-routing",
+      "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature. This answer uses Submanifolds And Regular Values by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

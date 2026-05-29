@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:number-theory-ii-synthesis-routing",
+      "problem": "Route a Number Theory Ii Synthesis task by naming the object and certificate.",
+      "setup": "Object: a capstone problem combining at least two named tools from Number Theory II. Method: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply.",
+      "steps": [
+        "Write the chapter object explicitly: a capstone problem combining at least two named tools from Number Theory II.",
+        "Carry out the chapter method: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply.",
+        "Compare against the boundary case: A one-topic drill with no routing decision is practice, not synthesis."
+      ],
+      "answer": "A Number Theory II synthesis problem first names two earlier tools, uses one to compute or prove the result, and uses the other to check that the answer is compatible with the book's source boundary.",
+      "check": "A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "id": "ex:number-theory-ii-synthesis-calculation",
+      "problem": "Compute or prove the core Number Theory Ii Synthesis certificate on a small case.",
+      "setup": "A Number Theory II synthesis problem first names two earlier tools, uses one to compute or prove the result, and uses the other to check that the answer is compatible with the book's source boundary.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply.",
+      "check": "The boundary check is: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

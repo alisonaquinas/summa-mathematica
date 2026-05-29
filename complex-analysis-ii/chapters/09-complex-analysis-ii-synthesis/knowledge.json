@@ -1,0 +1,26 @@
+{
+  "chapter": "complex-analysis-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-ii-complex-analysis-ii-synthesis",
+      "term": "Complex Analysis Ii Synthesis working object"
+    },
+    {
+      "id": "def:complex-analysis-ii-complex-analysis-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-ii-complex-analysis-ii-synthesis-test",
+      "term": "Complex Analysis Ii Synthesis coverage test",
+      "deps": [
+        "def:complex-analysis-ii-complex-analysis-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-ii-complex-analysis-ii-synthesis",
+    "thm:complex-analysis-ii-complex-analysis-ii-synthesis-test"
+  ]
+}

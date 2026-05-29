@@ -1,0 +1,26 @@
+{
+  "chapter": "levy-processes",
+  "definitions": [
+    {
+      "id": "def:advanced-probability-levy-processes",
+      "term": "Levy Processes working object"
+    },
+    {
+      "id": "def:advanced-probability-levy-processes-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-probability-levy-processes-test",
+      "term": "Levy Processes coverage test",
+      "deps": [
+        "def:advanced-probability-levy-processes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-probability-levy-processes",
+    "thm:advanced-probability-levy-processes-test"
+  ]
+}

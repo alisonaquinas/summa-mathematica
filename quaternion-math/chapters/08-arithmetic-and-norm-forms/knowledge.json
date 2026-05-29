@@ -1,0 +1,26 @@
+{
+  "chapter": "arithmetic-and-norm-forms",
+  "definitions": [
+    {
+      "id": "def:quaternion-math-arithmetic-and-norm-forms",
+      "term": "Arithmetic And Norm Forms working object"
+    },
+    {
+      "id": "def:quaternion-math-arithmetic-and-norm-forms-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:quaternion-math-arithmetic-and-norm-forms-test",
+      "term": "Arithmetic And Norm Forms coverage test",
+      "deps": [
+        "def:quaternion-math-arithmetic-and-norm-forms"
+      ]
+    }
+  ],
+  "exports": [
+    "def:quaternion-math-arithmetic-and-norm-forms",
+    "thm:quaternion-math-arithmetic-and-norm-forms-test"
+  ]
+}

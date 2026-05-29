@@ -1,0 +1,26 @@
+{
+  "chapter": "deep-q-networks",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-ii-deep-q-networks",
+      "term": "Deep Q Networks working object"
+    },
+    {
+      "id": "def:reinforcement-learning-ii-deep-q-networks-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-ii-deep-q-networks-test",
+      "term": "Deep Q Networks coverage test",
+      "deps": [
+        "def:reinforcement-learning-ii-deep-q-networks"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-ii-deep-q-networks",
+    "thm:reinforcement-learning-ii-deep-q-networks-test"
+  ]
+}

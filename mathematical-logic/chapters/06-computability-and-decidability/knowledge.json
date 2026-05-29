@@ -1,0 +1,26 @@
+{
+  "chapter": "computability-and-decidability",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-computability-and-decidability",
+      "term": "Computability And Decidability working object"
+    },
+    {
+      "id": "def:mathematical-logic-computability-and-decidability-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-computability-and-decidability-test",
+      "term": "Computability And Decidability coverage test",
+      "deps": [
+        "def:mathematical-logic-computability-and-decidability"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-computability-and-decidability",
+    "thm:mathematical-logic-computability-and-decidability-test"
+  ]
+}

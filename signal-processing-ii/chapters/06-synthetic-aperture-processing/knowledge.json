@@ -1,0 +1,26 @@
+{
+  "chapter": "synthetic-aperture-processing",
+  "definitions": [
+    {
+      "id": "def:signal-processing-ii-synthetic-aperture-processing",
+      "term": "Synthetic Aperture Processing working object"
+    },
+    {
+      "id": "def:signal-processing-ii-synthetic-aperture-processing-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-ii-synthetic-aperture-processing-test",
+      "term": "Synthetic Aperture Processing coverage test",
+      "deps": [
+        "def:signal-processing-ii-synthetic-aperture-processing"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-ii-synthetic-aperture-processing",
+    "thm:signal-processing-ii-synthetic-aperture-processing-test"
+  ]
+}

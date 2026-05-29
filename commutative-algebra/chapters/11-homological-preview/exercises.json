@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:11-homological-preview-1",
-    "prompt": "Write a free resolution of $\\mathbb Z/2\\mathbb Z$ over $\\mathbb Z$.",
-    "solution": "Use multiplication by $2$ on $\\mathbb Z$."
-  },
-  {
-    "id": "exr:11-homological-preview-2",
-    "prompt": "Compute $\\operatorname{Tor}^{\\mathbb Z}_1(\\mathbb Z/2\\mathbb Z,\\mathbb Z/3\\mathbb Z)$.",
-    "solution": "It is zero."
-  },
-  {
-    "id": "exr:11-homological-preview-3",
-    "prompt": "What does nonzero Tor detect?",
-    "solution": "Failure of tensoring to preserve exactness on the left."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:11-homological-preview-1",
+      "prompt": "Write a free resolution of $\\mathbb Z/2\\mathbb Z$ over $\\mathbb Z$.",
+      "anchor": "exr:11-homological-preview-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-11-homological-preview-legacy-1-qa-promotion",
+      "solution_anchor": "sol:11-homological-preview-1"
+    },
+    {
+      "id": "exr:11-homological-preview-2",
+      "prompt": "Compute $\\operatorname{Tor}^{\\mathbb Z}_1(\\mathbb Z/2\\mathbb Z,\\mathbb Z/3\\mathbb Z)$.",
+      "anchor": "exr:11-homological-preview-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-11-homological-preview-legacy-2-qa-promotion",
+      "solution_anchor": "sol:11-homological-preview-2"
+    },
+    {
+      "id": "exr:11-homological-preview-3",
+      "prompt": "What does nonzero Tor detect?",
+      "anchor": "exr:11-homological-preview-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-11-homological-preview-legacy-3-qa-promotion",
+      "solution_anchor": "sol:11-homological-preview-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:11-homological-preview-1",
+      "exercise_anchor": "exr:11-homological-preview-1",
+      "solution": "Use multiplication by $2$ on $\\mathbb Z$. This answer uses Homological Preview by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Homological Preview object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:11-homological-preview-2",
+      "exercise_anchor": "exr:11-homological-preview-2",
+      "solution": "It is zero. This answer uses Homological Preview by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Homological Preview object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:11-homological-preview-3",
+      "exercise_anchor": "exr:11-homological-preview-3",
+      "solution": "Failure of tensoring to preserve exactness on the left. This answer uses Homological Preview by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Homological Preview object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

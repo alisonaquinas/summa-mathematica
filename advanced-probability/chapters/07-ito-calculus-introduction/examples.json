@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:ito-calculus-introduction-routing",
+      "problem": "Route a Ito Calculus Introduction task by naming the object and certificate.",
+      "setup": "Object: stochastic differentials driven by Brownian motion. Method: apply Ito's formula including the one-half second-derivative term.",
+      "steps": [
+        "Write the chapter object explicitly: stochastic differentials driven by Brownian motion.",
+        "Carry out the chapter method: apply Ito's formula including the one-half second-derivative term.",
+        "Compare against the boundary case: Ordinary chain rule misses the quadratic-variation correction."
+      ],
+      "answer": "For X_t=B_t and f(x)=x^2, Ito gives d(B_t^2)=2B_t dB_t + dt.",
+      "check": "Ordinary chain rule misses the quadratic-variation correction."
+    },
+    {
+      "id": "ex:ito-calculus-introduction-calculation",
+      "problem": "Compute or prove the core Ito Calculus Introduction certificate on a small case.",
+      "setup": "For X_t=B_t and f(x)=x^2, Ito gives d(B_t^2)=2B_t dB_t + dt.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses apply Ito's formula including the one-half second-derivative term.",
+      "check": "The boundary check is: Ordinary chain rule misses the quadratic-variation correction."
+    }
+  ]
+}

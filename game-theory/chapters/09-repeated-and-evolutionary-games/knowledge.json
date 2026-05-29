@@ -1,0 +1,26 @@
+{
+  "chapter": "repeated-and-evolutionary-games",
+  "definitions": [
+    {
+      "id": "def:game-theory-repeated-and-evolutionary-games",
+      "term": "Repeated And Evolutionary Games working object"
+    },
+    {
+      "id": "def:game-theory-repeated-and-evolutionary-games-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-repeated-and-evolutionary-games-test",
+      "term": "Repeated And Evolutionary Games coverage test",
+      "deps": [
+        "def:game-theory-repeated-and-evolutionary-games"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-repeated-and-evolutionary-games",
+    "thm:game-theory-repeated-and-evolutionary-games-test"
+  ]
+}

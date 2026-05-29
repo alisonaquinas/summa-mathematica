@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-noncompact-and-advanced-routes",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-11-noncompact-and-advanced-routes-qa-2",
+      "term": "Noncompact And Advanced Routes QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-noncompact-and-advanced-routes",
-    "thm:lie-theory-noncompact-and-advanced-routes"
+    "thm:lie-theory-noncompact-and-advanced-routes",
+    "def:lie-theory-11-noncompact-and-advanced-routes-qa-2"
   ]
 }

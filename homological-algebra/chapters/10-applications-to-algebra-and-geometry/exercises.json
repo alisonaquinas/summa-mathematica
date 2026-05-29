@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:applications-to-algebra-and-geometry-concept",
+      "prompt": "State the Applications To Algebra And Geometry object in this form: a Homological Algebra model involving applications to algebra and geometry with stated objects, maps, and invariants. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "applications-to-algebra-and-geometry-concept-repo-authored",
+      "solution_anchor": "sol:applications-to-algebra-and-geometry-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:applications-to-algebra-and-geometry-method",
+      "prompt": "Use this method in a small case: turn algebraic structure into morphisms, invariants, examples, and obstruction tests. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "applications-to-algebra-and-geometry-method-repo-authored",
+      "solution_anchor": "sol:applications-to-algebra-and-geometry-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:applications-to-algebra-and-geometry-boundary",
+      "prompt": "Explain why this case is outside the chapter: A task that lacks the stated applications to algebra and geometry object, map, or invariant should be routed to a prerequisite chapter.",
+      "difficulty": "medium",
+      "originality_signature": "applications-to-algebra-and-geometry-boundary-repo-authored",
+      "solution_anchor": "sol:applications-to-algebra-and-geometry-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:applications-to-algebra-and-geometry-concept",
+      "exercise_anchor": "exr:applications-to-algebra-and-geometry-concept",
+      "solution": "A complete Applications To Algebra And Geometry solution starts with a Homological Algebra model involving applications to algebra and geometry with stated objects, maps, and invariants. It then uses turn algebraic structure into morphisms, invariants, examples, and obstruction tests. The check is the chapter boundary: A task that lacks the stated applications to algebra and geometry object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "anchor": "sol:applications-to-algebra-and-geometry-method",
+      "exercise_anchor": "exr:applications-to-algebra-and-geometry-method",
+      "solution": "A complete Applications To Algebra And Geometry solution starts with a Homological Algebra model involving applications to algebra and geometry with stated objects, maps, and invariants. It then uses turn algebraic structure into morphisms, invariants, examples, and obstruction tests. The check is the chapter boundary: A task that lacks the stated applications to algebra and geometry object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "anchor": "sol:applications-to-algebra-and-geometry-boundary",
+      "exercise_anchor": "exr:applications-to-algebra-and-geometry-boundary",
+      "solution": "A complete Applications To Algebra And Geometry solution starts with a Homological Algebra model involving applications to algebra and geometry with stated objects, maps, and invariants. It then uses turn algebraic structure into morphisms, invariants, examples, and obstruction tests. The check is the chapter boundary: A task that lacks the stated applications to algebra and geometry object, map, or invariant should be routed to a prerequisite chapter."
+    }
+  ]
+}

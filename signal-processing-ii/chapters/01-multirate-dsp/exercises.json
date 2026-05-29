@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:multirate-dsp-concept",
+      "prompt": "State the Multirate Dsp object in this form: sample-rate changes, analysis filters, synthesis filters, and aliasing terms. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "multirate-dsp-concept-repo-authored",
+      "solution_anchor": "sol:multirate-dsp-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:multirate-dsp-method",
+      "prompt": "Use this method in a small case: polyphase-decompose the filters and check perfect-reconstruction identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "multirate-dsp-method-repo-authored",
+      "solution_anchor": "sol:multirate-dsp-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:multirate-dsp-boundary",
+      "prompt": "Explain why this case is outside the chapter: Dropping every other sample without filtering is not a valid decimator for arbitrary signals.",
+      "difficulty": "medium",
+      "originality_signature": "multirate-dsp-boundary-repo-authored",
+      "solution_anchor": "sol:multirate-dsp-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:multirate-dsp-concept",
+      "exercise_anchor": "exr:multirate-dsp-concept",
+      "solution": "A complete Multirate Dsp solution starts with sample-rate changes, analysis filters, synthesis filters, and aliasing terms. It then uses polyphase-decompose the filters and check perfect-reconstruction identities. The check is the chapter boundary: Dropping every other sample without filtering is not a valid decimator for arbitrary signals."
+    },
+    {
+      "anchor": "sol:multirate-dsp-method",
+      "exercise_anchor": "exr:multirate-dsp-method",
+      "solution": "A complete Multirate Dsp solution starts with sample-rate changes, analysis filters, synthesis filters, and aliasing terms. It then uses polyphase-decompose the filters and check perfect-reconstruction identities. The check is the chapter boundary: Dropping every other sample without filtering is not a valid decimator for arbitrary signals."
+    },
+    {
+      "anchor": "sol:multirate-dsp-boundary",
+      "exercise_anchor": "exr:multirate-dsp-boundary",
+      "solution": "A complete Multirate Dsp solution starts with sample-rate changes, analysis filters, synthesis filters, and aliasing terms. It then uses polyphase-decompose the filters and check perfect-reconstruction identities. The check is the chapter boundary: Dropping every other sample without filtering is not a valid decimator for arbitrary signals."
+    }
+  ]
+}

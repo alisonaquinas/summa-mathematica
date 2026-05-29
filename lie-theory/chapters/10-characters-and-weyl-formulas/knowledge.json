@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-characters-and-weyl-formulas",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-10-characters-and-weyl-formulas-qa-2",
+      "term": "Characters And Weyl Formulas QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-characters-and-weyl-formulas",
-    "thm:lie-theory-characters-and-weyl-formulas"
+    "thm:lie-theory-characters-and-weyl-formulas",
+    "def:lie-theory-10-characters-and-weyl-formulas-qa-2"
   ]
 }

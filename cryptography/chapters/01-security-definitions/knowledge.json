@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-security-definitions",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-01-security-definitions-qa-2",
+      "term": "Security Definitions QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-security-definitions",
-    "thm:cryptography-security-definitions"
+    "thm:cryptography-security-definitions",
+    "def:cryptography-01-security-definitions-qa-2"
   ]
 }

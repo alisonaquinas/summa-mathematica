@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:advanced-emission-tomography-concept",
+      "prompt": "State the Advanced Emission Tomography object in this form: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "advanced-emission-tomography-concept-repo-authored",
+      "solution_anchor": "sol:advanced-emission-tomography-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:advanced-emission-tomography-method",
+      "prompt": "Use this method in a small case: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "advanced-emission-tomography-method-repo-authored",
+      "solution_anchor": "sol:advanced-emission-tomography-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:advanced-emission-tomography-boundary",
+      "prompt": "Explain why this case is outside the chapter: A high PSNR image can still fail a lesion-detection task.",
+      "difficulty": "medium",
+      "originality_signature": "advanced-emission-tomography-boundary-repo-authored",
+      "solution_anchor": "sol:advanced-emission-tomography-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:advanced-emission-tomography-concept",
+      "exercise_anchor": "exr:advanced-emission-tomography-concept",
+      "solution": "A complete Advanced Emission Tomography solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+    },
+    {
+      "anchor": "sol:advanced-emission-tomography-method",
+      "exercise_anchor": "exr:advanced-emission-tomography-method",
+      "solution": "A complete Advanced Emission Tomography solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+    },
+    {
+      "anchor": "sol:advanced-emission-tomography-boundary",
+      "exercise_anchor": "exr:advanced-emission-tomography-boundary",
+      "solution": "A complete Advanced Emission Tomography solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+    }
+  ]
+}

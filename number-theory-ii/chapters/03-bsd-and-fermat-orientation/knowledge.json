@@ -1,0 +1,26 @@
+{
+  "chapter": "bsd-and-fermat-orientation",
+  "definitions": [
+    {
+      "id": "def:number-theory-ii-bsd-and-fermat-orientation",
+      "term": "Bsd And Fermat Orientation working object"
+    },
+    {
+      "id": "def:number-theory-ii-bsd-and-fermat-orientation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-ii-bsd-and-fermat-orientation-test",
+      "term": "Bsd And Fermat Orientation coverage test",
+      "deps": [
+        "def:number-theory-ii-bsd-and-fermat-orientation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:number-theory-ii-bsd-and-fermat-orientation",
+    "thm:number-theory-ii-bsd-and-fermat-orientation-test"
+  ]
+}

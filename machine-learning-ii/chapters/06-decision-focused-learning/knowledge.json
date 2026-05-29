@@ -1,0 +1,26 @@
+{
+  "chapter": "decision-focused-learning",
+  "definitions": [
+    {
+      "id": "def:machine-learning-ii-decision-focused-learning",
+      "term": "Decision Focused Learning working object"
+    },
+    {
+      "id": "def:machine-learning-ii-decision-focused-learning-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-ii-decision-focused-learning-test",
+      "term": "Decision Focused Learning coverage test",
+      "deps": [
+        "def:machine-learning-ii-decision-focused-learning"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-ii-decision-focused-learning",
+    "thm:machine-learning-ii-decision-focused-learning-test"
+  ]
+}

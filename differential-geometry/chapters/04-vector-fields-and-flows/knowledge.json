@@ -9,6 +9,11 @@
         "Frobenius"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-04-vector-fields-and-flows-qa-2",
+      "term": "Vector Fields And Flows QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-vector-fields-and-flows",
-    "thm:differential-geometry-vector-fields-and-flows"
+    "thm:differential-geometry-vector-fields-and-flows",
+    "def:differential-geometry-04-vector-fields-and-flows-qa-2"
   ]
 }

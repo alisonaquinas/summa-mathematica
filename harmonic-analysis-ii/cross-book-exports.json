@@ -1,0 +1,105 @@
+{
+  "book": "harmonic-analysis-ii",
+  "exports": [
+    {
+      "anchor": "def:harmonic-analysis-ii-wavelets-and-multiresolution",
+      "chapter": "01-wavelets-and-multiresolution",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-wavelets-and-multiresolution-test",
+      "chapter": "01-wavelets-and-multiresolution",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-ii-frames",
+      "chapter": "02-frames",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-frames-test",
+      "chapter": "02-frames",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-ii-gabor-analysis",
+      "chapter": "03-gabor-analysis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-gabor-analysis-test",
+      "chapter": "03-gabor-analysis",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-ii-time-frequency-localization",
+      "chapter": "04-time-frequency-localization",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-time-frequency-localization-test",
+      "chapter": "04-time-frequency-localization",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-ii-modulation-spaces",
+      "chapter": "05-modulation-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-modulation-spaces-test",
+      "chapter": "05-modulation-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-ii-phase-plane-methods",
+      "chapter": "06-phase-plane-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-phase-plane-methods-test",
+      "chapter": "06-phase-plane-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-ii-restriction-and-strichartz",
+      "chapter": "07-restriction-and-strichartz",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-restriction-and-strichartz-test",
+      "chapter": "07-restriction-and-strichartz",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-ii-microlocal-analysis-preview",
+      "chapter": "08-microlocal-analysis-preview",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-microlocal-analysis-preview-test",
+      "chapter": "08-microlocal-analysis-preview",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods",
+      "chapter": "09-scattering-and-probabilistic-fourier-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods-test",
+      "chapter": "09-scattering-and-probabilistic-fourier-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:harmonic-analysis-ii-harmonic-analysis-ii-synthesis",
+      "chapter": "10-harmonic-analysis-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:harmonic-analysis-ii-harmonic-analysis-ii-synthesis-test",
+      "chapter": "10-harmonic-analysis-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

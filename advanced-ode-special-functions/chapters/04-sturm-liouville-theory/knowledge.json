@@ -1,0 +1,26 @@
+{
+  "chapter": "sturm-liouville-theory",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-sturm-liouville-theory",
+      "term": "Sturm Liouville Theory working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-sturm-liouville-theory-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-sturm-liouville-theory-test",
+      "term": "Sturm Liouville Theory coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-sturm-liouville-theory"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-sturm-liouville-theory",
+    "thm:advanced-ode-special-functions-sturm-liouville-theory-test"
+  ]
+}

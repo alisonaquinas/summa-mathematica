@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:weak-convergence-routing",
+      "problem": "Route a Weak Convergence task by naming the object and certificate.",
+      "setup": "Object: a sequence of probability measures or random variables tested against bounded continuous functions. Method: prove convergence of expectations, distribution functions at continuity points, or characteristic functions.",
+      "steps": [
+        "Write the chapter object explicitly: a sequence of probability measures or random variables tested against bounded continuous functions.",
+        "Carry out the chapter method: prove convergence of expectations, distribution functions at continuity points, or characteristic functions.",
+        "Compare against the boundary case: Pointwise convergence of densities is not by itself weak convergence."
+      ],
+      "answer": "Normalized sums of iid finite-variance variables converge weakly to a normal law by the central limit theorem.",
+      "check": "Pointwise convergence of densities is not by itself weak convergence."
+    },
+    {
+      "id": "ex:weak-convergence-calculation",
+      "problem": "Compute or prove the core Weak Convergence certificate on a small case.",
+      "setup": "Normalized sums of iid finite-variance variables converge weakly to a normal law by the central limit theorem.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses prove convergence of expectations, distribution functions at continuity points, or characteristic functions.",
+      "check": "The boundary check is: Pointwise convergence of densities is not by itself weak convergence."
+    }
+  ]
+}

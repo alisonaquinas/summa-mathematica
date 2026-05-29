@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:tokenization-and-normalization-concept",
+      "prompt": "State the Tokenization And Normalization object in this form: documents, tokens, lexicons, and normalization rules. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "tokenization-and-normalization-concept-repo-authored",
+      "solution_anchor": "sol:tokenization-and-normalization-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tokenization-and-normalization-method",
+      "prompt": "Use this method in a small case: define token boundaries, apply deterministic cleanup, and record how counts change. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "tokenization-and-normalization-method-repo-authored",
+      "solution_anchor": "sol:tokenization-and-normalization-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tokenization-and-normalization-boundary",
+      "prompt": "Explain why this case is outside the chapter: A regex that works on one sentence is not a corpus preprocessing policy.",
+      "difficulty": "medium",
+      "originality_signature": "tokenization-and-normalization-boundary-repo-authored",
+      "solution_anchor": "sol:tokenization-and-normalization-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:tokenization-and-normalization-concept",
+      "exercise_anchor": "exr:tokenization-and-normalization-concept",
+      "solution": "A complete Tokenization And Normalization solution starts with documents, tokens, lexicons, and normalization rules. It then uses define token boundaries, apply deterministic cleanup, and record how counts change. The check is the chapter boundary: A regex that works on one sentence is not a corpus preprocessing policy."
+    },
+    {
+      "anchor": "sol:tokenization-and-normalization-method",
+      "exercise_anchor": "exr:tokenization-and-normalization-method",
+      "solution": "A complete Tokenization And Normalization solution starts with documents, tokens, lexicons, and normalization rules. It then uses define token boundaries, apply deterministic cleanup, and record how counts change. The check is the chapter boundary: A regex that works on one sentence is not a corpus preprocessing policy."
+    },
+    {
+      "anchor": "sol:tokenization-and-normalization-boundary",
+      "exercise_anchor": "exr:tokenization-and-normalization-boundary",
+      "solution": "A complete Tokenization And Normalization solution starts with documents, tokens, lexicons, and normalization rules. It then uses define token boundaries, apply deterministic cleanup, and record how counts change. The check is the chapter boundary: A regex that works on one sentence is not a corpus preprocessing policy."
+    }
+  ]
+}

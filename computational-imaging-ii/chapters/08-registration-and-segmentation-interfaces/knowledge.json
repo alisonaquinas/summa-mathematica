@@ -1,0 +1,26 @@
+{
+  "chapter": "registration-and-segmentation-interfaces",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-ii-registration-and-segmentation-interfaces",
+      "term": "Registration And Segmentation Interfaces working object"
+    },
+    {
+      "id": "def:computational-imaging-ii-registration-and-segmentation-interfaces-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-ii-registration-and-segmentation-interfaces-test",
+      "term": "Registration And Segmentation Interfaces coverage test",
+      "deps": [
+        "def:computational-imaging-ii-registration-and-segmentation-interfaces"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-ii-registration-and-segmentation-interfaces",
+    "thm:computational-imaging-ii-registration-and-segmentation-interfaces-test"
+  ]
+}

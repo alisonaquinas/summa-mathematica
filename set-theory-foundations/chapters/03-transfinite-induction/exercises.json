@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:transfinite-induction-concept",
+      "prompt": "State the Transfinite Induction object in this form: sets, classes, ordinals, cardinals, and axiom schemes. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "transfinite-induction-concept-repo-authored",
+      "solution_anchor": "sol:transfinite-induction-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:transfinite-induction-method",
+      "prompt": "Use this method in a small case: state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "transfinite-induction-method-repo-authored",
+      "solution_anchor": "sol:transfinite-induction-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:transfinite-induction-boundary",
+      "prompt": "Explain why this case is outside the chapter: Ordinary induction on natural numbers does not prove a statement for every ordinal.",
+      "difficulty": "medium",
+      "originality_signature": "transfinite-induction-boundary-repo-authored",
+      "solution_anchor": "sol:transfinite-induction-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:transfinite-induction-concept",
+      "exercise_anchor": "exr:transfinite-induction-concept",
+      "solution": "A complete Transfinite Induction solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    },
+    {
+      "anchor": "sol:transfinite-induction-method",
+      "exercise_anchor": "exr:transfinite-induction-method",
+      "solution": "A complete Transfinite Induction solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    },
+    {
+      "anchor": "sol:transfinite-induction-boundary",
+      "exercise_anchor": "exr:transfinite-induction-boundary",
+      "solution": "A complete Transfinite Induction solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    }
+  ]
+}

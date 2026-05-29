@@ -1,0 +1,26 @@
+{
+  "chapter": "amenable-group-actions",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-amenable-group-actions",
+      "term": "Amenable Group Actions working object"
+    },
+    {
+      "id": "def:ergodic-theory-amenable-group-actions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-amenable-group-actions-test",
+      "term": "Amenable Group Actions coverage test",
+      "deps": [
+        "def:ergodic-theory-amenable-group-actions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-amenable-group-actions",
+    "thm:ergodic-theory-amenable-group-actions-test"
+  ]
+}

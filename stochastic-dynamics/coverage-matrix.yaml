@@ -1,0 +1,112 @@
+sources:
+- key: stochastic-dynamics-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-markov-processes
+  source: stochastic-dynamics-repo-derived
+  source_note: Markov Processes closes part of the stochastic-dynamics source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-markov-processes#def:stochastic-dynamics-markov-processes
+  - 01-markov-processes#thm:stochastic-dynamics-markov-processes-test
+- id: topic-chapman-kolmogorov-and-master-equations
+  source: stochastic-dynamics-repo-derived
+  source_note: Chapman Kolmogorov And Master Equations closes part of the stochastic-dynamics
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-chapman-kolmogorov-and-master-equations#def:stochastic-dynamics-chapman-kolmogorov-and-master-equations
+  - 02-chapman-kolmogorov-and-master-equations#thm:stochastic-dynamics-chapman-kolmogorov-and-master-equations-test
+- id: topic-brownian-motion-and-gaussian-processes
+  source: stochastic-dynamics-repo-derived
+  source_note: Brownian Motion And Gaussian Processes closes part of the stochastic-dynamics
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-brownian-motion-and-gaussian-processes#def:stochastic-dynamics-brownian-motion-and-gaussian-processes
+  - 03-brownian-motion-and-gaussian-processes#thm:stochastic-dynamics-brownian-motion-and-gaussian-processes-test
+- id: topic-ito-calculus
+  source: stochastic-dynamics-repo-derived
+  source_note: Ito Calculus closes part of the stochastic-dynamics source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-ito-calculus#def:stochastic-dynamics-ito-calculus
+  - 04-ito-calculus#thm:stochastic-dynamics-ito-calculus-test
+- id: topic-stochastic-differential-equations
+  source: stochastic-dynamics-repo-derived
+  source_note: Stochastic Differential Equations closes part of the stochastic-dynamics
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-stochastic-differential-equations#def:stochastic-dynamics-stochastic-differential-equations
+  - 05-stochastic-differential-equations#thm:stochastic-dynamics-stochastic-differential-equations-test
+- id: topic-fokker-planck-equations
+  source: stochastic-dynamics-repo-derived
+  source_note: Fokker Planck Equations closes part of the stochastic-dynamics source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-fokker-planck-equations#def:stochastic-dynamics-fokker-planck-equations
+  - 06-fokker-planck-equations#thm:stochastic-dynamics-fokker-planck-equations-test
+- id: topic-langevin-dynamics
+  source: stochastic-dynamics-repo-derived
+  source_note: Langevin Dynamics closes part of the stochastic-dynamics source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-langevin-dynamics#def:stochastic-dynamics-langevin-dynamics
+  - 07-langevin-dynamics#thm:stochastic-dynamics-langevin-dynamics-test
+- id: topic-first-passage-and-renewal
+  source: stochastic-dynamics-repo-derived
+  source_note: First Passage And Renewal closes part of the stochastic-dynamics source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-first-passage-and-renewal#def:stochastic-dynamics-first-passage-and-renewal
+  - 08-first-passage-and-renewal#thm:stochastic-dynamics-first-passage-and-renewal-test
+- id: topic-filtering-and-smoothing
+  source: stochastic-dynamics-repo-derived
+  source_note: Filtering And Smoothing closes part of the stochastic-dynamics source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-filtering-and-smoothing#def:stochastic-dynamics-filtering-and-smoothing
+  - 09-filtering-and-smoothing#thm:stochastic-dynamics-filtering-and-smoothing-test
+- id: topic-sde-simulation-and-estimation
+  source: stochastic-dynamics-repo-derived
+  source_note: Sde Simulation And Estimation closes part of the stochastic-dynamics
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-sde-simulation-and-estimation#def:stochastic-dynamics-sde-simulation-and-estimation
+  - 10-sde-simulation-and-estimation#thm:stochastic-dynamics-sde-simulation-and-estimation-test
+- id: topic-stochastic-dynamics-synthesis
+  source: stochastic-dynamics-repo-derived
+  source_note: Stochastic Dynamics Synthesis closes part of the stochastic-dynamics
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-stochastic-dynamics-synthesis#def:stochastic-dynamics-stochastic-dynamics-synthesis
+  - 11-stochastic-dynamics-synthesis#thm:stochastic-dynamics-stochastic-dynamics-synthesis-test

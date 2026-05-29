@@ -1,0 +1,26 @@
+{
+  "chapter": "classification-clustering-and-recommendation",
+  "definitions": [
+    {
+      "id": "def:data-science-classification-clustering-and-recommendation",
+      "term": "Classification Clustering And Recommendation working object"
+    },
+    {
+      "id": "def:data-science-classification-clustering-and-recommendation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-classification-clustering-and-recommendation-test",
+      "term": "Classification Clustering And Recommendation coverage test",
+      "deps": [
+        "def:data-science-classification-clustering-and-recommendation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-classification-clustering-and-recommendation",
+    "thm:data-science-classification-clustering-and-recommendation-test"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:chapman-kolmogorov-and-master-equations-routing",
+      "problem": "Route a Chapman Kolmogorov And Master Equations task by naming the object and certificate.",
+      "setup": "Object: transition kernels or state probabilities evolving over time. Method: compose kernels for Chapman-Kolmogorov or balance flow rates in the master equation.",
+      "steps": [
+        "Write the chapter object explicitly: transition kernels or state probabilities evolving over time.",
+        "Carry out the chapter method: compose kernels for Chapman-Kolmogorov or balance flow rates in the master equation.",
+        "Compare against the boundary case: Adding incoming rates without subtracting outgoing rates fails conservation of total probability."
+      ],
+      "answer": "For a birth-death chain, dp_k/dt=lambda p_{k-1}+mu p_{k+1}-(lambda+mu)p_k.",
+      "check": "Adding incoming rates without subtracting outgoing rates fails conservation of total probability."
+    },
+    {
+      "id": "ex:chapman-kolmogorov-and-master-equations-calculation",
+      "problem": "Compute or prove the core Chapman Kolmogorov And Master Equations certificate on a small case.",
+      "setup": "For a birth-death chain, dp_k/dt=lambda p_{k-1}+mu p_{k+1}-(lambda+mu)p_k.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compose kernels for Chapman-Kolmogorov or balance flow rates in the master equation.",
+      "check": "The boundary check is: Adding incoming rates without subtracting outgoing rates fails conservation of total probability."
+    }
+  ]
+}

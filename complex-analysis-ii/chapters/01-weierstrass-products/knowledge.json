@@ -1,0 +1,26 @@
+{
+  "chapter": "weierstrass-products",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-ii-weierstrass-products",
+      "term": "Weierstrass Products working object"
+    },
+    {
+      "id": "def:complex-analysis-ii-weierstrass-products-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-ii-weierstrass-products-test",
+      "term": "Weierstrass Products coverage test",
+      "deps": [
+        "def:complex-analysis-ii-weierstrass-products"
+      ]
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-ii-weierstrass-products",
+    "thm:complex-analysis-ii-weierstrass-products-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "fueter-analysis",
+  "definitions": [
+    {
+      "id": "def:quaternion-math-fueter-analysis",
+      "term": "Fueter Analysis working object"
+    },
+    {
+      "id": "def:quaternion-math-fueter-analysis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:quaternion-math-fueter-analysis-test",
+      "term": "Fueter Analysis coverage test",
+      "deps": [
+        "def:quaternion-math-fueter-analysis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:quaternion-math-fueter-analysis",
+    "thm:quaternion-math-fueter-analysis-test"
+  ]
+}

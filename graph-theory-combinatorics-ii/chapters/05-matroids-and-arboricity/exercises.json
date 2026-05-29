@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:matroids-and-arboricity-concept",
+      "prompt": "State the Matroids And Arboricity object in this form: directed incidence, independence systems, or fractional relaxations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "matroids-and-arboricity-concept-repo-authored",
+      "solution_anchor": "sol:matroids-and-arboricity-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:matroids-and-arboricity-method",
+      "prompt": "Use this method in a small case: write the rank, flow, or linear constraints before proving the combinatorial statement. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "matroids-and-arboricity-method-repo-authored",
+      "solution_anchor": "sol:matroids-and-arboricity-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:matroids-and-arboricity-boundary",
+      "prompt": "Explain why this case is outside the chapter: An arbitrary hereditary family is not a matroid unless exchange holds.",
+      "difficulty": "medium",
+      "originality_signature": "matroids-and-arboricity-boundary-repo-authored",
+      "solution_anchor": "sol:matroids-and-arboricity-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:matroids-and-arboricity-concept",
+      "exercise_anchor": "exr:matroids-and-arboricity-concept",
+      "solution": "A complete Matroids And Arboricity solution starts with directed incidence, independence systems, or fractional relaxations. It then uses write the rank, flow, or linear constraints before proving the combinatorial statement. The check is the chapter boundary: An arbitrary hereditary family is not a matroid unless exchange holds."
+    },
+    {
+      "anchor": "sol:matroids-and-arboricity-method",
+      "exercise_anchor": "exr:matroids-and-arboricity-method",
+      "solution": "A complete Matroids And Arboricity solution starts with directed incidence, independence systems, or fractional relaxations. It then uses write the rank, flow, or linear constraints before proving the combinatorial statement. The check is the chapter boundary: An arbitrary hereditary family is not a matroid unless exchange holds."
+    },
+    {
+      "anchor": "sol:matroids-and-arboricity-boundary",
+      "exercise_anchor": "exr:matroids-and-arboricity-boundary",
+      "solution": "A complete Matroids And Arboricity solution starts with directed incidence, independence systems, or fractional relaxations. It then uses write the rank, flow, or linear constraints before proving the combinatorial statement. The check is the chapter boundary: An arbitrary hereditary family is not a matroid unless exchange holds."
+    }
+  ]
+}

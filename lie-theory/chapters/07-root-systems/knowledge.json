@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-root-systems",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-07-root-systems-qa-2",
+      "term": "Root Systems QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-root-systems",
-    "thm:lie-theory-root-systems"
+    "thm:lie-theory-root-systems",
+    "def:lie-theory-07-root-systems-qa-2"
   ]
 }

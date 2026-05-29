@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:3d-reconstruction-systems-concept",
+      "prompt": "State the 3d Reconstruction Systems object in this form: cameras, image observations, 3D points, and reprojection residuals. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "3d-reconstruction-systems-concept-repo-authored",
+      "solution_anchor": "sol:3d-reconstruction-systems-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:3d-reconstruction-systems-method",
+      "prompt": "Use this method in a small case: calibrate cameras, triangulate points, then minimize summed reprojection error. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "3d-reconstruction-systems-method-repo-authored",
+      "solution_anchor": "sol:3d-reconstruction-systems-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:3d-reconstruction-systems-boundary",
+      "prompt": "Explain why this case is outside the chapter: A visually aligned image pair is not a calibrated reconstruction without camera geometry.",
+      "difficulty": "medium",
+      "originality_signature": "3d-reconstruction-systems-boundary-repo-authored",
+      "solution_anchor": "sol:3d-reconstruction-systems-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:3d-reconstruction-systems-concept",
+      "exercise_anchor": "exr:3d-reconstruction-systems-concept",
+      "solution": "A complete 3d Reconstruction Systems solution starts with cameras, image observations, 3D points, and reprojection residuals. It then uses calibrate cameras, triangulate points, then minimize summed reprojection error. The check is the chapter boundary: A visually aligned image pair is not a calibrated reconstruction without camera geometry."
+    },
+    {
+      "anchor": "sol:3d-reconstruction-systems-method",
+      "exercise_anchor": "exr:3d-reconstruction-systems-method",
+      "solution": "A complete 3d Reconstruction Systems solution starts with cameras, image observations, 3D points, and reprojection residuals. It then uses calibrate cameras, triangulate points, then minimize summed reprojection error. The check is the chapter boundary: A visually aligned image pair is not a calibrated reconstruction without camera geometry."
+    },
+    {
+      "anchor": "sol:3d-reconstruction-systems-boundary",
+      "exercise_anchor": "exr:3d-reconstruction-systems-boundary",
+      "solution": "A complete 3d Reconstruction Systems solution starts with cameras, image observations, 3D points, and reprojection residuals. It then uses calibrate cameras, triangulate points, then minimize summed reprojection error. The check is the chapter boundary: A visually aligned image pair is not a calibrated reconstruction without camera geometry."
+    }
+  ]
+}

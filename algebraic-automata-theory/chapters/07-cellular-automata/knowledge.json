@@ -1,0 +1,26 @@
+{
+  "chapter": "cellular-automata",
+  "definitions": [
+    {
+      "id": "def:algebraic-automata-theory-cellular-automata",
+      "term": "Cellular Automata working object"
+    },
+    {
+      "id": "def:algebraic-automata-theory-cellular-automata-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-automata-theory-cellular-automata-test",
+      "term": "Cellular Automata coverage test",
+      "deps": [
+        "def:algebraic-automata-theory-cellular-automata"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-automata-theory-cellular-automata",
+    "thm:algebraic-automata-theory-cellular-automata-test"
+  ]
+}

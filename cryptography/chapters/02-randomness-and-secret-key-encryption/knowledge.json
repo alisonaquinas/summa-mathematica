@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-randomness-and-secret-key-encryption",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-02-randomness-and-secret-key-encryption-qa-2",
+      "term": "Randomness And Secret Key Encryption QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-randomness-and-secret-key-encryption",
-    "thm:cryptography-randomness-and-secret-key-encryption"
+    "thm:cryptography-randomness-and-secret-key-encryption",
+    "def:cryptography-02-randomness-and-secret-key-encryption-qa-2"
   ]
 }

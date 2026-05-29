@@ -1,0 +1,26 @@
+{
+  "chapter": "sequence-labeling",
+  "definitions": [
+    {
+      "id": "def:machine-learning-ii-sequence-labeling",
+      "term": "Sequence Labeling working object"
+    },
+    {
+      "id": "def:machine-learning-ii-sequence-labeling-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-ii-sequence-labeling-test",
+      "term": "Sequence Labeling coverage test",
+      "deps": [
+        "def:machine-learning-ii-sequence-labeling"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-ii-sequence-labeling",
+    "thm:machine-learning-ii-sequence-labeling-test"
+  ]
+}

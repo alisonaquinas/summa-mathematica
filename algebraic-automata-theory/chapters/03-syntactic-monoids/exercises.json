@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:syntactic-monoids-concept",
+      "prompt": "State the Syntactic Monoids object in this form: a language, automaton, transition monoid, or profinite approximation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "syntactic-monoids-concept-repo-authored",
+      "solution_anchor": "sol:syntactic-monoids-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:syntactic-monoids-method",
+      "prompt": "Use this method in a small case: build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "syntactic-monoids-method-repo-authored",
+      "solution_anchor": "sol:syntactic-monoids-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:syntactic-monoids-boundary",
+      "prompt": "Explain why this case is outside the chapter: A finite sample of accepted strings does not determine the regular language.",
+      "difficulty": "medium",
+      "originality_signature": "syntactic-monoids-boundary-repo-authored",
+      "solution_anchor": "sol:syntactic-monoids-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:syntactic-monoids-concept",
+      "exercise_anchor": "exr:syntactic-monoids-concept",
+      "solution": "A complete Syntactic Monoids solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:syntactic-monoids-method",
+      "exercise_anchor": "exr:syntactic-monoids-method",
+      "solution": "A complete Syntactic Monoids solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:syntactic-monoids-boundary",
+      "exercise_anchor": "exr:syntactic-monoids-boundary",
+      "solution": "A complete Syntactic Monoids solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    }
+  ]
+}

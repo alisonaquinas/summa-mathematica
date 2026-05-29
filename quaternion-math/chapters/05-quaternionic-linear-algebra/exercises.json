@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:quaternionic-linear-algebra-concept",
+      "prompt": "State the Quaternionic Linear Algebra object in this form: a Quaternion Math model involving quaternionic linear algebra with stated objects, maps, and invariants. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "quaternionic-linear-algebra-concept-repo-authored",
+      "solution_anchor": "sol:quaternionic-linear-algebra-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quaternionic-linear-algebra-method",
+      "prompt": "Use this method in a small case: name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in quaternion math. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "quaternionic-linear-algebra-method-repo-authored",
+      "solution_anchor": "sol:quaternionic-linear-algebra-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quaternionic-linear-algebra-boundary",
+      "prompt": "Explain why this case is outside the chapter: A task that lacks the stated quaternionic linear algebra object, map, or invariant should be routed to a prerequisite chapter.",
+      "difficulty": "medium",
+      "originality_signature": "quaternionic-linear-algebra-boundary-repo-authored",
+      "solution_anchor": "sol:quaternionic-linear-algebra-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:quaternionic-linear-algebra-concept",
+      "exercise_anchor": "exr:quaternionic-linear-algebra-concept",
+      "solution": "A complete Quaternionic Linear Algebra solution starts with a Quaternion Math model involving quaternionic linear algebra with stated objects, maps, and invariants. It then uses name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in quaternion math. The check is the chapter boundary: A task that lacks the stated quaternionic linear algebra object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "anchor": "sol:quaternionic-linear-algebra-method",
+      "exercise_anchor": "exr:quaternionic-linear-algebra-method",
+      "solution": "A complete Quaternionic Linear Algebra solution starts with a Quaternion Math model involving quaternionic linear algebra with stated objects, maps, and invariants. It then uses name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in quaternion math. The check is the chapter boundary: A task that lacks the stated quaternionic linear algebra object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "anchor": "sol:quaternionic-linear-algebra-boundary",
+      "exercise_anchor": "exr:quaternionic-linear-algebra-boundary",
+      "solution": "A complete Quaternionic Linear Algebra solution starts with a Quaternion Math model involving quaternionic linear algebra with stated objects, maps, and invariants. It then uses name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in quaternion math. The check is the chapter boundary: A task that lacks the stated quaternionic linear algebra object, map, or invariant should be routed to a prerequisite chapter."
+    }
+  ]
+}

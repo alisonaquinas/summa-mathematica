@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:semidefinite-programming-routing",
+      "problem": "Route a Semidefinite Programming task by naming the object and certificate.",
+      "setup": "Object: cone constraints, uncertainty sets, or variational inequality maps. Method: write primal feasibility, dual cone conditions, and KKT or probability constraints.",
+      "steps": [
+        "Write the chapter object explicitly: cone constraints, uncertainty sets, or variational inequality maps.",
+        "Carry out the chapter method: write primal feasibility, dual cone conditions, and KKT or probability constraints.",
+        "Compare against the boundary case: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+      ],
+      "answer": "An SDP constraint X positive semidefinite means v^T X v >= 0 for every vector v; a 2x2 case reduces to nonnegative diagonal entries and determinant.",
+      "check": "Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    },
+    {
+      "id": "ex:semidefinite-programming-calculation",
+      "problem": "Compute or prove the core Semidefinite Programming certificate on a small case.",
+      "setup": "An SDP constraint X positive semidefinite means v^T X v >= 0 for every vector v; a 2x2 case reduces to nonnegative diagonal entries and determinant.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write primal feasibility, dual cone conditions, and KKT or probability constraints.",
+      "check": "The boundary check is: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    }
+  ]
+}

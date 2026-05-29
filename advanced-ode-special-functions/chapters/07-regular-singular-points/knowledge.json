@@ -1,0 +1,26 @@
+{
+  "chapter": "regular-singular-points",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-regular-singular-points",
+      "term": "Regular Singular Points working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-regular-singular-points-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-regular-singular-points-test",
+      "term": "Regular Singular Points coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-regular-singular-points"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-regular-singular-points",
+    "thm:advanced-ode-special-functions-regular-singular-points-test"
+  ]
+}

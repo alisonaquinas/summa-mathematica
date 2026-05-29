@@ -1,0 +1,74 @@
+{
+  "slug": "advanced-ode-special-functions",
+  "title": "Advanced ODE And Special Functions",
+  "version": "1.0.0",
+  "scope_statement": "P1 partial family beyond elementary differential equations.",
+  "prerequisites": [
+    "differential-equations",
+    "real-analysis"
+  ],
+  "sources": [
+    "advanced-ode-special-functions-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-existence-and-continuation",
+      "title": "Existence And Continuation",
+      "status": "tested"
+    },
+    {
+      "id": "02-linear-systems-and-fundamental-matrices",
+      "title": "Linear Systems And Fundamental Matrices",
+      "status": "tested"
+    },
+    {
+      "id": "03-sturm-comparison",
+      "title": "Sturm Comparison",
+      "status": "tested"
+    },
+    {
+      "id": "04-sturm-liouville-theory",
+      "title": "Sturm Liouville Theory",
+      "status": "tested"
+    },
+    {
+      "id": "05-green-functions-for-odes",
+      "title": "Green Functions For Odes",
+      "status": "tested"
+    },
+    {
+      "id": "06-floquet-theory",
+      "title": "Floquet Theory",
+      "status": "tested"
+    },
+    {
+      "id": "07-regular-singular-points",
+      "title": "Regular Singular Points",
+      "status": "tested"
+    },
+    {
+      "id": "08-legendre-and-bessel-functions",
+      "title": "Legendre And Bessel Functions",
+      "status": "tested"
+    },
+    {
+      "id": "09-hermite-laguerre-and-hypergeometric-functions",
+      "title": "Hermite Laguerre And Hypergeometric Functions",
+      "status": "tested"
+    },
+    {
+      "id": "10-advanced-ode-synthesis",
+      "title": "Advanced Ode Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Advanced ODE And Special Functions closes the source coverage gap recorded for advanced-ode-special-functions."
+}

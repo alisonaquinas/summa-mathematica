@@ -1,0 +1,26 @@
+{
+  "chapter": "harmonic-maps",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-ii-harmonic-maps",
+      "term": "Harmonic Maps working object"
+    },
+    {
+      "id": "def:differential-geometry-ii-harmonic-maps-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-ii-harmonic-maps-test",
+      "term": "Harmonic Maps coverage test",
+      "deps": [
+        "def:differential-geometry-ii-harmonic-maps"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-ii-harmonic-maps",
+    "thm:differential-geometry-ii-harmonic-maps-test"
+  ]
+}

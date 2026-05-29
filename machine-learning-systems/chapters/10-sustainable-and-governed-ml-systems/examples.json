@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:sustainable-and-governed-ml-systems-routing",
+      "problem": "Route a Sustainable And Governed Ml Systems task by naming the object and certificate.",
+      "setup": "Object: a model artifact, serving endpoint, release policy, and operational budget. Method: canary the artifact, measure latency and error budgets, document approval, and define rollback triggers.",
+      "steps": [
+        "Write the chapter object explicitly: a model artifact, serving endpoint, release policy, and operational budget.",
+        "Carry out the chapter method: canary the artifact, measure latency and error budgets, document approval, and define rollback triggers.",
+        "Compare against the boundary case: A serialized model file is not a governed deployment."
+      ],
+      "answer": "A canary release sends 5 percent of traffic to the new model while comparing latency, error rate, and prediction mix to the old model.",
+      "check": "A serialized model file is not a governed deployment."
+    },
+    {
+      "id": "ex:sustainable-and-governed-ml-systems-calculation",
+      "problem": "Compute or prove the core Sustainable And Governed Ml Systems certificate on a small case.",
+      "setup": "A canary release sends 5 percent of traffic to the new model while comparing latency, error rate, and prediction mix to the old model.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses canary the artifact, measure latency and error budgets, document approval, and define rollback triggers.",
+      "check": "The boundary check is: A serialized model file is not a governed deployment."
+    }
+  ]
+}

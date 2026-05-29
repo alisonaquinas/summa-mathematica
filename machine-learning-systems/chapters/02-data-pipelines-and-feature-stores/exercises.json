@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:data-pipelines-and-feature-stores-concept",
+      "prompt": "State the Data Pipelines And Feature Stores object in this form: versioned training data, feature definitions, freshness rules, and point-in-time joins. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "data-pipelines-and-feature-stores-concept-repo-authored",
+      "solution_anchor": "sol:data-pipelines-and-feature-stores-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:data-pipelines-and-feature-stores-method",
+      "prompt": "Use this method in a small case: trace raw data to online and offline feature values, then test leakage, freshness, and serving parity. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "data-pipelines-and-feature-stores-method-repo-authored",
+      "solution_anchor": "sol:data-pipelines-and-feature-stores-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:data-pipelines-and-feature-stores-boundary",
+      "prompt": "Explain why this case is outside the chapter: Joining with future transactions creates label leakage even if the feature code runs successfully.",
+      "difficulty": "medium",
+      "originality_signature": "data-pipelines-and-feature-stores-boundary-repo-authored",
+      "solution_anchor": "sol:data-pipelines-and-feature-stores-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:data-pipelines-and-feature-stores-concept",
+      "exercise_anchor": "exr:data-pipelines-and-feature-stores-concept",
+      "solution": "A complete Data Pipelines And Feature Stores solution starts with versioned training data, feature definitions, freshness rules, and point-in-time joins. It then uses trace raw data to online and offline feature values, then test leakage, freshness, and serving parity. The check is the chapter boundary: Joining with future transactions creates label leakage even if the feature code runs successfully."
+    },
+    {
+      "anchor": "sol:data-pipelines-and-feature-stores-method",
+      "exercise_anchor": "exr:data-pipelines-and-feature-stores-method",
+      "solution": "A complete Data Pipelines And Feature Stores solution starts with versioned training data, feature definitions, freshness rules, and point-in-time joins. It then uses trace raw data to online and offline feature values, then test leakage, freshness, and serving parity. The check is the chapter boundary: Joining with future transactions creates label leakage even if the feature code runs successfully."
+    },
+    {
+      "anchor": "sol:data-pipelines-and-feature-stores-boundary",
+      "exercise_anchor": "exr:data-pipelines-and-feature-stores-boundary",
+      "solution": "A complete Data Pipelines And Feature Stores solution starts with versioned training data, feature definitions, freshness rules, and point-in-time joins. It then uses trace raw data to online and offline feature values, then test leakage, freshness, and serving parity. The check is the chapter boundary: Joining with future transactions creates label leakage even if the feature code runs successfully."
+    }
+  ]
+}

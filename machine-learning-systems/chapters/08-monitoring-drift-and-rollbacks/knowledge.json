@@ -1,0 +1,26 @@
+{
+  "chapter": "monitoring-drift-and-rollbacks",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-monitoring-drift-and-rollbacks",
+      "term": "Monitoring Drift And Rollbacks working object"
+    },
+    {
+      "id": "def:machine-learning-systems-monitoring-drift-and-rollbacks-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-monitoring-drift-and-rollbacks-test",
+      "term": "Monitoring Drift And Rollbacks coverage test",
+      "deps": [
+        "def:machine-learning-systems-monitoring-drift-and-rollbacks"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-monitoring-drift-and-rollbacks",
+    "thm:machine-learning-systems-monitoring-drift-and-rollbacks-test"
+  ]
+}

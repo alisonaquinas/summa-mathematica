@@ -1,0 +1,26 @@
+{
+  "chapter": "chapman-kolmogorov-and-master-equations",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-chapman-kolmogorov-and-master-equations",
+      "term": "Chapman Kolmogorov And Master Equations working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-chapman-kolmogorov-and-master-equations-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-chapman-kolmogorov-and-master-equations-test",
+      "term": "Chapman Kolmogorov And Master Equations coverage test",
+      "deps": [
+        "def:stochastic-dynamics-chapman-kolmogorov-and-master-equations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-chapman-kolmogorov-and-master-equations",
+    "thm:stochastic-dynamics-chapman-kolmogorov-and-master-equations-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "trigonometric-graphs",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-trigonometric-graphs",
+      "term": "Trigonometric Graphs working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-trigonometric-graphs-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-trigonometric-graphs-test",
+      "term": "Trigonometric Graphs coverage test",
+      "deps": [
+        "def:geometry-trigonometry-trigonometric-graphs"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-trigonometric-graphs",
+    "thm:geometry-trigonometry-trigonometric-graphs-test"
+  ]
+}

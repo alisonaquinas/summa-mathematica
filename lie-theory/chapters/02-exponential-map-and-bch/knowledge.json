@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-exponential-map-and-bch",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-02-exponential-map-and-bch-qa-2",
+      "term": "Exponential Map And BCH QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-exponential-map-and-bch",
-    "thm:lie-theory-exponential-map-and-bch"
+    "thm:lie-theory-exponential-map-and-bch",
+    "def:lie-theory-02-exponential-map-and-bch-qa-2"
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:poincare-duality-routing",
+      "problem": "Route a Poincare Duality task by naming the object and certificate.",
+      "setup": "Object: paired homology and cohomology groups of an oriented closed manifold. Method: cap with the fundamental class and check orientability and boundary hypotheses.",
+      "steps": [
+        "Write the chapter object explicitly: paired homology and cohomology groups of an oriented closed manifold.",
+        "Carry out the chapter method: cap with the fundamental class and check orientability and boundary hypotheses.",
+        "Compare against the boundary case: A nonorientable or noncompact space needs modified duality statements."
+      ],
+      "answer": "An oriented closed surface has H^1 paired with H_1 through its fundamental class.",
+      "check": "A nonorientable or noncompact space needs modified duality statements."
+    },
+    {
+      "id": "ex:poincare-duality-calculation",
+      "problem": "Compute or prove the core Poincare Duality certificate on a small case.",
+      "setup": "An oriented closed surface has H^1 paired with H_1 through its fundamental class.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses cap with the fundamental class and check orientability and boundary hypotheses.",
+      "check": "The boundary check is: A nonorientable or noncompact space needs modified duality statements."
+    }
+  ]
+}

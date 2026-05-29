@@ -1,0 +1,26 @@
+{
+  "chapter": "quaternionic-linear-algebra",
+  "definitions": [
+    {
+      "id": "def:quaternion-math-quaternionic-linear-algebra",
+      "term": "Quaternionic Linear Algebra working object"
+    },
+    {
+      "id": "def:quaternion-math-quaternionic-linear-algebra-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:quaternion-math-quaternionic-linear-algebra-test",
+      "term": "Quaternionic Linear Algebra coverage test",
+      "deps": [
+        "def:quaternion-math-quaternionic-linear-algebra"
+      ]
+    }
+  ],
+  "exports": [
+    "def:quaternion-math-quaternionic-linear-algebra",
+    "thm:quaternion-math-quaternionic-linear-algebra-test"
+  ]
+}

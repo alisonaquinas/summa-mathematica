@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:ranking-and-recommendation-concept",
+      "prompt": "State the Ranking And Recommendation object in this form: items, users, scores, exposure constraints, and ranking metrics. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "ranking-and-recommendation-concept-repo-authored",
+      "solution_anchor": "sol:ranking-and-recommendation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ranking-and-recommendation-method",
+      "prompt": "Use this method in a small case: learn a scoring function, sort candidates, and evaluate with NDCG, MAP, or counterfactual exposure-aware metrics. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "ranking-and-recommendation-method-repo-authored",
+      "solution_anchor": "sol:ranking-and-recommendation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ranking-and-recommendation-boundary",
+      "prompt": "Explain why this case is outside the chapter: Classification accuracy on clicked/not-clicked labels does not evaluate ranking quality.",
+      "difficulty": "medium",
+      "originality_signature": "ranking-and-recommendation-boundary-repo-authored",
+      "solution_anchor": "sol:ranking-and-recommendation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ranking-and-recommendation-concept",
+      "exercise_anchor": "exr:ranking-and-recommendation-concept",
+      "solution": "A complete Ranking And Recommendation solution starts with items, users, scores, exposure constraints, and ranking metrics. It then uses learn a scoring function, sort candidates, and evaluate with NDCG, MAP, or counterfactual exposure-aware metrics. The check is the chapter boundary: Classification accuracy on clicked/not-clicked labels does not evaluate ranking quality."
+    },
+    {
+      "anchor": "sol:ranking-and-recommendation-method",
+      "exercise_anchor": "exr:ranking-and-recommendation-method",
+      "solution": "A complete Ranking And Recommendation solution starts with items, users, scores, exposure constraints, and ranking metrics. It then uses learn a scoring function, sort candidates, and evaluate with NDCG, MAP, or counterfactual exposure-aware metrics. The check is the chapter boundary: Classification accuracy on clicked/not-clicked labels does not evaluate ranking quality."
+    },
+    {
+      "anchor": "sol:ranking-and-recommendation-boundary",
+      "exercise_anchor": "exr:ranking-and-recommendation-boundary",
+      "solution": "A complete Ranking And Recommendation solution starts with items, users, scores, exposure constraints, and ranking metrics. It then uses learn a scoring function, sort candidates, and evaluate with NDCG, MAP, or counterfactual exposure-aware metrics. The check is the chapter boundary: Classification accuracy on clicked/not-clicked labels does not evaluate ranking quality."
+    }
+  ]
+}

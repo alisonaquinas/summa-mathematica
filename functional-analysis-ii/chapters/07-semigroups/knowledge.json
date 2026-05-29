@@ -1,0 +1,26 @@
+{
+  "chapter": "semigroups",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-ii-semigroups",
+      "term": "Semigroups working object"
+    },
+    {
+      "id": "def:functional-analysis-ii-semigroups-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-ii-semigroups-test",
+      "term": "Semigroups coverage test",
+      "deps": [
+        "def:functional-analysis-ii-semigroups"
+      ]
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-ii-semigroups",
+    "thm:functional-analysis-ii-semigroups-test"
+  ]
+}

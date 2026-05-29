@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:characters-concept",
+      "prompt": "State the Characters object in this form: group actions by linear maps and their characters. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "characters-concept-repo-authored",
+      "solution_anchor": "sol:characters-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:characters-method",
+      "prompt": "Use this method in a small case: compute traces, decompose by irreducibles, and use orthogonality or induction formulas. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "characters-method-repo-authored",
+      "solution_anchor": "sol:characters-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:characters-boundary",
+      "prompt": "Explain why this case is outside the chapter: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity.",
+      "difficulty": "medium",
+      "originality_signature": "characters-boundary-repo-authored",
+      "solution_anchor": "sol:characters-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:characters-concept",
+      "exercise_anchor": "exr:characters-concept",
+      "solution": "A complete Characters solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:characters-method",
+      "exercise_anchor": "exr:characters-method",
+      "solution": "A complete Characters solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:characters-boundary",
+      "exercise_anchor": "exr:characters-boundary",
+      "solution": "A complete Characters solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    }
+  ]
+}

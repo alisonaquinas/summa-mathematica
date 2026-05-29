@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:measure-preserving-systems-concept",
+      "prompt": "State the Measure Preserving Systems object in this form: a probability space (X, Sigma, mu) with a measurable map T satisfying mu(T^{-1}A)=mu(A). Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "measure-preserving-systems-concept-repo-authored",
+      "solution_anchor": "sol:measure-preserving-systems-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:measure-preserving-systems-method",
+      "prompt": "Use this method in a small case: check invariance on a generating algebra, then extend to Sigma. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "measure-preserving-systems-method-repo-authored",
+      "solution_anchor": "sol:measure-preserving-systems-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:measure-preserving-systems-boundary",
+      "prompt": "Explain why this case is outside the chapter: The map x -> x/2 on [0,1) is measurable but not measure-preserving; the preimage of [0,1/2) has full length.",
+      "difficulty": "medium",
+      "originality_signature": "measure-preserving-systems-boundary-repo-authored",
+      "solution_anchor": "sol:measure-preserving-systems-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:measure-preserving-systems-concept",
+      "exercise_anchor": "exr:measure-preserving-systems-concept",
+      "solution": "A complete Measure Preserving Systems solution starts with a probability space (X, Sigma, mu) with a measurable map T satisfying mu(T^{-1}A)=mu(A). It then uses check invariance on a generating algebra, then extend to Sigma. The check is the chapter boundary: The map x -> x/2 on [0,1) is measurable but not measure-preserving; the preimage of [0,1/2) has full length."
+    },
+    {
+      "anchor": "sol:measure-preserving-systems-method",
+      "exercise_anchor": "exr:measure-preserving-systems-method",
+      "solution": "A complete Measure Preserving Systems solution starts with a probability space (X, Sigma, mu) with a measurable map T satisfying mu(T^{-1}A)=mu(A). It then uses check invariance on a generating algebra, then extend to Sigma. The check is the chapter boundary: The map x -> x/2 on [0,1) is measurable but not measure-preserving; the preimage of [0,1/2) has full length."
+    },
+    {
+      "anchor": "sol:measure-preserving-systems-boundary",
+      "exercise_anchor": "exr:measure-preserving-systems-boundary",
+      "solution": "A complete Measure Preserving Systems solution starts with a probability space (X, Sigma, mu) with a measurable map T satisfying mu(T^{-1}A)=mu(A). It then uses check invariance on a generating algebra, then extend to Sigma. The check is the chapter boundary: The map x -> x/2 on [0,1) is measurable but not measure-preserving; the preimage of [0,1/2) has full length."
+    }
+  ]
+}

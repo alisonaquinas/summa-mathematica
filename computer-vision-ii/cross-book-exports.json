@@ -1,0 +1,95 @@
+{
+  "book": "computer-vision-ii",
+  "exports": [
+    {
+      "anchor": "def:computer-vision-ii-photogrammetry-workflow",
+      "chapter": "01-photogrammetry-workflow",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-ii-photogrammetry-workflow-test",
+      "chapter": "01-photogrammetry-workflow",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-ii-bundle-adjustment-at-depth",
+      "chapter": "02-bundle-adjustment-at-depth",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-ii-bundle-adjustment-at-depth-test",
+      "chapter": "02-bundle-adjustment-at-depth",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-ii-multi-view-stereo",
+      "chapter": "03-multi-view-stereo",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-ii-multi-view-stereo-test",
+      "chapter": "03-multi-view-stereo",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-ii-image-based-rendering",
+      "chapter": "04-image-based-rendering",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-ii-image-based-rendering-test",
+      "chapter": "04-image-based-rendering",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-ii-neural-rendering",
+      "chapter": "05-neural-rendering",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-ii-neural-rendering-test",
+      "chapter": "05-neural-rendering",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-ii-radiance-fields",
+      "chapter": "06-radiance-fields",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-ii-radiance-fields-test",
+      "chapter": "06-radiance-fields",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-ii-view-synthesis-evaluation",
+      "chapter": "07-view-synthesis-evaluation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-ii-view-synthesis-evaluation-test",
+      "chapter": "07-view-synthesis-evaluation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-ii-3d-reconstruction-systems",
+      "chapter": "08-3d-reconstruction-systems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-ii-3d-reconstruction-systems-test",
+      "chapter": "08-3d-reconstruction-systems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computer-vision-ii-computer-vision-ii-synthesis",
+      "chapter": "09-computer-vision-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computer-vision-ii-computer-vision-ii-synthesis-test",
+      "chapter": "09-computer-vision-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

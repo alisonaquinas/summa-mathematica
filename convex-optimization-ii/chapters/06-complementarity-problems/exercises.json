@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:complementarity-problems-concept",
+      "prompt": "State the Complementarity Problems object in this form: cone constraints, uncertainty sets, or variational inequality maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "complementarity-problems-concept-repo-authored",
+      "solution_anchor": "sol:complementarity-problems-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:complementarity-problems-method",
+      "prompt": "Use this method in a small case: write primal feasibility, dual cone conditions, and KKT or probability constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "complementarity-problems-method-repo-authored",
+      "solution_anchor": "sol:complementarity-problems-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:complementarity-problems-boundary",
+      "prompt": "Explain why this case is outside the chapter: Elementwise nonnegative entries do not imply a matrix is positive semidefinite.",
+      "difficulty": "medium",
+      "originality_signature": "complementarity-problems-boundary-repo-authored",
+      "solution_anchor": "sol:complementarity-problems-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:complementarity-problems-concept",
+      "exercise_anchor": "exr:complementarity-problems-concept",
+      "solution": "A complete Complementarity Problems solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    },
+    {
+      "anchor": "sol:complementarity-problems-method",
+      "exercise_anchor": "exr:complementarity-problems-method",
+      "solution": "A complete Complementarity Problems solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    },
+    {
+      "anchor": "sol:complementarity-problems-boundary",
+      "exercise_anchor": "exr:complementarity-problems-boundary",
+      "solution": "A complete Complementarity Problems solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    }
+  ]
+}

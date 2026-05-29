@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:stochastic-differential-equations-routing",
+      "problem": "Route a Stochastic Differential Equations task by naming the object and certificate.",
+      "setup": "Object: a stochastic process model for stochastic differential equations with states, transition law, noise, and filtration. Method: write the transition, generator, SDE, or update equation and verify probabilities or moments.",
+      "steps": [
+        "Write the chapter object explicitly: a stochastic process model for stochastic differential equations with states, transition law, noise, and filtration.",
+        "Carry out the chapter method: write the transition, generator, SDE, or update equation and verify probabilities or moments.",
+        "Compare against the boundary case: A deterministic trajectory with noise added afterward is not a stochastic-dynamics model until the law of the noise is part of the object."
+      ],
+      "answer": "A two-state continuous-time chain is checked by writing incoming and outgoing rates in the master equation.",
+      "check": "A deterministic trajectory with noise added afterward is not a stochastic-dynamics model until the law of the noise is part of the object."
+    },
+    {
+      "id": "ex:stochastic-differential-equations-calculation",
+      "problem": "Compute or prove the core Stochastic Differential Equations certificate on a small case.",
+      "setup": "A two-state continuous-time chain is checked by writing incoming and outgoing rates in the master equation.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write the transition, generator, SDE, or update equation and verify probabilities or moments.",
+      "check": "The boundary check is: A deterministic trajectory with noise added afterward is not a stochastic-dynamics model until the law of the noise is part of the object."
+    }
+  ]
+}

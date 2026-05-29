@@ -1,0 +1,74 @@
+{
+  "slug": "game-theory",
+  "title": "Game Theory",
+  "version": "1.0.0",
+  "scope_statement": "P0 missing direct book for strategic, extensive, cooperative, and mechanism-design lanes.",
+  "prerequisites": [
+    "probability-statistics",
+    "linear-algebra"
+  ],
+  "sources": [
+    "game-theory-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-strategic-form-games",
+      "title": "Strategic Form Games",
+      "status": "tested"
+    },
+    {
+      "id": "02-dominance-and-best-responses",
+      "title": "Dominance And Best Responses",
+      "status": "tested"
+    },
+    {
+      "id": "03-mixed-strategy-equilibrium",
+      "title": "Mixed Strategy Equilibrium",
+      "status": "tested"
+    },
+    {
+      "id": "04-extensive-form-games",
+      "title": "Extensive Form Games",
+      "status": "tested"
+    },
+    {
+      "id": "05-bargaining-and-cooperative-games",
+      "title": "Bargaining And Cooperative Games",
+      "status": "tested"
+    },
+    {
+      "id": "06-shapley-value",
+      "title": "Shapley Value",
+      "status": "tested"
+    },
+    {
+      "id": "07-bayesian-games",
+      "title": "Bayesian Games",
+      "status": "tested"
+    },
+    {
+      "id": "08-auctions-and-mechanism-design",
+      "title": "Auctions And Mechanism Design",
+      "status": "tested"
+    },
+    {
+      "id": "09-repeated-and-evolutionary-games",
+      "title": "Repeated And Evolutionary Games",
+      "status": "tested"
+    },
+    {
+      "id": "10-game-theory-synthesis",
+      "title": "Game Theory Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Game Theory closes the source coverage gap recorded for game-theory."
+}

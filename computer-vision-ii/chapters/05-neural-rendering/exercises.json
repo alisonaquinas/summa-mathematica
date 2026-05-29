@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:neural-rendering-concept",
+      "prompt": "State the Neural Rendering object in this form: rays, scene radiance, visibility, and image formation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "neural-rendering-concept-repo-authored",
+      "solution_anchor": "sol:neural-rendering-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:neural-rendering-method",
+      "prompt": "Use this method in a small case: integrate color and density along camera rays and validate synthesized views. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "neural-rendering-method-repo-authored",
+      "solution_anchor": "sol:neural-rendering-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:neural-rendering-boundary",
+      "prompt": "Explain why this case is outside the chapter: A 2D texture warp is not a volumetric rendering model.",
+      "difficulty": "medium",
+      "originality_signature": "neural-rendering-boundary-repo-authored",
+      "solution_anchor": "sol:neural-rendering-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:neural-rendering-concept",
+      "exercise_anchor": "exr:neural-rendering-concept",
+      "solution": "A complete Neural Rendering solution starts with rays, scene radiance, visibility, and image formation. It then uses integrate color and density along camera rays and validate synthesized views. The check is the chapter boundary: A 2D texture warp is not a volumetric rendering model."
+    },
+    {
+      "anchor": "sol:neural-rendering-method",
+      "exercise_anchor": "exr:neural-rendering-method",
+      "solution": "A complete Neural Rendering solution starts with rays, scene radiance, visibility, and image formation. It then uses integrate color and density along camera rays and validate synthesized views. The check is the chapter boundary: A 2D texture warp is not a volumetric rendering model."
+    },
+    {
+      "anchor": "sol:neural-rendering-boundary",
+      "exercise_anchor": "exr:neural-rendering-boundary",
+      "solution": "A complete Neural Rendering solution starts with rays, scene radiance, visibility, and image formation. It then uses integrate color and density along camera rays and validate synthesized views. The check is the chapter boundary: A 2D texture warp is not a volumetric rendering model."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:tagging-concept",
+      "prompt": "State the Tagging object in this form: linguistic labels, features, parse states, or semantic roles. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "tagging-concept-repo-authored",
+      "solution_anchor": "sol:tagging-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tagging-method",
+      "prompt": "Use this method in a small case: construct features or grammar rules, decode the best label structure, and evaluate against annotated data. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "tagging-method-repo-authored",
+      "solution_anchor": "sol:tagging-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tagging-boundary",
+      "prompt": "Explain why this case is outside the chapter: High document accuracy does not prove named-entity spans are correct.",
+      "difficulty": "medium",
+      "originality_signature": "tagging-boundary-repo-authored",
+      "solution_anchor": "sol:tagging-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:tagging-concept",
+      "exercise_anchor": "exr:tagging-concept",
+      "solution": "A complete Tagging solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+    },
+    {
+      "anchor": "sol:tagging-method",
+      "exercise_anchor": "exr:tagging-method",
+      "solution": "A complete Tagging solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+    },
+    {
+      "anchor": "sol:tagging-boundary",
+      "exercise_anchor": "exr:tagging-boundary",
+      "solution": "A complete Tagging solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+    }
+  ]
+}

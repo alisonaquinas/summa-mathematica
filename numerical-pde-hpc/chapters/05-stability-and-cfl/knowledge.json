@@ -1,0 +1,26 @@
+{
+  "chapter": "stability-and-cfl",
+  "definitions": [
+    {
+      "id": "def:numerical-pde-hpc-stability-and-cfl",
+      "term": "Stability And Cfl working object"
+    },
+    {
+      "id": "def:numerical-pde-hpc-stability-and-cfl-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-pde-hpc-stability-and-cfl-test",
+      "term": "Stability And Cfl coverage test",
+      "deps": [
+        "def:numerical-pde-hpc-stability-and-cfl"
+      ]
+    }
+  ],
+  "exports": [
+    "def:numerical-pde-hpc-stability-and-cfl",
+    "thm:numerical-pde-hpc-stability-and-cfl-test"
+  ]
+}

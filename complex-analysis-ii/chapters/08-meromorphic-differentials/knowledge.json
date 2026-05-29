@@ -1,0 +1,26 @@
+{
+  "chapter": "meromorphic-differentials",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-ii-meromorphic-differentials",
+      "term": "Meromorphic Differentials working object"
+    },
+    {
+      "id": "def:complex-analysis-ii-meromorphic-differentials-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-ii-meromorphic-differentials-test",
+      "term": "Meromorphic Differentials coverage test",
+      "deps": [
+        "def:complex-analysis-ii-meromorphic-differentials"
+      ]
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-ii-meromorphic-differentials",
+    "thm:complex-analysis-ii-meromorphic-differentials-test"
+  ]
+}

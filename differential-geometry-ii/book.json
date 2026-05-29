@@ -1,0 +1,73 @@
+{
+  "slug": "differential-geometry-ii",
+  "title": "Differential Geometry II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing symplectic, Kahler, flow, and gauge gaps.",
+  "prerequisites": [
+    "differential-geometry"
+  ],
+  "sources": [
+    "differential-geometry-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-symplectic-manifolds",
+      "title": "Symplectic Manifolds",
+      "status": "tested"
+    },
+    {
+      "id": "02-hamiltonian-dynamics",
+      "title": "Hamiltonian Dynamics",
+      "status": "tested"
+    },
+    {
+      "id": "03-complex-and-kahler-manifolds",
+      "title": "Complex And Kahler Manifolds",
+      "status": "tested"
+    },
+    {
+      "id": "04-harmonic-maps",
+      "title": "Harmonic Maps",
+      "status": "tested"
+    },
+    {
+      "id": "05-geometric-pde",
+      "title": "Geometric Pde",
+      "status": "tested"
+    },
+    {
+      "id": "06-ricci-flow",
+      "title": "Ricci Flow",
+      "status": "tested"
+    },
+    {
+      "id": "07-mean-curvature-flow",
+      "title": "Mean Curvature Flow",
+      "status": "tested"
+    },
+    {
+      "id": "08-connections-and-gauge-theory",
+      "title": "Connections And Gauge Theory",
+      "status": "tested"
+    },
+    {
+      "id": "09-characteristic-classes",
+      "title": "Characteristic Classes",
+      "status": "tested"
+    },
+    {
+      "id": "10-differential-geometry-ii-synthesis",
+      "title": "Differential Geometry Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Differential Geometry II closes the source coverage gap recorded for differential-geometry."
+}

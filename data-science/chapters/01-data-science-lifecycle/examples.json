@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:data-science-lifecycle-routing",
+      "problem": "Route a Data Science Lifecycle task by naming the object and certificate.",
+      "setup": "Object: a data-science workflow for data science lifecycle with a dataset, question, variables, model, and reporting constraint. Method: reshape or audit the data, visualize or model the target, quantify uncertainty, and report assumptions.",
+      "steps": [
+        "Write the chapter object explicitly: a data-science workflow for data science lifecycle with a dataset, question, variables, model, and reporting constraint.",
+        "Carry out the chapter method: reshape or audit the data, visualize or model the target, quantify uncertainty, and report assumptions.",
+        "Compare against the boundary case: A plot without missing-data and sampling notes is not a reproducible analysis."
+      ],
+      "answer": "A wide score table becomes tidy when year is a variable column and score is a value column.",
+      "check": "A plot without missing-data and sampling notes is not a reproducible analysis."
+    },
+    {
+      "id": "ex:data-science-lifecycle-calculation",
+      "problem": "Compute or prove the core Data Science Lifecycle certificate on a small case.",
+      "setup": "A wide score table becomes tidy when year is a variable column and score is a value column.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses reshape or audit the data, visualize or model the target, quantify uncertainty, and report assumptions.",
+      "check": "The boundary check is: A plot without missing-data and sampling notes is not a reproducible analysis."
+    }
+  ]
+}

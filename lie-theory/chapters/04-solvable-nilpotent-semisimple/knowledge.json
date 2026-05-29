@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-solvable-nilpotent-semisimple",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-04-solvable-nilpotent-semisimple-qa-2",
+      "term": "Solvable Nilpotent Semisimple QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-solvable-nilpotent-semisimple",
-    "thm:lie-theory-solvable-nilpotent-semisimple"
+    "thm:lie-theory-solvable-nilpotent-semisimple",
+    "def:lie-theory-04-solvable-nilpotent-semisimple-qa-2"
   ]
 }

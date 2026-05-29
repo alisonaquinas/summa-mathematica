@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sheaves-of-germs-concept",
+      "prompt": "State the Sheaves Of Germs object in this form: a sheaf assigning local holomorphic data to open sets with restriction and gluing maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "sheaves-of-germs-concept-repo-authored",
+      "solution_anchor": "sol:sheaves-of-germs-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sheaves-of-germs-method",
+      "prompt": "Use this method in a small case: check locality and gluing, then compute whether compatible germs patch to a global section. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sheaves-of-germs-method-repo-authored",
+      "solution_anchor": "sol:sheaves-of-germs-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sheaves-of-germs-boundary",
+      "prompt": "Explain why this case is outside the chapter: A presheaf without the gluing axiom is not enough for sheaf cohomology.",
+      "difficulty": "medium",
+      "originality_signature": "sheaves-of-germs-boundary-repo-authored",
+      "solution_anchor": "sol:sheaves-of-germs-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sheaves-of-germs-concept",
+      "exercise_anchor": "exr:sheaves-of-germs-concept",
+      "solution": "A complete Sheaves Of Germs solution starts with a sheaf assigning local holomorphic data to open sets with restriction and gluing maps. It then uses check locality and gluing, then compute whether compatible germs patch to a global section. The check is the chapter boundary: A presheaf without the gluing axiom is not enough for sheaf cohomology."
+    },
+    {
+      "anchor": "sol:sheaves-of-germs-method",
+      "exercise_anchor": "exr:sheaves-of-germs-method",
+      "solution": "A complete Sheaves Of Germs solution starts with a sheaf assigning local holomorphic data to open sets with restriction and gluing maps. It then uses check locality and gluing, then compute whether compatible germs patch to a global section. The check is the chapter boundary: A presheaf without the gluing axiom is not enough for sheaf cohomology."
+    },
+    {
+      "anchor": "sol:sheaves-of-germs-boundary",
+      "exercise_anchor": "exr:sheaves-of-germs-boundary",
+      "solution": "A complete Sheaves Of Germs solution starts with a sheaf assigning local holomorphic data to open sets with restriction and gluing maps. It then uses check locality and gluing, then compute whether compatible germs patch to a global section. The check is the chapter boundary: A presheaf without the gluing axiom is not enough for sheaf cohomology."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "replacement-and-rank",
+  "definitions": [
+    {
+      "id": "def:set-theory-foundations-replacement-and-rank",
+      "term": "Replacement And Rank working object"
+    },
+    {
+      "id": "def:set-theory-foundations-replacement-and-rank-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-theory-foundations-replacement-and-rank-test",
+      "term": "Replacement And Rank coverage test",
+      "deps": [
+        "def:set-theory-foundations-replacement-and-rank"
+      ]
+    }
+  ],
+  "exports": [
+    "def:set-theory-foundations-replacement-and-rank",
+    "thm:set-theory-foundations-replacement-and-rank-test"
+  ]
+}

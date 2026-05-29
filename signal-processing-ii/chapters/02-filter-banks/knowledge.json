@@ -1,0 +1,26 @@
+{
+  "chapter": "filter-banks",
+  "definitions": [
+    {
+      "id": "def:signal-processing-ii-filter-banks",
+      "term": "Filter Banks working object"
+    },
+    {
+      "id": "def:signal-processing-ii-filter-banks-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-ii-filter-banks-test",
+      "term": "Filter Banks coverage test",
+      "deps": [
+        "def:signal-processing-ii-filter-banks"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-ii-filter-banks",
+    "thm:signal-processing-ii-filter-banks-test"
+  ]
+}

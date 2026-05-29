@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:filtering-and-smoothing-routing",
+      "problem": "Route a Filtering And Smoothing task by naming the object and certificate.",
+      "setup": "Object: a hidden Markov or state-space model with latent X_t, observations Y_t, transition law, and likelihood. Method: alternate prediction p(x_t|y_{1:t-1}) and update p(x_t|y_{1:t}); smoothing then conditions on later observations too.",
+      "steps": [
+        "Write the chapter object explicitly: a hidden Markov or state-space model with latent X_t, observations Y_t, transition law, and likelihood.",
+        "Carry out the chapter method: alternate prediction p(x_t|y_{1:t-1}) and update p(x_t|y_{1:t}); smoothing then conditions on later observations too.",
+        "Compare against the boundary case: Using y_{t+1} in the update is smoothing, not filtering."
+      ],
+      "answer": "A Kalman filter predicts x_{t|t-1}=A x_{t-1|t-1}, forms innovation y_t-Hx_{t|t-1}, and updates with the Kalman gain.",
+      "check": "Using y_{t+1} in the update is smoothing, not filtering."
+    },
+    {
+      "id": "ex:filtering-and-smoothing-calculation",
+      "problem": "Compute or prove the core Filtering And Smoothing certificate on a small case.",
+      "setup": "A Kalman filter predicts x_{t|t-1}=A x_{t-1|t-1}, forms innovation y_t-Hx_{t|t-1}, and updates with the Kalman gain.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses alternate prediction p(x_t|y_{1:t-1}) and update p(x_t|y_{1:t}); smoothing then conditions on later observations too.",
+      "check": "The boundary check is: Using y_{t+1} in the update is smoothing, not filtering."
+    }
+  ]
+}

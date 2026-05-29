@@ -1,0 +1,26 @@
+{
+  "chapter": "chow-rings",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-ii-chow-rings",
+      "term": "Chow Rings working object"
+    },
+    {
+      "id": "def:algebraic-geometry-ii-chow-rings-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-ii-chow-rings-test",
+      "term": "Chow Rings coverage test",
+      "deps": [
+        "def:algebraic-geometry-ii-chow-rings"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-ii-chow-rings",
+    "thm:algebraic-geometry-ii-chow-rings-test"
+  ]
+}

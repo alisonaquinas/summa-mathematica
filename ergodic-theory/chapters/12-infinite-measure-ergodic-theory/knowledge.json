@@ -1,0 +1,26 @@
+{
+  "chapter": "infinite-measure-ergodic-theory",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-infinite-measure-ergodic-theory",
+      "term": "Infinite Measure Ergodic Theory working object"
+    },
+    {
+      "id": "def:ergodic-theory-infinite-measure-ergodic-theory-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-infinite-measure-ergodic-theory-test",
+      "term": "Infinite Measure Ergodic Theory coverage test",
+      "deps": [
+        "def:ergodic-theory-infinite-measure-ergodic-theory"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-infinite-measure-ergodic-theory",
+    "thm:ergodic-theory-infinite-measure-ergodic-theory-test"
+  ]
+}

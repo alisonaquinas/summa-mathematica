@@ -1,0 +1,113 @@
+sources:
+- key: mathematical-logic-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-syntax-and-semantics
+  source: mathematical-logic-repo-derived
+  source_note: Syntax And Semantics closes part of the mathematical-logic source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-syntax-and-semantics#def:mathematical-logic-syntax-and-semantics
+  - 01-syntax-and-semantics#thm:mathematical-logic-syntax-and-semantics-test
+- id: topic-first-order-logic
+  source: mathematical-logic-repo-derived
+  source_note: First Order Logic closes part of the mathematical-logic source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-first-order-logic#def:mathematical-logic-first-order-logic
+  - 02-first-order-logic#thm:mathematical-logic-first-order-logic-test
+- id: topic-deduction-and-soundness
+  source: mathematical-logic-repo-derived
+  source_note: Deduction And Soundness closes part of the mathematical-logic source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-deduction-and-soundness#def:mathematical-logic-deduction-and-soundness
+  - 03-deduction-and-soundness#thm:mathematical-logic-deduction-and-soundness-test
+- id: topic-completeness-and-compactness
+  source: mathematical-logic-repo-derived
+  source_note: Completeness And Compactness closes part of the mathematical-logic
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-completeness-and-compactness#def:mathematical-logic-completeness-and-compactness
+  - 04-completeness-and-compactness#thm:mathematical-logic-completeness-and-compactness-test
+- id: topic-lowenheim-skolem-and-models
+  source: mathematical-logic-repo-derived
+  source_note: Lowenheim Skolem And Models closes part of the mathematical-logic source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-lowenheim-skolem-and-models#def:mathematical-logic-lowenheim-skolem-and-models
+  - 05-lowenheim-skolem-and-models#thm:mathematical-logic-lowenheim-skolem-and-models-test
+- id: topic-computability-and-decidability
+  source: mathematical-logic-repo-derived
+  source_note: Computability And Decidability closes part of the mathematical-logic
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-computability-and-decidability#def:mathematical-logic-computability-and-decidability
+  - 06-computability-and-decidability#thm:mathematical-logic-computability-and-decidability-test
+- id: topic-incompleteness-orientation
+  source: mathematical-logic-repo-derived
+  source_note: Incompleteness Orientation closes part of the mathematical-logic source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-incompleteness-orientation#def:mathematical-logic-incompleteness-orientation
+  - 07-incompleteness-orientation#thm:mathematical-logic-incompleteness-orientation-test
+- id: topic-model-theoretic-types
+  source: mathematical-logic-repo-derived
+  source_note: Model Theoretic Types closes part of the mathematical-logic source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-model-theoretic-types#def:mathematical-logic-model-theoretic-types
+  - 08-model-theoretic-types#thm:mathematical-logic-model-theoretic-types-test
+- id: topic-modal-and-fuzzy-logic
+  source: mathematical-logic-repo-derived
+  source_note: Modal And Fuzzy Logic closes part of the mathematical-logic source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-modal-and-fuzzy-logic#def:mathematical-logic-modal-and-fuzzy-logic
+  - 09-modal-and-fuzzy-logic#thm:mathematical-logic-modal-and-fuzzy-logic-test
+- id: topic-logic-for-ml-boundaries
+  source: mathematical-logic-repo-derived
+  source_note: Logic For Ml Boundaries closes part of the mathematical-logic source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-logic-for-ml-boundaries#def:mathematical-logic-logic-for-ml-boundaries
+  - 10-logic-for-ml-boundaries#thm:mathematical-logic-logic-for-ml-boundaries-test
+- id: topic-mathematical-logic-synthesis
+  source: mathematical-logic-repo-derived
+  source_note: Mathematical Logic Synthesis closes part of the mathematical-logic
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-mathematical-logic-synthesis#def:mathematical-logic-mathematical-logic-synthesis
+  - 11-mathematical-logic-synthesis#thm:mathematical-logic-mathematical-logic-synthesis-test

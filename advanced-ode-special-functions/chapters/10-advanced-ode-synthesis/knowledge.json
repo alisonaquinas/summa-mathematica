@@ -1,0 +1,26 @@
+{
+  "chapter": "advanced-ode-synthesis",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-advanced-ode-synthesis",
+      "term": "Advanced Ode Synthesis working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-advanced-ode-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-advanced-ode-synthesis-test",
+      "term": "Advanced Ode Synthesis coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-advanced-ode-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-advanced-ode-synthesis",
+    "thm:advanced-ode-special-functions-advanced-ode-synthesis-test"
+  ]
+}

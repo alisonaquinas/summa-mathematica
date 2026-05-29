@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:fractional-coloring-and-matching-routing",
+      "problem": "Route a Fractional Coloring And Matching task by naming the object and certificate.",
+      "setup": "Object: directed incidence, independence systems, or fractional relaxations. Method: write the rank, flow, or linear constraints before proving the combinatorial statement.",
+      "steps": [
+        "Write the chapter object explicitly: directed incidence, independence systems, or fractional relaxations.",
+        "Carry out the chapter method: write the rank, flow, or linear constraints before proving the combinatorial statement.",
+        "Compare against the boundary case: An arbitrary hereditary family is not a matroid unless exchange holds."
+      ],
+      "answer": "A graphic matroid declares edge sets independent exactly when they contain no cycle; adding an edge that creates a cycle violates independence.",
+      "check": "An arbitrary hereditary family is not a matroid unless exchange holds."
+    },
+    {
+      "id": "ex:fractional-coloring-and-matching-calculation",
+      "problem": "Compute or prove the core Fractional Coloring And Matching certificate on a small case.",
+      "setup": "A graphic matroid declares edge sets independent exactly when they contain no cycle; adding an edge that creates a cycle violates independence.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write the rank, flow, or linear constraints before proving the combinatorial statement.",
+      "check": "The boundary check is: An arbitrary hereditary family is not a matroid unless exchange holds."
+    }
+  ]
+}

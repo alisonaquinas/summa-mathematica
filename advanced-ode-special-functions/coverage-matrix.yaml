@@ -1,0 +1,105 @@
+sources:
+- key: advanced-ode-special-functions-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-existence-and-continuation
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Existence And Continuation closes part of the advanced-ode-special-functions
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-existence-and-continuation#def:advanced-ode-special-functions-existence-and-continuation
+  - 01-existence-and-continuation#thm:advanced-ode-special-functions-existence-and-continuation-test
+- id: topic-linear-systems-and-fundamental-matrices
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Linear Systems And Fundamental Matrices closes part of the advanced-ode-special-functions
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-linear-systems-and-fundamental-matrices#def:advanced-ode-special-functions-linear-systems-and-fundamental-matrices
+  - 02-linear-systems-and-fundamental-matrices#thm:advanced-ode-special-functions-linear-systems-and-fundamental-matrices-test
+- id: topic-sturm-comparison
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Sturm Comparison closes part of the advanced-ode-special-functions
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-sturm-comparison#def:advanced-ode-special-functions-sturm-comparison
+  - 03-sturm-comparison#thm:advanced-ode-special-functions-sturm-comparison-test
+- id: topic-sturm-liouville-theory
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Sturm Liouville Theory closes part of the advanced-ode-special-functions
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-sturm-liouville-theory#def:advanced-ode-special-functions-sturm-liouville-theory
+  - 04-sturm-liouville-theory#thm:advanced-ode-special-functions-sturm-liouville-theory-test
+- id: topic-green-functions-for-odes
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Green Functions For Odes closes part of the advanced-ode-special-functions
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-green-functions-for-odes#def:advanced-ode-special-functions-green-functions-for-odes
+  - 05-green-functions-for-odes#thm:advanced-ode-special-functions-green-functions-for-odes-test
+- id: topic-floquet-theory
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Floquet Theory closes part of the advanced-ode-special-functions source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-floquet-theory#def:advanced-ode-special-functions-floquet-theory
+  - 06-floquet-theory#thm:advanced-ode-special-functions-floquet-theory-test
+- id: topic-regular-singular-points
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Regular Singular Points closes part of the advanced-ode-special-functions
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-regular-singular-points#def:advanced-ode-special-functions-regular-singular-points
+  - 07-regular-singular-points#thm:advanced-ode-special-functions-regular-singular-points-test
+- id: topic-legendre-and-bessel-functions
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Legendre And Bessel Functions closes part of the advanced-ode-special-functions
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-legendre-and-bessel-functions#def:advanced-ode-special-functions-legendre-and-bessel-functions
+  - 08-legendre-and-bessel-functions#thm:advanced-ode-special-functions-legendre-and-bessel-functions-test
+- id: topic-hermite-laguerre-and-hypergeometric-functions
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Hermite Laguerre And Hypergeometric Functions closes part of the advanced-ode-special-functions
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-hermite-laguerre-and-hypergeometric-functions#def:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions
+  - 09-hermite-laguerre-and-hypergeometric-functions#thm:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions-test
+- id: topic-advanced-ode-synthesis
+  source: advanced-ode-special-functions-repo-derived
+  source_note: Advanced Ode Synthesis closes part of the advanced-ode-special-functions
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-advanced-ode-synthesis#def:advanced-ode-special-functions-advanced-ode-synthesis
+  - 10-advanced-ode-synthesis#thm:advanced-ode-special-functions-advanced-ode-synthesis-test

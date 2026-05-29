@@ -1,0 +1,26 @@
+{
+  "chapter": "minimal-and-characteristic-polynomials",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-minimal-and-characteristic-polynomials",
+      "term": "Minimal And Characteristic Polynomials working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-minimal-and-characteristic-polynomials-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-minimal-and-characteristic-polynomials-test",
+      "term": "Minimal And Characteristic Polynomials coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-minimal-and-characteristic-polynomials"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-minimal-and-characteristic-polynomials",
+    "thm:advanced-linear-algebra-minimal-and-characteristic-polynomials-test"
+  ]
+}

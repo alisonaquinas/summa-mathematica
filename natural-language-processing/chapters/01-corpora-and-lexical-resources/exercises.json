@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:corpora-and-lexical-resources-concept",
+      "prompt": "State the Corpora And Lexical Resources object in this form: documents, tokens, lexicons, and normalization rules. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "corpora-and-lexical-resources-concept-repo-authored",
+      "solution_anchor": "sol:corpora-and-lexical-resources-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:corpora-and-lexical-resources-method",
+      "prompt": "Use this method in a small case: define token boundaries, apply deterministic cleanup, and record how counts change. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "corpora-and-lexical-resources-method-repo-authored",
+      "solution_anchor": "sol:corpora-and-lexical-resources-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:corpora-and-lexical-resources-boundary",
+      "prompt": "Explain why this case is outside the chapter: A regex that works on one sentence is not a corpus preprocessing policy.",
+      "difficulty": "medium",
+      "originality_signature": "corpora-and-lexical-resources-boundary-repo-authored",
+      "solution_anchor": "sol:corpora-and-lexical-resources-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:corpora-and-lexical-resources-concept",
+      "exercise_anchor": "exr:corpora-and-lexical-resources-concept",
+      "solution": "A complete Corpora And Lexical Resources solution starts with documents, tokens, lexicons, and normalization rules. It then uses define token boundaries, apply deterministic cleanup, and record how counts change. The check is the chapter boundary: A regex that works on one sentence is not a corpus preprocessing policy."
+    },
+    {
+      "anchor": "sol:corpora-and-lexical-resources-method",
+      "exercise_anchor": "exr:corpora-and-lexical-resources-method",
+      "solution": "A complete Corpora And Lexical Resources solution starts with documents, tokens, lexicons, and normalization rules. It then uses define token boundaries, apply deterministic cleanup, and record how counts change. The check is the chapter boundary: A regex that works on one sentence is not a corpus preprocessing policy."
+    },
+    {
+      "anchor": "sol:corpora-and-lexical-resources-boundary",
+      "exercise_anchor": "exr:corpora-and-lexical-resources-boundary",
+      "solution": "A complete Corpora And Lexical Resources solution starts with documents, tokens, lexicons, and normalization rules. It then uses define token boundaries, apply deterministic cleanup, and record how counts change. The check is the chapter boundary: A regex that works on one sentence is not a corpus preprocessing policy."
+    }
+  ]
+}

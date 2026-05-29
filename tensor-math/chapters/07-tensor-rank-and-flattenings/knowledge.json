@@ -1,0 +1,26 @@
+{
+  "chapter": "tensor-rank-and-flattenings",
+  "definitions": [
+    {
+      "id": "def:tensor-math-tensor-rank-and-flattenings",
+      "term": "Tensor Rank And Flattenings working object"
+    },
+    {
+      "id": "def:tensor-math-tensor-rank-and-flattenings-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-tensor-rank-and-flattenings-test",
+      "term": "Tensor Rank And Flattenings coverage test",
+      "deps": [
+        "def:tensor-math-tensor-rank-and-flattenings"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-tensor-rank-and-flattenings",
+    "thm:tensor-math-tensor-rank-and-flattenings-test"
+  ]
+}

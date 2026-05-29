@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:legendre-and-bessel-functions-concept",
+      "prompt": "State the Legendre And Bessel Functions object in this form: a special-function family defined by an ODE, weight, and normalization. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "legendre-and-bessel-functions-concept-repo-authored",
+      "solution_anchor": "sol:legendre-and-bessel-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:legendre-and-bessel-functions-method",
+      "prompt": "Use this method in a small case: derive recurrence, orthogonality, or series coefficients from the defining equation. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "legendre-and-bessel-functions-method-repo-authored",
+      "solution_anchor": "sol:legendre-and-bessel-functions-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:legendre-and-bessel-functions-boundary",
+      "prompt": "Explain why this case is outside the chapter: Using the wrong weight invalidates the orthogonality calculation.",
+      "difficulty": "medium",
+      "originality_signature": "legendre-and-bessel-functions-boundary-repo-authored",
+      "solution_anchor": "sol:legendre-and-bessel-functions-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:legendre-and-bessel-functions-concept",
+      "exercise_anchor": "exr:legendre-and-bessel-functions-concept",
+      "solution": "A complete Legendre And Bessel Functions solution starts with a special-function family defined by an ODE, weight, and normalization. It then uses derive recurrence, orthogonality, or series coefficients from the defining equation. The check is the chapter boundary: Using the wrong weight invalidates the orthogonality calculation."
+    },
+    {
+      "anchor": "sol:legendre-and-bessel-functions-method",
+      "exercise_anchor": "exr:legendre-and-bessel-functions-method",
+      "solution": "A complete Legendre And Bessel Functions solution starts with a special-function family defined by an ODE, weight, and normalization. It then uses derive recurrence, orthogonality, or series coefficients from the defining equation. The check is the chapter boundary: Using the wrong weight invalidates the orthogonality calculation."
+    },
+    {
+      "anchor": "sol:legendre-and-bessel-functions-boundary",
+      "exercise_anchor": "exr:legendre-and-bessel-functions-boundary",
+      "solution": "A complete Legendre And Bessel Functions solution starts with a special-function family defined by an ODE, weight, and normalization. It then uses derive recurrence, orthogonality, or series coefficients from the defining equation. The check is the chapter boundary: Using the wrong weight invalidates the orthogonality calculation."
+    }
+  ]
+}

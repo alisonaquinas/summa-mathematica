@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-public-key-encryption",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-07-public-key-encryption-qa-2",
+      "term": "Public Key Encryption QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-public-key-encryption",
-    "thm:cryptography-public-key-encryption"
+    "thm:cryptography-public-key-encryption",
+    "def:cryptography-07-public-key-encryption-qa-2"
   ]
 }

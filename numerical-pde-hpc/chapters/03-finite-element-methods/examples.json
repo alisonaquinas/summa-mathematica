@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:finite-element-methods-routing",
+      "problem": "Route a Finite Element Methods task by naming the object and certificate.",
+      "setup": "Object: a variational problem on a finite-dimensional trial space. Method: choose basis functions, assemble stiffness and mass matrices, and enforce boundary data.",
+      "steps": [
+        "Write the chapter object explicitly: a variational problem on a finite-dimensional trial space.",
+        "Carry out the chapter method: choose basis functions, assemble stiffness and mass matrices, and enforce boundary data.",
+        "Compare against the boundary case: Using arbitrary interpolation nodes without the weak form is not a finite-element method."
+      ],
+      "answer": "Piecewise linear elements for -u''=f produce a tridiagonal stiffness matrix from integrals of basis-function derivatives.",
+      "check": "Using arbitrary interpolation nodes without the weak form is not a finite-element method."
+    },
+    {
+      "id": "ex:finite-element-methods-calculation",
+      "problem": "Compute or prove the core Finite Element Methods certificate on a small case.",
+      "setup": "Piecewise linear elements for -u''=f produce a tridiagonal stiffness matrix from integrals of basis-function derivatives.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses choose basis functions, assemble stiffness and mass matrices, and enforce boundary data.",
+      "check": "The boundary check is: Using arbitrary interpolation nodes without the weak form is not a finite-element method."
+    }
+  ]
+}

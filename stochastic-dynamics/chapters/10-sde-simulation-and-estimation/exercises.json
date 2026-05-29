@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sde-simulation-and-estimation-concept",
+      "prompt": "State the Sde Simulation And Estimation object in this form: discrete approximations and parameter estimates for stochastic dynamics. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "sde-simulation-and-estimation-concept-repo-authored",
+      "solution_anchor": "sol:sde-simulation-and-estimation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sde-simulation-and-estimation-method",
+      "prompt": "Use this method in a small case: choose a time step, simulate increments, and compare statistics to model moments. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sde-simulation-and-estimation-method-repo-authored",
+      "solution_anchor": "sol:sde-simulation-and-estimation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sde-simulation-and-estimation-boundary",
+      "prompt": "Explain why this case is outside the chapter: Matching one sample path visually is not a parameter-estimation certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sde-simulation-and-estimation-boundary-repo-authored",
+      "solution_anchor": "sol:sde-simulation-and-estimation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sde-simulation-and-estimation-concept",
+      "exercise_anchor": "exr:sde-simulation-and-estimation-concept",
+      "solution": "A complete Sde Simulation And Estimation solution starts with discrete approximations and parameter estimates for stochastic dynamics. It then uses choose a time step, simulate increments, and compare statistics to model moments. The check is the chapter boundary: Matching one sample path visually is not a parameter-estimation certificate."
+    },
+    {
+      "anchor": "sol:sde-simulation-and-estimation-method",
+      "exercise_anchor": "exr:sde-simulation-and-estimation-method",
+      "solution": "A complete Sde Simulation And Estimation solution starts with discrete approximations and parameter estimates for stochastic dynamics. It then uses choose a time step, simulate increments, and compare statistics to model moments. The check is the chapter boundary: Matching one sample path visually is not a parameter-estimation certificate."
+    },
+    {
+      "anchor": "sol:sde-simulation-and-estimation-boundary",
+      "exercise_anchor": "exr:sde-simulation-and-estimation-boundary",
+      "solution": "A complete Sde Simulation And Estimation solution starts with discrete approximations and parameter estimates for stochastic dynamics. It then uses choose a time step, simulate increments, and compare statistics to model moments. The check is the chapter boundary: Matching one sample path visually is not a parameter-estimation certificate."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+sources:
+- key: data-science-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-data-science-lifecycle
+  source: data-science-repo-derived
+  source_note: Data Science Lifecycle closes part of the data-science source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-data-science-lifecycle#def:data-science-data-science-lifecycle
+  - 01-data-science-lifecycle#thm:data-science-data-science-lifecycle-test
+- id: topic-data-import-and-tidy-data
+  source: data-science-repo-derived
+  source_note: Data Import And Tidy Data closes part of the data-science source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-data-import-and-tidy-data#def:data-science-data-import-and-tidy-data
+  - 02-data-import-and-tidy-data#thm:data-science-data-import-and-tidy-data-test
+- id: topic-data-cleaning-and-missingness
+  source: data-science-repo-derived
+  source_note: Data Cleaning And Missingness closes part of the data-science source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-data-cleaning-and-missingness#def:data-science-data-cleaning-and-missingness
+  - 03-data-cleaning-and-missingness#thm:data-science-data-cleaning-and-missingness-test
+- id: topic-exploratory-data-analysis
+  source: data-science-repo-derived
+  source_note: Exploratory Data Analysis closes part of the data-science source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-exploratory-data-analysis#def:data-science-exploratory-data-analysis
+  - 04-exploratory-data-analysis#thm:data-science-exploratory-data-analysis-test
+- id: topic-visualization-workflows
+  source: data-science-repo-derived
+  source_note: Visualization Workflows closes part of the data-science source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-visualization-workflows#def:data-science-visualization-workflows
+  - 05-visualization-workflows#thm:data-science-visualization-workflows-test
+- id: topic-resampling-and-experiments
+  source: data-science-repo-derived
+  source_note: Resampling And Experiments closes part of the data-science source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-resampling-and-experiments#def:data-science-resampling-and-experiments
+  - 06-resampling-and-experiments#thm:data-science-resampling-and-experiments-test
+- id: topic-regression-workflow
+  source: data-science-repo-derived
+  source_note: Regression Workflow closes part of the data-science source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-regression-workflow#def:data-science-regression-workflow
+  - 07-regression-workflow#thm:data-science-regression-workflow-test
+- id: topic-classification-clustering-and-recommendation
+  source: data-science-repo-derived
+  source_note: Classification Clustering And Recommendation closes part of the data-science
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-classification-clustering-and-recommendation#def:data-science-classification-clustering-and-recommendation
+  - 08-classification-clustering-and-recommendation#thm:data-science-classification-clustering-and-recommendation-test
+- id: topic-time-series-workflow
+  source: data-science-repo-derived
+  source_note: Time Series Workflow closes part of the data-science source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-time-series-workflow#def:data-science-time-series-workflow
+  - 09-time-series-workflow#thm:data-science-time-series-workflow-test
+- id: topic-reporting-ethics-and-synthesis
+  source: data-science-repo-derived
+  source_note: Reporting Ethics And Synthesis closes part of the data-science source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-reporting-ethics-and-synthesis#def:data-science-reporting-ethics-and-synthesis
+  - 10-reporting-ethics-and-synthesis#thm:data-science-reporting-ethics-and-synthesis-test

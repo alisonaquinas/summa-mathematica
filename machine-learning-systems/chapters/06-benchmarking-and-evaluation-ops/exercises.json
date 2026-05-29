@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:benchmarking-and-evaluation-ops-concept",
+      "prompt": "State the Benchmarking And Evaluation Ops object in this form: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "benchmarking-and-evaluation-ops-concept-repo-authored",
+      "solution_anchor": "sol:benchmarking-and-evaluation-ops-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:benchmarking-and-evaluation-ops-method",
+      "prompt": "Use this method in a small case: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "benchmarking-and-evaluation-ops-method-repo-authored",
+      "solution_anchor": "sol:benchmarking-and-evaluation-ops-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:benchmarking-and-evaluation-ops-boundary",
+      "prompt": "Explain why this case is outside the chapter: A notebook accuracy score is not a deployable ML system.",
+      "difficulty": "medium",
+      "originality_signature": "benchmarking-and-evaluation-ops-boundary-repo-authored",
+      "solution_anchor": "sol:benchmarking-and-evaluation-ops-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:benchmarking-and-evaluation-ops-concept",
+      "exercise_anchor": "exr:benchmarking-and-evaluation-ops-concept",
+      "solution": "A complete Benchmarking And Evaluation Ops solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    },
+    {
+      "anchor": "sol:benchmarking-and-evaluation-ops-method",
+      "exercise_anchor": "exr:benchmarking-and-evaluation-ops-method",
+      "solution": "A complete Benchmarking And Evaluation Ops solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    },
+    {
+      "anchor": "sol:benchmarking-and-evaluation-ops-boundary",
+      "exercise_anchor": "exr:benchmarking-and-evaluation-ops-boundary",
+      "solution": "A complete Benchmarking And Evaluation Ops solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    }
+  ]
+}

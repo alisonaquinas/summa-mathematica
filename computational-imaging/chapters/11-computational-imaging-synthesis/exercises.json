@@ -1,22 +1,62 @@
-[
-  {
-    "id": "exr:computational-imaging-computational-imaging-synthesis-model",
-    "prompt": "Write the explicit model for Computational Imaging Synthesis, naming geometry-statistics-optimization routing, modality handoffs, continuation map.",
-    "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term."
-  },
-  {
-    "id": "exr:computational-imaging-computational-imaging-synthesis-computation",
-    "prompt": "Carry out the chapter computation: write complete reconstruction specifications.",
-    "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation."
-  },
-  {
-    "id": "exr:computational-imaging-computational-imaging-synthesis-boundary",
-    "prompt": "Give one example that belongs in Computational Imaging Synthesis and one similar-looking example that should route elsewhere.",
-    "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership."
-  },
-  {
-    "id": "exr:computational-imaging-computational-imaging-synthesis-source-map",
-    "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
-    "solution": "The supporting lane is durable topic lanes and neighboring-family routing; the chapter is a clean-room synthesis of operators, objectives, and workflows."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:computational-imaging-computational-imaging-synthesis-model",
+      "prompt": "Write the explicit model for Computational Imaging Synthesis, naming geometry-statistics-optimization routing, modality handoffs, continuation map.",
+      "anchor": "exr:computational-imaging-computational-imaging-synthesis-model",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-11-computational-imaging-synthesis-legacy-1-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-computational-imaging-synthesis-model"
+    },
+    {
+      "id": "exr:computational-imaging-computational-imaging-synthesis-computation",
+      "prompt": "Carry out the chapter computation: write complete reconstruction specifications.",
+      "anchor": "exr:computational-imaging-computational-imaging-synthesis-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-11-computational-imaging-synthesis-legacy-2-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-computational-imaging-synthesis-computation"
+    },
+    {
+      "id": "exr:computational-imaging-computational-imaging-synthesis-boundary",
+      "prompt": "Give one example that belongs in Computational Imaging Synthesis and one similar-looking example that should route elsewhere.",
+      "anchor": "exr:computational-imaging-computational-imaging-synthesis-boundary",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-11-computational-imaging-synthesis-legacy-3-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-computational-imaging-synthesis-boundary"
+    },
+    {
+      "id": "exr:computational-imaging-computational-imaging-synthesis-source-map",
+      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "anchor": "exr:computational-imaging-computational-imaging-synthesis-source-map",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-11-computational-imaging-synthesis-legacy-4-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-computational-imaging-synthesis-source-map"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:computational-imaging-computational-imaging-synthesis-model",
+      "exercise_anchor": "exr:computational-imaging-computational-imaging-synthesis-model",
+      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Computational Imaging Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:computational-imaging-computational-imaging-synthesis-computation",
+      "exercise_anchor": "exr:computational-imaging-computational-imaging-synthesis-computation",
+      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Computational Imaging Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:computational-imaging-computational-imaging-synthesis-boundary",
+      "exercise_anchor": "exr:computational-imaging-computational-imaging-synthesis-boundary",
+      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Computational Imaging Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:computational-imaging-computational-imaging-synthesis-source-map",
+      "exercise_anchor": "exr:computational-imaging-computational-imaging-synthesis-source-map",
+      "solution": "The supporting lane is durable topic lanes and neighboring-family routing; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Computational Imaging Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

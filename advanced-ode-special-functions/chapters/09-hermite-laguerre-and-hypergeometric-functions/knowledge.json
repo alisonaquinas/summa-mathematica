@@ -1,0 +1,26 @@
+{
+  "chapter": "hermite-laguerre-and-hypergeometric-functions",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions",
+      "term": "Hermite Laguerre And Hypergeometric Functions working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions-test",
+      "term": "Hermite Laguerre And Hypergeometric Functions coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions",
+    "thm:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions-test"
+  ]
+}

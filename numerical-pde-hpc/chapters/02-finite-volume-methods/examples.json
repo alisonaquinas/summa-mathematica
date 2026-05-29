@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:finite-volume-methods-routing",
+      "problem": "Route a Finite Volume Methods task by naming the object and certificate.",
+      "setup": "Object: cell averages satisfying a discrete conservation law. Method: integrate over cells and balance numerical fluxes through faces.",
+      "steps": [
+        "Write the chapter object explicitly: cell averages satisfying a discrete conservation law.",
+        "Carry out the chapter method: integrate over cells and balance numerical fluxes through faces.",
+        "Compare against the boundary case: A pointwise finite-difference update may not conserve total mass."
+      ],
+      "answer": "For u_t+f(u)_x=0, U_j^{n+1}=U_j^n-(dt/dx)(F_{j+1/2}-F_{j-1/2}).",
+      "check": "A pointwise finite-difference update may not conserve total mass."
+    },
+    {
+      "id": "ex:finite-volume-methods-calculation",
+      "problem": "Compute or prove the core Finite Volume Methods certificate on a small case.",
+      "setup": "For u_t+f(u)_x=0, U_j^{n+1}=U_j^n-(dt/dx)(F_{j+1/2}-F_{j-1/2}).",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses integrate over cells and balance numerical fluxes through faces.",
+      "check": "The boundary check is: A pointwise finite-difference update may not conserve total mass."
+    }
+  ]
+}

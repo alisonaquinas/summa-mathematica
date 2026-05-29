@@ -1,0 +1,105 @@
+sources:
+- key: algebraic-automata-theory-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-finite-automata-and-regular-languages
+  source: algebraic-automata-theory-repo-derived
+  source_note: Finite Automata And Regular Languages closes part of the algebraic-automata-theory
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-finite-automata-and-regular-languages#def:algebraic-automata-theory-finite-automata-and-regular-languages
+  - 01-finite-automata-and-regular-languages#thm:algebraic-automata-theory-finite-automata-and-regular-languages-test
+- id: topic-myhill-nerode-theorem
+  source: algebraic-automata-theory-repo-derived
+  source_note: Myhill Nerode Theorem closes part of the algebraic-automata-theory
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-myhill-nerode-theorem#def:algebraic-automata-theory-myhill-nerode-theorem
+  - 02-myhill-nerode-theorem#thm:algebraic-automata-theory-myhill-nerode-theorem-test
+- id: topic-syntactic-monoids
+  source: algebraic-automata-theory-repo-derived
+  source_note: Syntactic Monoids closes part of the algebraic-automata-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-syntactic-monoids#def:algebraic-automata-theory-syntactic-monoids
+  - 03-syntactic-monoids#thm:algebraic-automata-theory-syntactic-monoids-test
+- id: topic-regular-operations-and-varieties
+  source: algebraic-automata-theory-repo-derived
+  source_note: Regular Operations And Varieties closes part of the algebraic-automata-theory
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-regular-operations-and-varieties#def:algebraic-automata-theory-regular-operations-and-varieties
+  - 04-regular-operations-and-varieties#thm:algebraic-automata-theory-regular-operations-and-varieties-test
+- id: topic-krohn-rhodes-orientation
+  source: algebraic-automata-theory-repo-derived
+  source_note: Krohn Rhodes Orientation closes part of the algebraic-automata-theory
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-krohn-rhodes-orientation#def:algebraic-automata-theory-krohn-rhodes-orientation
+  - 05-krohn-rhodes-orientation#thm:algebraic-automata-theory-krohn-rhodes-orientation-test
+- id: topic-profinite-methods
+  source: algebraic-automata-theory-repo-derived
+  source_note: Profinite Methods closes part of the algebraic-automata-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-profinite-methods#def:algebraic-automata-theory-profinite-methods
+  - 06-profinite-methods#thm:algebraic-automata-theory-profinite-methods-test
+- id: topic-cellular-automata
+  source: algebraic-automata-theory-repo-derived
+  source_note: Cellular Automata closes part of the algebraic-automata-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-cellular-automata#def:algebraic-automata-theory-cellular-automata
+  - 07-cellular-automata#thm:algebraic-automata-theory-cellular-automata-test
+- id: topic-weighted-tree-and-omega-automata
+  source: algebraic-automata-theory-repo-derived
+  source_note: Weighted Tree And Omega Automata closes part of the algebraic-automata-theory
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-weighted-tree-and-omega-automata#def:algebraic-automata-theory-weighted-tree-and-omega-automata
+  - 08-weighted-tree-and-omega-automata#thm:algebraic-automata-theory-weighted-tree-and-omega-automata-test
+- id: topic-automata-learning
+  source: algebraic-automata-theory-repo-derived
+  source_note: Automata Learning closes part of the algebraic-automata-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-automata-learning#def:algebraic-automata-theory-automata-learning
+  - 09-automata-learning#thm:algebraic-automata-theory-automata-learning-test
+- id: topic-algebraic-automata-synthesis
+  source: algebraic-automata-theory-repo-derived
+  source_note: Algebraic Automata Synthesis closes part of the algebraic-automata-theory
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-algebraic-automata-synthesis#def:algebraic-automata-theory-algebraic-automata-synthesis
+  - 10-algebraic-automata-synthesis#thm:algebraic-automata-theory-algebraic-automata-synthesis-test

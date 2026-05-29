@@ -1,0 +1,26 @@
+{
+  "chapter": "side-channels-and-leakage",
+  "definitions": [
+    {
+      "id": "def:cryptography-ii-side-channels-and-leakage",
+      "term": "Side Channels And Leakage working object"
+    },
+    {
+      "id": "def:cryptography-ii-side-channels-and-leakage-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-ii-side-channels-and-leakage-test",
+      "term": "Side Channels And Leakage coverage test",
+      "deps": [
+        "def:cryptography-ii-side-channels-and-leakage"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-ii-side-channels-and-leakage",
+    "thm:cryptography-ii-side-channels-and-leakage-test"
+  ]
+}

@@ -1,0 +1,100 @@
+sources:
+- key: numerical-pde-hpc-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-finite-difference-pdes
+  source: numerical-pde-hpc-repo-derived
+  source_note: Finite Difference Pdes closes part of the numerical-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-finite-difference-pdes#def:numerical-pde-hpc-finite-difference-pdes
+  - 01-finite-difference-pdes#thm:numerical-pde-hpc-finite-difference-pdes-test
+- id: topic-finite-volume-methods
+  source: numerical-pde-hpc-repo-derived
+  source_note: Finite Volume Methods closes part of the numerical-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-finite-volume-methods#def:numerical-pde-hpc-finite-volume-methods
+  - 02-finite-volume-methods#thm:numerical-pde-hpc-finite-volume-methods-test
+- id: topic-finite-element-methods
+  source: numerical-pde-hpc-repo-derived
+  source_note: Finite Element Methods closes part of the numerical-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-finite-element-methods#def:numerical-pde-hpc-finite-element-methods
+  - 03-finite-element-methods#thm:numerical-pde-hpc-finite-element-methods-test
+- id: topic-spectral-methods
+  source: numerical-pde-hpc-repo-derived
+  source_note: Spectral Methods closes part of the numerical-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-spectral-methods#def:numerical-pde-hpc-spectral-methods
+  - 04-spectral-methods#thm:numerical-pde-hpc-spectral-methods-test
+- id: topic-stability-and-cfl
+  source: numerical-pde-hpc-repo-derived
+  source_note: Stability And Cfl closes part of the numerical-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-stability-and-cfl#def:numerical-pde-hpc-stability-and-cfl
+  - 05-stability-and-cfl#thm:numerical-pde-hpc-stability-and-cfl-test
+- id: topic-sparse-solvers-and-preconditioning
+  source: numerical-pde-hpc-repo-derived
+  source_note: Sparse Solvers And Preconditioning closes part of the numerical-analysis
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-sparse-solvers-and-preconditioning#def:numerical-pde-hpc-sparse-solvers-and-preconditioning
+  - 06-sparse-solvers-and-preconditioning#thm:numerical-pde-hpc-sparse-solvers-and-preconditioning-test
+- id: topic-multigrid
+  source: numerical-pde-hpc-repo-derived
+  source_note: Multigrid closes part of the numerical-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-multigrid#def:numerical-pde-hpc-multigrid
+  - 07-multigrid#thm:numerical-pde-hpc-multigrid-test
+- id: topic-parallel-cost-models
+  source: numerical-pde-hpc-repo-derived
+  source_note: Parallel Cost Models closes part of the numerical-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-parallel-cost-models#def:numerical-pde-hpc-parallel-cost-models
+  - 08-parallel-cost-models#thm:numerical-pde-hpc-parallel-cost-models-test
+- id: topic-moving-meshes
+  source: numerical-pde-hpc-repo-derived
+  source_note: Moving Meshes closes part of the numerical-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-moving-meshes#def:numerical-pde-hpc-moving-meshes
+  - 09-moving-meshes#thm:numerical-pde-hpc-moving-meshes-test
+- id: topic-numerical-pde-hpc-synthesis
+  source: numerical-pde-hpc-repo-derived
+  source_note: Numerical Pde Hpc Synthesis closes part of the numerical-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-numerical-pde-hpc-synthesis#def:numerical-pde-hpc-numerical-pde-hpc-synthesis
+  - 10-numerical-pde-hpc-synthesis#thm:numerical-pde-hpc-numerical-pde-hpc-synthesis-test

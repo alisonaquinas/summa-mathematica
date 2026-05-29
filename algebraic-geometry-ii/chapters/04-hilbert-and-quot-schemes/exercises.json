@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hilbert-and-quot-schemes-concept",
+      "prompt": "State the Hilbert And Quot Schemes object in this form: families of geometric objects classified up to isomorphism with a functor of points. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "hilbert-and-quot-schemes-concept-repo-authored",
+      "solution_anchor": "sol:hilbert-and-quot-schemes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hilbert-and-quot-schemes-method",
+      "prompt": "Use this method in a small case: state what a test scheme maps to and identify automorphisms or stability constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "hilbert-and-quot-schemes-method-repo-authored",
+      "solution_anchor": "sol:hilbert-and-quot-schemes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hilbert-and-quot-schemes-boundary",
+      "prompt": "Explain why this case is outside the chapter: A list of equations is not a moduli space until families and equivalence are specified.",
+      "difficulty": "medium",
+      "originality_signature": "hilbert-and-quot-schemes-boundary-repo-authored",
+      "solution_anchor": "sol:hilbert-and-quot-schemes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hilbert-and-quot-schemes-concept",
+      "exercise_anchor": "exr:hilbert-and-quot-schemes-concept",
+      "solution": "A complete Hilbert And Quot Schemes solution starts with families of geometric objects classified up to isomorphism with a functor of points. It then uses state what a test scheme maps to and identify automorphisms or stability constraints. The check is the chapter boundary: A list of equations is not a moduli space until families and equivalence are specified."
+    },
+    {
+      "anchor": "sol:hilbert-and-quot-schemes-method",
+      "exercise_anchor": "exr:hilbert-and-quot-schemes-method",
+      "solution": "A complete Hilbert And Quot Schemes solution starts with families of geometric objects classified up to isomorphism with a functor of points. It then uses state what a test scheme maps to and identify automorphisms or stability constraints. The check is the chapter boundary: A list of equations is not a moduli space until families and equivalence are specified."
+    },
+    {
+      "anchor": "sol:hilbert-and-quot-schemes-boundary",
+      "exercise_anchor": "exr:hilbert-and-quot-schemes-boundary",
+      "solution": "A complete Hilbert And Quot Schemes solution starts with families of geometric objects classified up to isomorphism with a functor of points. It then uses state what a test scheme maps to and identify automorphisms or stability constraints. The check is the chapter boundary: A list of equations is not a moduli space until families and equivalence are specified."
+    }
+  ]
+}

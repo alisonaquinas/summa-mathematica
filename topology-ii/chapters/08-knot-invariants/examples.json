@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:knot-invariants-routing",
+      "problem": "Route a Knot Invariants task by naming the object and certificate.",
+      "setup": "Object: an embedded circle in S^3 or R^3 studied through diagrams and invariants. Method: choose a diagram, apply Reidemeister-invariant calculations, and compare invariant values.",
+      "steps": [
+        "Write the chapter object explicitly: an embedded circle in S^3 or R^3 studied through diagrams and invariants.",
+        "Carry out the chapter method: choose a diagram, apply Reidemeister-invariant calculations, and compare invariant values.",
+        "Compare against the boundary case: Crossing number in one diagram is not automatically the knot's minimal crossing number."
+      ],
+      "answer": "The unknot has Jones polynomial 1; a diagram with crossings must be simplified or distinguished by an invariant.",
+      "check": "Crossing number in one diagram is not automatically the knot's minimal crossing number."
+    },
+    {
+      "id": "ex:knot-invariants-calculation",
+      "problem": "Compute or prove the core Knot Invariants certificate on a small case.",
+      "setup": "The unknot has Jones polynomial 1; a diagram with crossings must be simplified or distinguished by an invariant.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses choose a diagram, apply Reidemeister-invariant calculations, and compare invariant values.",
+      "check": "The boundary check is: Crossing number in one diagram is not automatically the knot's minimal crossing number."
+    }
+  ]
+}

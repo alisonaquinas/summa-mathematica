@@ -1,0 +1,26 @@
+{
+  "chapter": "interactive-proofs",
+  "definitions": [
+    {
+      "id": "def:cryptography-ii-interactive-proofs",
+      "term": "Interactive Proofs working object"
+    },
+    {
+      "id": "def:cryptography-ii-interactive-proofs-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-ii-interactive-proofs-test",
+      "term": "Interactive Proofs coverage test",
+      "deps": [
+        "def:cryptography-ii-interactive-proofs"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-ii-interactive-proofs",
+    "thm:cryptography-ii-interactive-proofs-test"
+  ]
+}

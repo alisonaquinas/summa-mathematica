@@ -1,0 +1,26 @@
+{
+  "chapter": "mean-curvature-flow",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-ii-mean-curvature-flow",
+      "term": "Mean Curvature Flow working object"
+    },
+    {
+      "id": "def:differential-geometry-ii-mean-curvature-flow-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-ii-mean-curvature-flow-test",
+      "term": "Mean Curvature Flow coverage test",
+      "deps": [
+        "def:differential-geometry-ii-mean-curvature-flow"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-ii-mean-curvature-flow",
+    "thm:differential-geometry-ii-mean-curvature-flow-test"
+  ]
+}

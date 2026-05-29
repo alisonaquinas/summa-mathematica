@@ -1,0 +1,26 @@
+{
+  "chapter": "ranking-and-recommendation",
+  "definitions": [
+    {
+      "id": "def:machine-learning-ii-ranking-and-recommendation",
+      "term": "Ranking And Recommendation working object"
+    },
+    {
+      "id": "def:machine-learning-ii-ranking-and-recommendation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-ii-ranking-and-recommendation-test",
+      "term": "Ranking And Recommendation coverage test",
+      "deps": [
+        "def:machine-learning-ii-ranking-and-recommendation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-ii-ranking-and-recommendation",
+    "thm:machine-learning-ii-ranking-and-recommendation-test"
+  ]
+}

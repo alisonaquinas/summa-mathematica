@@ -1,0 +1,26 @@
+{
+  "chapter": "elliptic-functions",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-ii-elliptic-functions",
+      "term": "Elliptic Functions working object"
+    },
+    {
+      "id": "def:complex-analysis-ii-elliptic-functions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-ii-elliptic-functions-test",
+      "term": "Elliptic Functions coverage test",
+      "deps": [
+        "def:complex-analysis-ii-elliptic-functions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-ii-elliptic-functions",
+    "thm:complex-analysis-ii-elliptic-functions-test"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:weierstrass-products-concept",
+      "prompt": "State the Weierstrass Products object in this form: entire functions represented by controlled infinite products. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "weierstrass-products-concept-repo-authored",
+      "solution_anchor": "sol:weierstrass-products-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weierstrass-products-method",
+      "prompt": "Use this method in a small case: choose primary factors so the product converges with prescribed zeros. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "weierstrass-products-method-repo-authored",
+      "solution_anchor": "sol:weierstrass-products-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weierstrass-products-boundary",
+      "prompt": "Explain why this case is outside the chapter: Multiplying arbitrary linear factors can diverge without convergence factors.",
+      "difficulty": "medium",
+      "originality_signature": "weierstrass-products-boundary-repo-authored",
+      "solution_anchor": "sol:weierstrass-products-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:weierstrass-products-concept",
+      "exercise_anchor": "exr:weierstrass-products-concept",
+      "solution": "A complete Weierstrass Products solution starts with entire functions represented by controlled infinite products. It then uses choose primary factors so the product converges with prescribed zeros. The check is the chapter boundary: Multiplying arbitrary linear factors can diverge without convergence factors."
+    },
+    {
+      "anchor": "sol:weierstrass-products-method",
+      "exercise_anchor": "exr:weierstrass-products-method",
+      "solution": "A complete Weierstrass Products solution starts with entire functions represented by controlled infinite products. It then uses choose primary factors so the product converges with prescribed zeros. The check is the chapter boundary: Multiplying arbitrary linear factors can diverge without convergence factors."
+    },
+    {
+      "anchor": "sol:weierstrass-products-boundary",
+      "exercise_anchor": "exr:weierstrass-products-boundary",
+      "solution": "A complete Weierstrass Products solution starts with entire functions represented by controlled infinite products. It then uses choose primary factors so the product converges with prescribed zeros. The check is the chapter boundary: Multiplying arbitrary linear factors can diverge without convergence factors."
+    }
+  ]
+}

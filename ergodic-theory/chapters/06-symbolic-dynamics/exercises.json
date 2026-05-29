@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:symbolic-dynamics-concept",
+      "prompt": "State the Symbolic Dynamics object in this form: subshifts defined by allowed finite words. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "symbolic-dynamics-concept-repo-authored",
+      "solution_anchor": "sol:symbolic-dynamics-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:symbolic-dynamics-method",
+      "prompt": "Use this method in a small case: encode orbits by itineraries and test admissibility with transition rules. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "symbolic-dynamics-method-repo-authored",
+      "solution_anchor": "sol:symbolic-dynamics-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:symbolic-dynamics-boundary",
+      "prompt": "Explain why this case is outside the chapter: An arbitrary sequence over the alphabet is not in the subshift unless every forbidden block is absent.",
+      "difficulty": "medium",
+      "originality_signature": "symbolic-dynamics-boundary-repo-authored",
+      "solution_anchor": "sol:symbolic-dynamics-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:symbolic-dynamics-concept",
+      "exercise_anchor": "exr:symbolic-dynamics-concept",
+      "solution": "A complete Symbolic Dynamics solution starts with subshifts defined by allowed finite words. It then uses encode orbits by itineraries and test admissibility with transition rules. The check is the chapter boundary: An arbitrary sequence over the alphabet is not in the subshift unless every forbidden block is absent."
+    },
+    {
+      "anchor": "sol:symbolic-dynamics-method",
+      "exercise_anchor": "exr:symbolic-dynamics-method",
+      "solution": "A complete Symbolic Dynamics solution starts with subshifts defined by allowed finite words. It then uses encode orbits by itineraries and test admissibility with transition rules. The check is the chapter boundary: An arbitrary sequence over the alphabet is not in the subshift unless every forbidden block is absent."
+    },
+    {
+      "anchor": "sol:symbolic-dynamics-boundary",
+      "exercise_anchor": "exr:symbolic-dynamics-boundary",
+      "solution": "A complete Symbolic Dynamics solution starts with subshifts defined by allowed finite words. It then uses encode orbits by itineraries and test admissibility with transition rules. The check is the chapter boundary: An arbitrary sequence over the alphabet is not in the subshift unless every forbidden block is absent."
+    }
+  ]
+}

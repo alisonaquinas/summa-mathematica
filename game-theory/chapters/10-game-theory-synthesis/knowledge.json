@@ -1,0 +1,26 @@
+{
+  "chapter": "game-theory-synthesis",
+  "definitions": [
+    {
+      "id": "def:game-theory-game-theory-synthesis",
+      "term": "Game Theory Synthesis working object"
+    },
+    {
+      "id": "def:game-theory-game-theory-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-game-theory-synthesis-test",
+      "term": "Game Theory Synthesis coverage test",
+      "deps": [
+        "def:game-theory-game-theory-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-game-theory-synthesis",
+    "thm:game-theory-game-theory-synthesis-test"
+  ]
+}

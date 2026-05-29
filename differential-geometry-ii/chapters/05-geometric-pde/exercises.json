@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:geometric-pde-concept",
+      "prompt": "State the Geometric Pde object in this form: a PDE whose unknown is a geometric object such as a metric, immersion, or connection. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "geometric-pde-concept-repo-authored",
+      "solution_anchor": "sol:geometric-pde-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:geometric-pde-method",
+      "prompt": "Use this method in a small case: write the invariant equation and fix gauge or parametrization before estimating the flow. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "geometric-pde-method-repo-authored",
+      "solution_anchor": "sol:geometric-pde-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:geometric-pde-boundary",
+      "prompt": "Explain why this case is outside the chapter: A coordinate parabolic PDE is not geometric until invariance under coordinate changes is controlled.",
+      "difficulty": "medium",
+      "originality_signature": "geometric-pde-boundary-repo-authored",
+      "solution_anchor": "sol:geometric-pde-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:geometric-pde-concept",
+      "exercise_anchor": "exr:geometric-pde-concept",
+      "solution": "A complete Geometric Pde solution starts with a PDE whose unknown is a geometric object such as a metric, immersion, or connection. It then uses write the invariant equation and fix gauge or parametrization before estimating the flow. The check is the chapter boundary: A coordinate parabolic PDE is not geometric until invariance under coordinate changes is controlled."
+    },
+    {
+      "anchor": "sol:geometric-pde-method",
+      "exercise_anchor": "exr:geometric-pde-method",
+      "solution": "A complete Geometric Pde solution starts with a PDE whose unknown is a geometric object such as a metric, immersion, or connection. It then uses write the invariant equation and fix gauge or parametrization before estimating the flow. The check is the chapter boundary: A coordinate parabolic PDE is not geometric until invariance under coordinate changes is controlled."
+    },
+    {
+      "anchor": "sol:geometric-pde-boundary",
+      "exercise_anchor": "exr:geometric-pde-boundary",
+      "solution": "A complete Geometric Pde solution starts with a PDE whose unknown is a geometric object such as a metric, immersion, or connection. It then uses write the invariant equation and fix gauge or parametrization before estimating the flow. The check is the chapter boundary: A coordinate parabolic PDE is not geometric until invariance under coordinate changes is controlled."
+    }
+  ]
+}

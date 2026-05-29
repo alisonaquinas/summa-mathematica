@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:wavelet-filtering-concept",
+      "prompt": "State the Wavelet Filtering object in this form: hidden states inferred from noisy observations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "wavelet-filtering-concept-repo-authored",
+      "solution_anchor": "sol:wavelet-filtering-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:wavelet-filtering-method",
+      "prompt": "Use this method in a small case: alternate prediction and update; smoothing conditions on future observations too. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "wavelet-filtering-method-repo-authored",
+      "solution_anchor": "sol:wavelet-filtering-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:wavelet-filtering-boundary",
+      "prompt": "Explain why this case is outside the chapter: Using future data in a filter is actually smoothing and changes the information set.",
+      "difficulty": "medium",
+      "originality_signature": "wavelet-filtering-boundary-repo-authored",
+      "solution_anchor": "sol:wavelet-filtering-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:wavelet-filtering-concept",
+      "exercise_anchor": "exr:wavelet-filtering-concept",
+      "solution": "A complete Wavelet Filtering solution starts with hidden states inferred from noisy observations. It then uses alternate prediction and update; smoothing conditions on future observations too. The check is the chapter boundary: Using future data in a filter is actually smoothing and changes the information set."
+    },
+    {
+      "anchor": "sol:wavelet-filtering-method",
+      "exercise_anchor": "exr:wavelet-filtering-method",
+      "solution": "A complete Wavelet Filtering solution starts with hidden states inferred from noisy observations. It then uses alternate prediction and update; smoothing conditions on future observations too. The check is the chapter boundary: Using future data in a filter is actually smoothing and changes the information set."
+    },
+    {
+      "anchor": "sol:wavelet-filtering-boundary",
+      "exercise_anchor": "exr:wavelet-filtering-boundary",
+      "solution": "A complete Wavelet Filtering solution starts with hidden states inferred from noisy observations. It then uses alternate prediction and update; smoothing conditions on future observations too. The check is the chapter boundary: Using future data in a filter is actually smoothing and changes the information set."
+    }
+  ]
+}

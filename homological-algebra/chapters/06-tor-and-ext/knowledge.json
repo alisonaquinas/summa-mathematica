@@ -1,0 +1,26 @@
+{
+  "chapter": "tor-and-ext",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-tor-and-ext",
+      "term": "Tor And Ext working object"
+    },
+    {
+      "id": "def:homological-algebra-tor-and-ext-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-tor-and-ext-test",
+      "term": "Tor And Ext coverage test",
+      "deps": [
+        "def:homological-algebra-tor-and-ext"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-tor-and-ext",
+    "thm:homological-algebra-tor-and-ext-test"
+  ]
+}

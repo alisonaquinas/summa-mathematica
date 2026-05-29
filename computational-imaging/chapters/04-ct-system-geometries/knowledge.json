@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-ct-system-geometries",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-04-ct-system-geometries-qa-2",
+      "term": "CT System Geometries QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-ct-system-geometries",
-    "thm:computational-imaging-ct-system-geometries"
+    "thm:computational-imaging-ct-system-geometries",
+    "def:computational-imaging-04-ct-system-geometries-qa-2"
   ]
 }

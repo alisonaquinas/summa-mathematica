@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-dimension-theory",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-08-dimension-theory-qa-2",
+      "term": "Dimension Theory QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-dimension-theory",
-    "thm:commutative-algebra-dimension-theory"
+    "thm:commutative-algebra-dimension-theory",
+    "def:commutative-algebra-08-dimension-theory-qa-2"
   ]
 }

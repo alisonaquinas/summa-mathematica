@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:group-representations-concept",
+      "prompt": "State the Group Representations object in this form: group actions by linear maps and their characters. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "group-representations-concept-repo-authored",
+      "solution_anchor": "sol:group-representations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:group-representations-method",
+      "prompt": "Use this method in a small case: compute traces, decompose by irreducibles, and use orthogonality or induction formulas. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "group-representations-method-repo-authored",
+      "solution_anchor": "sol:group-representations-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:group-representations-boundary",
+      "prompt": "Explain why this case is outside the chapter: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity.",
+      "difficulty": "medium",
+      "originality_signature": "group-representations-boundary-repo-authored",
+      "solution_anchor": "sol:group-representations-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:group-representations-concept",
+      "exercise_anchor": "exr:group-representations-concept",
+      "solution": "A complete Group Representations solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:group-representations-method",
+      "exercise_anchor": "exr:group-representations-method",
+      "solution": "A complete Group Representations solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:group-representations-boundary",
+      "exercise_anchor": "exr:group-representations-boundary",
+      "solution": "A complete Group Representations solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "regular-operations-and-varieties",
+  "definitions": [
+    {
+      "id": "def:algebraic-automata-theory-regular-operations-and-varieties",
+      "term": "Regular Operations And Varieties working object"
+    },
+    {
+      "id": "def:algebraic-automata-theory-regular-operations-and-varieties-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-automata-theory-regular-operations-and-varieties-test",
+      "term": "Regular Operations And Varieties coverage test",
+      "deps": [
+        "def:algebraic-automata-theory-regular-operations-and-varieties"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-automata-theory-regular-operations-and-varieties",
+    "thm:algebraic-automata-theory-regular-operations-and-varieties-test"
+  ]
+}

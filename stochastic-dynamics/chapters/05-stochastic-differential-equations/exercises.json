@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:stochastic-differential-equations-concept",
+      "prompt": "State the Stochastic Differential Equations object in this form: a stochastic process model for stochastic differential equations with states, transition law, noise, and filtration. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "stochastic-differential-equations-concept-repo-authored",
+      "solution_anchor": "sol:stochastic-differential-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:stochastic-differential-equations-method",
+      "prompt": "Use this method in a small case: write the transition, generator, SDE, or update equation and verify probabilities or moments. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "stochastic-differential-equations-method-repo-authored",
+      "solution_anchor": "sol:stochastic-differential-equations-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:stochastic-differential-equations-boundary",
+      "prompt": "Explain why this case is outside the chapter: A deterministic trajectory with noise added afterward is not a stochastic-dynamics model until the law of the noise is part of the object.",
+      "difficulty": "medium",
+      "originality_signature": "stochastic-differential-equations-boundary-repo-authored",
+      "solution_anchor": "sol:stochastic-differential-equations-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:stochastic-differential-equations-concept",
+      "exercise_anchor": "exr:stochastic-differential-equations-concept",
+      "solution": "A complete Stochastic Differential Equations solution starts with a stochastic process model for stochastic differential equations with states, transition law, noise, and filtration. It then uses write the transition, generator, SDE, or update equation and verify probabilities or moments. The check is the chapter boundary: A deterministic trajectory with noise added afterward is not a stochastic-dynamics model until the law of the noise is part of the object."
+    },
+    {
+      "anchor": "sol:stochastic-differential-equations-method",
+      "exercise_anchor": "exr:stochastic-differential-equations-method",
+      "solution": "A complete Stochastic Differential Equations solution starts with a stochastic process model for stochastic differential equations with states, transition law, noise, and filtration. It then uses write the transition, generator, SDE, or update equation and verify probabilities or moments. The check is the chapter boundary: A deterministic trajectory with noise added afterward is not a stochastic-dynamics model until the law of the noise is part of the object."
+    },
+    {
+      "anchor": "sol:stochastic-differential-equations-boundary",
+      "exercise_anchor": "exr:stochastic-differential-equations-boundary",
+      "solution": "A complete Stochastic Differential Equations solution starts with a stochastic process model for stochastic differential equations with states, transition law, noise, and filtration. It then uses write the transition, generator, SDE, or update equation and verify probabilities or moments. The check is the chapter boundary: A deterministic trajectory with noise added afterward is not a stochastic-dynamics model until the law of the noise is part of the object."
+    }
+  ]
+}

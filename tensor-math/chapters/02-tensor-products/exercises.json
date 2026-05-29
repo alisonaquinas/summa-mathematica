@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:tensor-products-concept",
+      "prompt": "State the Tensor Products object in this form: multilinear maps, tensor products, index positions, and decompositions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "tensor-products-concept-repo-authored",
+      "solution_anchor": "sol:tensor-products-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tensor-products-method",
+      "prompt": "Use this method in a small case: state the variance of each slot, transform bases correctly, and compute contractions or ranks. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "tensor-products-method-repo-authored",
+      "solution_anchor": "sol:tensor-products-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tensor-products-boundary",
+      "prompt": "Explain why this case is outside the chapter: Treating every indexed array as a tensor ignores transformation laws.",
+      "difficulty": "medium",
+      "originality_signature": "tensor-products-boundary-repo-authored",
+      "solution_anchor": "sol:tensor-products-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:tensor-products-concept",
+      "exercise_anchor": "exr:tensor-products-concept",
+      "solution": "A complete Tensor Products solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:tensor-products-method",
+      "exercise_anchor": "exr:tensor-products-method",
+      "solution": "A complete Tensor Products solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:tensor-products-boundary",
+      "exercise_anchor": "exr:tensor-products-boundary",
+      "solution": "A complete Tensor Products solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    }
+  ]
+}

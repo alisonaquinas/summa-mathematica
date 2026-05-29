@@ -1,0 +1,26 @@
+{
+  "chapter": "chain-complexes",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-chain-complexes",
+      "term": "Chain Complexes working object"
+    },
+    {
+      "id": "def:homological-algebra-chain-complexes-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-chain-complexes-test",
+      "term": "Chain Complexes coverage test",
+      "deps": [
+        "def:homological-algebra-chain-complexes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-chain-complexes",
+    "thm:homological-algebra-chain-complexes-test"
+  ]
+}

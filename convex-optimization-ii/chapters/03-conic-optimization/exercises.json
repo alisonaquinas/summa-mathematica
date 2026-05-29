@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:conic-optimization-concept",
+      "prompt": "State the Conic Optimization object in this form: cone constraints, uncertainty sets, or variational inequality maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "conic-optimization-concept-repo-authored",
+      "solution_anchor": "sol:conic-optimization-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:conic-optimization-method",
+      "prompt": "Use this method in a small case: write primal feasibility, dual cone conditions, and KKT or probability constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "conic-optimization-method-repo-authored",
+      "solution_anchor": "sol:conic-optimization-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:conic-optimization-boundary",
+      "prompt": "Explain why this case is outside the chapter: Elementwise nonnegative entries do not imply a matrix is positive semidefinite.",
+      "difficulty": "medium",
+      "originality_signature": "conic-optimization-boundary-repo-authored",
+      "solution_anchor": "sol:conic-optimization-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:conic-optimization-concept",
+      "exercise_anchor": "exr:conic-optimization-concept",
+      "solution": "A complete Conic Optimization solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    },
+    {
+      "anchor": "sol:conic-optimization-method",
+      "exercise_anchor": "exr:conic-optimization-method",
+      "solution": "A complete Conic Optimization solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    },
+    {
+      "anchor": "sol:conic-optimization-boundary",
+      "exercise_anchor": "exr:conic-optimization-boundary",
+      "solution": "A complete Conic Optimization solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    }
+  ]
+}

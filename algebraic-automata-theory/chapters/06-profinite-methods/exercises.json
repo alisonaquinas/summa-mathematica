@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:profinite-methods-concept",
+      "prompt": "State the Profinite Methods object in this form: a language, automaton, transition monoid, or profinite approximation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "profinite-methods-concept-repo-authored",
+      "solution_anchor": "sol:profinite-methods-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:profinite-methods-method",
+      "prompt": "Use this method in a small case: build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "profinite-methods-method-repo-authored",
+      "solution_anchor": "sol:profinite-methods-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:profinite-methods-boundary",
+      "prompt": "Explain why this case is outside the chapter: A finite sample of accepted strings does not determine the regular language.",
+      "difficulty": "medium",
+      "originality_signature": "profinite-methods-boundary-repo-authored",
+      "solution_anchor": "sol:profinite-methods-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:profinite-methods-concept",
+      "exercise_anchor": "exr:profinite-methods-concept",
+      "solution": "A complete Profinite Methods solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:profinite-methods-method",
+      "exercise_anchor": "exr:profinite-methods-method",
+      "solution": "A complete Profinite Methods solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:profinite-methods-boundary",
+      "exercise_anchor": "exr:profinite-methods-boundary",
+      "solution": "A complete Profinite Methods solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    }
+  ]
+}

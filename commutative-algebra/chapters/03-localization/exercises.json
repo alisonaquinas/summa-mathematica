@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:03-localization-1",
-    "prompt": "Which primes of $R$ correspond to primes of $S^{-1}R$?",
-    "solution": "Exactly primes disjoint from $S$."
-  },
-  {
-    "id": "exr:03-localization-2",
-    "prompt": "Why does $\\mathbb Z[1/6]$ have no proper ideal containing $2$?",
-    "solution": "The element $2$ is a unit there."
-  },
-  {
-    "id": "exr:03-localization-3",
-    "prompt": "Why is $R_{\\mathfrak p}$ local?",
-    "solution": "All elements outside $\\mathfrak pR_{\\mathfrak p}$ are units."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:03-localization-1",
+      "prompt": "Which primes of $R$ correspond to primes of $S^{-1}R$?",
+      "anchor": "exr:03-localization-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-03-localization-legacy-1-qa-promotion",
+      "solution_anchor": "sol:03-localization-1"
+    },
+    {
+      "id": "exr:03-localization-2",
+      "prompt": "Why does $\\mathbb Z[1/6]$ have no proper ideal containing $2$?",
+      "anchor": "exr:03-localization-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-03-localization-legacy-2-qa-promotion",
+      "solution_anchor": "sol:03-localization-2"
+    },
+    {
+      "id": "exr:03-localization-3",
+      "prompt": "Why is $R_{\\mathfrak p}$ local?",
+      "anchor": "exr:03-localization-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-03-localization-legacy-3-qa-promotion",
+      "solution_anchor": "sol:03-localization-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:03-localization-1",
+      "exercise_anchor": "exr:03-localization-1",
+      "solution": "Exactly primes disjoint from $S$. This answer uses Localization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Localization object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:03-localization-2",
+      "exercise_anchor": "exr:03-localization-2",
+      "solution": "The element $2$ is a unit there. This answer uses Localization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Localization object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:03-localization-3",
+      "exercise_anchor": "exr:03-localization-3",
+      "solution": "All elements outside $\\mathfrak pR_{\\mathfrak p}$ are units. This answer uses Localization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Localization object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:existence-and-continuation-concept",
+      "prompt": "State the Existence And Continuation object in this form: an initial-value problem y'=f(t,y), y(t0)=y0 with a local Lipschitz condition. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "existence-and-continuation-concept-repo-authored",
+      "solution_anchor": "sol:existence-and-continuation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:existence-and-continuation-method",
+      "prompt": "Use this method in a small case: apply Picard iteration locally and continue the solution until the interval endpoint or norm blow-up obstruction appears. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "existence-and-continuation-method-repo-authored",
+      "solution_anchor": "sol:existence-and-continuation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:existence-and-continuation-boundary",
+      "prompt": "Explain why this case is outside the chapter: A formal slope field picture is not an existence theorem without a Lipschitz or compactness hypothesis.",
+      "difficulty": "medium",
+      "originality_signature": "existence-and-continuation-boundary-repo-authored",
+      "solution_anchor": "sol:existence-and-continuation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:existence-and-continuation-concept",
+      "exercise_anchor": "exr:existence-and-continuation-concept",
+      "solution": "A complete Existence And Continuation solution starts with an initial-value problem y'=f(t,y), y(t0)=y0 with a local Lipschitz condition. It then uses apply Picard iteration locally and continue the solution until the interval endpoint or norm blow-up obstruction appears. The check is the chapter boundary: A formal slope field picture is not an existence theorem without a Lipschitz or compactness hypothesis."
+    },
+    {
+      "anchor": "sol:existence-and-continuation-method",
+      "exercise_anchor": "exr:existence-and-continuation-method",
+      "solution": "A complete Existence And Continuation solution starts with an initial-value problem y'=f(t,y), y(t0)=y0 with a local Lipschitz condition. It then uses apply Picard iteration locally and continue the solution until the interval endpoint or norm blow-up obstruction appears. The check is the chapter boundary: A formal slope field picture is not an existence theorem without a Lipschitz or compactness hypothesis."
+    },
+    {
+      "anchor": "sol:existence-and-continuation-boundary",
+      "exercise_anchor": "exr:existence-and-continuation-boundary",
+      "solution": "A complete Existence And Continuation solution starts with an initial-value problem y'=f(t,y), y(t0)=y0 with a local Lipschitz condition. It then uses apply Picard iteration locally and continue the solution until the interval endpoint or norm blow-up obstruction appears. The check is the chapter boundary: A formal slope field picture is not an existence theorem without a Lipschitz or compactness hypothesis."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:characteristic-classes-concept",
+      "prompt": "State the Characteristic Classes object in this form: cohomology classes assigned to vector bundles. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "characteristic-classes-concept-repo-authored",
+      "solution_anchor": "sol:characteristic-classes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:characteristic-classes-method",
+      "prompt": "Use this method in a small case: compute transition-function or curvature representatives and verify naturality. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "characteristic-classes-method-repo-authored",
+      "solution_anchor": "sol:characteristic-classes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:characteristic-classes-boundary",
+      "prompt": "Explain why this case is outside the chapter: The rank of a bundle alone does not determine its characteristic classes.",
+      "difficulty": "medium",
+      "originality_signature": "characteristic-classes-boundary-repo-authored",
+      "solution_anchor": "sol:characteristic-classes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:characteristic-classes-concept",
+      "exercise_anchor": "exr:characteristic-classes-concept",
+      "solution": "A complete Characteristic Classes solution starts with cohomology classes assigned to vector bundles. It then uses compute transition-function or curvature representatives and verify naturality. The check is the chapter boundary: The rank of a bundle alone does not determine its characteristic classes."
+    },
+    {
+      "anchor": "sol:characteristic-classes-method",
+      "exercise_anchor": "exr:characteristic-classes-method",
+      "solution": "A complete Characteristic Classes solution starts with cohomology classes assigned to vector bundles. It then uses compute transition-function or curvature representatives and verify naturality. The check is the chapter boundary: The rank of a bundle alone does not determine its characteristic classes."
+    },
+    {
+      "anchor": "sol:characteristic-classes-boundary",
+      "exercise_anchor": "exr:characteristic-classes-boundary",
+      "solution": "A complete Characteristic Classes solution starts with cohomology classes assigned to vector bundles. It then uses compute transition-function or curvature representatives and verify naturality. The check is the chapter boundary: The rank of a bundle alone does not determine its characteristic classes."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "sde-simulation-and-estimation",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-sde-simulation-and-estimation",
+      "term": "Sde Simulation And Estimation working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-sde-simulation-and-estimation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-sde-simulation-and-estimation-test",
+      "term": "Sde Simulation And Estimation coverage test",
+      "deps": [
+        "def:stochastic-dynamics-sde-simulation-and-estimation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-sde-simulation-and-estimation",
+    "thm:stochastic-dynamics-sde-simulation-and-estimation-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "matrix-decompositions",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-matrix-decompositions",
+      "term": "Matrix Decompositions working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-matrix-decompositions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-matrix-decompositions-test",
+      "term": "Matrix Decompositions coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-matrix-decompositions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-matrix-decompositions",
+    "thm:advanced-linear-algebra-matrix-decompositions-test"
+  ]
+}

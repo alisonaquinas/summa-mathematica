@@ -1,0 +1,26 @@
+{
+  "chapter": "data-pipelines-and-feature-stores",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-data-pipelines-and-feature-stores",
+      "term": "Data Pipelines And Feature Stores working object"
+    },
+    {
+      "id": "def:machine-learning-systems-data-pipelines-and-feature-stores-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-data-pipelines-and-feature-stores-test",
+      "term": "Data Pipelines And Feature Stores coverage test",
+      "deps": [
+        "def:machine-learning-systems-data-pipelines-and-feature-stores"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-data-pipelines-and-feature-stores",
+    "thm:machine-learning-systems-data-pipelines-and-feature-stores-test"
+  ]
+}

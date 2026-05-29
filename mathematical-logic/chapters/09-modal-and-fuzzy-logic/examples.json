@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:modal-and-fuzzy-logic-routing",
+      "problem": "Route a Modal And Fuzzy Logic task by naming the object and certificate.",
+      "setup": "Object: formal languages, structures, proof systems, and satisfaction relations. Method: separate syntax from semantics, then prove derivability or model existence with the relevant theorem.",
+      "steps": [
+        "Write the chapter object explicitly: formal languages, structures, proof systems, and satisfaction relations.",
+        "Carry out the chapter method: separate syntax from semantics, then prove derivability or model existence with the relevant theorem.",
+        "Compare against the boundary case: A true statement in one intended model is not automatically derivable from the axioms."
+      ],
+      "answer": "Soundness proves that if Gamma derives phi, every structure satisfying Gamma also satisfies phi.",
+      "check": "A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "id": "ex:modal-and-fuzzy-logic-calculation",
+      "problem": "Compute or prove the core Modal And Fuzzy Logic certificate on a small case.",
+      "setup": "Soundness proves that if Gamma derives phi, every structure satisfying Gamma also satisfies phi.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem.",
+      "check": "The boundary check is: A true statement in one intended model is not automatically derivable from the axioms."
+    }
+  ]
+}

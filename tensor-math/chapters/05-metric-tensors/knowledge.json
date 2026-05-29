@@ -1,0 +1,26 @@
+{
+  "chapter": "metric-tensors",
+  "definitions": [
+    {
+      "id": "def:tensor-math-metric-tensors",
+      "term": "Metric Tensors working object"
+    },
+    {
+      "id": "def:tensor-math-metric-tensors-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-metric-tensors-test",
+      "term": "Metric Tensors coverage test",
+      "deps": [
+        "def:tensor-math-metric-tensors"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-metric-tensors",
+    "thm:tensor-math-metric-tensors-test"
+  ]
+}

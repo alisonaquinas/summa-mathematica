@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:reporting-ethics-and-synthesis-routing",
+      "problem": "Route a Reporting Ethics And Synthesis task by naming the object and certificate.",
+      "setup": "Object: an analysis report with audience, uncertainty, limitations, and risk of misuse. Method: state data provenance, modeling assumptions, uncertainty intervals, subgroup risks, and reproducibility artifacts.",
+      "steps": [
+        "Write the chapter object explicitly: an analysis report with audience, uncertainty, limitations, and risk of misuse.",
+        "Carry out the chapter method: state data provenance, modeling assumptions, uncertainty intervals, subgroup risks, and reproducibility artifacts.",
+        "Compare against the boundary case: A polished chart without provenance or uncertainty can mislead decision-makers."
+      ],
+      "answer": "A model card for a classifier reports training data scope, validation metrics by subgroup, intended use, and failure modes.",
+      "check": "A polished chart without provenance or uncertainty can mislead decision-makers."
+    },
+    {
+      "id": "ex:reporting-ethics-and-synthesis-calculation",
+      "problem": "Compute or prove the core Reporting Ethics And Synthesis certificate on a small case.",
+      "setup": "A model card for a classifier reports training data scope, validation metrics by subgroup, intended use, and failure modes.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses state data provenance, modeling assumptions, uncertainty intervals, subgroup risks, and reproducibility artifacts.",
+      "check": "The boundary check is: A polished chart without provenance or uncertainty can mislead decision-makers."
+    }
+  ]
+}

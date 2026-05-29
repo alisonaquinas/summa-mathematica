@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sequence-labeling-concept",
+      "prompt": "State the Sequence Labeling object in this form: outputs with structure, interventions, rankings, or decision losses. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "sequence-labeling-concept-repo-authored",
+      "solution_anchor": "sol:sequence-labeling-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sequence-labeling-method",
+      "prompt": "Use this method in a small case: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sequence-labeling-method-repo-authored",
+      "solution_anchor": "sol:sequence-labeling-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sequence-labeling-boundary",
+      "prompt": "Explain why this case is outside the chapter: Independent token classification ignores transition constraints in sequence labeling.",
+      "difficulty": "medium",
+      "originality_signature": "sequence-labeling-boundary-repo-authored",
+      "solution_anchor": "sol:sequence-labeling-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sequence-labeling-concept",
+      "exercise_anchor": "exr:sequence-labeling-concept",
+      "solution": "A complete Sequence Labeling solution starts with outputs with structure, interventions, rankings, or decision losses. It then uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. The check is the chapter boundary: Independent token classification ignores transition constraints in sequence labeling."
+    },
+    {
+      "anchor": "sol:sequence-labeling-method",
+      "exercise_anchor": "exr:sequence-labeling-method",
+      "solution": "A complete Sequence Labeling solution starts with outputs with structure, interventions, rankings, or decision losses. It then uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. The check is the chapter boundary: Independent token classification ignores transition constraints in sequence labeling."
+    },
+    {
+      "anchor": "sol:sequence-labeling-boundary",
+      "exercise_anchor": "exr:sequence-labeling-boundary",
+      "solution": "A complete Sequence Labeling solution starts with outputs with structure, interventions, rankings, or decision losses. It then uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. The check is the chapter boundary: Independent token classification ignores transition constraints in sequence labeling."
+    }
+  ]
+}

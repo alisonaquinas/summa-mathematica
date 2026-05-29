@@ -1,0 +1,26 @@
+{
+  "chapter": "statistical-tests-for-randomness",
+  "definitions": [
+    {
+      "id": "def:seminumerical-algorithms-statistical-tests-for-randomness",
+      "term": "Statistical Tests For Randomness working object"
+    },
+    {
+      "id": "def:seminumerical-algorithms-statistical-tests-for-randomness-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:seminumerical-algorithms-statistical-tests-for-randomness-test",
+      "term": "Statistical Tests For Randomness coverage test",
+      "deps": [
+        "def:seminumerical-algorithms-statistical-tests-for-randomness"
+      ]
+    }
+  ],
+  "exports": [
+    "def:seminumerical-algorithms-statistical-tests-for-randomness",
+    "thm:seminumerical-algorithms-statistical-tests-for-randomness-test"
+  ]
+}

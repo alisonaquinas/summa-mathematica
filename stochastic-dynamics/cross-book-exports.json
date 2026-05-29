@@ -1,0 +1,115 @@
+{
+  "book": "stochastic-dynamics",
+  "exports": [
+    {
+      "anchor": "def:stochastic-dynamics-markov-processes",
+      "chapter": "01-markov-processes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-markov-processes-test",
+      "chapter": "01-markov-processes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-chapman-kolmogorov-and-master-equations",
+      "chapter": "02-chapman-kolmogorov-and-master-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-chapman-kolmogorov-and-master-equations-test",
+      "chapter": "02-chapman-kolmogorov-and-master-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-brownian-motion-and-gaussian-processes",
+      "chapter": "03-brownian-motion-and-gaussian-processes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-brownian-motion-and-gaussian-processes-test",
+      "chapter": "03-brownian-motion-and-gaussian-processes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-ito-calculus",
+      "chapter": "04-ito-calculus",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-ito-calculus-test",
+      "chapter": "04-ito-calculus",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-stochastic-differential-equations",
+      "chapter": "05-stochastic-differential-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-stochastic-differential-equations-test",
+      "chapter": "05-stochastic-differential-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-fokker-planck-equations",
+      "chapter": "06-fokker-planck-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-fokker-planck-equations-test",
+      "chapter": "06-fokker-planck-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-langevin-dynamics",
+      "chapter": "07-langevin-dynamics",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-langevin-dynamics-test",
+      "chapter": "07-langevin-dynamics",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-first-passage-and-renewal",
+      "chapter": "08-first-passage-and-renewal",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-first-passage-and-renewal-test",
+      "chapter": "08-first-passage-and-renewal",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-filtering-and-smoothing",
+      "chapter": "09-filtering-and-smoothing",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-filtering-and-smoothing-test",
+      "chapter": "09-filtering-and-smoothing",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-sde-simulation-and-estimation",
+      "chapter": "10-sde-simulation-and-estimation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-sde-simulation-and-estimation-test",
+      "chapter": "10-sde-simulation-and-estimation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:stochastic-dynamics-stochastic-dynamics-synthesis",
+      "chapter": "11-stochastic-dynamics-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:stochastic-dynamics-stochastic-dynamics-synthesis-test",
+      "chapter": "11-stochastic-dynamics-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

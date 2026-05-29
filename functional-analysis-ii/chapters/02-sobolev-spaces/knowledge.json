@@ -1,0 +1,26 @@
+{
+  "chapter": "sobolev-spaces",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-ii-sobolev-spaces",
+      "term": "Sobolev Spaces working object"
+    },
+    {
+      "id": "def:functional-analysis-ii-sobolev-spaces-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-ii-sobolev-spaces-test",
+      "term": "Sobolev Spaces coverage test",
+      "deps": [
+        "def:functional-analysis-ii-sobolev-spaces"
+      ]
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-ii-sobolev-spaces",
+    "thm:functional-analysis-ii-sobolev-spaces-test"
+  ]
+}

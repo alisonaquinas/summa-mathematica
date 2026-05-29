@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:regular-singular-points-routing",
+      "problem": "Route a Regular Singular Points task by naming the object and certificate.",
+      "setup": "Object: a linear ODE near a singular point with controlled pole order. Method: form the indicial equation and build Frobenius series.",
+      "steps": [
+        "Write the chapter object explicitly: a linear ODE near a singular point with controlled pole order.",
+        "Carry out the chapter method: form the indicial equation and build Frobenius series.",
+        "Compare against the boundary case: An irregular singular point may require asymptotic methods rather than Frobenius series."
+      ],
+      "answer": "For x^2 y''+x y'+(x^2-nu^2)y=0, the indicial roots are plus/minus nu before the power series recursion begins.",
+      "check": "An irregular singular point may require asymptotic methods rather than Frobenius series."
+    },
+    {
+      "id": "ex:regular-singular-points-calculation",
+      "problem": "Compute or prove the core Regular Singular Points certificate on a small case.",
+      "setup": "For x^2 y''+x y'+(x^2-nu^2)y=0, the indicial roots are plus/minus nu before the power series recursion begins.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses form the indicial equation and build Frobenius series.",
+      "check": "The boundary check is: An irregular singular point may require asymptotic methods rather than Frobenius series."
+    }
+  ]
+}

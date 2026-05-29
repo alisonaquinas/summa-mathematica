@@ -1,0 +1,26 @@
+{
+  "chapter": "geometric-algebra-synthesis",
+  "definitions": [
+    {
+      "id": "def:geometric-algebra-geometric-algebra-synthesis",
+      "term": "Geometric Algebra Synthesis working object"
+    },
+    {
+      "id": "def:geometric-algebra-geometric-algebra-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometric-algebra-geometric-algebra-synthesis-test",
+      "term": "Geometric Algebra Synthesis coverage test",
+      "deps": [
+        "def:geometric-algebra-geometric-algebra-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometric-algebra-geometric-algebra-synthesis",
+    "thm:geometric-algebra-geometric-algebra-synthesis-test"
+  ]
+}

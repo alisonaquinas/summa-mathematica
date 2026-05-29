@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:frameworks-and-computation-graphs-routing",
+      "problem": "Route a Frameworks And Computation Graphs task by naming the object and certificate.",
+      "setup": "Object: a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry. Method: define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk.",
+      "steps": [
+        "Write the chapter object explicitly: a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry.",
+        "Carry out the chapter method: define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk.",
+        "Compare against the boundary case: Notebook accuracy alone is not a serving, monitoring, or governance plan."
+      ],
+      "answer": "A model rollout compares latency, error rate, and prediction-distribution shift before increasing traffic.",
+      "check": "Notebook accuracy alone is not a serving, monitoring, or governance plan."
+    },
+    {
+      "id": "ex:frameworks-and-computation-graphs-calculation",
+      "problem": "Compute or prove the core Frameworks And Computation Graphs certificate on a small case.",
+      "setup": "A model rollout compares latency, error rate, and prediction-distribution shift before increasing traffic.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk.",
+      "check": "The boundary check is: Notebook accuracy alone is not a serving, monitoring, or governance plan."
+    }
+  ]
+}

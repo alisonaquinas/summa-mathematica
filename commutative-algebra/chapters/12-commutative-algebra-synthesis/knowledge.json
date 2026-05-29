@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-commutative-algebra-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-12-commutative-algebra-synthesis-qa-2",
+      "term": "Commutative Algebra Synthesis QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-commutative-algebra-synthesis",
-    "thm:commutative-algebra-commutative-algebra-synthesis"
+    "thm:commutative-algebra-commutative-algebra-synthesis",
+    "def:commutative-algebra-12-commutative-algebra-synthesis-qa-2"
   ]
 }

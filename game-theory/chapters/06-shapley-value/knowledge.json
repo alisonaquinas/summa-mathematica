@@ -1,0 +1,26 @@
+{
+  "chapter": "shapley-value",
+  "definitions": [
+    {
+      "id": "def:game-theory-shapley-value",
+      "term": "Shapley Value working object"
+    },
+    {
+      "id": "def:game-theory-shapley-value-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-shapley-value-test",
+      "term": "Shapley Value coverage test",
+      "deps": [
+        "def:game-theory-shapley-value"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-shapley-value",
+    "thm:game-theory-shapley-value-test"
+  ]
+}

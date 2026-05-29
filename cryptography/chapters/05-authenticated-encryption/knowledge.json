@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-authenticated-encryption",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-05-authenticated-encryption-qa-2",
+      "term": "Authenticated Encryption QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-authenticated-encryption",
-    "thm:cryptography-authenticated-encryption"
+    "thm:cryptography-authenticated-encryption",
+    "def:cryptography-05-authenticated-encryption-qa-2"
   ]
 }

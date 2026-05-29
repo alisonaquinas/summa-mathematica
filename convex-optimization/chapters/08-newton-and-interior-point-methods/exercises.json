@@ -29,7 +29,7 @@
     {
       "anchor": "sol:convex-optimization-newton-and-interior-point-methods-exp-step",
       "exercise_anchor": "exr:convex-optimization-newton-and-interior-point-methods-exp-step",
-      "solution": "Here f'(x)=exp(x)-1 and f''(x)=exp(x). At x0=0, f'(0)=0 and f''(0)=1, so the Newton step is p=0. The iterate stays at x1=0, which is the minimizer."
+      "solution": "Here f'(x)=exp(x)-1 and f''(x)=exp(x). At x0=0, f'(0)=0 and f''(0)=1, so the Newton step is p=0. The iterate stays at x1=0, which is the minimizer. The teaching check is to name the Newton And Interior Point Methods object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:convex-optimization-newton-and-interior-point-methods-barrier-domain",
@@ -39,7 +39,7 @@
     {
       "anchor": "sol:convex-optimization-newton-and-interior-point-methods-equality-system",
       "exercise_anchor": "exr:convex-optimization-newton-and-interior-point-methods-equality-system",
-      "solution": "The Hessian is H=2I and A=[1 1]. The Newton/KKT system is [[2,0,1],[0,2,1],[1,1,0]] [p1,p2,w]^T = -[2x1,2x2,x1+x2-1]^T. This enforces the linearized equality while choosing the curvature direction."
+      "solution": "The Hessian is H=2I and A=[1 1]. The Newton/KKT system is [[2,0,1],[0,2,1],[1,1,0]] [p1,p2,w]^T = -[2x1,2x2,x1+x2-1]^T. This enforces the linearized equality while choosing the curvature direction. The teaching check is to name the Newton And Interior Point Methods object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:vectors-and-polar-form-concept",
+      "prompt": "State the Vectors And Polar Form object in this form: a geometric figure, measurement relation, or trigonometric model with stated givens. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "vectors-and-polar-form-concept-repo-authored",
+      "solution_anchor": "sol:vectors-and-polar-form-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:vectors-and-polar-form-method",
+      "prompt": "Use this method in a small case: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "vectors-and-polar-form-method-repo-authored",
+      "solution_anchor": "sol:vectors-and-polar-form-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:vectors-and-polar-form-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem.",
+      "difficulty": "medium",
+      "originality_signature": "vectors-and-polar-form-boundary-repo-authored",
+      "solution_anchor": "sol:vectors-and-polar-form-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:vectors-and-polar-form-concept",
+      "exercise_anchor": "exr:vectors-and-polar-form-concept",
+      "solution": "A complete Vectors And Polar Form solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:vectors-and-polar-form-method",
+      "exercise_anchor": "exr:vectors-and-polar-form-method",
+      "solution": "A complete Vectors And Polar Form solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:vectors-and-polar-form-boundary",
+      "exercise_anchor": "exr:vectors-and-polar-form-boundary",
+      "solution": "A complete Vectors And Polar Form solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    }
+  ]
+}

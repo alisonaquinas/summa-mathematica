@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:rigid-body-kinematics-concept",
+      "prompt": "State the Rigid Body Kinematics object in this form: quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "rigid-body-kinematics-concept-repo-authored",
+      "solution_anchor": "sol:rigid-body-kinematics-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:rigid-body-kinematics-method",
+      "prompt": "Use this method in a small case: compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "rigid-body-kinematics-method-repo-authored",
+      "solution_anchor": "sol:rigid-body-kinematics-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:rigid-body-kinematics-boundary",
+      "prompt": "Explain why this case is outside the chapter: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction.",
+      "difficulty": "medium",
+      "originality_signature": "rigid-body-kinematics-boundary-repo-authored",
+      "solution_anchor": "sol:rigid-body-kinematics-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:rigid-body-kinematics-concept",
+      "exercise_anchor": "exr:rigid-body-kinematics-concept",
+      "solution": "A complete Rigid Body Kinematics solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:rigid-body-kinematics-method",
+      "exercise_anchor": "exr:rigid-body-kinematics-method",
+      "solution": "A complete Rigid Body Kinematics solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:rigid-body-kinematics-boundary",
+      "exercise_anchor": "exr:rigid-body-kinematics-boundary",
+      "solution": "A complete Rigid Body Kinematics solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    }
+  ]
+}

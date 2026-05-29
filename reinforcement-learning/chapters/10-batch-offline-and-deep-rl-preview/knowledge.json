@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-batch-offline-and-deep-rl-preview",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-10-batch-offline-and-deep-rl-preview-qa-2",
+      "term": "Batch Offline And Deep RL Preview QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-batch-offline-and-deep-rl-preview",
-    "thm:reinforcement-learning-batch-offline-and-deep-rl-preview"
+    "thm:reinforcement-learning-batch-offline-and-deep-rl-preview",
+    "def:reinforcement-learning-10-batch-offline-and-deep-rl-preview-qa-2"
   ]
 }

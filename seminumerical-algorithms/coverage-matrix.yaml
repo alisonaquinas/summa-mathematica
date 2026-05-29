@@ -1,0 +1,85 @@
+sources:
+- key: seminumerical-algorithms-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-random-number-generation
+  source: seminumerical-algorithms-repo-derived
+  source_note: Random Number Generation closes part of the data-structures-and-algorithms
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-random-number-generation#def:seminumerical-algorithms-random-number-generation
+  - 01-random-number-generation#thm:seminumerical-algorithms-random-number-generation-test
+- id: topic-statistical-tests-for-randomness
+  source: seminumerical-algorithms-repo-derived
+  source_note: Statistical Tests For Randomness closes part of the data-structures-and-algorithms
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-statistical-tests-for-randomness#def:seminumerical-algorithms-statistical-tests-for-randomness
+  - 02-statistical-tests-for-randomness#thm:seminumerical-algorithms-statistical-tests-for-randomness-test
+- id: topic-integer-arithmetic-algorithms
+  source: seminumerical-algorithms-repo-derived
+  source_note: Integer Arithmetic Algorithms closes part of the data-structures-and-algorithms
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-integer-arithmetic-algorithms#def:seminumerical-algorithms-integer-arithmetic-algorithms
+  - 03-integer-arithmetic-algorithms#thm:seminumerical-algorithms-integer-arithmetic-algorithms-test
+- id: topic-floating-point-algorithms
+  source: seminumerical-algorithms-repo-derived
+  source_note: Floating Point Algorithms closes part of the data-structures-and-algorithms
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-floating-point-algorithms#def:seminumerical-algorithms-floating-point-algorithms
+  - 04-floating-point-algorithms#thm:seminumerical-algorithms-floating-point-algorithms-test
+- id: topic-polynomial-arithmetic
+  source: seminumerical-algorithms-repo-derived
+  source_note: Polynomial Arithmetic closes part of the data-structures-and-algorithms
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-polynomial-arithmetic#def:seminumerical-algorithms-polynomial-arithmetic
+  - 05-polynomial-arithmetic#thm:seminumerical-algorithms-polynomial-arithmetic-test
+- id: topic-modular-and-residue-methods
+  source: seminumerical-algorithms-repo-derived
+  source_note: Modular And Residue Methods closes part of the data-structures-and-algorithms
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-modular-and-residue-methods#def:seminumerical-algorithms-modular-and-residue-methods
+  - 06-modular-and-residue-methods#thm:seminumerical-algorithms-modular-and-residue-methods-test
+- id: topic-cryptographic-computation-boundaries
+  source: seminumerical-algorithms-repo-derived
+  source_note: Cryptographic Computation Boundaries closes part of the data-structures-and-algorithms
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-cryptographic-computation-boundaries#def:seminumerical-algorithms-cryptographic-computation-boundaries
+  - 07-cryptographic-computation-boundaries#thm:seminumerical-algorithms-cryptographic-computation-boundaries-test
+- id: topic-seminumerical-algorithms-synthesis
+  source: seminumerical-algorithms-repo-derived
+  source_note: Seminumerical Algorithms Synthesis closes part of the data-structures-and-algorithms
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-seminumerical-algorithms-synthesis#def:seminumerical-algorithms-seminumerical-algorithms-synthesis
+  - 08-seminumerical-algorithms-synthesis#thm:seminumerical-algorithms-seminumerical-algorithms-synthesis-test

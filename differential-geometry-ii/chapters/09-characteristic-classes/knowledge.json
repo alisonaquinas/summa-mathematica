@@ -1,0 +1,26 @@
+{
+  "chapter": "characteristic-classes",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-ii-characteristic-classes",
+      "term": "Characteristic Classes working object"
+    },
+    {
+      "id": "def:differential-geometry-ii-characteristic-classes-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-ii-characteristic-classes-test",
+      "term": "Characteristic Classes coverage test",
+      "deps": [
+        "def:differential-geometry-ii-characteristic-classes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-ii-characteristic-classes",
+    "thm:differential-geometry-ii-characteristic-classes-test"
+  ]
+}

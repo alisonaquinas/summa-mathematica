@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:jordan-and-rational-forms-concept",
+      "prompt": "State the Jordan And Rational Forms object in this form: linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "jordan-and-rational-forms-concept-repo-authored",
+      "solution_anchor": "sol:jordan-and-rational-forms-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:jordan-and-rational-forms-method",
+      "prompt": "Use this method in a small case: compute the invariant polynomial or factorization and verify the basis or norm conditions. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "jordan-and-rational-forms-method-repo-authored",
+      "solution_anchor": "sol:jordan-and-rational-forms-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:jordan-and-rational-forms-boundary",
+      "prompt": "Explain why this case is outside the chapter: Having one eigenvalue repeated algebraically does not guarantee diagonalizability.",
+      "difficulty": "medium",
+      "originality_signature": "jordan-and-rational-forms-boundary-repo-authored",
+      "solution_anchor": "sol:jordan-and-rational-forms-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:jordan-and-rational-forms-concept",
+      "exercise_anchor": "exr:jordan-and-rational-forms-concept",
+      "solution": "A complete Jordan And Rational Forms solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:jordan-and-rational-forms-method",
+      "exercise_anchor": "exr:jordan-and-rational-forms-method",
+      "solution": "A complete Jordan And Rational Forms solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:jordan-and-rational-forms-boundary",
+      "exercise_anchor": "exr:jordan-and-rational-forms-boundary",
+      "solution": "A complete Jordan And Rational Forms solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    }
+  ]
+}

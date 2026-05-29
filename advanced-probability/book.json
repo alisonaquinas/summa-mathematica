@@ -1,0 +1,74 @@
+{
+  "slug": "advanced-probability",
+  "title": "Advanced Probability",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing advanced probability and stochastic-process gaps.",
+  "prerequisites": [
+    "probability-statistics",
+    "real-analysis"
+  ],
+  "sources": [
+    "advanced-probability-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-conditional-expectation",
+      "title": "Conditional Expectation",
+      "status": "tested"
+    },
+    {
+      "id": "02-martingales",
+      "title": "Martingales",
+      "status": "tested"
+    },
+    {
+      "id": "03-stopping-times",
+      "title": "Stopping Times",
+      "status": "tested"
+    },
+    {
+      "id": "04-brownian-motion",
+      "title": "Brownian Motion",
+      "status": "tested"
+    },
+    {
+      "id": "05-levy-processes",
+      "title": "Levy Processes",
+      "status": "tested"
+    },
+    {
+      "id": "06-weak-convergence",
+      "title": "Weak Convergence",
+      "status": "tested"
+    },
+    {
+      "id": "07-ito-calculus-introduction",
+      "title": "Ito Calculus Introduction",
+      "status": "tested"
+    },
+    {
+      "id": "08-sdes-and-fokker-planck",
+      "title": "Sdes And Fokker Planck",
+      "status": "tested"
+    },
+    {
+      "id": "09-filtering-and-smoothing",
+      "title": "Filtering And Smoothing",
+      "status": "tested"
+    },
+    {
+      "id": "10-advanced-probability-synthesis",
+      "title": "Advanced Probability Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Advanced Probability closes the source coverage gap recorded for probability-statistics."
+}

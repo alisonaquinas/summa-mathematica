@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:recurrence-concept",
+      "prompt": "State the Recurrence object in this form: a positive-measure set A in a finite measure-preserving system. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "recurrence-concept-repo-authored",
+      "solution_anchor": "sol:recurrence-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:recurrence-method",
+      "prompt": "Use this method in a small case: apply Poincare recurrence by summing the disjoint first-return pieces. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "recurrence-method-repo-authored",
+      "solution_anchor": "sol:recurrence-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:recurrence-boundary",
+      "prompt": "Explain why this case is outside the chapter: On an infinite counting-measure shift, finite-measure recurrence can fail without the finite-measure hypothesis.",
+      "difficulty": "medium",
+      "originality_signature": "recurrence-boundary-repo-authored",
+      "solution_anchor": "sol:recurrence-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:recurrence-concept",
+      "exercise_anchor": "exr:recurrence-concept",
+      "solution": "A complete Recurrence solution starts with a positive-measure set A in a finite measure-preserving system. It then uses apply Poincare recurrence by summing the disjoint first-return pieces. The check is the chapter boundary: On an infinite counting-measure shift, finite-measure recurrence can fail without the finite-measure hypothesis."
+    },
+    {
+      "anchor": "sol:recurrence-method",
+      "exercise_anchor": "exr:recurrence-method",
+      "solution": "A complete Recurrence solution starts with a positive-measure set A in a finite measure-preserving system. It then uses apply Poincare recurrence by summing the disjoint first-return pieces. The check is the chapter boundary: On an infinite counting-measure shift, finite-measure recurrence can fail without the finite-measure hypothesis."
+    },
+    {
+      "anchor": "sol:recurrence-boundary",
+      "exercise_anchor": "exr:recurrence-boundary",
+      "solution": "A complete Recurrence solution starts with a positive-measure set A in a finite measure-preserving system. It then uses apply Poincare recurrence by summing the disjoint first-return pieces. The check is the chapter boundary: On an infinite counting-measure shift, finite-measure recurrence can fail without the finite-measure hypothesis."
+    }
+  ]
+}

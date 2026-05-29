@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:multigrid-concept",
+      "prompt": "State the Multigrid object in this form: a discrete PDE solver or high-performance implementation for multigrid. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "multigrid-concept-repo-authored",
+      "solution_anchor": "sol:multigrid-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:multigrid-method",
+      "prompt": "Use this method in a small case: derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "multigrid-method-repo-authored",
+      "solution_anchor": "sol:multigrid-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:multigrid-boundary",
+      "prompt": "Explain why this case is outside the chapter: A consistent discretization can still fail if stability or communication cost is ignored.",
+      "difficulty": "medium",
+      "originality_signature": "multigrid-boundary-repo-authored",
+      "solution_anchor": "sol:multigrid-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:multigrid-concept",
+      "exercise_anchor": "exr:multigrid-concept",
+      "solution": "A complete Multigrid solution starts with a discrete PDE solver or high-performance implementation for multigrid. It then uses derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability. The check is the chapter boundary: A consistent discretization can still fail if stability or communication cost is ignored."
+    },
+    {
+      "anchor": "sol:multigrid-method",
+      "exercise_anchor": "exr:multigrid-method",
+      "solution": "A complete Multigrid solution starts with a discrete PDE solver or high-performance implementation for multigrid. It then uses derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability. The check is the chapter boundary: A consistent discretization can still fail if stability or communication cost is ignored."
+    },
+    {
+      "anchor": "sol:multigrid-boundary",
+      "exercise_anchor": "exr:multigrid-boundary",
+      "solution": "A complete Multigrid solution starts with a discrete PDE solver or high-performance implementation for multigrid. It then uses derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability. The check is the chapter boundary: A consistent discretization can still fail if stability or communication cost is ignored."
+    }
+  ]
+}

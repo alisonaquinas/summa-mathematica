@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:feature-grammars-and-semantics-concept",
+      "prompt": "State the Feature Grammars And Semantics object in this form: formal languages, structures, proof systems, and satisfaction relations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "feature-grammars-and-semantics-concept-repo-authored",
+      "solution_anchor": "sol:feature-grammars-and-semantics-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:feature-grammars-and-semantics-method",
+      "prompt": "Use this method in a small case: separate syntax from semantics, then prove derivability or model existence with the relevant theorem. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "feature-grammars-and-semantics-method-repo-authored",
+      "solution_anchor": "sol:feature-grammars-and-semantics-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:feature-grammars-and-semantics-boundary",
+      "prompt": "Explain why this case is outside the chapter: A true statement in one intended model is not automatically derivable from the axioms.",
+      "difficulty": "medium",
+      "originality_signature": "feature-grammars-and-semantics-boundary-repo-authored",
+      "solution_anchor": "sol:feature-grammars-and-semantics-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:feature-grammars-and-semantics-concept",
+      "exercise_anchor": "exr:feature-grammars-and-semantics-concept",
+      "solution": "A complete Feature Grammars And Semantics solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:feature-grammars-and-semantics-method",
+      "exercise_anchor": "exr:feature-grammars-and-semantics-method",
+      "solution": "A complete Feature Grammars And Semantics solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:feature-grammars-and-semantics-boundary",
+      "exercise_anchor": "exr:feature-grammars-and-semantics-boundary",
+      "solution": "A complete Feature Grammars And Semantics solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    }
+  ]
+}

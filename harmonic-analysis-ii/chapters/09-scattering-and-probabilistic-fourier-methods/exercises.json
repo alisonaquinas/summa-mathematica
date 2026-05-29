@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:scattering-and-probabilistic-fourier-methods-concept",
+      "prompt": "State the Scattering And Probabilistic Fourier Methods object in this form: Fourier support, wave packets, or oscillatory integrals. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "scattering-and-probabilistic-fourier-methods-concept-repo-authored",
+      "solution_anchor": "sol:scattering-and-probabilistic-fourier-methods-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:scattering-and-probabilistic-fourier-methods-method",
+      "prompt": "Use this method in a small case: localize in frequency/space and estimate how packets propagate. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "scattering-and-probabilistic-fourier-methods-method-repo-authored",
+      "solution_anchor": "sol:scattering-and-probabilistic-fourier-methods-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:scattering-and-probabilistic-fourier-methods-boundary",
+      "prompt": "Explain why this case is outside the chapter: A pointwise Fourier bound is not the same as a spacetime dispersive estimate.",
+      "difficulty": "medium",
+      "originality_signature": "scattering-and-probabilistic-fourier-methods-boundary-repo-authored",
+      "solution_anchor": "sol:scattering-and-probabilistic-fourier-methods-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:scattering-and-probabilistic-fourier-methods-concept",
+      "exercise_anchor": "exr:scattering-and-probabilistic-fourier-methods-concept",
+      "solution": "A complete Scattering And Probabilistic Fourier Methods solution starts with Fourier support, wave packets, or oscillatory integrals. It then uses localize in frequency/space and estimate how packets propagate. The check is the chapter boundary: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    },
+    {
+      "anchor": "sol:scattering-and-probabilistic-fourier-methods-method",
+      "exercise_anchor": "exr:scattering-and-probabilistic-fourier-methods-method",
+      "solution": "A complete Scattering And Probabilistic Fourier Methods solution starts with Fourier support, wave packets, or oscillatory integrals. It then uses localize in frequency/space and estimate how packets propagate. The check is the chapter boundary: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    },
+    {
+      "anchor": "sol:scattering-and-probabilistic-fourier-methods-boundary",
+      "exercise_anchor": "exr:scattering-and-probabilistic-fourier-methods-boundary",
+      "solution": "A complete Scattering And Probabilistic Fourier Methods solution starts with Fourier support, wave packets, or oscillatory integrals. It then uses localize in frequency/space and estimate how packets propagate. The check is the chapter boundary: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    }
+  ]
+}

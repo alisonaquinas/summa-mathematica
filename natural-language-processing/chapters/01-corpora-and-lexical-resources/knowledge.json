@@ -1,0 +1,26 @@
+{
+  "chapter": "corpora-and-lexical-resources",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-corpora-and-lexical-resources",
+      "term": "Corpora And Lexical Resources working object"
+    },
+    {
+      "id": "def:natural-language-processing-corpora-and-lexical-resources-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-corpora-and-lexical-resources-test",
+      "term": "Corpora And Lexical Resources coverage test",
+      "deps": [
+        "def:natural-language-processing-corpora-and-lexical-resources"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-corpora-and-lexical-resources",
+    "thm:natural-language-processing-corpora-and-lexical-resources-test"
+  ]
+}

@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:differential-geometry-bundles-and-tensors-definition",
-    "prompt": "State the central definition behind Bundles And Tensors and identify one hypothesis that cannot be dropped.",
-    "solution": "Use the chapter definition for vector bundles, sections, tensor fields; the non-droppable hypothesis is visible in the worked example check."
-  },
-  {
-    "id": "exr:differential-geometry-bundles-and-tensors-worked-computation",
-    "prompt": "Reproduce the worked computation for tangent bundle of the circle and explain the geometric meaning.",
-    "solution": "TS^1 is a rank-one vector bundle and X is a nowhere-zero smooth section."
-  },
-  {
-    "id": "exr:differential-geometry-bundles-and-tensors-routing",
-    "prompt": "Give one problem that belongs in Bundles And Tensors and one nearby problem that requires a later chapter.",
-    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:differential-geometry-bundles-and-tensors-definition",
+      "prompt": "State the central definition behind Bundles And Tensors and identify one hypothesis that cannot be dropped.",
+      "anchor": "exr:differential-geometry-bundles-and-tensors-definition",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-05-bundles-and-tensors-legacy-1-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-bundles-and-tensors-definition"
+    },
+    {
+      "id": "exr:differential-geometry-bundles-and-tensors-worked-computation",
+      "prompt": "Reproduce the worked computation for tangent bundle of the circle and explain the geometric meaning.",
+      "anchor": "exr:differential-geometry-bundles-and-tensors-worked-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-05-bundles-and-tensors-legacy-2-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-bundles-and-tensors-worked-computation"
+    },
+    {
+      "id": "exr:differential-geometry-bundles-and-tensors-routing",
+      "prompt": "Give one problem that belongs in Bundles And Tensors and one nearby problem that requires a later chapter.",
+      "anchor": "exr:differential-geometry-bundles-and-tensors-routing",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-05-bundles-and-tensors-legacy-3-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-bundles-and-tensors-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differential-geometry-bundles-and-tensors-definition",
+      "exercise_anchor": "exr:differential-geometry-bundles-and-tensors-definition",
+      "solution": "Use the chapter definition for vector bundles, sections, tensor fields; the non-droppable hypothesis is visible in the worked example check. This answer uses Bundles And Tensors by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-bundles-and-tensors-worked-computation",
+      "exercise_anchor": "exr:differential-geometry-bundles-and-tensors-worked-computation",
+      "solution": "TS^1 is a rank-one vector bundle and X is a nowhere-zero smooth section. This answer uses Bundles And Tensors by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-bundles-and-tensors-routing",
+      "exercise_anchor": "exr:differential-geometry-bundles-and-tensors-routing",
+      "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature. This answer uses Bundles And Tensors by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

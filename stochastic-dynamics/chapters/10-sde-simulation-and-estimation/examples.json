@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:sde-simulation-and-estimation-routing",
+      "problem": "Route a Sde Simulation And Estimation task by naming the object and certificate.",
+      "setup": "Object: discrete approximations and parameter estimates for stochastic dynamics. Method: choose a time step, simulate increments, and compare statistics to model moments.",
+      "steps": [
+        "Write the chapter object explicitly: discrete approximations and parameter estimates for stochastic dynamics.",
+        "Carry out the chapter method: choose a time step, simulate increments, and compare statistics to model moments.",
+        "Compare against the boundary case: Matching one sample path visually is not a parameter-estimation certificate."
+      ],
+      "answer": "Euler-Maruyama uses X_{n+1}=X_n+b(X_n)h+sigma(X_n)sqrt(h)Z_n.",
+      "check": "Matching one sample path visually is not a parameter-estimation certificate."
+    },
+    {
+      "id": "ex:sde-simulation-and-estimation-calculation",
+      "problem": "Compute or prove the core Sde Simulation And Estimation certificate on a small case.",
+      "setup": "Euler-Maruyama uses X_{n+1}=X_n+b(X_n)h+sigma(X_n)sqrt(h)Z_n.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses choose a time step, simulate increments, and compare statistics to model moments.",
+      "check": "The boundary check is: Matching one sample path visually is not a parameter-estimation certificate."
+    }
+  ]
+}

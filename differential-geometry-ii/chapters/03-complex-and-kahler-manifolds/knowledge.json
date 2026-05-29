@@ -1,0 +1,26 @@
+{
+  "chapter": "complex-and-kahler-manifolds",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-ii-complex-and-kahler-manifolds",
+      "term": "Complex And Kahler Manifolds working object"
+    },
+    {
+      "id": "def:differential-geometry-ii-complex-and-kahler-manifolds-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-ii-complex-and-kahler-manifolds-test",
+      "term": "Complex And Kahler Manifolds coverage test",
+      "deps": [
+        "def:differential-geometry-ii-complex-and-kahler-manifolds"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-ii-complex-and-kahler-manifolds",
+    "thm:differential-geometry-ii-complex-and-kahler-manifolds-test"
+  ]
+}

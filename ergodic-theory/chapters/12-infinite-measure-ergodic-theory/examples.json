@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:infinite-measure-ergodic-theory-routing",
+      "problem": "Route a Infinite Measure Ergodic Theory task by naming the object and certificate.",
+      "setup": "Object: a conservative transformation on a sigma-finite infinite measure space. Method: separate recurrence from finite-measure normalization and use return sequences when averages need scaling.",
+      "steps": [
+        "Write the chapter object explicitly: a conservative transformation on a sigma-finite infinite measure space.",
+        "Carry out the chapter method: separate recurrence from finite-measure normalization and use return sequences when averages need scaling.",
+        "Compare against the boundary case: Importing Poincare recurrence with total mass one silently assumes a finite measure."
+      ],
+      "answer": "A null-recurrent Markov shift can return infinitely often while ordinary probability-normalized ergodic averages no longer apply.",
+      "check": "Importing Poincare recurrence with total mass one silently assumes a finite measure."
+    },
+    {
+      "id": "ex:infinite-measure-ergodic-theory-calculation",
+      "problem": "Compute or prove the core Infinite Measure Ergodic Theory certificate on a small case.",
+      "setup": "A null-recurrent Markov shift can return infinitely often while ordinary probability-normalized ergodic averages no longer apply.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses separate recurrence from finite-measure normalization and use return sequences when averages need scaling.",
+      "check": "The boundary check is: Importing Poincare recurrence with total mass one silently assumes a finite measure."
+    }
+  ]
+}

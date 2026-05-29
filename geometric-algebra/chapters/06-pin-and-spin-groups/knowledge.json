@@ -1,0 +1,26 @@
+{
+  "chapter": "pin-and-spin-groups",
+  "definitions": [
+    {
+      "id": "def:geometric-algebra-pin-and-spin-groups",
+      "term": "Pin And Spin Groups working object"
+    },
+    {
+      "id": "def:geometric-algebra-pin-and-spin-groups-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometric-algebra-pin-and-spin-groups-test",
+      "term": "Pin And Spin Groups coverage test",
+      "deps": [
+        "def:geometric-algebra-pin-and-spin-groups"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometric-algebra-pin-and-spin-groups",
+    "thm:geometric-algebra-pin-and-spin-groups-test"
+  ]
+}

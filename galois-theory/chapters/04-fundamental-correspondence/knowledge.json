@@ -1,0 +1,26 @@
+{
+  "chapter": "fundamental-correspondence",
+  "definitions": [
+    {
+      "id": "def:galois-theory-fundamental-correspondence",
+      "term": "Fundamental Correspondence working object"
+    },
+    {
+      "id": "def:galois-theory-fundamental-correspondence-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-fundamental-correspondence-test",
+      "term": "Fundamental Correspondence coverage test",
+      "deps": [
+        "def:galois-theory-fundamental-correspondence"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-fundamental-correspondence",
+    "thm:galois-theory-fundamental-correspondence-test"
+  ]
+}

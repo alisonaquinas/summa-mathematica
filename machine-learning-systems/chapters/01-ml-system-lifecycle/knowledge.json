@@ -1,0 +1,26 @@
+{
+  "chapter": "ml-system-lifecycle",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-ml-system-lifecycle",
+      "term": "Ml System Lifecycle working object"
+    },
+    {
+      "id": "def:machine-learning-systems-ml-system-lifecycle-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-ml-system-lifecycle-test",
+      "term": "Ml System Lifecycle coverage test",
+      "deps": [
+        "def:machine-learning-systems-ml-system-lifecycle"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-ml-system-lifecycle",
+    "thm:machine-learning-systems-ml-system-lifecycle-test"
+  ]
+}

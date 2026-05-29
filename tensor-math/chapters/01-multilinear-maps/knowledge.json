@@ -1,0 +1,26 @@
+{
+  "chapter": "multilinear-maps",
+  "definitions": [
+    {
+      "id": "def:tensor-math-multilinear-maps",
+      "term": "Multilinear Maps working object"
+    },
+    {
+      "id": "def:tensor-math-multilinear-maps-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-multilinear-maps-test",
+      "term": "Multilinear Maps coverage test",
+      "deps": [
+        "def:tensor-math-multilinear-maps"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-multilinear-maps",
+    "thm:tensor-math-multilinear-maps-test"
+  ]
+}

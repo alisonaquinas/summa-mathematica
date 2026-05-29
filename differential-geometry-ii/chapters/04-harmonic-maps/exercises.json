@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:harmonic-maps-concept",
+      "prompt": "State the Harmonic Maps object in this form: a smooth map between Riemannian manifolds minimizing energy. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "harmonic-maps-concept-repo-authored",
+      "solution_anchor": "sol:harmonic-maps-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:harmonic-maps-method",
+      "prompt": "Use this method in a small case: write the energy functional, vary it, and obtain the tension-field equation. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "harmonic-maps-method-repo-authored",
+      "solution_anchor": "sol:harmonic-maps-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:harmonic-maps-boundary",
+      "prompt": "Explain why this case is outside the chapter: A length-minimizing curve and an arbitrary smooth map solve different variational problems.",
+      "difficulty": "medium",
+      "originality_signature": "harmonic-maps-boundary-repo-authored",
+      "solution_anchor": "sol:harmonic-maps-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:harmonic-maps-concept",
+      "exercise_anchor": "exr:harmonic-maps-concept",
+      "solution": "A complete Harmonic Maps solution starts with a smooth map between Riemannian manifolds minimizing energy. It then uses write the energy functional, vary it, and obtain the tension-field equation. The check is the chapter boundary: A length-minimizing curve and an arbitrary smooth map solve different variational problems."
+    },
+    {
+      "anchor": "sol:harmonic-maps-method",
+      "exercise_anchor": "exr:harmonic-maps-method",
+      "solution": "A complete Harmonic Maps solution starts with a smooth map between Riemannian manifolds minimizing energy. It then uses write the energy functional, vary it, and obtain the tension-field equation. The check is the chapter boundary: A length-minimizing curve and an arbitrary smooth map solve different variational problems."
+    },
+    {
+      "anchor": "sol:harmonic-maps-boundary",
+      "exercise_anchor": "exr:harmonic-maps-boundary",
+      "solution": "A complete Harmonic Maps solution starts with a smooth map between Riemannian manifolds minimizing energy. It then uses write the energy functional, vary it, and obtain the tension-field equation. The check is the chapter boundary: A length-minimizing curve and an arbitrary smooth map solve different variational problems."
+    }
+  ]
+}

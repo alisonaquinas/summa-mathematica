@@ -1,0 +1,69 @@
+{
+  "slug": "cryptography-ii",
+  "title": "Cryptography II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing side-channel, ZK, interactive proof, and PQC gaps.",
+  "prerequisites": [
+    "cryptography",
+    "number-theory"
+  ],
+  "sources": [
+    "cryptography-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-side-channels-and-leakage",
+      "title": "Side Channels And Leakage",
+      "status": "tested"
+    },
+    {
+      "id": "02-implementation-hardening",
+      "title": "Implementation Hardening",
+      "status": "tested"
+    },
+    {
+      "id": "03-interactive-proofs",
+      "title": "Interactive Proofs",
+      "status": "tested"
+    },
+    {
+      "id": "04-zero-knowledge-proofs",
+      "title": "Zero Knowledge Proofs",
+      "status": "tested"
+    },
+    {
+      "id": "05-commitments-and-sigma-protocols",
+      "title": "Commitments And Sigma Protocols",
+      "status": "tested"
+    },
+    {
+      "id": "06-lattice-cryptography",
+      "title": "Lattice Cryptography",
+      "status": "tested"
+    },
+    {
+      "id": "07-code-and-hash-based-cryptography",
+      "title": "Code And Hash Based Cryptography",
+      "status": "tested"
+    },
+    {
+      "id": "08-post-quantum-protocols",
+      "title": "Post Quantum Protocols",
+      "status": "tested"
+    },
+    {
+      "id": "09-cryptography-ii-synthesis",
+      "title": "Cryptography Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Cryptography II closes the source coverage gap recorded for cryptography."
+}

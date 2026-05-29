@@ -1,0 +1,26 @@
+{
+  "chapter": "hardware-system-models",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-ii-hardware-system-models",
+      "term": "Hardware System Models working object"
+    },
+    {
+      "id": "def:computational-imaging-ii-hardware-system-models-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-ii-hardware-system-models-test",
+      "term": "Hardware System Models coverage test",
+      "deps": [
+        "def:computational-imaging-ii-hardware-system-models"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-ii-hardware-system-models",
+    "thm:computational-imaging-ii-hardware-system-models-test"
+  ]
+}

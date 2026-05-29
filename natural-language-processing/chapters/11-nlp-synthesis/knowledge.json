@@ -1,0 +1,26 @@
+{
+  "chapter": "nlp-synthesis",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-nlp-synthesis",
+      "term": "Nlp Synthesis working object"
+    },
+    {
+      "id": "def:natural-language-processing-nlp-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-nlp-synthesis-test",
+      "term": "Nlp Synthesis coverage test",
+      "deps": [
+        "def:natural-language-processing-nlp-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-nlp-synthesis",
+    "thm:natural-language-processing-nlp-synthesis-test"
+  ]
+}

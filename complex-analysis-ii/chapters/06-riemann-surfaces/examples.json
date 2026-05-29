@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:riemann-surfaces-routing",
+      "problem": "Route a Riemann Surfaces task by naming the object and certificate.",
+      "setup": "Object: one-dimensional complex manifolds with holomorphic transition maps. Method: move local analytic data through charts and track global topology.",
+      "steps": [
+        "Write the chapter object explicitly: one-dimensional complex manifolds with holomorphic transition maps.",
+        "Carry out the chapter method: move local analytic data through charts and track global topology.",
+        "Compare against the boundary case: Choosing a branch cut in the plane is not the same as constructing the global surface."
+      ],
+      "answer": "The square-root surface separates the two branches of sqrt z by gluing two cut planes.",
+      "check": "Choosing a branch cut in the plane is not the same as constructing the global surface."
+    },
+    {
+      "id": "ex:riemann-surfaces-calculation",
+      "problem": "Compute or prove the core Riemann Surfaces certificate on a small case.",
+      "setup": "The square-root surface separates the two branches of sqrt z by gluing two cut planes.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses move local analytic data through charts and track global topology.",
+      "check": "The boundary check is: Choosing a branch cut in the plane is not the same as constructing the global surface."
+    }
+  ]
+}

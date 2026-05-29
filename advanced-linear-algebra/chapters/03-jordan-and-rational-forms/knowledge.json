@@ -1,0 +1,26 @@
+{
+  "chapter": "jordan-and-rational-forms",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-jordan-and-rational-forms",
+      "term": "Jordan And Rational Forms working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-jordan-and-rational-forms-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-jordan-and-rational-forms-test",
+      "term": "Jordan And Rational Forms coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-jordan-and-rational-forms"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-jordan-and-rational-forms",
+    "thm:advanced-linear-algebra-jordan-and-rational-forms-test"
+  ]
+}

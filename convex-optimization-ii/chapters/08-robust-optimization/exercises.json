@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:robust-optimization-concept",
+      "prompt": "State the Robust Optimization object in this form: cone constraints, uncertainty sets, or variational inequality maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "robust-optimization-concept-repo-authored",
+      "solution_anchor": "sol:robust-optimization-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:robust-optimization-method",
+      "prompt": "Use this method in a small case: write primal feasibility, dual cone conditions, and KKT or probability constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "robust-optimization-method-repo-authored",
+      "solution_anchor": "sol:robust-optimization-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:robust-optimization-boundary",
+      "prompt": "Explain why this case is outside the chapter: Elementwise nonnegative entries do not imply a matrix is positive semidefinite.",
+      "difficulty": "medium",
+      "originality_signature": "robust-optimization-boundary-repo-authored",
+      "solution_anchor": "sol:robust-optimization-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:robust-optimization-concept",
+      "exercise_anchor": "exr:robust-optimization-concept",
+      "solution": "A complete Robust Optimization solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    },
+    {
+      "anchor": "sol:robust-optimization-method",
+      "exercise_anchor": "exr:robust-optimization-method",
+      "solution": "A complete Robust Optimization solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    },
+    {
+      "anchor": "sol:robust-optimization-boundary",
+      "exercise_anchor": "exr:robust-optimization-boundary",
+      "solution": "A complete Robust Optimization solution starts with cone constraints, uncertainty sets, or variational inequality maps. It then uses write primal feasibility, dual cone conditions, and KKT or probability constraints. The check is the chapter boundary: Elementwise nonnegative entries do not imply a matrix is positive semidefinite."
+    }
+  ]
+}

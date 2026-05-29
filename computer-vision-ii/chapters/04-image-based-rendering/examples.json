@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:image-based-rendering-routing",
+      "problem": "Route a Image Based Rendering task by naming the object and certificate.",
+      "setup": "Object: rays, scene radiance, visibility, and image formation. Method: integrate color and density along camera rays and validate synthesized views.",
+      "steps": [
+        "Write the chapter object explicitly: rays, scene radiance, visibility, and image formation.",
+        "Carry out the chapter method: integrate color and density along camera rays and validate synthesized views.",
+        "Compare against the boundary case: A 2D texture warp is not a volumetric rendering model."
+      ],
+      "answer": "A radiance-field renderer samples points on a ray and alpha-composites colors using accumulated transmittance.",
+      "check": "A 2D texture warp is not a volumetric rendering model."
+    },
+    {
+      "id": "ex:image-based-rendering-calculation",
+      "problem": "Compute or prove the core Image Based Rendering certificate on a small case.",
+      "setup": "A radiance-field renderer samples points on a ray and alpha-composites colors using accumulated transmittance.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses integrate color and density along camera rays and validate synthesized views.",
+      "check": "The boundary check is: A 2D texture warp is not a volumetric rendering model."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "phase-plane-methods",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-phase-plane-methods",
+      "term": "Phase Plane Methods working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-phase-plane-methods-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-phase-plane-methods-test",
+      "term": "Phase Plane Methods coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-phase-plane-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-phase-plane-methods",
+    "thm:harmonic-analysis-ii-phase-plane-methods-test"
+  ]
+}

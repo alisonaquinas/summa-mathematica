@@ -1,0 +1,110 @@
+sources:
+- key: graph-theory-combinatorics-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-spectral-graph-theory
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Spectral Graph Theory closes part of the graph-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-spectral-graph-theory#def:graph-theory-combinatorics-ii-spectral-graph-theory
+  - 01-spectral-graph-theory#thm:graph-theory-combinatorics-ii-spectral-graph-theory-test
+- id: topic-laplacians-and-random-walks
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Laplacians And Random Walks closes part of the graph-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-laplacians-and-random-walks#def:graph-theory-combinatorics-ii-laplacians-and-random-walks
+  - 02-laplacians-and-random-walks#thm:graph-theory-combinatorics-ii-laplacians-and-random-walks-test
+- id: topic-expanders-and-sparsification
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Expanders And Sparsification closes part of the graph-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-expanders-and-sparsification#def:graph-theory-combinatorics-ii-expanders-and-sparsification
+  - 03-expanders-and-sparsification#thm:graph-theory-combinatorics-ii-expanders-and-sparsification-test
+- id: topic-directed-graphs-and-tournaments
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Directed Graphs And Tournaments closes part of the graph-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-directed-graphs-and-tournaments#def:graph-theory-combinatorics-ii-directed-graphs-and-tournaments
+  - 04-directed-graphs-and-tournaments#thm:graph-theory-combinatorics-ii-directed-graphs-and-tournaments-test
+- id: topic-matroids-and-arboricity
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Matroids And Arboricity closes part of the graph-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-matroids-and-arboricity#def:graph-theory-combinatorics-ii-matroids-and-arboricity
+  - 05-matroids-and-arboricity#thm:graph-theory-combinatorics-ii-matroids-and-arboricity-test
+- id: topic-fractional-coloring-and-matching
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Fractional Coloring And Matching closes part of the graph-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-fractional-coloring-and-matching#def:graph-theory-combinatorics-ii-fractional-coloring-and-matching
+  - 06-fractional-coloring-and-matching#thm:graph-theory-combinatorics-ii-fractional-coloring-and-matching-test
+- id: topic-algorithmic-enumeration
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Algorithmic Enumeration closes part of the graph-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-algorithmic-enumeration#def:graph-theory-combinatorics-ii-algorithmic-enumeration
+  - 07-algorithmic-enumeration#thm:graph-theory-combinatorics-ii-algorithmic-enumeration-test
+- id: topic-sat-csp-and-exact-cover
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Sat Csp And Exact Cover closes part of the graph-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-sat-csp-and-exact-cover#def:graph-theory-combinatorics-ii-sat-csp-and-exact-cover
+  - 08-sat-csp-and-exact-cover#thm:graph-theory-combinatorics-ii-sat-csp-and-exact-cover-test
+- id: topic-analytic-combinatorics
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Analytic Combinatorics closes part of the graph-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-analytic-combinatorics#def:graph-theory-combinatorics-ii-analytic-combinatorics
+  - 09-analytic-combinatorics#thm:graph-theory-combinatorics-ii-analytic-combinatorics-test
+- id: topic-ramsey-and-hypergraph-methods
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Ramsey And Hypergraph Methods closes part of the graph-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-ramsey-and-hypergraph-methods#def:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods
+  - 10-ramsey-and-hypergraph-methods#thm:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods-test
+- id: topic-graph-combinatorics-ii-synthesis
+  source: graph-theory-combinatorics-ii-repo-derived
+  source_note: Graph Combinatorics Ii Synthesis closes part of the graph-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-graph-combinatorics-ii-synthesis#def:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis
+  - 11-graph-combinatorics-ii-synthesis#thm:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis-test

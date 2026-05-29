@@ -1,0 +1,26 @@
+{
+  "chapter": "complementarity-problems",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-ii-complementarity-problems",
+      "term": "Complementarity Problems working object"
+    },
+    {
+      "id": "def:convex-optimization-ii-complementarity-problems-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-ii-complementarity-problems-test",
+      "term": "Complementarity Problems coverage test",
+      "deps": [
+        "def:convex-optimization-ii-complementarity-problems"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-ii-complementarity-problems",
+    "thm:convex-optimization-ii-complementarity-problems-test"
+  ]
+}

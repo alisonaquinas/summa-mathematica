@@ -1,0 +1,26 @@
+{
+  "chapter": "cryptography-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:cryptography-ii-cryptography-ii-synthesis",
+      "term": "Cryptography Ii Synthesis working object"
+    },
+    {
+      "id": "def:cryptography-ii-cryptography-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-ii-cryptography-ii-synthesis-test",
+      "term": "Cryptography Ii Synthesis coverage test",
+      "deps": [
+        "def:cryptography-ii-cryptography-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-ii-cryptography-ii-synthesis",
+    "thm:cryptography-ii-cryptography-ii-synthesis-test"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "book": "advanced-probability",
+  "exports": [
+    {
+      "anchor": "def:advanced-probability-conditional-expectation",
+      "chapter": "01-conditional-expectation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-conditional-expectation-test",
+      "chapter": "01-conditional-expectation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-probability-martingales",
+      "chapter": "02-martingales",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-martingales-test",
+      "chapter": "02-martingales",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-probability-stopping-times",
+      "chapter": "03-stopping-times",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-stopping-times-test",
+      "chapter": "03-stopping-times",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-probability-brownian-motion",
+      "chapter": "04-brownian-motion",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-brownian-motion-test",
+      "chapter": "04-brownian-motion",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-probability-levy-processes",
+      "chapter": "05-levy-processes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-levy-processes-test",
+      "chapter": "05-levy-processes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-probability-weak-convergence",
+      "chapter": "06-weak-convergence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-weak-convergence-test",
+      "chapter": "06-weak-convergence",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-probability-ito-calculus-introduction",
+      "chapter": "07-ito-calculus-introduction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-ito-calculus-introduction-test",
+      "chapter": "07-ito-calculus-introduction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-probability-sdes-and-fokker-planck",
+      "chapter": "08-sdes-and-fokker-planck",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-sdes-and-fokker-planck-test",
+      "chapter": "08-sdes-and-fokker-planck",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-probability-filtering-and-smoothing",
+      "chapter": "09-filtering-and-smoothing",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-filtering-and-smoothing-test",
+      "chapter": "09-filtering-and-smoothing",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-probability-advanced-probability-synthesis",
+      "chapter": "10-advanced-probability-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-probability-advanced-probability-synthesis-test",
+      "chapter": "10-advanced-probability-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

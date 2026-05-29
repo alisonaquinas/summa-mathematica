@@ -1,0 +1,109 @@
+sources:
+- key: galois-theory-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-field-extensions-review
+  source: galois-theory-repo-derived
+  source_note: Field Extensions Review closes part of the galois-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-field-extensions-review#def:galois-theory-field-extensions-review
+  - 01-field-extensions-review#thm:galois-theory-field-extensions-review-test
+- id: topic-normal-and-separable-extensions
+  source: galois-theory-repo-derived
+  source_note: Normal And Separable Extensions closes part of the galois-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-normal-and-separable-extensions#def:galois-theory-normal-and-separable-extensions
+  - 02-normal-and-separable-extensions#thm:galois-theory-normal-and-separable-extensions-test
+- id: topic-galois-groups
+  source: galois-theory-repo-derived
+  source_note: Galois Groups closes part of the galois-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-galois-groups#def:galois-theory-galois-groups
+  - 03-galois-groups#thm:galois-theory-galois-groups-test
+- id: topic-fundamental-correspondence
+  source: galois-theory-repo-derived
+  source_note: Fundamental Correspondence closes part of the galois-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-fundamental-correspondence#def:galois-theory-fundamental-correspondence
+  - 04-fundamental-correspondence#thm:galois-theory-fundamental-correspondence-test
+- id: topic-solvability-by-radicals
+  source: galois-theory-repo-derived
+  source_note: Solvability By Radicals closes part of the galois-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-solvability-by-radicals#def:galois-theory-solvability-by-radicals
+  - 05-solvability-by-radicals#thm:galois-theory-solvability-by-radicals-test
+- id: topic-cyclotomic-extensions
+  source: galois-theory-repo-derived
+  source_note: Cyclotomic Extensions closes part of the galois-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-cyclotomic-extensions#def:galois-theory-cyclotomic-extensions
+  - 06-cyclotomic-extensions#thm:galois-theory-cyclotomic-extensions-test
+- id: topic-finite-fields-and-applications
+  source: galois-theory-repo-derived
+  source_note: Finite Fields And Applications closes part of the galois-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-finite-fields-and-applications#def:galois-theory-finite-fields-and-applications
+  - 07-finite-fields-and-applications#thm:galois-theory-finite-fields-and-applications-test
+- id: topic-infinite-and-profinite-galois-theory
+  source: galois-theory-repo-derived
+  source_note: Infinite And Profinite Galois Theory closes part of the galois-theory
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-infinite-and-profinite-galois-theory#def:galois-theory-infinite-and-profinite-galois-theory
+  - 08-infinite-and-profinite-galois-theory#thm:galois-theory-infinite-and-profinite-galois-theory-test
+- id: topic-computational-galois-theory
+  source: galois-theory-repo-derived
+  source_note: Computational Galois Theory closes part of the galois-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-computational-galois-theory#def:galois-theory-computational-galois-theory
+  - 09-computational-galois-theory#thm:galois-theory-computational-galois-theory-test
+- id: topic-galois-cohomology-preview
+  source: galois-theory-repo-derived
+  source_note: Galois Cohomology Preview closes part of the galois-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-galois-cohomology-preview#def:galois-theory-galois-cohomology-preview
+  - 10-galois-cohomology-preview#thm:galois-theory-galois-cohomology-preview-test
+- id: topic-galois-theory-synthesis
+  source: galois-theory-repo-derived
+  source_note: Galois Theory Synthesis closes part of the galois-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-galois-theory-synthesis#def:galois-theory-galois-theory-synthesis
+  - 11-galois-theory-synthesis#thm:galois-theory-galois-theory-synthesis-test

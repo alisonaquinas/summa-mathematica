@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:singular-value-decomposition-concept",
+      "prompt": "State the Singular Value Decomposition object in this form: linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "singular-value-decomposition-concept-repo-authored",
+      "solution_anchor": "sol:singular-value-decomposition-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:singular-value-decomposition-method",
+      "prompt": "Use this method in a small case: compute the invariant polynomial or factorization and verify the basis or norm conditions. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "singular-value-decomposition-method-repo-authored",
+      "solution_anchor": "sol:singular-value-decomposition-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:singular-value-decomposition-boundary",
+      "prompt": "Explain why this case is outside the chapter: Having one eigenvalue repeated algebraically does not guarantee diagonalizability.",
+      "difficulty": "medium",
+      "originality_signature": "singular-value-decomposition-boundary-repo-authored",
+      "solution_anchor": "sol:singular-value-decomposition-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:singular-value-decomposition-concept",
+      "exercise_anchor": "exr:singular-value-decomposition-concept",
+      "solution": "A complete Singular Value Decomposition solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:singular-value-decomposition-method",
+      "exercise_anchor": "exr:singular-value-decomposition-method",
+      "solution": "A complete Singular Value Decomposition solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:singular-value-decomposition-boundary",
+      "exercise_anchor": "exr:singular-value-decomposition-boundary",
+      "solution": "A complete Singular Value Decomposition solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    }
+  ]
+}

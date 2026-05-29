@@ -1,0 +1,26 @@
+{
+  "chapter": "ramsey-and-hypergraph-methods",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods",
+      "term": "Ramsey And Hypergraph Methods working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods-test",
+      "term": "Ramsey And Hypergraph Methods coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods",
+    "thm:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods-test"
+  ]
+}

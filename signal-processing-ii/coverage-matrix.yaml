@@ -1,0 +1,89 @@
+sources:
+- key: signal-processing-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-multirate-dsp
+  source: signal-processing-ii-repo-derived
+  source_note: Multirate Dsp closes part of the signal-processing source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-multirate-dsp#def:signal-processing-ii-multirate-dsp
+  - 01-multirate-dsp#thm:signal-processing-ii-multirate-dsp-test
+- id: topic-filter-banks
+  source: signal-processing-ii-repo-derived
+  source_note: Filter Banks closes part of the signal-processing source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-filter-banks#def:signal-processing-ii-filter-banks
+  - 02-filter-banks#thm:signal-processing-ii-filter-banks-test
+- id: topic-wavelet-filtering
+  source: signal-processing-ii-repo-derived
+  source_note: Wavelet Filtering closes part of the signal-processing source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-wavelet-filtering#def:signal-processing-ii-wavelet-filtering
+  - 03-wavelet-filtering#thm:signal-processing-ii-wavelet-filtering-test
+- id: topic-array-processing
+  source: signal-processing-ii-repo-derived
+  source_note: Array Processing closes part of the signal-processing source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-array-processing#def:signal-processing-ii-array-processing
+  - 04-array-processing#thm:signal-processing-ii-array-processing-test
+- id: topic-beamforming
+  source: signal-processing-ii-repo-derived
+  source_note: Beamforming closes part of the signal-processing source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-beamforming#def:signal-processing-ii-beamforming
+  - 05-beamforming#thm:signal-processing-ii-beamforming-test
+- id: topic-synthetic-aperture-processing
+  source: signal-processing-ii-repo-derived
+  source_note: Synthetic Aperture Processing closes part of the signal-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-synthetic-aperture-processing#def:signal-processing-ii-synthetic-aperture-processing
+  - 06-synthetic-aperture-processing#thm:signal-processing-ii-synthetic-aperture-processing-test
+- id: topic-adaptive-filtering-at-depth
+  source: signal-processing-ii-repo-derived
+  source_note: Adaptive Filtering At Depth closes part of the signal-processing source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-adaptive-filtering-at-depth#def:signal-processing-ii-adaptive-filtering-at-depth
+  - 07-adaptive-filtering-at-depth#thm:signal-processing-ii-adaptive-filtering-at-depth-test
+- id: topic-color-science-and-icc
+  source: signal-processing-ii-repo-derived
+  source_note: Color Science And Icc closes part of the signal-processing source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-color-science-and-icc#def:signal-processing-ii-color-science-and-icc
+  - 08-color-science-and-icc#thm:signal-processing-ii-color-science-and-icc-test
+- id: topic-signal-processing-ii-synthesis
+  source: signal-processing-ii-repo-derived
+  source_note: Signal Processing Ii Synthesis closes part of the signal-processing
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-signal-processing-ii-synthesis#def:signal-processing-ii-signal-processing-ii-synthesis
+  - 09-signal-processing-ii-synthesis#thm:signal-processing-ii-signal-processing-ii-synthesis-test

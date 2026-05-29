@@ -1,0 +1,105 @@
+{
+  "book": "geometric-algebra",
+  "exports": [
+    {
+      "anchor": "def:geometric-algebra-quadratic-forms-and-clifford-algebras",
+      "chapter": "01-quadratic-forms-and-clifford-algebras",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-quadratic-forms-and-clifford-algebras-test",
+      "chapter": "01-quadratic-forms-and-clifford-algebras",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometric-algebra-vectors-bivectors-and-multivectors",
+      "chapter": "02-vectors-bivectors-and-multivectors",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-vectors-bivectors-and-multivectors-test",
+      "chapter": "02-vectors-bivectors-and-multivectors",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometric-algebra-geometric-product",
+      "chapter": "03-geometric-product",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-geometric-product-test",
+      "chapter": "03-geometric-product",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometric-algebra-outer-product-and-duality",
+      "chapter": "04-outer-product-and-duality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-outer-product-and-duality-test",
+      "chapter": "04-outer-product-and-duality",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometric-algebra-rotors-and-reflections",
+      "chapter": "05-rotors-and-reflections",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-rotors-and-reflections-test",
+      "chapter": "05-rotors-and-reflections",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometric-algebra-pin-and-spin-groups",
+      "chapter": "06-pin-and-spin-groups",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-pin-and-spin-groups-test",
+      "chapter": "06-pin-and-spin-groups",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometric-algebra-conformal-geometric-algebra",
+      "chapter": "07-conformal-geometric-algebra",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-conformal-geometric-algebra-test",
+      "chapter": "07-conformal-geometric-algebra",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometric-algebra-geometric-calculus",
+      "chapter": "08-geometric-calculus",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-geometric-calculus-test",
+      "chapter": "08-geometric-calculus",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometric-algebra-spacetime-algebra",
+      "chapter": "09-spacetime-algebra",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-spacetime-algebra-test",
+      "chapter": "09-spacetime-algebra",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometric-algebra-geometric-algebra-synthesis",
+      "chapter": "10-geometric-algebra-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometric-algebra-geometric-algebra-synthesis-test",
+      "chapter": "10-geometric-algebra-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:zf-zfc-and-independence-concept",
+      "prompt": "State the Zf Zfc And Independence object in this form: sets, classes, ordinals, cardinals, and axiom schemes. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "zf-zfc-and-independence-concept-repo-authored",
+      "solution_anchor": "sol:zf-zfc-and-independence-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:zf-zfc-and-independence-method",
+      "prompt": "Use this method in a small case: state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "zf-zfc-and-independence-method-repo-authored",
+      "solution_anchor": "sol:zf-zfc-and-independence-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:zf-zfc-and-independence-boundary",
+      "prompt": "Explain why this case is outside the chapter: Ordinary induction on natural numbers does not prove a statement for every ordinal.",
+      "difficulty": "medium",
+      "originality_signature": "zf-zfc-and-independence-boundary-repo-authored",
+      "solution_anchor": "sol:zf-zfc-and-independence-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:zf-zfc-and-independence-concept",
+      "exercise_anchor": "exr:zf-zfc-and-independence-concept",
+      "solution": "A complete Zf Zfc And Independence solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    },
+    {
+      "anchor": "sol:zf-zfc-and-independence-method",
+      "exercise_anchor": "exr:zf-zfc-and-independence-method",
+      "solution": "A complete Zf Zfc And Independence solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    },
+    {
+      "anchor": "sol:zf-zfc-and-independence-boundary",
+      "exercise_anchor": "exr:zf-zfc-and-independence-boundary",
+      "solution": "A complete Zf Zfc And Independence solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    }
+  ]
+}

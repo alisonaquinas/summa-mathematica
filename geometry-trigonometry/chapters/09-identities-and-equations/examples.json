@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:identities-and-equations-routing",
+      "problem": "Route a Identities And Equations task by naming the object and certificate.",
+      "setup": "Object: a Geometry And Trigonometry model involving identities and equations with stated objects, maps, and invariants. Method: track the objects, maps, invariants, and examples that make geometry and trigonometry geometric.",
+      "steps": [
+        "Write the chapter object explicitly: a Geometry And Trigonometry model involving identities and equations with stated objects, maps, and invariants.",
+        "Carry out the chapter method: track the objects, maps, invariants, and examples that make geometry and trigonometry geometric.",
+        "Compare against the boundary case: A task that lacks the stated identities and equations object, map, or invariant should be routed to a prerequisite chapter."
+      ],
+      "answer": "Build a small Geometry And Trigonometry model for identities and equations, compute the named invariant or certificate, and compare the result with the source-map claim for this chapter.",
+      "check": "A task that lacks the stated identities and equations object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "id": "ex:identities-and-equations-calculation",
+      "problem": "Compute or prove the core Identities And Equations certificate on a small case.",
+      "setup": "Build a small Geometry And Trigonometry model for identities and equations, compute the named invariant or certificate, and compare the result with the source-map claim for this chapter.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses track the objects, maps, invariants, and examples that make geometry and trigonometry geometric.",
+      "check": "The boundary check is: A task that lacks the stated identities and equations object, map, or invariant should be routed to a prerequisite chapter."
+    }
+  ]
+}

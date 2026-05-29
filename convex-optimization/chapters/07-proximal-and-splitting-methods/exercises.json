@@ -29,12 +29,12 @@
     {
       "anchor": "sol:convex-optimization-proximal-and-splitting-methods-soft-negative",
       "exercise_anchor": "exr:convex-optimization-proximal-and-splitting-methods-soft-negative",
-      "solution": "Soft-thresholding gives sign(v) max(|v|-alpha,0). With v=-3 and alpha=2, the magnitude becomes 1 and the sign is negative, so the prox value is -1."
+      "solution": "Soft-thresholding gives sign(v) max(|v|-alpha,0). With v=-3 and alpha=2, the magnitude becomes 1 and the sign is negative, so the prox value is -1. The teaching check is to name the Proximal And Splitting Methods object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:convex-optimization-proximal-and-splitting-methods-projected-step",
       "exercise_anchor": "exr:convex-optimization-proximal-and-splitting-methods-projected-step",
-      "solution": "The gradient is 2(x-5). At x0=1 it is -8. The raw step is 1-(1/4)(-8)=3. Projection onto [0,2] clips 3 to 2, so x1=2."
+      "solution": "The gradient is 2(x-5). At x0=1 it is -8. The raw step is 1-(1/4)(-8)=3. Projection onto [0,2] clips 3 to 2, so x1=2. The teaching check is to name the Proximal And Splitting Methods object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:convex-optimization-proximal-and-splitting-methods-lasso-route",

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:filter-banks-concept",
+      "prompt": "State the Filter Banks object in this form: sample-rate changes, analysis filters, synthesis filters, and aliasing terms. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "filter-banks-concept-repo-authored",
+      "solution_anchor": "sol:filter-banks-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:filter-banks-method",
+      "prompt": "Use this method in a small case: polyphase-decompose the filters and check perfect-reconstruction identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "filter-banks-method-repo-authored",
+      "solution_anchor": "sol:filter-banks-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:filter-banks-boundary",
+      "prompt": "Explain why this case is outside the chapter: Dropping every other sample without filtering is not a valid decimator for arbitrary signals.",
+      "difficulty": "medium",
+      "originality_signature": "filter-banks-boundary-repo-authored",
+      "solution_anchor": "sol:filter-banks-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:filter-banks-concept",
+      "exercise_anchor": "exr:filter-banks-concept",
+      "solution": "A complete Filter Banks solution starts with sample-rate changes, analysis filters, synthesis filters, and aliasing terms. It then uses polyphase-decompose the filters and check perfect-reconstruction identities. The check is the chapter boundary: Dropping every other sample without filtering is not a valid decimator for arbitrary signals."
+    },
+    {
+      "anchor": "sol:filter-banks-method",
+      "exercise_anchor": "exr:filter-banks-method",
+      "solution": "A complete Filter Banks solution starts with sample-rate changes, analysis filters, synthesis filters, and aliasing terms. It then uses polyphase-decompose the filters and check perfect-reconstruction identities. The check is the chapter boundary: Dropping every other sample without filtering is not a valid decimator for arbitrary signals."
+    },
+    {
+      "anchor": "sol:filter-banks-boundary",
+      "exercise_anchor": "exr:filter-banks-boundary",
+      "solution": "A complete Filter Banks solution starts with sample-rate changes, analysis filters, synthesis filters, and aliasing terms. It then uses polyphase-decompose the filters and check perfect-reconstruction identities. The check is the chapter boundary: Dropping every other sample without filtering is not a valid decimator for arbitrary signals."
+    }
+  ]
+}

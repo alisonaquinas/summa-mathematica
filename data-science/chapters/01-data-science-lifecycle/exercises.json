@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:data-science-lifecycle-concept",
+      "prompt": "State the Data Science Lifecycle object in this form: a data-science workflow for data science lifecycle with a dataset, question, variables, model, and reporting constraint. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "data-science-lifecycle-concept-repo-authored",
+      "solution_anchor": "sol:data-science-lifecycle-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:data-science-lifecycle-method",
+      "prompt": "Use this method in a small case: reshape or audit the data, visualize or model the target, quantify uncertainty, and report assumptions. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "data-science-lifecycle-method-repo-authored",
+      "solution_anchor": "sol:data-science-lifecycle-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:data-science-lifecycle-boundary",
+      "prompt": "Explain why this case is outside the chapter: A plot without missing-data and sampling notes is not a reproducible analysis.",
+      "difficulty": "medium",
+      "originality_signature": "data-science-lifecycle-boundary-repo-authored",
+      "solution_anchor": "sol:data-science-lifecycle-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:data-science-lifecycle-concept",
+      "exercise_anchor": "exr:data-science-lifecycle-concept",
+      "solution": "A complete Data Science Lifecycle solution starts with a data-science workflow for data science lifecycle with a dataset, question, variables, model, and reporting constraint. It then uses reshape or audit the data, visualize or model the target, quantify uncertainty, and report assumptions. The check is the chapter boundary: A plot without missing-data and sampling notes is not a reproducible analysis."
+    },
+    {
+      "anchor": "sol:data-science-lifecycle-method",
+      "exercise_anchor": "exr:data-science-lifecycle-method",
+      "solution": "A complete Data Science Lifecycle solution starts with a data-science workflow for data science lifecycle with a dataset, question, variables, model, and reporting constraint. It then uses reshape or audit the data, visualize or model the target, quantify uncertainty, and report assumptions. The check is the chapter boundary: A plot without missing-data and sampling notes is not a reproducible analysis."
+    },
+    {
+      "anchor": "sol:data-science-lifecycle-boundary",
+      "exercise_anchor": "exr:data-science-lifecycle-boundary",
+      "solution": "A complete Data Science Lifecycle solution starts with a data-science workflow for data science lifecycle with a dataset, question, variables, model, and reporting constraint. It then uses reshape or audit the data, visualize or model the target, quantify uncertainty, and report assumptions. The check is the chapter boundary: A plot without missing-data and sampling notes is not a reproducible analysis."
+    }
+  ]
+}

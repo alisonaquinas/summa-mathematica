@@ -1,0 +1,26 @@
+{
+  "chapter": "fixed-point-methods",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-ii-fixed-point-methods",
+      "term": "Fixed Point Methods working object"
+    },
+    {
+      "id": "def:convex-optimization-ii-fixed-point-methods-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-ii-fixed-point-methods-test",
+      "term": "Fixed Point Methods coverage test",
+      "deps": [
+        "def:convex-optimization-ii-fixed-point-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-ii-fixed-point-methods",
+    "thm:convex-optimization-ii-fixed-point-methods-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "multi-agent-rl",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-ii-multi-agent-rl",
+      "term": "Multi Agent Rl working object"
+    },
+    {
+      "id": "def:reinforcement-learning-ii-multi-agent-rl-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-ii-multi-agent-rl-test",
+      "term": "Multi Agent Rl coverage test",
+      "deps": [
+        "def:reinforcement-learning-ii-multi-agent-rl"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-ii-multi-agent-rl",
+    "thm:reinforcement-learning-ii-multi-agent-rl-test"
+  ]
+}

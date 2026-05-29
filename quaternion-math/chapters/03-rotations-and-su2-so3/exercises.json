@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:rotations-and-su2-so3-concept",
+      "prompt": "State the Rotations And Su2 So3 object in this form: quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "rotations-and-su2-so3-concept-repo-authored",
+      "solution_anchor": "sol:rotations-and-su2-so3-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:rotations-and-su2-so3-method",
+      "prompt": "Use this method in a small case: compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "rotations-and-su2-so3-method-repo-authored",
+      "solution_anchor": "sol:rotations-and-su2-so3-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:rotations-and-su2-so3-boundary",
+      "prompt": "Explain why this case is outside the chapter: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction.",
+      "difficulty": "medium",
+      "originality_signature": "rotations-and-su2-so3-boundary-repo-authored",
+      "solution_anchor": "sol:rotations-and-su2-so3-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:rotations-and-su2-so3-concept",
+      "exercise_anchor": "exr:rotations-and-su2-so3-concept",
+      "solution": "A complete Rotations And Su2 So3 solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:rotations-and-su2-so3-method",
+      "exercise_anchor": "exr:rotations-and-su2-so3-method",
+      "solution": "A complete Rotations And Su2 So3 solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:rotations-and-su2-so3-boundary",
+      "exercise_anchor": "exr:rotations-and-su2-so3-boundary",
+      "solution": "A complete Rotations And Su2 So3 solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    }
+  ]
+}

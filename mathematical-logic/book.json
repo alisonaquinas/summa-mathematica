@@ -1,0 +1,78 @@
+{
+  "slug": "mathematical-logic",
+  "title": "Mathematical Logic",
+  "version": "1.0.0",
+  "scope_statement": "P1 partial family beyond proof-and-sets.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "mathematical-logic-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-syntax-and-semantics",
+      "title": "Syntax And Semantics",
+      "status": "tested"
+    },
+    {
+      "id": "02-first-order-logic",
+      "title": "First Order Logic",
+      "status": "tested"
+    },
+    {
+      "id": "03-deduction-and-soundness",
+      "title": "Deduction And Soundness",
+      "status": "tested"
+    },
+    {
+      "id": "04-completeness-and-compactness",
+      "title": "Completeness And Compactness",
+      "status": "tested"
+    },
+    {
+      "id": "05-lowenheim-skolem-and-models",
+      "title": "Lowenheim Skolem And Models",
+      "status": "tested"
+    },
+    {
+      "id": "06-computability-and-decidability",
+      "title": "Computability And Decidability",
+      "status": "tested"
+    },
+    {
+      "id": "07-incompleteness-orientation",
+      "title": "Incompleteness Orientation",
+      "status": "tested"
+    },
+    {
+      "id": "08-model-theoretic-types",
+      "title": "Model Theoretic Types",
+      "status": "tested"
+    },
+    {
+      "id": "09-modal-and-fuzzy-logic",
+      "title": "Modal And Fuzzy Logic",
+      "status": "tested"
+    },
+    {
+      "id": "10-logic-for-ml-boundaries",
+      "title": "Logic For Ml Boundaries",
+      "status": "tested"
+    },
+    {
+      "id": "11-mathematical-logic-synthesis",
+      "title": "Mathematical Logic Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Mathematical Logic closes the source coverage gap recorded for mathematical-logic."
+}

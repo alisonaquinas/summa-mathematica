@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:local-fields-routing",
+      "problem": "Route a Local Fields task by naming the object and certificate.",
+      "setup": "Object: curves or arithmetic objects studied locally and globally. Method: reduce modulo primes, compute valuations, and compare local data with global invariants.",
+      "steps": [
+        "Write the chapter object explicitly: curves or arithmetic objects studied locally and globally.",
+        "Carry out the chapter method: reduce modulo primes, compute valuations, and compare local data with global invariants.",
+        "Compare against the boundary case: Checking nonsingularity over Q does not decide reduction type at every prime."
+      ],
+      "answer": "For an elliptic curve over Q_p, the valuation of the discriminant helps distinguish good and bad reduction.",
+      "check": "Checking nonsingularity over Q does not decide reduction type at every prime."
+    },
+    {
+      "id": "ex:local-fields-calculation",
+      "problem": "Compute or prove the core Local Fields certificate on a small case.",
+      "setup": "For an elliptic curve over Q_p, the valuation of the discriminant helps distinguish good and bad reduction.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses reduce modulo primes, compute valuations, and compare local data with global invariants.",
+      "check": "The boundary check is: Checking nonsingularity over Q does not decide reduction type at every prime."
+    }
+  ]
+}

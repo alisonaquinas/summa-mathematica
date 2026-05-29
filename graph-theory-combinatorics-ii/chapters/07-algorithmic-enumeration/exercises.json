@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:algorithmic-enumeration-concept",
+      "prompt": "State the Algorithmic Enumeration object in this form: a discrete class, constraint system, or forced-structure problem. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "algorithmic-enumeration-concept-repo-authored",
+      "solution_anchor": "sol:algorithmic-enumeration-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:algorithmic-enumeration-method",
+      "prompt": "Use this method in a small case: encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "algorithmic-enumeration-method-repo-authored",
+      "solution_anchor": "sol:algorithmic-enumeration-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:algorithmic-enumeration-boundary",
+      "prompt": "Explain why this case is outside the chapter: Listing small cases does not prove a Ramsey threshold.",
+      "difficulty": "medium",
+      "originality_signature": "algorithmic-enumeration-boundary-repo-authored",
+      "solution_anchor": "sol:algorithmic-enumeration-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:algorithmic-enumeration-concept",
+      "exercise_anchor": "exr:algorithmic-enumeration-concept",
+      "solution": "A complete Algorithmic Enumeration solution starts with a discrete class, constraint system, or forced-structure problem. It then uses encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate. The check is the chapter boundary: Listing small cases does not prove a Ramsey threshold."
+    },
+    {
+      "anchor": "sol:algorithmic-enumeration-method",
+      "exercise_anchor": "exr:algorithmic-enumeration-method",
+      "solution": "A complete Algorithmic Enumeration solution starts with a discrete class, constraint system, or forced-structure problem. It then uses encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate. The check is the chapter boundary: Listing small cases does not prove a Ramsey threshold."
+    },
+    {
+      "anchor": "sol:algorithmic-enumeration-boundary",
+      "exercise_anchor": "exr:algorithmic-enumeration-boundary",
+      "solution": "A complete Algorithmic Enumeration solution starts with a discrete class, constraint system, or forced-structure problem. It then uses encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate. The check is the chapter boundary: Listing small cases does not prove a Ramsey threshold."
+    }
+  ]
+}

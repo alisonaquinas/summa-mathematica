@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:applications-to-algebra-and-geometry-routing",
+      "problem": "Route a Applications To Algebra And Geometry task by naming the object and certificate.",
+      "setup": "Object: a Homological Algebra model involving applications to algebra and geometry with stated objects, maps, and invariants. Method: turn algebraic structure into morphisms, invariants, examples, and obstruction tests.",
+      "steps": [
+        "Write the chapter object explicitly: a Homological Algebra model involving applications to algebra and geometry with stated objects, maps, and invariants.",
+        "Carry out the chapter method: turn algebraic structure into morphisms, invariants, examples, and obstruction tests.",
+        "Compare against the boundary case: A task that lacks the stated applications to algebra and geometry object, map, or invariant should be routed to a prerequisite chapter."
+      ],
+      "answer": "Build a small Homological Algebra model for applications to algebra and geometry, compute the named invariant or certificate, and compare the result with the source-map claim for this chapter.",
+      "check": "A task that lacks the stated applications to algebra and geometry object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "id": "ex:applications-to-algebra-and-geometry-calculation",
+      "problem": "Compute or prove the core Applications To Algebra And Geometry certificate on a small case.",
+      "setup": "Build a small Homological Algebra model for applications to algebra and geometry, compute the named invariant or certificate, and compare the result with the source-map claim for this chapter.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses turn algebraic structure into morphisms, invariants, examples, and obstruction tests.",
+      "check": "The boundary check is: A task that lacks the stated applications to algebra and geometry object, map, or invariant should be routed to a prerequisite chapter."
+    }
+  ]
+}

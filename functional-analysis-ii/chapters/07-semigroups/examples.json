@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:semigroups-routing",
+      "problem": "Route a Semigroups task by naming the object and certificate.",
+      "setup": "Object: operators with dense domains and graph norms. Method: track the domain, adjoint domain, and resolvent or generator condition.",
+      "steps": [
+        "Write the chapter object explicitly: operators with dense domains and graph norms.",
+        "Carry out the chapter method: track the domain, adjoint domain, and resolvent or generator condition.",
+        "Compare against the boundary case: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue."
+      ],
+      "answer": "The derivative operator changes adjoint properties when the boundary condition changes, so the domain is part of the operator.",
+      "check": "Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue."
+    },
+    {
+      "id": "ex:semigroups-calculation",
+      "problem": "Compute or prove the core Semigroups certificate on a small case.",
+      "setup": "The derivative operator changes adjoint properties when the boundary condition changes, so the domain is part of the operator.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses track the domain, adjoint domain, and resolvent or generator condition.",
+      "check": "The boundary check is: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue."
+    }
+  ]
+}

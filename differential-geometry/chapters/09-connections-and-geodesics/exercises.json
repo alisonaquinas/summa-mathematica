@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:differential-geometry-connections-and-geodesics-definition",
-    "prompt": "State the central definition behind Connections And Geodesics and identify one hypothesis that cannot be dropped.",
-    "solution": "Use the chapter definition for Levi-Civita connection, geodesics, parallel transport; the non-droppable hypothesis is visible in the worked example check."
-  },
-  {
-    "id": "exr:differential-geometry-connections-and-geodesics-worked-computation",
-    "prompt": "Reproduce the worked computation for polar christoffel symbols and explain the geometric meaning.",
-    "solution": "The symbols are nonzero in polar coordinates even though the Euclidean plane is flat."
-  },
-  {
-    "id": "exr:differential-geometry-connections-and-geodesics-routing",
-    "prompt": "Give one problem that belongs in Connections And Geodesics and one nearby problem that requires a later chapter.",
-    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:differential-geometry-connections-and-geodesics-definition",
+      "prompt": "State the central definition behind Connections And Geodesics and identify one hypothesis that cannot be dropped.",
+      "anchor": "exr:differential-geometry-connections-and-geodesics-definition",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-09-connections-and-geodesics-legacy-1-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-connections-and-geodesics-definition"
+    },
+    {
+      "id": "exr:differential-geometry-connections-and-geodesics-worked-computation",
+      "prompt": "Reproduce the worked computation for polar christoffel symbols and explain the geometric meaning.",
+      "anchor": "exr:differential-geometry-connections-and-geodesics-worked-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-09-connections-and-geodesics-legacy-2-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-connections-and-geodesics-worked-computation"
+    },
+    {
+      "id": "exr:differential-geometry-connections-and-geodesics-routing",
+      "prompt": "Give one problem that belongs in Connections And Geodesics and one nearby problem that requires a later chapter.",
+      "anchor": "exr:differential-geometry-connections-and-geodesics-routing",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-09-connections-and-geodesics-legacy-3-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-connections-and-geodesics-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differential-geometry-connections-and-geodesics-definition",
+      "exercise_anchor": "exr:differential-geometry-connections-and-geodesics-definition",
+      "solution": "Use the chapter definition for Levi-Civita connection, geodesics, parallel transport; the non-droppable hypothesis is visible in the worked example check. This answer uses Connections And Geodesics by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-connections-and-geodesics-worked-computation",
+      "exercise_anchor": "exr:differential-geometry-connections-and-geodesics-worked-computation",
+      "solution": "The symbols are nonzero in polar coordinates even though the Euclidean plane is flat. This answer uses Connections And Geodesics by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-connections-and-geodesics-routing",
+      "exercise_anchor": "exr:differential-geometry-connections-and-geodesics-routing",
+      "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature. This answer uses Connections And Geodesics by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

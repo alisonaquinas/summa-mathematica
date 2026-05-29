@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-sl2-and-highest-weights",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-06-sl2-and-highest-weights-qa-2",
+      "term": "SL2 And Highest Weights QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-sl2-and-highest-weights",
-    "thm:lie-theory-sl2-and-highest-weights"
+    "thm:lie-theory-sl2-and-highest-weights",
+    "def:lie-theory-06-sl2-and-highest-weights-qa-2"
   ]
 }

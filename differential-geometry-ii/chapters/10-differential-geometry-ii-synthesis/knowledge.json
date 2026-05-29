@@ -1,0 +1,26 @@
+{
+  "chapter": "differential-geometry-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-ii-differential-geometry-ii-synthesis",
+      "term": "Differential Geometry Ii Synthesis working object"
+    },
+    {
+      "id": "def:differential-geometry-ii-differential-geometry-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-ii-differential-geometry-ii-synthesis-test",
+      "term": "Differential Geometry Ii Synthesis coverage test",
+      "deps": [
+        "def:differential-geometry-ii-differential-geometry-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-ii-differential-geometry-ii-synthesis",
+    "thm:differential-geometry-ii-differential-geometry-ii-synthesis-test"
+  ]
+}

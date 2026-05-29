@@ -1,0 +1,26 @@
+{
+  "chapter": "robust-optimization",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-ii-robust-optimization",
+      "term": "Robust Optimization working object"
+    },
+    {
+      "id": "def:convex-optimization-ii-robust-optimization-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-ii-robust-optimization-test",
+      "term": "Robust Optimization coverage test",
+      "deps": [
+        "def:convex-optimization-ii-robust-optimization"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-ii-robust-optimization",
+    "thm:convex-optimization-ii-robust-optimization-test"
+  ]
+}

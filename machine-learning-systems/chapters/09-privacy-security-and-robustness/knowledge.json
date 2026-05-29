@@ -1,0 +1,26 @@
+{
+  "chapter": "privacy-security-and-robustness",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-privacy-security-and-robustness",
+      "term": "Privacy Security And Robustness working object"
+    },
+    {
+      "id": "def:machine-learning-systems-privacy-security-and-robustness-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-privacy-security-and-robustness-test",
+      "term": "Privacy Security And Robustness coverage test",
+      "deps": [
+        "def:machine-learning-systems-privacy-security-and-robustness"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-privacy-security-and-robustness",
+    "thm:machine-learning-systems-privacy-security-and-robustness-test"
+  ]
+}

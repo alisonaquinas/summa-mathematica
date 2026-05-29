@@ -1,0 +1,26 @@
+{
+  "chapter": "data-cleaning-and-missingness",
+  "definitions": [
+    {
+      "id": "def:data-science-data-cleaning-and-missingness",
+      "term": "Data Cleaning And Missingness working object"
+    },
+    {
+      "id": "def:data-science-data-cleaning-and-missingness-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-data-cleaning-and-missingness-test",
+      "term": "Data Cleaning And Missingness coverage test",
+      "deps": [
+        "def:data-science-data-cleaning-and-missingness"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-data-cleaning-and-missingness",
+    "thm:data-science-data-cleaning-and-missingness-test"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:expanders-and-sparsification-routing",
+      "problem": "Route a Expanders And Sparsification task by naming the object and certificate.",
+      "setup": "Object: a graph matrix such as the adjacency matrix or Laplacian. Method: compute eigenvalues and connect them to cuts, walks, or expansion.",
+      "steps": [
+        "Write the chapter object explicitly: a graph matrix such as the adjacency matrix or Laplacian.",
+        "Carry out the chapter method: compute eigenvalues and connect them to cuts, walks, or expansion.",
+        "Compare against the boundary case: A high vertex degree alone does not certify expansion."
+      ],
+      "answer": "For a path on three vertices, the Laplacian has eigenvalue 0 for constants and positive eigenvalues measuring variation across edges.",
+      "check": "A high vertex degree alone does not certify expansion."
+    },
+    {
+      "id": "ex:expanders-and-sparsification-calculation",
+      "problem": "Compute or prove the core Expanders And Sparsification certificate on a small case.",
+      "setup": "For a path on three vertices, the Laplacian has eigenvalue 0 for constants and positive eigenvalues measuring variation across edges.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute eigenvalues and connect them to cuts, walks, or expansion.",
+      "check": "The boundary check is: A high vertex degree alone does not certify expansion."
+    }
+  ]
+}

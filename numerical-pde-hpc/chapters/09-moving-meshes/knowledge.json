@@ -1,0 +1,26 @@
+{
+  "chapter": "moving-meshes",
+  "definitions": [
+    {
+      "id": "def:numerical-pde-hpc-moving-meshes",
+      "term": "Moving Meshes working object"
+    },
+    {
+      "id": "def:numerical-pde-hpc-moving-meshes-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-pde-hpc-moving-meshes-test",
+      "term": "Moving Meshes coverage test",
+      "deps": [
+        "def:numerical-pde-hpc-moving-meshes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:numerical-pde-hpc-moving-meshes",
+    "thm:numerical-pde-hpc-moving-meshes-test"
+  ]
+}

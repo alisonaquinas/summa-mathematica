@@ -1,0 +1,113 @@
+sources:
+- key: geometry-trigonometry-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-points-lines-and-angles
+  source: geometry-trigonometry-repo-derived
+  source_note: Points Lines And Angles closes part of the geometry-trigonometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-points-lines-and-angles#def:geometry-trigonometry-points-lines-and-angles
+  - 01-points-lines-and-angles#thm:geometry-trigonometry-points-lines-and-angles-test
+- id: topic-triangles-and-congruence
+  source: geometry-trigonometry-repo-derived
+  source_note: Triangles And Congruence closes part of the geometry-trigonometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-triangles-and-congruence#def:geometry-trigonometry-triangles-and-congruence
+  - 02-triangles-and-congruence#thm:geometry-trigonometry-triangles-and-congruence-test
+- id: topic-similarity-and-right-triangles
+  source: geometry-trigonometry-repo-derived
+  source_note: Similarity And Right Triangles closes part of the geometry-trigonometry
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-similarity-and-right-triangles#def:geometry-trigonometry-similarity-and-right-triangles
+  - 03-similarity-and-right-triangles#thm:geometry-trigonometry-similarity-and-right-triangles-test
+- id: topic-quadrilaterals-and-polygons
+  source: geometry-trigonometry-repo-derived
+  source_note: Quadrilaterals And Polygons closes part of the geometry-trigonometry
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-quadrilaterals-and-polygons#def:geometry-trigonometry-quadrilaterals-and-polygons
+  - 04-quadrilaterals-and-polygons#thm:geometry-trigonometry-quadrilaterals-and-polygons-test
+- id: topic-circles
+  source: geometry-trigonometry-repo-derived
+  source_note: Circles closes part of the geometry-trigonometry source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-circles#def:geometry-trigonometry-circles
+  - 05-circles#thm:geometry-trigonometry-circles-test
+- id: topic-area-and-volume
+  source: geometry-trigonometry-repo-derived
+  source_note: Area And Volume closes part of the geometry-trigonometry source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-area-and-volume#def:geometry-trigonometry-area-and-volume
+  - 06-area-and-volume#thm:geometry-trigonometry-area-and-volume-test
+- id: topic-unit-circle-trigonometry
+  source: geometry-trigonometry-repo-derived
+  source_note: Unit Circle Trigonometry closes part of the geometry-trigonometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-unit-circle-trigonometry#def:geometry-trigonometry-unit-circle-trigonometry
+  - 07-unit-circle-trigonometry#thm:geometry-trigonometry-unit-circle-trigonometry-test
+- id: topic-trigonometric-graphs
+  source: geometry-trigonometry-repo-derived
+  source_note: Trigonometric Graphs closes part of the geometry-trigonometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-trigonometric-graphs#def:geometry-trigonometry-trigonometric-graphs
+  - 08-trigonometric-graphs#thm:geometry-trigonometry-trigonometric-graphs-test
+- id: topic-identities-and-equations
+  source: geometry-trigonometry-repo-derived
+  source_note: Identities And Equations closes part of the geometry-trigonometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-identities-and-equations#def:geometry-trigonometry-identities-and-equations
+  - 09-identities-and-equations#thm:geometry-trigonometry-identities-and-equations-test
+- id: topic-vectors-and-polar-form
+  source: geometry-trigonometry-repo-derived
+  source_note: Vectors And Polar Form closes part of the geometry-trigonometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-vectors-and-polar-form#def:geometry-trigonometry-vectors-and-polar-form
+  - 10-vectors-and-polar-form#thm:geometry-trigonometry-vectors-and-polar-form-test
+- id: topic-geometry-trigonometry-synthesis
+  source: geometry-trigonometry-repo-derived
+  source_note: Geometry Trigonometry Synthesis closes part of the geometry-trigonometry
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-geometry-trigonometry-synthesis#def:geometry-trigonometry-geometry-trigonometry-synthesis
+  - 11-geometry-trigonometry-synthesis#thm:geometry-trigonometry-geometry-trigonometry-synthesis-test

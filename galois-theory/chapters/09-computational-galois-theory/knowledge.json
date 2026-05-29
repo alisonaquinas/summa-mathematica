@@ -1,0 +1,26 @@
+{
+  "chapter": "computational-galois-theory",
+  "definitions": [
+    {
+      "id": "def:galois-theory-computational-galois-theory",
+      "term": "Computational Galois Theory working object"
+    },
+    {
+      "id": "def:galois-theory-computational-galois-theory-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-computational-galois-theory-test",
+      "term": "Computational Galois Theory coverage test",
+      "deps": [
+        "def:galois-theory-computational-galois-theory"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-computational-galois-theory",
+    "thm:galois-theory-computational-galois-theory-test"
+  ]
+}

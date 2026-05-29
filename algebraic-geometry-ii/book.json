@@ -1,0 +1,69 @@
+{
+  "slug": "algebraic-geometry-ii",
+  "title": "Algebraic Geometry II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing advanced algebraic geometry gaps.",
+  "prerequisites": [
+    "algebraic-geometry",
+    "homological-algebra"
+  ],
+  "sources": [
+    "algebraic-geometry-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-intersection-theory",
+      "title": "Intersection Theory",
+      "status": "tested"
+    },
+    {
+      "id": "02-chow-rings",
+      "title": "Chow Rings",
+      "status": "tested"
+    },
+    {
+      "id": "03-moduli-spaces",
+      "title": "Moduli Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "04-hilbert-and-quot-schemes",
+      "title": "Hilbert And Quot Schemes",
+      "status": "tested"
+    },
+    {
+      "id": "05-etale-cohomology",
+      "title": "Etale Cohomology",
+      "status": "tested"
+    },
+    {
+      "id": "06-weil-conjectures-orientation",
+      "title": "Weil Conjectures Orientation",
+      "status": "tested"
+    },
+    {
+      "id": "07-derived-categories-in-ag",
+      "title": "Derived Categories In Ag",
+      "status": "tested"
+    },
+    {
+      "id": "08-hodge-theory-and-gaga",
+      "title": "Hodge Theory And Gaga",
+      "status": "tested"
+    },
+    {
+      "id": "09-algebraic-geometry-ii-synthesis",
+      "title": "Algebraic Geometry Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Algebraic Geometry II closes the source coverage gap recorded for algebraic-geometry."
+}

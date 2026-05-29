@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:maschke-and-semisimplicity-concept",
+      "prompt": "State the Maschke And Semisimplicity object in this form: group actions by linear maps and their characters. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "maschke-and-semisimplicity-concept-repo-authored",
+      "solution_anchor": "sol:maschke-and-semisimplicity-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:maschke-and-semisimplicity-method",
+      "prompt": "Use this method in a small case: compute traces, decompose by irreducibles, and use orthogonality or induction formulas. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "maschke-and-semisimplicity-method-repo-authored",
+      "solution_anchor": "sol:maschke-and-semisimplicity-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:maschke-and-semisimplicity-boundary",
+      "prompt": "Explain why this case is outside the chapter: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity.",
+      "difficulty": "medium",
+      "originality_signature": "maschke-and-semisimplicity-boundary-repo-authored",
+      "solution_anchor": "sol:maschke-and-semisimplicity-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:maschke-and-semisimplicity-concept",
+      "exercise_anchor": "exr:maschke-and-semisimplicity-concept",
+      "solution": "A complete Maschke And Semisimplicity solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:maschke-and-semisimplicity-method",
+      "exercise_anchor": "exr:maschke-and-semisimplicity-method",
+      "solution": "A complete Maschke And Semisimplicity solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:maschke-and-semisimplicity-boundary",
+      "exercise_anchor": "exr:maschke-and-semisimplicity-boundary",
+      "solution": "A complete Maschke And Semisimplicity solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    }
+  ]
+}

@@ -29,17 +29,17 @@
     {
       "anchor": "sol:mathematical-physics-schrodinger-evolution-model-data",
       "exercise_anchor": "exr:mathematical-physics-schrodinger-evolution-model-data",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat. The teaching check is to name the Schrodinger Evolution object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:mathematical-physics-schrodinger-evolution-derivation",
       "exercise_anchor": "exr:mathematical-physics-schrodinger-evolution-derivation",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat. The teaching check is to name the Schrodinger Evolution object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:mathematical-physics-schrodinger-evolution-routing",
       "exercise_anchor": "exr:mathematical-physics-schrodinger-evolution-routing",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat. The teaching check is to name the Schrodinger Evolution object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

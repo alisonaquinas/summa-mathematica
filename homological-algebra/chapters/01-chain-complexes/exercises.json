@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:chain-complexes-concept",
+      "prompt": "State the Chain Complexes object in this form: complexes, exact sequences, resolutions, and derived functors. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "chain-complexes-concept-repo-authored",
+      "solution_anchor": "sol:chain-complexes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:chain-complexes-method",
+      "prompt": "Use this method in a small case: write kernels and images, choose a resolution, and compute homology after applying a functor. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "chain-complexes-method-repo-authored",
+      "solution_anchor": "sol:chain-complexes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:chain-complexes-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms.",
+      "difficulty": "medium",
+      "originality_signature": "chain-complexes-boundary-repo-authored",
+      "solution_anchor": "sol:chain-complexes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:chain-complexes-concept",
+      "exercise_anchor": "exr:chain-complexes-concept",
+      "solution": "A complete Chain Complexes solution starts with complexes, exact sequences, resolutions, and derived functors. It then uses write kernels and images, choose a resolution, and compute homology after applying a functor. The check is the chapter boundary: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    },
+    {
+      "anchor": "sol:chain-complexes-method",
+      "exercise_anchor": "exr:chain-complexes-method",
+      "solution": "A complete Chain Complexes solution starts with complexes, exact sequences, resolutions, and derived functors. It then uses write kernels and images, choose a resolution, and compute homology after applying a functor. The check is the chapter boundary: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    },
+    {
+      "anchor": "sol:chain-complexes-boundary",
+      "exercise_anchor": "exr:chain-complexes-boundary",
+      "solution": "A complete Chain Complexes solution starts with complexes, exact sequences, resolutions, and derived functors. It then uses write kernels and images, choose a resolution, and compute homology after applying a functor. The check is the chapter boundary: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "ergodic-theory",
+  "title": "Ergodic Theory",
+  "version": "1.0.0",
+  "scope_statement": "P0 missing direct book for measure-preserving dynamics and ergodic theorems.",
+  "prerequisites": [
+    "real-analysis",
+    "probability-statistics",
+    "functional-analysis"
+  ],
+  "sources": [
+    "ergodic-theory-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-measure-preserving-systems",
+      "title": "Measure Preserving Systems",
+      "status": "tested"
+    },
+    {
+      "id": "02-recurrence",
+      "title": "Recurrence",
+      "status": "tested"
+    },
+    {
+      "id": "03-birkhoff-ergodic-theorem",
+      "title": "Birkhoff Ergodic Theorem",
+      "status": "tested"
+    },
+    {
+      "id": "04-mean-ergodic-theorem",
+      "title": "Mean Ergodic Theorem",
+      "status": "tested"
+    },
+    {
+      "id": "05-entropy-and-generators",
+      "title": "Entropy And Generators",
+      "status": "tested"
+    },
+    {
+      "id": "06-symbolic-dynamics",
+      "title": "Symbolic Dynamics",
+      "status": "tested"
+    },
+    {
+      "id": "07-koopman-operators",
+      "title": "Koopman Operators",
+      "status": "tested"
+    },
+    {
+      "id": "08-mixing-and-spectral-methods",
+      "title": "Mixing And Spectral Methods",
+      "status": "tested"
+    },
+    {
+      "id": "09-homogeneous-dynamics-preview",
+      "title": "Homogeneous Dynamics Preview",
+      "status": "tested"
+    },
+    {
+      "id": "10-smooth-ergodic-theory",
+      "title": "Smooth Ergodic Theory",
+      "status": "tested"
+    },
+    {
+      "id": "11-amenable-group-actions",
+      "title": "Amenable Group Actions",
+      "status": "tested"
+    },
+    {
+      "id": "12-infinite-measure-ergodic-theory",
+      "title": "Infinite Measure Ergodic Theory",
+      "status": "tested"
+    },
+    {
+      "id": "13-ergodic-theory-synthesis",
+      "title": "Ergodic Theory Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Ergodic Theory closes the source coverage gap recorded for ergodic-theory."
+}

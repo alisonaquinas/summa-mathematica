@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:brownian-motion-routing",
+      "problem": "Route a Brownian Motion task by naming the object and certificate.",
+      "setup": "Object: a continuous process with independent Gaussian increments. Method: check increment variance, independence, and filtration adaptation.",
+      "steps": [
+        "Write the chapter object explicitly: a continuous process with independent Gaussian increments.",
+        "Carry out the chapter method: check increment variance, independence, and filtration adaptation.",
+        "Compare against the boundary case: Continuous sample paths alone do not imply Brownian motion."
+      ],
+      "answer": "Brownian scaling gives B_t-B_s distributed as N(0,t-s), so Var(B_4-B_1)=3.",
+      "check": "Continuous sample paths alone do not imply Brownian motion."
+    },
+    {
+      "id": "ex:brownian-motion-calculation",
+      "problem": "Compute or prove the core Brownian Motion certificate on a small case.",
+      "setup": "Brownian scaling gives B_t-B_s distributed as N(0,t-s), so Var(B_4-B_1)=3.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses check increment variance, independence, and filtration adaptation.",
+      "check": "The boundary check is: Continuous sample paths alone do not imply Brownian motion."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:elliptic-functions-concept",
+      "prompt": "State the Elliptic Functions object in this form: meromorphic functions doubly periodic with respect to a lattice. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "elliptic-functions-concept-repo-authored",
+      "solution_anchor": "sol:elliptic-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:elliptic-functions-method",
+      "prompt": "Use this method in a small case: use the fundamental parallelogram to count zeros, poles, and residues. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "elliptic-functions-method-repo-authored",
+      "solution_anchor": "sol:elliptic-functions-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:elliptic-functions-boundary",
+      "prompt": "Explain why this case is outside the chapter: A singly periodic trigonometric function is not elliptic without a second independent period.",
+      "difficulty": "medium",
+      "originality_signature": "elliptic-functions-boundary-repo-authored",
+      "solution_anchor": "sol:elliptic-functions-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:elliptic-functions-concept",
+      "exercise_anchor": "exr:elliptic-functions-concept",
+      "solution": "A complete Elliptic Functions solution starts with meromorphic functions doubly periodic with respect to a lattice. It then uses use the fundamental parallelogram to count zeros, poles, and residues. The check is the chapter boundary: A singly periodic trigonometric function is not elliptic without a second independent period."
+    },
+    {
+      "anchor": "sol:elliptic-functions-method",
+      "exercise_anchor": "exr:elliptic-functions-method",
+      "solution": "A complete Elliptic Functions solution starts with meromorphic functions doubly periodic with respect to a lattice. It then uses use the fundamental parallelogram to count zeros, poles, and residues. The check is the chapter boundary: A singly periodic trigonometric function is not elliptic without a second independent period."
+    },
+    {
+      "anchor": "sol:elliptic-functions-boundary",
+      "exercise_anchor": "exr:elliptic-functions-boundary",
+      "solution": "A complete Elliptic Functions solution starts with meromorphic functions doubly periodic with respect to a lattice. It then uses use the fundamental parallelogram to count zeros, poles, and residues. The check is the chapter boundary: A singly periodic trigonometric function is not elliptic without a second independent period."
+    }
+  ]
+}

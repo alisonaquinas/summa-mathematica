@@ -1,0 +1,26 @@
+{
+  "chapter": "finite-element-methods",
+  "definitions": [
+    {
+      "id": "def:numerical-pde-hpc-finite-element-methods",
+      "term": "Finite Element Methods working object"
+    },
+    {
+      "id": "def:numerical-pde-hpc-finite-element-methods-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-pde-hpc-finite-element-methods-test",
+      "term": "Finite Element Methods coverage test",
+      "deps": [
+        "def:numerical-pde-hpc-finite-element-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:numerical-pde-hpc-finite-element-methods",
+    "thm:numerical-pde-hpc-finite-element-methods-test"
+  ]
+}

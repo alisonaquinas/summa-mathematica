@@ -1,0 +1,79 @@
+{
+  "slug": "stochastic-dynamics",
+  "title": "Stochastic Dynamics",
+  "version": "1.0.0",
+  "scope_statement": "P1 partial family for stochastic processes, SDEs, and filtering.",
+  "prerequisites": [
+    "probability-statistics",
+    "differential-equations"
+  ],
+  "sources": [
+    "stochastic-dynamics-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-markov-processes",
+      "title": "Markov Processes",
+      "status": "tested"
+    },
+    {
+      "id": "02-chapman-kolmogorov-and-master-equations",
+      "title": "Chapman Kolmogorov And Master Equations",
+      "status": "tested"
+    },
+    {
+      "id": "03-brownian-motion-and-gaussian-processes",
+      "title": "Brownian Motion And Gaussian Processes",
+      "status": "tested"
+    },
+    {
+      "id": "04-ito-calculus",
+      "title": "Ito Calculus",
+      "status": "tested"
+    },
+    {
+      "id": "05-stochastic-differential-equations",
+      "title": "Stochastic Differential Equations",
+      "status": "tested"
+    },
+    {
+      "id": "06-fokker-planck-equations",
+      "title": "Fokker Planck Equations",
+      "status": "tested"
+    },
+    {
+      "id": "07-langevin-dynamics",
+      "title": "Langevin Dynamics",
+      "status": "tested"
+    },
+    {
+      "id": "08-first-passage-and-renewal",
+      "title": "First Passage And Renewal",
+      "status": "tested"
+    },
+    {
+      "id": "09-filtering-and-smoothing",
+      "title": "Filtering And Smoothing",
+      "status": "tested"
+    },
+    {
+      "id": "10-sde-simulation-and-estimation",
+      "title": "Sde Simulation And Estimation",
+      "status": "tested"
+    },
+    {
+      "id": "11-stochastic-dynamics-synthesis",
+      "title": "Stochastic Dynamics Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Stochastic Dynamics closes the source coverage gap recorded for stochastic-dynamics."
+}

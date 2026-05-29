@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:smooth-ergodic-theory-concept",
+      "prompt": "State the Smooth Ergodic Theory object in this form: a differentiable map preserving a smooth measure or symplectic volume. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "smooth-ergodic-theory-concept-repo-authored",
+      "solution_anchor": "sol:smooth-ergodic-theory-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:smooth-ergodic-theory-method",
+      "prompt": "Use this method in a small case: combine invariant measure checks with derivative growth or stable/unstable splitting. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "smooth-ergodic-theory-method-repo-authored",
+      "solution_anchor": "sol:smooth-ergodic-theory-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:smooth-ergodic-theory-boundary",
+      "prompt": "Explain why this case is outside the chapter: A smooth map with determinant different from 1 is not automatically volume-preserving.",
+      "difficulty": "medium",
+      "originality_signature": "smooth-ergodic-theory-boundary-repo-authored",
+      "solution_anchor": "sol:smooth-ergodic-theory-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:smooth-ergodic-theory-concept",
+      "exercise_anchor": "exr:smooth-ergodic-theory-concept",
+      "solution": "A complete Smooth Ergodic Theory solution starts with a differentiable map preserving a smooth measure or symplectic volume. It then uses combine invariant measure checks with derivative growth or stable/unstable splitting. The check is the chapter boundary: A smooth map with determinant different from 1 is not automatically volume-preserving."
+    },
+    {
+      "anchor": "sol:smooth-ergodic-theory-method",
+      "exercise_anchor": "exr:smooth-ergodic-theory-method",
+      "solution": "A complete Smooth Ergodic Theory solution starts with a differentiable map preserving a smooth measure or symplectic volume. It then uses combine invariant measure checks with derivative growth or stable/unstable splitting. The check is the chapter boundary: A smooth map with determinant different from 1 is not automatically volume-preserving."
+    },
+    {
+      "anchor": "sol:smooth-ergodic-theory-boundary",
+      "exercise_anchor": "exr:smooth-ergodic-theory-boundary",
+      "solution": "A complete Smooth Ergodic Theory solution starts with a differentiable map preserving a smooth measure or symplectic volume. It then uses combine invariant measure checks with derivative growth or stable/unstable splitting. The check is the chapter boundary: A smooth map with determinant different from 1 is not automatically volume-preserving."
+    }
+  ]
+}

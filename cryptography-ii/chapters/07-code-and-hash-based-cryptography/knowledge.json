@@ -1,0 +1,26 @@
+{
+  "chapter": "code-and-hash-based-cryptography",
+  "definitions": [
+    {
+      "id": "def:cryptography-ii-code-and-hash-based-cryptography",
+      "term": "Code And Hash Based Cryptography working object"
+    },
+    {
+      "id": "def:cryptography-ii-code-and-hash-based-cryptography-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-ii-code-and-hash-based-cryptography-test",
+      "term": "Code And Hash Based Cryptography coverage test",
+      "deps": [
+        "def:cryptography-ii-code-and-hash-based-cryptography"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-ii-code-and-hash-based-cryptography",
+    "thm:cryptography-ii-code-and-hash-based-cryptography-test"
+  ]
+}

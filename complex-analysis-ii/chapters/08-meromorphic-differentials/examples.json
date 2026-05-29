@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:meromorphic-differentials-routing",
+      "problem": "Route a Meromorphic Differentials task by naming the object and certificate.",
+      "setup": "Object: a differential form on a Riemann surface allowed to have poles. Method: write local Laurent expansions, compute residues, and apply global residue constraints.",
+      "steps": [
+        "Write the chapter object explicitly: a differential form on a Riemann surface allowed to have poles.",
+        "Carry out the chapter method: write local Laurent expansions, compute residues, and apply global residue constraints.",
+        "Compare against the boundary case: A meromorphic function and a meromorphic differential have different local transformation laws."
+      ],
+      "answer": "On a compact Riemann surface, the sum of residues of a meromorphic differential is zero.",
+      "check": "A meromorphic function and a meromorphic differential have different local transformation laws."
+    },
+    {
+      "id": "ex:meromorphic-differentials-calculation",
+      "problem": "Compute or prove the core Meromorphic Differentials certificate on a small case.",
+      "setup": "On a compact Riemann surface, the sum of residues of a meromorphic differential is zero.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write local Laurent expansions, compute residues, and apply global residue constraints.",
+      "check": "The boundary check is: A meromorphic function and a meromorphic differential have different local transformation laws."
+    }
+  ]
+}

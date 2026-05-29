@@ -3,19 +3,46 @@
   "definitions": [
     {
       "id": "def:algebraic-geometry-affine-varieties",
+      "term": "affine variety",
       "deps": []
-    }
-  ],
-  "theorems": [
+    },
     {
-      "id": "thm:algebraic-geometry-affine-varieties",
+      "id": "def:algebraic-geometry-coordinate-ring",
+      "term": "coordinate ring",
+      "deps": [
+        "def:algebraic-geometry-affine-varieties"
+      ]
+    },
+    {
+      "id": "def:algebraic-geometry-zariski-closed-set",
+      "term": "Zariski closed set",
       "deps": [
         "def:algebraic-geometry-affine-varieties"
       ]
     }
   ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-affine-varieties",
+      "term": "ideal-variety correspondence",
+      "deps": [
+        "def:algebraic-geometry-affine-varieties"
+      ]
+    },
+    {
+      "id": "thm:algebraic-geometry-nullstellensatz-route",
+      "term": "Nullstellensatz route",
+      "deps": [
+        "def:algebraic-geometry-coordinate-ring",
+        "def:algebraic-geometry-zariski-closed-set"
+      ]
+    }
+  ],
   "exports": [
     "def:algebraic-geometry-affine-varieties",
-    "thm:algebraic-geometry-affine-varieties"
+    "def:algebraic-geometry-coordinate-ring",
+    "def:algebraic-geometry-zariski-closed-set",
+    "thm:algebraic-geometry-affine-varieties",
+    "thm:algebraic-geometry-nullstellensatz-route"
   ]
 }

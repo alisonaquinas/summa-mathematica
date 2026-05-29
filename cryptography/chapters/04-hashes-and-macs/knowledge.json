@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-hashes-and-macs",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-04-hashes-and-macs-qa-2",
+      "term": "Hashes And MACs QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-hashes-and-macs",
-    "thm:cryptography-hashes-and-macs"
+    "thm:cryptography-hashes-and-macs",
+    "def:cryptography-04-hashes-and-macs-qa-2"
   ]
 }

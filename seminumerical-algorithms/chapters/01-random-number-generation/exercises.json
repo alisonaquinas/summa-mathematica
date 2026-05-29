@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:random-number-generation-concept",
+      "prompt": "State the Random Number Generation object in this form: a numerical representation, recurrence, arithmetic algorithm, or statistical test. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "random-number-generation-concept-repo-authored",
+      "solution_anchor": "sol:random-number-generation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:random-number-generation-method",
+      "prompt": "Use this method in a small case: state the recurrence or operation count, then test period, error, or residue behavior. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "random-number-generation-method-repo-authored",
+      "solution_anchor": "sol:random-number-generation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:random-number-generation-boundary",
+      "prompt": "Explain why this case is outside the chapter: A sequence that looks irregular in ten samples may still have a short period.",
+      "difficulty": "medium",
+      "originality_signature": "random-number-generation-boundary-repo-authored",
+      "solution_anchor": "sol:random-number-generation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:random-number-generation-concept",
+      "exercise_anchor": "exr:random-number-generation-concept",
+      "solution": "A complete Random Number Generation solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    },
+    {
+      "anchor": "sol:random-number-generation-method",
+      "exercise_anchor": "exr:random-number-generation-method",
+      "solution": "A complete Random Number Generation solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    },
+    {
+      "anchor": "sol:random-number-generation-boundary",
+      "exercise_anchor": "exr:random-number-generation-boundary",
+      "solution": "A complete Random Number Generation solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    }
+  ]
+}

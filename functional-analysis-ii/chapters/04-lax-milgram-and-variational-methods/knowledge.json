@@ -1,0 +1,26 @@
+{
+  "chapter": "lax-milgram-and-variational-methods",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-ii-lax-milgram-and-variational-methods",
+      "term": "Lax Milgram And Variational Methods working object"
+    },
+    {
+      "id": "def:functional-analysis-ii-lax-milgram-and-variational-methods-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-ii-lax-milgram-and-variational-methods-test",
+      "term": "Lax Milgram And Variational Methods coverage test",
+      "deps": [
+        "def:functional-analysis-ii-lax-milgram-and-variational-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-ii-lax-milgram-and-variational-methods",
+    "thm:functional-analysis-ii-lax-milgram-and-variational-methods-test"
+  ]
+}

@@ -9,6 +9,11 @@
         "continuation map"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-12-differential-geometry-synthesis-qa-2",
+      "term": "Differential Geometry Synthesis QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-differential-geometry-synthesis",
-    "thm:differential-geometry-differential-geometry-synthesis"
+    "thm:differential-geometry-differential-geometry-synthesis",
+    "def:differential-geometry-12-differential-geometry-synthesis-qa-2"
   ]
 }

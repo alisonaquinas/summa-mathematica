@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:post-quantum-protocols-concept",
+      "prompt": "State the Post Quantum Protocols object in this form: a hardness assumption and a concrete key, ciphertext, or signature workflow. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "post-quantum-protocols-concept-repo-authored",
+      "solution_anchor": "sol:post-quantum-protocols-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:post-quantum-protocols-method",
+      "prompt": "Use this method in a small case: map security to LWE, decoding, or hash assumptions and track parameter sizes. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "post-quantum-protocols-method-repo-authored",
+      "solution_anchor": "sol:post-quantum-protocols-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:post-quantum-protocols-boundary",
+      "prompt": "Explain why this case is outside the chapter: Using large numbers alone does not make a scheme post-quantum secure.",
+      "difficulty": "medium",
+      "originality_signature": "post-quantum-protocols-boundary-repo-authored",
+      "solution_anchor": "sol:post-quantum-protocols-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:post-quantum-protocols-concept",
+      "exercise_anchor": "exr:post-quantum-protocols-concept",
+      "solution": "A complete Post Quantum Protocols solution starts with a hardness assumption and a concrete key, ciphertext, or signature workflow. It then uses map security to LWE, decoding, or hash assumptions and track parameter sizes. The check is the chapter boundary: Using large numbers alone does not make a scheme post-quantum secure."
+    },
+    {
+      "anchor": "sol:post-quantum-protocols-method",
+      "exercise_anchor": "exr:post-quantum-protocols-method",
+      "solution": "A complete Post Quantum Protocols solution starts with a hardness assumption and a concrete key, ciphertext, or signature workflow. It then uses map security to LWE, decoding, or hash assumptions and track parameter sizes. The check is the chapter boundary: Using large numbers alone does not make a scheme post-quantum secure."
+    },
+    {
+      "anchor": "sol:post-quantum-protocols-boundary",
+      "exercise_anchor": "exr:post-quantum-protocols-boundary",
+      "solution": "A complete Post Quantum Protocols solution starts with a hardness assumption and a concrete key, ciphertext, or signature workflow. It then uses map security to LWE, decoding, or hash assumptions and track parameter sizes. The check is the chapter boundary: Using large numbers alone does not make a scheme post-quantum secure."
+    }
+  ]
+}

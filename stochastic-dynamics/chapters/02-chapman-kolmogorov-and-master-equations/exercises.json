@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:chapman-kolmogorov-and-master-equations-concept",
+      "prompt": "State the Chapman Kolmogorov And Master Equations object in this form: transition kernels or state probabilities evolving over time. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "chapman-kolmogorov-and-master-equations-concept-repo-authored",
+      "solution_anchor": "sol:chapman-kolmogorov-and-master-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:chapman-kolmogorov-and-master-equations-method",
+      "prompt": "Use this method in a small case: compose kernels for Chapman-Kolmogorov or balance flow rates in the master equation. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "chapman-kolmogorov-and-master-equations-method-repo-authored",
+      "solution_anchor": "sol:chapman-kolmogorov-and-master-equations-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:chapman-kolmogorov-and-master-equations-boundary",
+      "prompt": "Explain why this case is outside the chapter: Adding incoming rates without subtracting outgoing rates fails conservation of total probability.",
+      "difficulty": "medium",
+      "originality_signature": "chapman-kolmogorov-and-master-equations-boundary-repo-authored",
+      "solution_anchor": "sol:chapman-kolmogorov-and-master-equations-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:chapman-kolmogorov-and-master-equations-concept",
+      "exercise_anchor": "exr:chapman-kolmogorov-and-master-equations-concept",
+      "solution": "A complete Chapman Kolmogorov And Master Equations solution starts with transition kernels or state probabilities evolving over time. It then uses compose kernels for Chapman-Kolmogorov or balance flow rates in the master equation. The check is the chapter boundary: Adding incoming rates without subtracting outgoing rates fails conservation of total probability."
+    },
+    {
+      "anchor": "sol:chapman-kolmogorov-and-master-equations-method",
+      "exercise_anchor": "exr:chapman-kolmogorov-and-master-equations-method",
+      "solution": "A complete Chapman Kolmogorov And Master Equations solution starts with transition kernels or state probabilities evolving over time. It then uses compose kernels for Chapman-Kolmogorov or balance flow rates in the master equation. The check is the chapter boundary: Adding incoming rates without subtracting outgoing rates fails conservation of total probability."
+    },
+    {
+      "anchor": "sol:chapman-kolmogorov-and-master-equations-boundary",
+      "exercise_anchor": "exr:chapman-kolmogorov-and-master-equations-boundary",
+      "solution": "A complete Chapman Kolmogorov And Master Equations solution starts with transition kernels or state probabilities evolving over time. It then uses compose kernels for Chapman-Kolmogorov or balance flow rates in the master equation. The check is the chapter boundary: Adding incoming rates without subtracting outgoing rates fails conservation of total probability."
+    }
+  ]
+}

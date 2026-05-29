@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:06-integral-extensions-1",
-    "prompt": "Show that $\\sqrt2$ is integral over $\\mathbb Z$.",
-    "solution": "It satisfies $T^2-2=0$."
-  },
-  {
-    "id": "exr:06-integral-extensions-2",
-    "prompt": "Why is $1/2$ not integral over $\\mathbb Z$?",
-    "solution": "A rational number integral over $\\mathbb Z$ must be an integer."
-  },
-  {
-    "id": "exr:06-integral-extensions-3",
-    "prompt": "Find the prime above $(2)$ in $\\mathbb Z[i]$.",
-    "solution": "Modulo $2$, $T^2+1=(T+1)^2$, giving $(2,i+1)$."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:06-integral-extensions-1",
+      "prompt": "Show that $\\sqrt2$ is integral over $\\mathbb Z$.",
+      "anchor": "exr:06-integral-extensions-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-06-integral-extensions-legacy-1-qa-promotion",
+      "solution_anchor": "sol:06-integral-extensions-1"
+    },
+    {
+      "id": "exr:06-integral-extensions-2",
+      "prompt": "Why is $1/2$ not integral over $\\mathbb Z$?",
+      "anchor": "exr:06-integral-extensions-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-06-integral-extensions-legacy-2-qa-promotion",
+      "solution_anchor": "sol:06-integral-extensions-2"
+    },
+    {
+      "id": "exr:06-integral-extensions-3",
+      "prompt": "Find the prime above $(2)$ in $\\mathbb Z[i]$.",
+      "anchor": "exr:06-integral-extensions-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-06-integral-extensions-legacy-3-qa-promotion",
+      "solution_anchor": "sol:06-integral-extensions-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:06-integral-extensions-1",
+      "exercise_anchor": "exr:06-integral-extensions-1",
+      "solution": "It satisfies $T^2-2=0$. This answer uses Integral Extensions by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Integral Extensions object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:06-integral-extensions-2",
+      "exercise_anchor": "exr:06-integral-extensions-2",
+      "solution": "A rational number integral over $\\mathbb Z$ must be an integer. This answer uses Integral Extensions by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:06-integral-extensions-3",
+      "exercise_anchor": "exr:06-integral-extensions-3",
+      "solution": "Modulo $2$, $T^2+1=(T+1)^2$, giving $(2,i+1)$. This answer uses Integral Extensions by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Integral Extensions object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

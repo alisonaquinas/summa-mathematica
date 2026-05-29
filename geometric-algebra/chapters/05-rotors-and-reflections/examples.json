@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:rotors-and-reflections-routing",
+      "problem": "Route a Rotors And Reflections task by naming the object and certificate.",
+      "setup": "Object: vectors and multivectors equipped with a quadratic form. Method: separate inner, outer, and geometric products, then compute the invariant under reflections or rotations.",
+      "steps": [
+        "Write the chapter object explicitly: vectors and multivectors equipped with a quadratic form.",
+        "Carry out the chapter method: separate inner, outer, and geometric products, then compute the invariant under reflections or rotations.",
+        "Compare against the boundary case: Matrix multiplication alone does not encode the grade structure of a multivector."
+      ],
+      "answer": "A unit rotor R rotates a vector v by v -> R v R^{-1}; in the plane, R=cos(theta/2)-B sin(theta/2) rotates by theta.",
+      "check": "Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "id": "ex:rotors-and-reflections-calculation",
+      "problem": "Compute or prove the core Rotors And Reflections certificate on a small case.",
+      "setup": "A unit rotor R rotates a vector v by v -> R v R^{-1}; in the plane, R=cos(theta/2)-B sin(theta/2) rotates by theta.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations.",
+      "check": "The boundary check is: Matrix multiplication alone does not encode the grade structure of a multivector."
+    }
+  ]
+}

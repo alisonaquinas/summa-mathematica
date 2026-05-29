@@ -1,0 +1,26 @@
+{
+  "chapter": "characters",
+  "definitions": [
+    {
+      "id": "def:representation-theory-characters",
+      "term": "Characters working object"
+    },
+    {
+      "id": "def:representation-theory-characters-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:representation-theory-characters-test",
+      "term": "Characters coverage test",
+      "deps": [
+        "def:representation-theory-characters"
+      ]
+    }
+  ],
+  "exports": [
+    "def:representation-theory-characters",
+    "thm:representation-theory-characters-test"
+  ]
+}

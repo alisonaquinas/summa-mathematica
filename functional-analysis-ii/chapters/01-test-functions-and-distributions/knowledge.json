@@ -1,0 +1,26 @@
+{
+  "chapter": "test-functions-and-distributions",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-ii-test-functions-and-distributions",
+      "term": "Test Functions And Distributions working object"
+    },
+    {
+      "id": "def:functional-analysis-ii-test-functions-and-distributions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-ii-test-functions-and-distributions-test",
+      "term": "Test Functions And Distributions coverage test",
+      "deps": [
+        "def:functional-analysis-ii-test-functions-and-distributions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-ii-test-functions-and-distributions",
+    "thm:functional-analysis-ii-test-functions-and-distributions-test"
+  ]
+}

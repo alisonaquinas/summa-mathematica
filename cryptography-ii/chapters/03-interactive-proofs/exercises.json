@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:interactive-proofs-concept",
+      "prompt": "State the Interactive Proofs object in this form: prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "interactive-proofs-concept-repo-authored",
+      "solution_anchor": "sol:interactive-proofs-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:interactive-proofs-method",
+      "prompt": "Use this method in a small case: write the message flow and prove simulation or extraction. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "interactive-proofs-method-repo-authored",
+      "solution_anchor": "sol:interactive-proofs-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:interactive-proofs-boundary",
+      "prompt": "Explain why this case is outside the chapter: Hiding the witness informally is not a zero-knowledge proof without a simulator argument.",
+      "difficulty": "medium",
+      "originality_signature": "interactive-proofs-boundary-repo-authored",
+      "solution_anchor": "sol:interactive-proofs-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:interactive-proofs-concept",
+      "exercise_anchor": "exr:interactive-proofs-concept",
+      "solution": "A complete Interactive Proofs solution starts with prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. It then uses write the message flow and prove simulation or extraction. The check is the chapter boundary: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    },
+    {
+      "anchor": "sol:interactive-proofs-method",
+      "exercise_anchor": "exr:interactive-proofs-method",
+      "solution": "A complete Interactive Proofs solution starts with prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. It then uses write the message flow and prove simulation or extraction. The check is the chapter boundary: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    },
+    {
+      "anchor": "sol:interactive-proofs-boundary",
+      "exercise_anchor": "exr:interactive-proofs-boundary",
+      "solution": "A complete Interactive Proofs solution starts with prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. It then uses write the message flow and prove simulation or extraction. The check is the chapter boundary: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    }
+  ]
+}

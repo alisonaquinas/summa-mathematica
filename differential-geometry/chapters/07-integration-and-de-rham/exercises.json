@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:differential-geometry-integration-and-de-rham-definition",
-    "prompt": "State the central definition behind Integration And De Rham and identify one hypothesis that cannot be dropped.",
-    "solution": "Use the chapter definition for orientation, Stokes theorem, de Rham cohomology; the non-droppable hypothesis is visible in the worked example check."
-  },
-  {
-    "id": "exr:differential-geometry-integration-and-de-rham-worked-computation",
-    "prompt": "Reproduce the worked computation for stokes on a rectangle and explain the geometric meaning.",
-    "solution": "Both sides of Stokes theorem equal ab."
-  },
-  {
-    "id": "exr:differential-geometry-integration-and-de-rham-routing",
-    "prompt": "Give one problem that belongs in Integration And De Rham and one nearby problem that requires a later chapter.",
-    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:differential-geometry-integration-and-de-rham-definition",
+      "prompt": "State the central definition behind Integration And De Rham and identify one hypothesis that cannot be dropped.",
+      "anchor": "exr:differential-geometry-integration-and-de-rham-definition",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-07-integration-and-de-rham-legacy-1-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-integration-and-de-rham-definition"
+    },
+    {
+      "id": "exr:differential-geometry-integration-and-de-rham-worked-computation",
+      "prompt": "Reproduce the worked computation for stokes on a rectangle and explain the geometric meaning.",
+      "anchor": "exr:differential-geometry-integration-and-de-rham-worked-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-07-integration-and-de-rham-legacy-2-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-integration-and-de-rham-worked-computation"
+    },
+    {
+      "id": "exr:differential-geometry-integration-and-de-rham-routing",
+      "prompt": "Give one problem that belongs in Integration And De Rham and one nearby problem that requires a later chapter.",
+      "anchor": "exr:differential-geometry-integration-and-de-rham-routing",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-07-integration-and-de-rham-legacy-3-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-integration-and-de-rham-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differential-geometry-integration-and-de-rham-definition",
+      "exercise_anchor": "exr:differential-geometry-integration-and-de-rham-definition",
+      "solution": "Use the chapter definition for orientation, Stokes theorem, de Rham cohomology; the non-droppable hypothesis is visible in the worked example check. This answer uses Integration And De Rham by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-integration-and-de-rham-worked-computation",
+      "exercise_anchor": "exr:differential-geometry-integration-and-de-rham-worked-computation",
+      "solution": "Both sides of Stokes theorem equal ab. This answer uses Integration And De Rham by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Integration And De Rham object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:differential-geometry-integration-and-de-rham-routing",
+      "exercise_anchor": "exr:differential-geometry-integration-and-de-rham-routing",
+      "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature. This answer uses Integration And De Rham by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

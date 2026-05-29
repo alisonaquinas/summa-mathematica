@@ -1,0 +1,26 @@
+{
+  "chapter": "multirate-dsp",
+  "definitions": [
+    {
+      "id": "def:signal-processing-ii-multirate-dsp",
+      "term": "Multirate Dsp working object"
+    },
+    {
+      "id": "def:signal-processing-ii-multirate-dsp-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-ii-multirate-dsp-test",
+      "term": "Multirate Dsp coverage test",
+      "deps": [
+        "def:signal-processing-ii-multirate-dsp"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-ii-multirate-dsp",
+    "thm:signal-processing-ii-multirate-dsp-test"
+  ]
+}

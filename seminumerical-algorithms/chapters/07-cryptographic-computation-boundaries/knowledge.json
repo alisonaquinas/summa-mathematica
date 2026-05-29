@@ -1,0 +1,26 @@
+{
+  "chapter": "cryptographic-computation-boundaries",
+  "definitions": [
+    {
+      "id": "def:seminumerical-algorithms-cryptographic-computation-boundaries",
+      "term": "Cryptographic Computation Boundaries working object"
+    },
+    {
+      "id": "def:seminumerical-algorithms-cryptographic-computation-boundaries-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:seminumerical-algorithms-cryptographic-computation-boundaries-test",
+      "term": "Cryptographic Computation Boundaries coverage test",
+      "deps": [
+        "def:seminumerical-algorithms-cryptographic-computation-boundaries"
+      ]
+    }
+  ],
+  "exports": [
+    "def:seminumerical-algorithms-cryptographic-computation-boundaries",
+    "thm:seminumerical-algorithms-cryptographic-computation-boundaries-test"
+  ]
+}

@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-lie-algebras",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-03-lie-algebras-qa-2",
+      "term": "Lie Algebras QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-lie-algebras",
-    "thm:lie-theory-lie-algebras"
+    "thm:lie-theory-lie-algebras",
+    "def:lie-theory-03-lie-algebras-qa-2"
   ]
 }

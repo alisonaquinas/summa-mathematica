@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:integer-arithmetic-algorithms-routing",
+      "problem": "Route a Integer Arithmetic Algorithms task by naming the object and certificate.",
+      "setup": "Object: a numerical representation, recurrence, arithmetic algorithm, or statistical test. Method: state the recurrence or operation count, then test period, error, or residue behavior.",
+      "steps": [
+        "Write the chapter object explicitly: a numerical representation, recurrence, arithmetic algorithm, or statistical test.",
+        "Carry out the chapter method: state the recurrence or operation count, then test period, error, or residue behavior.",
+        "Compare against the boundary case: A sequence that looks irregular in ten samples may still have a short period."
+      ],
+      "answer": "A linear congruential generator uses x_{n+1}=a x_n+c mod m; Hull-Dobell conditions control full period.",
+      "check": "A sequence that looks irregular in ten samples may still have a short period."
+    },
+    {
+      "id": "ex:integer-arithmetic-algorithms-calculation",
+      "problem": "Compute or prove the core Integer Arithmetic Algorithms certificate on a small case.",
+      "setup": "A linear congruential generator uses x_{n+1}=a x_n+c mod m; Hull-Dobell conditions control full period.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses state the recurrence or operation count, then test period, error, or residue behavior.",
+      "check": "The boundary check is: A sequence that looks irregular in ten samples may still have a short period."
+    }
+  ]
+}

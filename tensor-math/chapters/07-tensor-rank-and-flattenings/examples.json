@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:tensor-rank-and-flattenings-routing",
+      "problem": "Route a Tensor Rank And Flattenings task by naming the object and certificate.",
+      "setup": "Object: multilinear maps, tensor products, index positions, and decompositions. Method: state the variance of each slot, transform bases correctly, and compute contractions or ranks.",
+      "steps": [
+        "Write the chapter object explicitly: multilinear maps, tensor products, index positions, and decompositions.",
+        "Carry out the chapter method: state the variance of each slot, transform bases correctly, and compute contractions or ranks.",
+        "Compare against the boundary case: Treating every indexed array as a tensor ignores transformation laws."
+      ],
+      "answer": "A (1,1)-tensor transforms with one matrix and one inverse matrix, so its trace remains basis-invariant.",
+      "check": "Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "id": "ex:tensor-rank-and-flattenings-calculation",
+      "problem": "Compute or prove the core Tensor Rank And Flattenings certificate on a small case.",
+      "setup": "A (1,1)-tensor transforms with one matrix and one inverse matrix, so its trace remains basis-invariant.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses state the variance of each slot, transform bases correctly, and compute contractions or ranks.",
+      "check": "The boundary check is: Treating every indexed array as a tensor ignores transformation laws."
+    }
+  ]
+}

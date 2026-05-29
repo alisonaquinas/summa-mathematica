@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:fueter-analysis-concept",
+      "prompt": "State the Fueter Analysis object in this form: quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "fueter-analysis-concept-repo-authored",
+      "solution_anchor": "sol:fueter-analysis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:fueter-analysis-method",
+      "prompt": "Use this method in a small case: compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "fueter-analysis-method-repo-authored",
+      "solution_anchor": "sol:fueter-analysis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:fueter-analysis-boundary",
+      "prompt": "Explain why this case is outside the chapter: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction.",
+      "difficulty": "medium",
+      "originality_signature": "fueter-analysis-boundary-repo-authored",
+      "solution_anchor": "sol:fueter-analysis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:fueter-analysis-concept",
+      "exercise_anchor": "exr:fueter-analysis-concept",
+      "solution": "A complete Fueter Analysis solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:fueter-analysis-method",
+      "exercise_anchor": "exr:fueter-analysis-method",
+      "solution": "A complete Fueter Analysis solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:fueter-analysis-boundary",
+      "exercise_anchor": "exr:fueter-analysis-boundary",
+      "solution": "A complete Fueter Analysis solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    }
+  ]
+}

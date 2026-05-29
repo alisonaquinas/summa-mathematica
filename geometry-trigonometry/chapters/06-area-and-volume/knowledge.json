@@ -1,0 +1,26 @@
+{
+  "chapter": "area-and-volume",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-area-and-volume",
+      "term": "Area And Volume working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-area-and-volume-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-area-and-volume-test",
+      "term": "Area And Volume coverage test",
+      "deps": [
+        "def:geometry-trigonometry-area-and-volume"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-area-and-volume",
+    "thm:geometry-trigonometry-area-and-volume-test"
+  ]
+}

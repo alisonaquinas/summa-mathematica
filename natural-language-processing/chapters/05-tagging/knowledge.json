@@ -1,0 +1,26 @@
+{
+  "chapter": "tagging",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-tagging",
+      "term": "Tagging working object"
+    },
+    {
+      "id": "def:natural-language-processing-tagging-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-tagging-test",
+      "term": "Tagging coverage test",
+      "deps": [
+        "def:natural-language-processing-tagging"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-tagging",
+    "thm:natural-language-processing-tagging-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "legendre-and-bessel-functions",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-legendre-and-bessel-functions",
+      "term": "Legendre And Bessel Functions working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-legendre-and-bessel-functions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-legendre-and-bessel-functions-test",
+      "term": "Legendre And Bessel Functions coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-legendre-and-bessel-functions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-legendre-and-bessel-functions",
+    "thm:advanced-ode-special-functions-legendre-and-bessel-functions-test"
+  ]
+}

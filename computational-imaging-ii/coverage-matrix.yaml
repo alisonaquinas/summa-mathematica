@@ -1,0 +1,94 @@
+sources:
+- key: computational-imaging-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-scanner-artifacts
+  source: computational-imaging-ii-repo-derived
+  source_note: Scanner Artifacts closes part of the computational-imaging source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-scanner-artifacts#def:computational-imaging-ii-scanner-artifacts
+  - 01-scanner-artifacts#thm:computational-imaging-ii-scanner-artifacts-test
+- id: topic-hardware-system-models
+  source: computational-imaging-ii-repo-derived
+  source_note: Hardware System Models closes part of the computational-imaging source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-hardware-system-models#def:computational-imaging-ii-hardware-system-models
+  - 02-hardware-system-models#thm:computational-imaging-ii-hardware-system-models-test
+- id: topic-task-based-image-quality
+  source: computational-imaging-ii-repo-derived
+  source_note: Task Based Image Quality closes part of the computational-imaging source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-task-based-image-quality#def:computational-imaging-ii-task-based-image-quality
+  - 03-task-based-image-quality#thm:computational-imaging-ii-task-based-image-quality-test
+- id: topic-deep-learning-reconstruction
+  source: computational-imaging-ii-repo-derived
+  source_note: Deep Learning Reconstruction closes part of the computational-imaging
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-deep-learning-reconstruction#def:computational-imaging-ii-deep-learning-reconstruction
+  - 04-deep-learning-reconstruction#thm:computational-imaging-ii-deep-learning-reconstruction-test
+- id: topic-radiology-workflow-boundaries
+  source: computational-imaging-ii-repo-derived
+  source_note: Radiology Workflow Boundaries closes part of the computational-imaging
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-radiology-workflow-boundaries#def:computational-imaging-ii-radiology-workflow-boundaries
+  - 05-radiology-workflow-boundaries#thm:computational-imaging-ii-radiology-workflow-boundaries-test
+- id: topic-advanced-mr-reconstruction
+  source: computational-imaging-ii-repo-derived
+  source_note: Advanced Mr Reconstruction closes part of the computational-imaging
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-advanced-mr-reconstruction#def:computational-imaging-ii-advanced-mr-reconstruction
+  - 06-advanced-mr-reconstruction#thm:computational-imaging-ii-advanced-mr-reconstruction-test
+- id: topic-advanced-emission-tomography
+  source: computational-imaging-ii-repo-derived
+  source_note: Advanced Emission Tomography closes part of the computational-imaging
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-advanced-emission-tomography#def:computational-imaging-ii-advanced-emission-tomography
+  - 07-advanced-emission-tomography#thm:computational-imaging-ii-advanced-emission-tomography-test
+- id: topic-registration-and-segmentation-interfaces
+  source: computational-imaging-ii-repo-derived
+  source_note: Registration And Segmentation Interfaces closes part of the computational-imaging
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-registration-and-segmentation-interfaces#def:computational-imaging-ii-registration-and-segmentation-interfaces
+  - 08-registration-and-segmentation-interfaces#thm:computational-imaging-ii-registration-and-segmentation-interfaces-test
+- id: topic-computational-imaging-ii-synthesis
+  source: computational-imaging-ii-repo-derived
+  source_note: Computational Imaging Ii Synthesis closes part of the computational-imaging
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-computational-imaging-ii-synthesis#def:computational-imaging-ii-computational-imaging-ii-synthesis
+  - 09-computational-imaging-ii-synthesis#thm:computational-imaging-ii-computational-imaging-ii-synthesis-test

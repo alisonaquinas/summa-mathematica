@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:color-science-and-icc-concept",
+      "prompt": "State the Color Science And Icc object in this form: an update rule or color-management transform with a measured error signal. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "color-science-and-icc-concept-repo-authored",
+      "solution_anchor": "sol:color-science-and-icc-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:color-science-and-icc-method",
+      "prompt": "Use this method in a small case: derive coefficient updates or convert through a profile connection space. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "color-science-and-icc-method-repo-authored",
+      "solution_anchor": "sol:color-science-and-icc-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:color-science-and-icc-boundary",
+      "prompt": "Explain why this case is outside the chapter: Changing RGB numbers without a color profile does not define device-independent color.",
+      "difficulty": "medium",
+      "originality_signature": "color-science-and-icc-boundary-repo-authored",
+      "solution_anchor": "sol:color-science-and-icc-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:color-science-and-icc-concept",
+      "exercise_anchor": "exr:color-science-and-icc-concept",
+      "solution": "A complete Color Science And Icc solution starts with an update rule or color-management transform with a measured error signal. It then uses derive coefficient updates or convert through a profile connection space. The check is the chapter boundary: Changing RGB numbers without a color profile does not define device-independent color."
+    },
+    {
+      "anchor": "sol:color-science-and-icc-method",
+      "exercise_anchor": "exr:color-science-and-icc-method",
+      "solution": "A complete Color Science And Icc solution starts with an update rule or color-management transform with a measured error signal. It then uses derive coefficient updates or convert through a profile connection space. The check is the chapter boundary: Changing RGB numbers without a color profile does not define device-independent color."
+    },
+    {
+      "anchor": "sol:color-science-and-icc-boundary",
+      "exercise_anchor": "exr:color-science-and-icc-boundary",
+      "solution": "A complete Color Science And Icc solution starts with an update rule or color-management transform with a measured error signal. It then uses derive coefficient updates or convert through a profile connection space. The check is the chapter boundary: Changing RGB numbers without a color profile does not define device-independent color."
+    }
+  ]
+}

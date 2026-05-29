@@ -1,0 +1,26 @@
+{
+  "chapter": "vectors-and-polar-form",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-vectors-and-polar-form",
+      "term": "Vectors And Polar Form working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-vectors-and-polar-form-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-vectors-and-polar-form-test",
+      "term": "Vectors And Polar Form coverage test",
+      "deps": [
+        "def:geometry-trigonometry-vectors-and-polar-form"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-vectors-and-polar-form",
+    "thm:geometry-trigonometry-vectors-and-polar-form-test"
+  ]
+}

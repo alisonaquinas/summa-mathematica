@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-resolution-and-noise",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-09-resolution-and-noise-qa-2",
+      "term": "Resolution And Noise QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-resolution-and-noise",
-    "thm:computational-imaging-resolution-and-noise"
+    "thm:computational-imaging-resolution-and-noise",
+    "def:computational-imaging-09-resolution-and-noise-qa-2"
   ]
 }

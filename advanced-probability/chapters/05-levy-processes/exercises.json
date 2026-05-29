@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:levy-processes-concept",
+      "prompt": "State the Levy Processes object in this form: a process with stationary independent increments and cadlag paths. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "levy-processes-concept-repo-authored",
+      "solution_anchor": "sol:levy-processes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:levy-processes-method",
+      "prompt": "Use this method in a small case: identify drift, Gaussian part, and jump measure through the Levy-Khintchine representation. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "levy-processes-method-repo-authored",
+      "solution_anchor": "sol:levy-processes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:levy-processes-boundary",
+      "prompt": "Explain why this case is outside the chapter: A Markov process need not have independent increments.",
+      "difficulty": "medium",
+      "originality_signature": "levy-processes-boundary-repo-authored",
+      "solution_anchor": "sol:levy-processes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:levy-processes-concept",
+      "exercise_anchor": "exr:levy-processes-concept",
+      "solution": "A complete Levy Processes solution starts with a process with stationary independent increments and cadlag paths. It then uses identify drift, Gaussian part, and jump measure through the Levy-Khintchine representation. The check is the chapter boundary: A Markov process need not have independent increments."
+    },
+    {
+      "anchor": "sol:levy-processes-method",
+      "exercise_anchor": "exr:levy-processes-method",
+      "solution": "A complete Levy Processes solution starts with a process with stationary independent increments and cadlag paths. It then uses identify drift, Gaussian part, and jump measure through the Levy-Khintchine representation. The check is the chapter boundary: A Markov process need not have independent increments."
+    },
+    {
+      "anchor": "sol:levy-processes-boundary",
+      "exercise_anchor": "exr:levy-processes-boundary",
+      "solution": "A complete Levy Processes solution starts with a process with stationary independent increments and cadlag paths. It then uses identify drift, Gaussian part, and jump measure through the Levy-Khintchine representation. The check is the chapter boundary: A Markov process need not have independent increments."
+    }
+  ]
+}

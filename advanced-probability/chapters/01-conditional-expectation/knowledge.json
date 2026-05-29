@@ -1,0 +1,26 @@
+{
+  "chapter": "conditional-expectation",
+  "definitions": [
+    {
+      "id": "def:advanced-probability-conditional-expectation",
+      "term": "Conditional Expectation working object"
+    },
+    {
+      "id": "def:advanced-probability-conditional-expectation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-probability-conditional-expectation-test",
+      "term": "Conditional Expectation coverage test",
+      "deps": [
+        "def:advanced-probability-conditional-expectation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-probability-conditional-expectation",
+    "thm:advanced-probability-conditional-expectation-test"
+  ]
+}

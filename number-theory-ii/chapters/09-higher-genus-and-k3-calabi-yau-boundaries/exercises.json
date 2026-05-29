@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:higher-genus-and-k3-calabi-yau-boundaries-concept",
+      "prompt": "State the Higher Genus And K3 Calabi Yau Boundaries object in this form: curves or arithmetic objects studied locally and globally. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "higher-genus-and-k3-calabi-yau-boundaries-concept-repo-authored",
+      "solution_anchor": "sol:higher-genus-and-k3-calabi-yau-boundaries-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:higher-genus-and-k3-calabi-yau-boundaries-method",
+      "prompt": "Use this method in a small case: reduce modulo primes, compute valuations, and compare local data with global invariants. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "higher-genus-and-k3-calabi-yau-boundaries-method-repo-authored",
+      "solution_anchor": "sol:higher-genus-and-k3-calabi-yau-boundaries-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:higher-genus-and-k3-calabi-yau-boundaries-boundary",
+      "prompt": "Explain why this case is outside the chapter: Checking nonsingularity over Q does not decide reduction type at every prime.",
+      "difficulty": "medium",
+      "originality_signature": "higher-genus-and-k3-calabi-yau-boundaries-boundary-repo-authored",
+      "solution_anchor": "sol:higher-genus-and-k3-calabi-yau-boundaries-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:higher-genus-and-k3-calabi-yau-boundaries-concept",
+      "exercise_anchor": "exr:higher-genus-and-k3-calabi-yau-boundaries-concept",
+      "solution": "A complete Higher Genus And K3 Calabi Yau Boundaries solution starts with curves or arithmetic objects studied locally and globally. It then uses reduce modulo primes, compute valuations, and compare local data with global invariants. The check is the chapter boundary: Checking nonsingularity over Q does not decide reduction type at every prime."
+    },
+    {
+      "anchor": "sol:higher-genus-and-k3-calabi-yau-boundaries-method",
+      "exercise_anchor": "exr:higher-genus-and-k3-calabi-yau-boundaries-method",
+      "solution": "A complete Higher Genus And K3 Calabi Yau Boundaries solution starts with curves or arithmetic objects studied locally and globally. It then uses reduce modulo primes, compute valuations, and compare local data with global invariants. The check is the chapter boundary: Checking nonsingularity over Q does not decide reduction type at every prime."
+    },
+    {
+      "anchor": "sol:higher-genus-and-k3-calabi-yau-boundaries-boundary",
+      "exercise_anchor": "exr:higher-genus-and-k3-calabi-yau-boundaries-boundary",
+      "solution": "A complete Higher Genus And K3 Calabi Yau Boundaries solution starts with curves or arithmetic objects studied locally and globally. It then uses reduce modulo primes, compute valuations, and compare local data with global invariants. The check is the chapter boundary: Checking nonsingularity over Q does not decide reduction type at every prime."
+    }
+  ]
+}

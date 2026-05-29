@@ -1,0 +1,26 @@
+{
+  "chapter": "projective-and-injective-objects",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-projective-and-injective-objects",
+      "term": "Projective And Injective Objects working object"
+    },
+    {
+      "id": "def:homological-algebra-projective-and-injective-objects-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-projective-and-injective-objects-test",
+      "term": "Projective And Injective Objects coverage test",
+      "deps": [
+        "def:homological-algebra-projective-and-injective-objects"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-projective-and-injective-objects",
+    "thm:homological-algebra-projective-and-injective-objects-test"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:variational-inequalities-routing",
+      "problem": "Route a Variational Inequalities task by naming the object and certificate.",
+      "setup": "Object: a feasible set K and operator F with condition <F(x*), y-x*> >= 0 for all y in K. Method: form the gap function or projected residual and prove monotonicity or existence conditions.",
+      "steps": [
+        "Write the chapter object explicitly: a feasible set K and operator F with condition <F(x*), y-x*> >= 0 for all y in K.",
+        "Carry out the chapter method: form the gap function or projected residual and prove monotonicity or existence conditions.",
+        "Compare against the boundary case: Solving F(x)=0 can fail when the unconstrained root lies outside K."
+      ],
+      "answer": "For K=[0,infinity) and F(x)=x-1, the VI solution is x*=1 because (1-1)(y-1)=0 for every feasible y.",
+      "check": "Solving F(x)=0 can fail when the unconstrained root lies outside K."
+    },
+    {
+      "id": "ex:variational-inequalities-calculation",
+      "problem": "Compute or prove the core Variational Inequalities certificate on a small case.",
+      "setup": "For K=[0,infinity) and F(x)=x-1, the VI solution is x*=1 because (1-1)(y-1)=0 for every feasible y.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses form the gap function or projected residual and prove monotonicity or existence conditions.",
+      "check": "The boundary check is: Solving F(x)=0 can fail when the unconstrained root lies outside K."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+sources:
+- key: convex-optimization-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-monotone-operators
+  source: convex-optimization-ii-repo-derived
+  source_note: Monotone Operators closes part of the convex-optimization source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-monotone-operators#def:convex-optimization-ii-monotone-operators
+  - 01-monotone-operators#thm:convex-optimization-ii-monotone-operators-test
+- id: topic-admm-and-operator-splitting
+  source: convex-optimization-ii-repo-derived
+  source_note: Admm And Operator Splitting closes part of the convex-optimization
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-admm-and-operator-splitting#def:convex-optimization-ii-admm-and-operator-splitting
+  - 02-admm-and-operator-splitting#thm:convex-optimization-ii-admm-and-operator-splitting-test
+- id: topic-conic-optimization
+  source: convex-optimization-ii-repo-derived
+  source_note: Conic Optimization closes part of the convex-optimization source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-conic-optimization#def:convex-optimization-ii-conic-optimization
+  - 03-conic-optimization#thm:convex-optimization-ii-conic-optimization-test
+- id: topic-semidefinite-programming
+  source: convex-optimization-ii-repo-derived
+  source_note: Semidefinite Programming closes part of the convex-optimization source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-semidefinite-programming#def:convex-optimization-ii-semidefinite-programming
+  - 04-semidefinite-programming#thm:convex-optimization-ii-semidefinite-programming-test
+- id: topic-variational-inequalities
+  source: convex-optimization-ii-repo-derived
+  source_note: Variational Inequalities closes part of the convex-optimization source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-variational-inequalities#def:convex-optimization-ii-variational-inequalities
+  - 05-variational-inequalities#thm:convex-optimization-ii-variational-inequalities-test
+- id: topic-complementarity-problems
+  source: convex-optimization-ii-repo-derived
+  source_note: Complementarity Problems closes part of the convex-optimization source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-complementarity-problems#def:convex-optimization-ii-complementarity-problems
+  - 06-complementarity-problems#thm:convex-optimization-ii-complementarity-problems-test
+- id: topic-fixed-point-methods
+  source: convex-optimization-ii-repo-derived
+  source_note: Fixed Point Methods closes part of the convex-optimization source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-fixed-point-methods#def:convex-optimization-ii-fixed-point-methods
+  - 07-fixed-point-methods#thm:convex-optimization-ii-fixed-point-methods-test
+- id: topic-robust-optimization
+  source: convex-optimization-ii-repo-derived
+  source_note: Robust Optimization closes part of the convex-optimization source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-robust-optimization#def:convex-optimization-ii-robust-optimization
+  - 08-robust-optimization#thm:convex-optimization-ii-robust-optimization-test
+- id: topic-chance-constrained-optimization
+  source: convex-optimization-ii-repo-derived
+  source_note: Chance Constrained Optimization closes part of the convex-optimization
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-chance-constrained-optimization#def:convex-optimization-ii-chance-constrained-optimization
+  - 09-chance-constrained-optimization#thm:convex-optimization-ii-chance-constrained-optimization-test
+- id: topic-convex-optimization-ii-synthesis
+  source: convex-optimization-ii-repo-derived
+  source_note: Convex Optimization Ii Synthesis closes part of the convex-optimization
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-convex-optimization-ii-synthesis#def:convex-optimization-ii-convex-optimization-ii-synthesis
+  - 10-convex-optimization-ii-synthesis#thm:convex-optimization-ii-convex-optimization-ii-synthesis-test

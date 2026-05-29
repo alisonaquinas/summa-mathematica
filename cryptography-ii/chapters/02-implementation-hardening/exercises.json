@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:implementation-hardening-concept",
+      "prompt": "State the Implementation Hardening object in this form: secret-dependent timing, power, cache, or fault leakage. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "implementation-hardening-concept-repo-authored",
+      "solution_anchor": "sol:implementation-hardening-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:implementation-hardening-method",
+      "prompt": "Use this method in a small case: state the leakage model and remove secret-dependent branches or memory access. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "implementation-hardening-method-repo-authored",
+      "solution_anchor": "sol:implementation-hardening-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:implementation-hardening-boundary",
+      "prompt": "Explain why this case is outside the chapter: Passing functional tests says nothing about side-channel leakage.",
+      "difficulty": "medium",
+      "originality_signature": "implementation-hardening-boundary-repo-authored",
+      "solution_anchor": "sol:implementation-hardening-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:implementation-hardening-concept",
+      "exercise_anchor": "exr:implementation-hardening-concept",
+      "solution": "A complete Implementation Hardening solution starts with secret-dependent timing, power, cache, or fault leakage. It then uses state the leakage model and remove secret-dependent branches or memory access. The check is the chapter boundary: Passing functional tests says nothing about side-channel leakage."
+    },
+    {
+      "anchor": "sol:implementation-hardening-method",
+      "exercise_anchor": "exr:implementation-hardening-method",
+      "solution": "A complete Implementation Hardening solution starts with secret-dependent timing, power, cache, or fault leakage. It then uses state the leakage model and remove secret-dependent branches or memory access. The check is the chapter boundary: Passing functional tests says nothing about side-channel leakage."
+    },
+    {
+      "anchor": "sol:implementation-hardening-boundary",
+      "exercise_anchor": "exr:implementation-hardening-boundary",
+      "solution": "A complete Implementation Hardening solution starts with secret-dependent timing, power, cache, or fault leakage. It then uses state the leakage model and remove secret-dependent branches or memory access. The check is the chapter boundary: Passing functional tests says nothing about side-channel leakage."
+    }
+  ]
+}

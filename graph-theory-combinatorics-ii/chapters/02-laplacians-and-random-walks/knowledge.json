@@ -1,0 +1,26 @@
+{
+  "chapter": "laplacians-and-random-walks",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-laplacians-and-random-walks",
+      "term": "Laplacians And Random Walks working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-laplacians-and-random-walks-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-laplacians-and-random-walks-test",
+      "term": "Laplacians And Random Walks coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-laplacians-and-random-walks"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-laplacians-and-random-walks",
+    "thm:graph-theory-combinatorics-ii-laplacians-and-random-walks-test"
+  ]
+}

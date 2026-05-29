@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:spectral-theorem-for-unbounded-operators-concept",
+      "prompt": "State the Spectral Theorem For Unbounded Operators object in this form: a self-adjoint unbounded operator with dense domain and spectral measure. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "spectral-theorem-for-unbounded-operators-concept-repo-authored",
+      "solution_anchor": "sol:spectral-theorem-for-unbounded-operators-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:spectral-theorem-for-unbounded-operators-method",
+      "prompt": "Use this method in a small case: state the domain, verify self-adjointness, and represent the operator through integration against its spectral measure. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "spectral-theorem-for-unbounded-operators-method-repo-authored",
+      "solution_anchor": "sol:spectral-theorem-for-unbounded-operators-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:spectral-theorem-for-unbounded-operators-boundary",
+      "prompt": "Explain why this case is outside the chapter: A symmetric differential expression is not self-adjoint until its domain is fixed.",
+      "difficulty": "medium",
+      "originality_signature": "spectral-theorem-for-unbounded-operators-boundary-repo-authored",
+      "solution_anchor": "sol:spectral-theorem-for-unbounded-operators-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:spectral-theorem-for-unbounded-operators-concept",
+      "exercise_anchor": "exr:spectral-theorem-for-unbounded-operators-concept",
+      "solution": "A complete Spectral Theorem For Unbounded Operators solution starts with a self-adjoint unbounded operator with dense domain and spectral measure. It then uses state the domain, verify self-adjointness, and represent the operator through integration against its spectral measure. The check is the chapter boundary: A symmetric differential expression is not self-adjoint until its domain is fixed."
+    },
+    {
+      "anchor": "sol:spectral-theorem-for-unbounded-operators-method",
+      "exercise_anchor": "exr:spectral-theorem-for-unbounded-operators-method",
+      "solution": "A complete Spectral Theorem For Unbounded Operators solution starts with a self-adjoint unbounded operator with dense domain and spectral measure. It then uses state the domain, verify self-adjointness, and represent the operator through integration against its spectral measure. The check is the chapter boundary: A symmetric differential expression is not self-adjoint until its domain is fixed."
+    },
+    {
+      "anchor": "sol:spectral-theorem-for-unbounded-operators-boundary",
+      "exercise_anchor": "exr:spectral-theorem-for-unbounded-operators-boundary",
+      "solution": "A complete Spectral Theorem For Unbounded Operators solution starts with a self-adjoint unbounded operator with dense domain and spectral measure. It then uses state the domain, verify self-adjointness, and represent the operator through integration against its spectral measure. The check is the chapter boundary: A symmetric differential expression is not self-adjoint until its domain is fixed."
+    }
+  ]
+}

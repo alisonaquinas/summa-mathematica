@@ -1,0 +1,26 @@
+{
+  "chapter": "gabor-analysis",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-gabor-analysis",
+      "term": "Gabor Analysis working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-gabor-analysis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-gabor-analysis-test",
+      "term": "Gabor Analysis coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-gabor-analysis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-gabor-analysis",
+    "thm:harmonic-analysis-ii-gabor-analysis-test"
+  ]
+}

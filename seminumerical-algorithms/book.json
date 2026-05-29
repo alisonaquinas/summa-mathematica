@@ -1,0 +1,64 @@
+{
+  "slug": "seminumerical-algorithms",
+  "title": "Seminumerical Algorithms",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing TAOCP Vol. 2 source-present boundary gap.",
+  "prerequisites": [
+    "data-structures-algorithms",
+    "number-theory"
+  ],
+  "sources": [
+    "seminumerical-algorithms-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-random-number-generation",
+      "title": "Random Number Generation",
+      "status": "tested"
+    },
+    {
+      "id": "02-statistical-tests-for-randomness",
+      "title": "Statistical Tests For Randomness",
+      "status": "tested"
+    },
+    {
+      "id": "03-integer-arithmetic-algorithms",
+      "title": "Integer Arithmetic Algorithms",
+      "status": "tested"
+    },
+    {
+      "id": "04-floating-point-algorithms",
+      "title": "Floating Point Algorithms",
+      "status": "tested"
+    },
+    {
+      "id": "05-polynomial-arithmetic",
+      "title": "Polynomial Arithmetic",
+      "status": "tested"
+    },
+    {
+      "id": "06-modular-and-residue-methods",
+      "title": "Modular And Residue Methods",
+      "status": "tested"
+    },
+    {
+      "id": "07-cryptographic-computation-boundaries",
+      "title": "Cryptographic Computation Boundaries",
+      "status": "tested"
+    },
+    {
+      "id": "08-seminumerical-algorithms-synthesis",
+      "title": "Seminumerical Algorithms Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Seminumerical Algorithms closes the source coverage gap recorded for data-structures-and-algorithms."
+}

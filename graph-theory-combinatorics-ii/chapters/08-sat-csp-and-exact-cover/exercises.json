@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sat-csp-and-exact-cover-concept",
+      "prompt": "State the Sat Csp And Exact Cover object in this form: a discrete class, constraint system, or forced-structure problem. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "sat-csp-and-exact-cover-concept-repo-authored",
+      "solution_anchor": "sol:sat-csp-and-exact-cover-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sat-csp-and-exact-cover-method",
+      "prompt": "Use this method in a small case: encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sat-csp-and-exact-cover-method-repo-authored",
+      "solution_anchor": "sol:sat-csp-and-exact-cover-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sat-csp-and-exact-cover-boundary",
+      "prompt": "Explain why this case is outside the chapter: Listing small cases does not prove a Ramsey threshold.",
+      "difficulty": "medium",
+      "originality_signature": "sat-csp-and-exact-cover-boundary-repo-authored",
+      "solution_anchor": "sol:sat-csp-and-exact-cover-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sat-csp-and-exact-cover-concept",
+      "exercise_anchor": "exr:sat-csp-and-exact-cover-concept",
+      "solution": "A complete Sat Csp And Exact Cover solution starts with a discrete class, constraint system, or forced-structure problem. It then uses encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate. The check is the chapter boundary: Listing small cases does not prove a Ramsey threshold."
+    },
+    {
+      "anchor": "sol:sat-csp-and-exact-cover-method",
+      "exercise_anchor": "exr:sat-csp-and-exact-cover-method",
+      "solution": "A complete Sat Csp And Exact Cover solution starts with a discrete class, constraint system, or forced-structure problem. It then uses encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate. The check is the chapter boundary: Listing small cases does not prove a Ramsey threshold."
+    },
+    {
+      "anchor": "sol:sat-csp-and-exact-cover-boundary",
+      "exercise_anchor": "exr:sat-csp-and-exact-cover-boundary",
+      "solution": "A complete Sat Csp And Exact Cover solution starts with a discrete class, constraint system, or forced-structure problem. It then uses encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate. The check is the chapter boundary: Listing small cases does not prove a Ramsey threshold."
+    }
+  ]
+}

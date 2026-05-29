@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:quaternion-algebra-concept",
+      "prompt": "State the Quaternion Algebra object in this form: quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "quaternion-algebra-concept-repo-authored",
+      "solution_anchor": "sol:quaternion-algebra-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quaternion-algebra-method",
+      "prompt": "Use this method in a small case: compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "quaternion-algebra-method-repo-authored",
+      "solution_anchor": "sol:quaternion-algebra-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quaternion-algebra-boundary",
+      "prompt": "Explain why this case is outside the chapter: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction.",
+      "difficulty": "medium",
+      "originality_signature": "quaternion-algebra-boundary-repo-authored",
+      "solution_anchor": "sol:quaternion-algebra-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:quaternion-algebra-concept",
+      "exercise_anchor": "exr:quaternion-algebra-concept",
+      "solution": "A complete Quaternion Algebra solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:quaternion-algebra-method",
+      "exercise_anchor": "exr:quaternion-algebra-method",
+      "solution": "A complete Quaternion Algebra solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:quaternion-algebra-boundary",
+      "exercise_anchor": "exr:quaternion-algebra-boundary",
+      "solution": "A complete Quaternion Algebra solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    }
+  ]
+}

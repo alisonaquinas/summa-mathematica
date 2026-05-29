@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:weil-conjectures-orientation-concept",
+      "prompt": "State the Weil Conjectures Orientation object in this form: cohomology theories or categories that compare algebraic and geometric data. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "weil-conjectures-orientation-concept-repo-authored",
+      "solution_anchor": "sol:weil-conjectures-orientation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weil-conjectures-orientation-method",
+      "prompt": "Use this method in a small case: choose the site or category, define sheaves/complexes, and track comparison maps. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "weil-conjectures-orientation-method-repo-authored",
+      "solution_anchor": "sol:weil-conjectures-orientation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weil-conjectures-orientation-boundary",
+      "prompt": "Explain why this case is outside the chapter: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence.",
+      "difficulty": "medium",
+      "originality_signature": "weil-conjectures-orientation-boundary-repo-authored",
+      "solution_anchor": "sol:weil-conjectures-orientation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:weil-conjectures-orientation-concept",
+      "exercise_anchor": "exr:weil-conjectures-orientation-concept",
+      "solution": "A complete Weil Conjectures Orientation solution starts with cohomology theories or categories that compare algebraic and geometric data. It then uses choose the site or category, define sheaves/complexes, and track comparison maps. The check is the chapter boundary: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence."
+    },
+    {
+      "anchor": "sol:weil-conjectures-orientation-method",
+      "exercise_anchor": "exr:weil-conjectures-orientation-method",
+      "solution": "A complete Weil Conjectures Orientation solution starts with cohomology theories or categories that compare algebraic and geometric data. It then uses choose the site or category, define sheaves/complexes, and track comparison maps. The check is the chapter boundary: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence."
+    },
+    {
+      "anchor": "sol:weil-conjectures-orientation-boundary",
+      "exercise_anchor": "exr:weil-conjectures-orientation-boundary",
+      "solution": "A complete Weil Conjectures Orientation solution starts with cohomology theories or categories that compare algebraic and geometric data. It then uses choose the site or category, define sheaves/complexes, and track comparison maps. The check is the chapter boundary: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence."
+    }
+  ]
+}

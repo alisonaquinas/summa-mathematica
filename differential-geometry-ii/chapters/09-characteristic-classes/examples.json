@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:characteristic-classes-routing",
+      "problem": "Route a Characteristic Classes task by naming the object and certificate.",
+      "setup": "Object: cohomology classes assigned to vector bundles. Method: compute transition-function or curvature representatives and verify naturality.",
+      "steps": [
+        "Write the chapter object explicitly: cohomology classes assigned to vector bundles.",
+        "Carry out the chapter method: compute transition-function or curvature representatives and verify naturality.",
+        "Compare against the boundary case: The rank of a bundle alone does not determine its characteristic classes."
+      ],
+      "answer": "The first Chern class of a complex line bundle measures the obstruction to finding a nowhere-zero global section.",
+      "check": "The rank of a bundle alone does not determine its characteristic classes."
+    },
+    {
+      "id": "ex:characteristic-classes-calculation",
+      "problem": "Compute or prove the core Characteristic Classes certificate on a small case.",
+      "setup": "The first Chern class of a complex line bundle measures the obstruction to finding a nowhere-zero global section.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute transition-function or curvature representatives and verify naturality.",
+      "check": "The boundary check is: The rank of a bundle alone does not determine its characteristic classes."
+    }
+  ]
+}

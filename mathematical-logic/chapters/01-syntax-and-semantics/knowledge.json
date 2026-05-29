@@ -1,0 +1,26 @@
+{
+  "chapter": "syntax-and-semantics",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-syntax-and-semantics",
+      "term": "Syntax And Semantics working object"
+    },
+    {
+      "id": "def:mathematical-logic-syntax-and-semantics-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-syntax-and-semantics-test",
+      "term": "Syntax And Semantics coverage test",
+      "deps": [
+        "def:mathematical-logic-syntax-and-semantics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-syntax-and-semantics",
+    "thm:mathematical-logic-syntax-and-semantics-test"
+  ]
+}

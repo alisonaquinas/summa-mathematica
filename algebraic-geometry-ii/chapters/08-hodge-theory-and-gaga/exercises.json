@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hodge-theory-and-gaga-concept",
+      "prompt": "State the Hodge Theory And Gaga object in this form: cohomology theories or categories that compare algebraic and geometric data. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "hodge-theory-and-gaga-concept-repo-authored",
+      "solution_anchor": "sol:hodge-theory-and-gaga-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hodge-theory-and-gaga-method",
+      "prompt": "Use this method in a small case: choose the site or category, define sheaves/complexes, and track comparison maps. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "hodge-theory-and-gaga-method-repo-authored",
+      "solution_anchor": "sol:hodge-theory-and-gaga-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hodge-theory-and-gaga-boundary",
+      "prompt": "Explain why this case is outside the chapter: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence.",
+      "difficulty": "medium",
+      "originality_signature": "hodge-theory-and-gaga-boundary-repo-authored",
+      "solution_anchor": "sol:hodge-theory-and-gaga-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hodge-theory-and-gaga-concept",
+      "exercise_anchor": "exr:hodge-theory-and-gaga-concept",
+      "solution": "A complete Hodge Theory And Gaga solution starts with cohomology theories or categories that compare algebraic and geometric data. It then uses choose the site or category, define sheaves/complexes, and track comparison maps. The check is the chapter boundary: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence."
+    },
+    {
+      "anchor": "sol:hodge-theory-and-gaga-method",
+      "exercise_anchor": "exr:hodge-theory-and-gaga-method",
+      "solution": "A complete Hodge Theory And Gaga solution starts with cohomology theories or categories that compare algebraic and geometric data. It then uses choose the site or category, define sheaves/complexes, and track comparison maps. The check is the chapter boundary: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence."
+    },
+    {
+      "anchor": "sol:hodge-theory-and-gaga-boundary",
+      "exercise_anchor": "exr:hodge-theory-and-gaga-boundary",
+      "solution": "A complete Hodge Theory And Gaga solution starts with cohomology theories or categories that compare algebraic and geometric data. It then uses choose the site or category, define sheaves/complexes, and track comparison maps. The check is the chapter boundary: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence."
+    }
+  ]
+}

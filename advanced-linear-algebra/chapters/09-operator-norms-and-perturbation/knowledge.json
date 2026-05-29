@@ -1,0 +1,26 @@
+{
+  "chapter": "operator-norms-and-perturbation",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-operator-norms-and-perturbation",
+      "term": "Operator Norms And Perturbation working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-operator-norms-and-perturbation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-operator-norms-and-perturbation-test",
+      "term": "Operator Norms And Perturbation coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-operator-norms-and-perturbation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-operator-norms-and-perturbation",
+    "thm:advanced-linear-algebra-operator-norms-and-perturbation-test"
+  ]
+}

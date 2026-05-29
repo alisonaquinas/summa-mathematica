@@ -1,0 +1,26 @@
+{
+  "chapter": "belief-state-planning",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-ii-belief-state-planning",
+      "term": "Belief State Planning working object"
+    },
+    {
+      "id": "def:reinforcement-learning-ii-belief-state-planning-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-ii-belief-state-planning-test",
+      "term": "Belief State Planning coverage test",
+      "deps": [
+        "def:reinforcement-learning-ii-belief-state-planning"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-ii-belief-state-planning",
+    "thm:reinforcement-learning-ii-belief-state-planning-test"
+  ]
+}

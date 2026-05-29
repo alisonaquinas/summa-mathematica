@@ -1,0 +1,26 @@
+{
+  "chapter": "first-order-logic",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-first-order-logic",
+      "term": "First Order Logic working object"
+    },
+    {
+      "id": "def:mathematical-logic-first-order-logic-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-first-order-logic-test",
+      "term": "First Order Logic coverage test",
+      "deps": [
+        "def:mathematical-logic-first-order-logic"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-first-order-logic",
+    "thm:mathematical-logic-first-order-logic-test"
+  ]
+}

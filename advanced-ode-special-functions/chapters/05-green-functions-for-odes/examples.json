@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:green-functions-for-odes-routing",
+      "problem": "Route a Green Functions For Odes task by naming the object and certificate.",
+      "setup": "Object: an inverse kernel G(x,xi) for a linear differential operator with boundary conditions. Method: solve homogeneous equations on each side of xi and impose continuity plus a jump condition.",
+      "steps": [
+        "Write the chapter object explicitly: an inverse kernel G(x,xi) for a linear differential operator with boundary conditions.",
+        "Carry out the chapter method: solve homogeneous equations on each side of xi and impose continuity plus a jump condition.",
+        "Compare against the boundary case: A kernel with the wrong jump solves the homogeneous equation but not the forced problem."
+      ],
+      "answer": "For -u''=f on [0,1] with zero endpoints, G is linear on each side of xi and its derivative jumps by -1.",
+      "check": "A kernel with the wrong jump solves the homogeneous equation but not the forced problem."
+    },
+    {
+      "id": "ex:green-functions-for-odes-calculation",
+      "problem": "Compute or prove the core Green Functions For Odes certificate on a small case.",
+      "setup": "For -u''=f on [0,1] with zero endpoints, G is linear on each side of xi and its derivative jumps by -1.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses solve homogeneous equations on each side of xi and impose continuity plus a jump condition.",
+      "check": "The boundary check is: A kernel with the wrong jump solves the homogeneous equation but not the forced problem."
+    }
+  ]
+}

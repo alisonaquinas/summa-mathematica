@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:derived-functors-concept",
+      "prompt": "State the Derived Functors object in this form: complexes, exact sequences, resolutions, and derived functors. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "derived-functors-concept-repo-authored",
+      "solution_anchor": "sol:derived-functors-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:derived-functors-method",
+      "prompt": "Use this method in a small case: write kernels and images, choose a resolution, and compute homology after applying a functor. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "derived-functors-method-repo-authored",
+      "solution_anchor": "sol:derived-functors-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:derived-functors-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms.",
+      "difficulty": "medium",
+      "originality_signature": "derived-functors-boundary-repo-authored",
+      "solution_anchor": "sol:derived-functors-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:derived-functors-concept",
+      "exercise_anchor": "exr:derived-functors-concept",
+      "solution": "A complete Derived Functors solution starts with complexes, exact sequences, resolutions, and derived functors. It then uses write kernels and images, choose a resolution, and compute homology after applying a functor. The check is the chapter boundary: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    },
+    {
+      "anchor": "sol:derived-functors-method",
+      "exercise_anchor": "exr:derived-functors-method",
+      "solution": "A complete Derived Functors solution starts with complexes, exact sequences, resolutions, and derived functors. It then uses write kernels and images, choose a resolution, and compute homology after applying a functor. The check is the chapter boundary: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    },
+    {
+      "anchor": "sol:derived-functors-boundary",
+      "exercise_anchor": "exr:derived-functors-boundary",
+      "solution": "A complete Derived Functors solution starts with complexes, exact sequences, resolutions, and derived functors. It then uses write kernels and images, choose a resolution, and compute homology after applying a functor. The check is the chapter boundary: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    }
+  ]
+}

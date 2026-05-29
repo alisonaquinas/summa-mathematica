@@ -1,0 +1,26 @@
+{
+  "chapter": "data-science-lifecycle",
+  "definitions": [
+    {
+      "id": "def:data-science-data-science-lifecycle",
+      "term": "Data Science Lifecycle working object"
+    },
+    {
+      "id": "def:data-science-data-science-lifecycle-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-data-science-lifecycle-test",
+      "term": "Data Science Lifecycle coverage test",
+      "deps": [
+        "def:data-science-data-science-lifecycle"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-data-science-lifecycle",
+    "thm:data-science-data-science-lifecycle-test"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:cellular-automata-concept",
+      "prompt": "State the Cellular Automata object in this form: a language, automaton, transition monoid, or profinite approximation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "cellular-automata-concept-repo-authored",
+      "solution_anchor": "sol:cellular-automata-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cellular-automata-method",
+      "prompt": "Use this method in a small case: build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "cellular-automata-method-repo-authored",
+      "solution_anchor": "sol:cellular-automata-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cellular-automata-boundary",
+      "prompt": "Explain why this case is outside the chapter: A finite sample of accepted strings does not determine the regular language.",
+      "difficulty": "medium",
+      "originality_signature": "cellular-automata-boundary-repo-authored",
+      "solution_anchor": "sol:cellular-automata-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:cellular-automata-concept",
+      "exercise_anchor": "exr:cellular-automata-concept",
+      "solution": "A complete Cellular Automata solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:cellular-automata-method",
+      "exercise_anchor": "exr:cellular-automata-method",
+      "solution": "A complete Cellular Automata solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:cellular-automata-boundary",
+      "exercise_anchor": "exr:cellular-automata-boundary",
+      "solution": "A complete Cellular Automata solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    }
+  ]
+}

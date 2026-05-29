@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:hyperelliptic-curves-routing",
+      "problem": "Route a Hyperelliptic Curves task by naming the object and certificate.",
+      "setup": "Object: a curve y^2=f(x) of genus at least 2 with rational, local, or divisor data. Method: study branch points, divisor classes, and local solubility before asking for rational points.",
+      "steps": [
+        "Write the chapter object explicitly: a curve y^2=f(x) of genus at least 2 with rational, local, or divisor data.",
+        "Carry out the chapter method: study branch points, divisor classes, and local solubility before asking for rational points.",
+        "Compare against the boundary case: Elliptic-curve group law formulas do not directly transfer to a genus-2 Jacobian without divisor-class machinery."
+      ],
+      "answer": "A squarefree polynomial f of degree 2g+1 or 2g+2 defines a hyperelliptic curve of genus g after smooth projective completion.",
+      "check": "Elliptic-curve group law formulas do not directly transfer to a genus-2 Jacobian without divisor-class machinery."
+    },
+    {
+      "id": "ex:hyperelliptic-curves-calculation",
+      "problem": "Compute or prove the core Hyperelliptic Curves certificate on a small case.",
+      "setup": "A squarefree polynomial f of degree 2g+1 or 2g+2 defines a hyperelliptic curve of genus g after smooth projective completion.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses study branch points, divisor classes, and local solubility before asking for rational points.",
+      "check": "The boundary check is: Elliptic-curve group law formulas do not directly transfer to a genus-2 Jacobian without divisor-class machinery."
+    }
+  ]
+}

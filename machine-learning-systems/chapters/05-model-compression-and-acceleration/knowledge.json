@@ -1,0 +1,26 @@
+{
+  "chapter": "model-compression-and-acceleration",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-model-compression-and-acceleration",
+      "term": "Model Compression And Acceleration working object"
+    },
+    {
+      "id": "def:machine-learning-systems-model-compression-and-acceleration-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-model-compression-and-acceleration-test",
+      "term": "Model Compression And Acceleration coverage test",
+      "deps": [
+        "def:machine-learning-systems-model-compression-and-acceleration"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-model-compression-and-acceleration",
+    "thm:machine-learning-systems-model-compression-and-acceleration-test"
+  ]
+}

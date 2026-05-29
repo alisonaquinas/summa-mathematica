@@ -1,0 +1,115 @@
+{
+  "book": "geometry-trigonometry",
+  "exports": [
+    {
+      "anchor": "def:geometry-trigonometry-points-lines-and-angles",
+      "chapter": "01-points-lines-and-angles",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-points-lines-and-angles-test",
+      "chapter": "01-points-lines-and-angles",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-triangles-and-congruence",
+      "chapter": "02-triangles-and-congruence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-triangles-and-congruence-test",
+      "chapter": "02-triangles-and-congruence",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-similarity-and-right-triangles",
+      "chapter": "03-similarity-and-right-triangles",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-similarity-and-right-triangles-test",
+      "chapter": "03-similarity-and-right-triangles",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-quadrilaterals-and-polygons",
+      "chapter": "04-quadrilaterals-and-polygons",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-quadrilaterals-and-polygons-test",
+      "chapter": "04-quadrilaterals-and-polygons",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-circles",
+      "chapter": "05-circles",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-circles-test",
+      "chapter": "05-circles",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-area-and-volume",
+      "chapter": "06-area-and-volume",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-area-and-volume-test",
+      "chapter": "06-area-and-volume",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-unit-circle-trigonometry",
+      "chapter": "07-unit-circle-trigonometry",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-unit-circle-trigonometry-test",
+      "chapter": "07-unit-circle-trigonometry",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-trigonometric-graphs",
+      "chapter": "08-trigonometric-graphs",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-trigonometric-graphs-test",
+      "chapter": "08-trigonometric-graphs",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-identities-and-equations",
+      "chapter": "09-identities-and-equations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-identities-and-equations-test",
+      "chapter": "09-identities-and-equations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-vectors-and-polar-form",
+      "chapter": "10-vectors-and-polar-form",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-vectors-and-polar-form-test",
+      "chapter": "10-vectors-and-polar-form",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:geometry-trigonometry-geometry-trigonometry-synthesis",
+      "chapter": "11-geometry-trigonometry-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:geometry-trigonometry-geometry-trigonometry-synthesis-test",
+      "chapter": "11-geometry-trigonometry-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

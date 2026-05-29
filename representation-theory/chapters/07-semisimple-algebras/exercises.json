@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:semisimple-algebras-concept",
+      "prompt": "State the Semisimple Algebras object in this form: group actions by linear maps and their characters. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "semisimple-algebras-concept-repo-authored",
+      "solution_anchor": "sol:semisimple-algebras-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:semisimple-algebras-method",
+      "prompt": "Use this method in a small case: compute traces, decompose by irreducibles, and use orthogonality or induction formulas. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "semisimple-algebras-method-repo-authored",
+      "solution_anchor": "sol:semisimple-algebras-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:semisimple-algebras-boundary",
+      "prompt": "Explain why this case is outside the chapter: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity.",
+      "difficulty": "medium",
+      "originality_signature": "semisimple-algebras-boundary-repo-authored",
+      "solution_anchor": "sol:semisimple-algebras-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:semisimple-algebras-concept",
+      "exercise_anchor": "exr:semisimple-algebras-concept",
+      "solution": "A complete Semisimple Algebras solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:semisimple-algebras-method",
+      "exercise_anchor": "exr:semisimple-algebras-method",
+      "solution": "A complete Semisimple Algebras solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:semisimple-algebras-boundary",
+      "exercise_anchor": "exr:semisimple-algebras-boundary",
+      "solution": "A complete Semisimple Algebras solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    }
+  ]
+}

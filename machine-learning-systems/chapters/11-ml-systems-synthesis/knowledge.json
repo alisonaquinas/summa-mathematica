@@ -1,0 +1,26 @@
+{
+  "chapter": "ml-systems-synthesis",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-ml-systems-synthesis",
+      "term": "Ml Systems Synthesis working object"
+    },
+    {
+      "id": "def:machine-learning-systems-ml-systems-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-ml-systems-synthesis-test",
+      "term": "Ml Systems Synthesis coverage test",
+      "deps": [
+        "def:machine-learning-systems-ml-systems-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-ml-systems-synthesis",
+    "thm:machine-learning-systems-ml-systems-synthesis-test"
+  ]
+}

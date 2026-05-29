@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:multigrid-routing",
+      "problem": "Route a Multigrid task by naming the object and certificate.",
+      "setup": "Object: a discrete PDE solver or high-performance implementation for multigrid. Method: derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability.",
+      "steps": [
+        "Write the chapter object explicitly: a discrete PDE solver or high-performance implementation for multigrid.",
+        "Carry out the chapter method: derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability.",
+        "Compare against the boundary case: A consistent discretization can still fail if stability or communication cost is ignored."
+      ],
+      "answer": "For explicit heat-equation differences, r=k dt/dx^2 must satisfy the CFL stability bound before convergence is credible.",
+      "check": "A consistent discretization can still fail if stability or communication cost is ignored."
+    },
+    {
+      "id": "ex:multigrid-calculation",
+      "problem": "Compute or prove the core Multigrid certificate on a small case.",
+      "setup": "For explicit heat-equation differences, r=k dt/dx^2 must satisfy the CFL stability bound before convergence is credible.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability.",
+      "check": "The boundary check is: A consistent discretization can still fail if stability or communication cost is ignored."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "identities-and-equations",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-identities-and-equations",
+      "term": "Identities And Equations working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-identities-and-equations-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-identities-and-equations-test",
+      "term": "Identities And Equations coverage test",
+      "deps": [
+        "def:geometry-trigonometry-identities-and-equations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-identities-and-equations",
+    "thm:geometry-trigonometry-identities-and-equations-test"
+  ]
+}

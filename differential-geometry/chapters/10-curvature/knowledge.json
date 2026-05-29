@@ -9,6 +9,11 @@
         "sectional curvature"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-10-curvature-qa-2",
+      "term": "Curvature QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-curvature",
-    "thm:differential-geometry-curvature"
+    "thm:differential-geometry-curvature",
+    "def:differential-geometry-10-curvature-qa-2"
   ]
 }

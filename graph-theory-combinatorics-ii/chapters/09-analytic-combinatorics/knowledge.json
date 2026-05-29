@@ -1,0 +1,26 @@
+{
+  "chapter": "analytic-combinatorics",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-analytic-combinatorics",
+      "term": "Analytic Combinatorics working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-analytic-combinatorics-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-analytic-combinatorics-test",
+      "term": "Analytic Combinatorics coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-analytic-combinatorics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-analytic-combinatorics",
+    "thm:graph-theory-combinatorics-ii-analytic-combinatorics-test"
+  ]
+}

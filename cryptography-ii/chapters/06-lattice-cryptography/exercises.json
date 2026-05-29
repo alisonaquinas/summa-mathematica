@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:lattice-cryptography-concept",
+      "prompt": "State the Lattice Cryptography object in this form: a hardness assumption and a concrete key, ciphertext, or signature workflow. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "lattice-cryptography-concept-repo-authored",
+      "solution_anchor": "sol:lattice-cryptography-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lattice-cryptography-method",
+      "prompt": "Use this method in a small case: map security to LWE, decoding, or hash assumptions and track parameter sizes. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "lattice-cryptography-method-repo-authored",
+      "solution_anchor": "sol:lattice-cryptography-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lattice-cryptography-boundary",
+      "prompt": "Explain why this case is outside the chapter: Using large numbers alone does not make a scheme post-quantum secure.",
+      "difficulty": "medium",
+      "originality_signature": "lattice-cryptography-boundary-repo-authored",
+      "solution_anchor": "sol:lattice-cryptography-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:lattice-cryptography-concept",
+      "exercise_anchor": "exr:lattice-cryptography-concept",
+      "solution": "A complete Lattice Cryptography solution starts with a hardness assumption and a concrete key, ciphertext, or signature workflow. It then uses map security to LWE, decoding, or hash assumptions and track parameter sizes. The check is the chapter boundary: Using large numbers alone does not make a scheme post-quantum secure."
+    },
+    {
+      "anchor": "sol:lattice-cryptography-method",
+      "exercise_anchor": "exr:lattice-cryptography-method",
+      "solution": "A complete Lattice Cryptography solution starts with a hardness assumption and a concrete key, ciphertext, or signature workflow. It then uses map security to LWE, decoding, or hash assumptions and track parameter sizes. The check is the chapter boundary: Using large numbers alone does not make a scheme post-quantum secure."
+    },
+    {
+      "anchor": "sol:lattice-cryptography-boundary",
+      "exercise_anchor": "exr:lattice-cryptography-boundary",
+      "solution": "A complete Lattice Cryptography solution starts with a hardness assumption and a concrete key, ciphertext, or signature workflow. It then uses map security to LWE, decoding, or hash assumptions and track parameter sizes. The check is the chapter boundary: Using large numbers alone does not make a scheme post-quantum secure."
+    }
+  ]
+}

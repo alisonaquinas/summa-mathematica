@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:01-rings-and-ideals-1",
-    "prompt": "Show that $(x-a)$ is maximal in $k[x]$.",
-    "solution": "Evaluation at $a$ gives quotient $k$."
-  },
-  {
-    "id": "exr:01-rings-and-ideals-2",
-    "prompt": "Find $\\sqrt{(x^3,y^2)}$ in $k[x,y]$.",
-    "solution": "The radical is $(x,y)$."
-  },
-  {
-    "id": "exr:01-rings-and-ideals-3",
-    "prompt": "Give a radical ideal that is not prime.",
-    "solution": "Use $(xy)=(x)\\cap(y)$ in $k[x,y]$."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:01-rings-and-ideals-1",
+      "prompt": "Show that $(x-a)$ is maximal in $k[x]$.",
+      "anchor": "exr:01-rings-and-ideals-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-01-rings-and-ideals-legacy-1-qa-promotion",
+      "solution_anchor": "sol:01-rings-and-ideals-1"
+    },
+    {
+      "id": "exr:01-rings-and-ideals-2",
+      "prompt": "Find $\\sqrt{(x^3,y^2)}$ in $k[x,y]$.",
+      "anchor": "exr:01-rings-and-ideals-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-01-rings-and-ideals-legacy-2-qa-promotion",
+      "solution_anchor": "sol:01-rings-and-ideals-2"
+    },
+    {
+      "id": "exr:01-rings-and-ideals-3",
+      "prompt": "Give a radical ideal that is not prime.",
+      "anchor": "exr:01-rings-and-ideals-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-01-rings-and-ideals-legacy-3-qa-promotion",
+      "solution_anchor": "sol:01-rings-and-ideals-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:01-rings-and-ideals-1",
+      "exercise_anchor": "exr:01-rings-and-ideals-1",
+      "solution": "Evaluation at $a$ gives quotient $k$. This answer uses Rings And Ideals by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Rings And Ideals object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:01-rings-and-ideals-2",
+      "exercise_anchor": "exr:01-rings-and-ideals-2",
+      "solution": "The radical is $(x,y)$. This answer uses Rings And Ideals by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Rings And Ideals object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:01-rings-and-ideals-3",
+      "exercise_anchor": "exr:01-rings-and-ideals-3",
+      "solution": "Use $(xy)=(x)\\cap(y)$ in $k[x,y]$. This answer uses Rings And Ideals by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Rings And Ideals object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

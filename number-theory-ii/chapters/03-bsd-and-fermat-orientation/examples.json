@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:bsd-and-fermat-orientation-routing",
+      "problem": "Route a Bsd And Fermat Orientation task by naming the object and certificate.",
+      "setup": "Object: q-series, Hecke eigenvalues, L-functions, and arithmetic invariants. Method: connect Fourier coefficients to Euler products and arithmetic data.",
+      "steps": [
+        "Write the chapter object explicitly: q-series, Hecke eigenvalues, L-functions, and arithmetic invariants.",
+        "Carry out the chapter method: connect Fourier coefficients to Euler products and arithmetic data.",
+        "Compare against the boundary case: An arbitrary power series in q is not a modular form without transformation and growth conditions."
+      ],
+      "answer": "A normalized eigenform f=sum a_n q^n has an L-series sum a_n n^{-s} whose Euler factors encode Hecke data.",
+      "check": "An arbitrary power series in q is not a modular form without transformation and growth conditions."
+    },
+    {
+      "id": "ex:bsd-and-fermat-orientation-calculation",
+      "problem": "Compute or prove the core Bsd And Fermat Orientation certificate on a small case.",
+      "setup": "A normalized eigenform f=sum a_n q^n has an L-series sum a_n n^{-s} whose Euler factors encode Hecke data.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses connect Fourier coefficients to Euler products and arithmetic data.",
+      "check": "The boundary check is: An arbitrary power series in q is not a modular form without transformation and growth conditions."
+    }
+  ]
+}

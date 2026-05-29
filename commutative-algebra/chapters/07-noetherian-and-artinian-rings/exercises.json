@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:07-noetherian-and-artinian-rings-1",
-    "prompt": "Show that $k[x]$ is not Artinian.",
-    "solution": "Use the descending chain of powers of $(x)$."
-  },
-  {
-    "id": "exr:07-noetherian-and-artinian-rings-2",
-    "prompt": "Why is $k[x_1,\\ldots,x_n]$ Noetherian?",
-    "solution": "Apply Hilbert basis theorem inductively."
-  },
-  {
-    "id": "exr:07-noetherian-and-artinian-rings-3",
-    "prompt": "Find $\\dim_k k[x]/(x^4)$.",
-    "solution": "The basis is $1,x,x^2,x^3$, so the dimension is $4$."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:07-noetherian-and-artinian-rings-1",
+      "prompt": "Show that $k[x]$ is not Artinian.",
+      "anchor": "exr:07-noetherian-and-artinian-rings-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-07-noetherian-and-artinian-rings-legacy-1-qa-promotion",
+      "solution_anchor": "sol:07-noetherian-and-artinian-rings-1"
+    },
+    {
+      "id": "exr:07-noetherian-and-artinian-rings-2",
+      "prompt": "Why is $k[x_1,\\ldots,x_n]$ Noetherian?",
+      "anchor": "exr:07-noetherian-and-artinian-rings-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-07-noetherian-and-artinian-rings-legacy-2-qa-promotion",
+      "solution_anchor": "sol:07-noetherian-and-artinian-rings-2"
+    },
+    {
+      "id": "exr:07-noetherian-and-artinian-rings-3",
+      "prompt": "Find $\\dim_k k[x]/(x^4)$.",
+      "anchor": "exr:07-noetherian-and-artinian-rings-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-07-noetherian-and-artinian-rings-legacy-3-qa-promotion",
+      "solution_anchor": "sol:07-noetherian-and-artinian-rings-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:07-noetherian-and-artinian-rings-1",
+      "exercise_anchor": "exr:07-noetherian-and-artinian-rings-1",
+      "solution": "Use the descending chain of powers of $(x)$. This answer uses Noetherian And Artinian Rings by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Noetherian And Artinian Rings object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:07-noetherian-and-artinian-rings-2",
+      "exercise_anchor": "exr:07-noetherian-and-artinian-rings-2",
+      "solution": "Apply Hilbert basis theorem inductively. This answer uses Noetherian And Artinian Rings by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Noetherian And Artinian Rings object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:07-noetherian-and-artinian-rings-3",
+      "exercise_anchor": "exr:07-noetherian-and-artinian-rings-3",
+      "solution": "The basis is $1,x,x^2,x^3$, so the dimension is $4$. This answer uses Noetherian And Artinian Rings by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

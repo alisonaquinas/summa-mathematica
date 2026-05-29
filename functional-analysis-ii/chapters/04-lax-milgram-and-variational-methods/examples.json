@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:lax-milgram-and-variational-methods-routing",
+      "problem": "Route a Lax Milgram And Variational Methods task by naming the object and certificate.",
+      "setup": "Object: a coercive bilinear form on a Hilbert space. Method: prove boundedness and coercivity, then invoke Lax-Milgram.",
+      "steps": [
+        "Write the chapter object explicitly: a coercive bilinear form on a Hilbert space.",
+        "Carry out the chapter method: prove boundedness and coercivity, then invoke Lax-Milgram.",
+        "Compare against the boundary case: A bilinear form lacking coercivity may have nonunique or no weak solutions."
+      ],
+      "answer": "For int u'v' + int uv on H_0^1, coercivity gives a unique weak solution for each bounded linear load.",
+      "check": "A bilinear form lacking coercivity may have nonunique or no weak solutions."
+    },
+    {
+      "id": "ex:lax-milgram-and-variational-methods-calculation",
+      "problem": "Compute or prove the core Lax Milgram And Variational Methods certificate on a small case.",
+      "setup": "For int u'v' + int uv on H_0^1, coercivity gives a unique weak solution for each bounded linear load.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses prove boundedness and coercivity, then invoke Lax-Milgram.",
+      "check": "The boundary check is: A bilinear form lacking coercivity may have nonunique or no weak solutions."
+    }
+  ]
+}

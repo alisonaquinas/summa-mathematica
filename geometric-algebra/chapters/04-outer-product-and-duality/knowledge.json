@@ -1,0 +1,26 @@
+{
+  "chapter": "outer-product-and-duality",
+  "definitions": [
+    {
+      "id": "def:geometric-algebra-outer-product-and-duality",
+      "term": "Outer Product And Duality working object"
+    },
+    {
+      "id": "def:geometric-algebra-outer-product-and-duality-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometric-algebra-outer-product-and-duality-test",
+      "term": "Outer Product And Duality coverage test",
+      "deps": [
+        "def:geometric-algebra-outer-product-and-duality"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometric-algebra-outer-product-and-duality",
+    "thm:geometric-algebra-outer-product-and-duality-test"
+  ]
+}

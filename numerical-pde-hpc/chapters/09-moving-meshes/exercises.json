@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:moving-meshes-concept",
+      "prompt": "State the Moving Meshes object in this form: a discrete PDE solver or high-performance implementation for moving meshes. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "moving-meshes-concept-repo-authored",
+      "solution_anchor": "sol:moving-meshes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:moving-meshes-method",
+      "prompt": "Use this method in a small case: derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "moving-meshes-method-repo-authored",
+      "solution_anchor": "sol:moving-meshes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:moving-meshes-boundary",
+      "prompt": "Explain why this case is outside the chapter: A consistent discretization can still fail if stability or communication cost is ignored.",
+      "difficulty": "medium",
+      "originality_signature": "moving-meshes-boundary-repo-authored",
+      "solution_anchor": "sol:moving-meshes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:moving-meshes-concept",
+      "exercise_anchor": "exr:moving-meshes-concept",
+      "solution": "A complete Moving Meshes solution starts with a discrete PDE solver or high-performance implementation for moving meshes. It then uses derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability. The check is the chapter boundary: A consistent discretization can still fail if stability or communication cost is ignored."
+    },
+    {
+      "anchor": "sol:moving-meshes-method",
+      "exercise_anchor": "exr:moving-meshes-method",
+      "solution": "A complete Moving Meshes solution starts with a discrete PDE solver or high-performance implementation for moving meshes. It then uses derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability. The check is the chapter boundary: A consistent discretization can still fail if stability or communication cost is ignored."
+    },
+    {
+      "anchor": "sol:moving-meshes-boundary",
+      "exercise_anchor": "exr:moving-meshes-boundary",
+      "solution": "A complete Moving Meshes solution starts with a discrete PDE solver or high-performance implementation for moving meshes. It then uses derive the stencil, weak form, solver, or cost model and check consistency, stability, conservation, or scalability. The check is the chapter boundary: A consistent discretization can still fail if stability or communication cost is ignored."
+    }
+  ]
+}

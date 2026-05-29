@@ -1,0 +1,90 @@
+sources:
+- key: computer-vision-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-photogrammetry-workflow
+  source: computer-vision-ii-repo-derived
+  source_note: Photogrammetry Workflow closes part of the computer-vision source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-photogrammetry-workflow#def:computer-vision-ii-photogrammetry-workflow
+  - 01-photogrammetry-workflow#thm:computer-vision-ii-photogrammetry-workflow-test
+- id: topic-bundle-adjustment-at-depth
+  source: computer-vision-ii-repo-derived
+  source_note: Bundle Adjustment At Depth closes part of the computer-vision source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-bundle-adjustment-at-depth#def:computer-vision-ii-bundle-adjustment-at-depth
+  - 02-bundle-adjustment-at-depth#thm:computer-vision-ii-bundle-adjustment-at-depth-test
+- id: topic-multi-view-stereo
+  source: computer-vision-ii-repo-derived
+  source_note: Multi View Stereo closes part of the computer-vision source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-multi-view-stereo#def:computer-vision-ii-multi-view-stereo
+  - 03-multi-view-stereo#thm:computer-vision-ii-multi-view-stereo-test
+- id: topic-image-based-rendering
+  source: computer-vision-ii-repo-derived
+  source_note: Image Based Rendering closes part of the computer-vision source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-image-based-rendering#def:computer-vision-ii-image-based-rendering
+  - 04-image-based-rendering#thm:computer-vision-ii-image-based-rendering-test
+- id: topic-neural-rendering
+  source: computer-vision-ii-repo-derived
+  source_note: Neural Rendering closes part of the computer-vision source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-neural-rendering#def:computer-vision-ii-neural-rendering
+  - 05-neural-rendering#thm:computer-vision-ii-neural-rendering-test
+- id: topic-radiance-fields
+  source: computer-vision-ii-repo-derived
+  source_note: Radiance Fields closes part of the computer-vision source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-radiance-fields#def:computer-vision-ii-radiance-fields
+  - 06-radiance-fields#thm:computer-vision-ii-radiance-fields-test
+- id: topic-view-synthesis-evaluation
+  source: computer-vision-ii-repo-derived
+  source_note: View Synthesis Evaluation closes part of the computer-vision source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-view-synthesis-evaluation#def:computer-vision-ii-view-synthesis-evaluation
+  - 07-view-synthesis-evaluation#thm:computer-vision-ii-view-synthesis-evaluation-test
+- id: topic-3d-reconstruction-systems
+  source: computer-vision-ii-repo-derived
+  source_note: 3d Reconstruction Systems closes part of the computer-vision source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-3d-reconstruction-systems#def:computer-vision-ii-3d-reconstruction-systems
+  - 08-3d-reconstruction-systems#thm:computer-vision-ii-3d-reconstruction-systems-test
+- id: topic-computer-vision-ii-synthesis
+  source: computer-vision-ii-repo-derived
+  source_note: Computer Vision Ii Synthesis closes part of the computer-vision source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-computer-vision-ii-synthesis#def:computer-vision-ii-computer-vision-ii-synthesis
+  - 09-computer-vision-ii-synthesis#thm:computer-vision-ii-computer-vision-ii-synthesis-test

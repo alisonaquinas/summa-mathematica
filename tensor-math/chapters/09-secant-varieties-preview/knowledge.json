@@ -1,0 +1,26 @@
+{
+  "chapter": "secant-varieties-preview",
+  "definitions": [
+    {
+      "id": "def:tensor-math-secant-varieties-preview",
+      "term": "Secant Varieties Preview working object"
+    },
+    {
+      "id": "def:tensor-math-secant-varieties-preview-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-secant-varieties-preview-test",
+      "term": "Secant Varieties Preview coverage test",
+      "deps": [
+        "def:tensor-math-secant-varieties-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-secant-varieties-preview",
+    "thm:tensor-math-secant-varieties-preview-test"
+  ]
+}

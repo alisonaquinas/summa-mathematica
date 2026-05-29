@@ -1,0 +1,26 @@
+{
+  "chapter": "photogrammetry-workflow",
+  "definitions": [
+    {
+      "id": "def:computer-vision-ii-photogrammetry-workflow",
+      "term": "Photogrammetry Workflow working object"
+    },
+    {
+      "id": "def:computer-vision-ii-photogrammetry-workflow-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-ii-photogrammetry-workflow-test",
+      "term": "Photogrammetry Workflow coverage test",
+      "deps": [
+        "def:computer-vision-ii-photogrammetry-workflow"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computer-vision-ii-photogrammetry-workflow",
+    "thm:computer-vision-ii-photogrammetry-workflow-test"
+  ]
+}

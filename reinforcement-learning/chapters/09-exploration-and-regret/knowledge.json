@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-exploration-and-regret",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-09-exploration-and-regret-qa-2",
+      "term": "Exploration And Regret QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-exploration-and-regret",
-    "thm:reinforcement-learning-exploration-and-regret"
+    "thm:reinforcement-learning-exploration-and-regret",
+    "def:reinforcement-learning-09-exploration-and-regret-qa-2"
   ]
 }

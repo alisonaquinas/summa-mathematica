@@ -1,0 +1,26 @@
+{
+  "chapter": "applications-and-synthesis",
+  "definitions": [
+    {
+      "id": "def:quaternion-math-applications-and-synthesis",
+      "term": "Applications And Synthesis working object"
+    },
+    {
+      "id": "def:quaternion-math-applications-and-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:quaternion-math-applications-and-synthesis-test",
+      "term": "Applications And Synthesis coverage test",
+      "deps": [
+        "def:quaternion-math-applications-and-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:quaternion-math-applications-and-synthesis",
+    "thm:quaternion-math-applications-and-synthesis-test"
+  ]
+}

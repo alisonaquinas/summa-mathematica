@@ -1,0 +1,26 @@
+{
+  "chapter": "connections-and-gauge-theory",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-ii-connections-and-gauge-theory",
+      "term": "Connections And Gauge Theory working object"
+    },
+    {
+      "id": "def:differential-geometry-ii-connections-and-gauge-theory-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-ii-connections-and-gauge-theory-test",
+      "term": "Connections And Gauge Theory coverage test",
+      "deps": [
+        "def:differential-geometry-ii-connections-and-gauge-theory"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-ii-connections-and-gauge-theory",
+    "thm:differential-geometry-ii-connections-and-gauge-theory-test"
+  ]
+}

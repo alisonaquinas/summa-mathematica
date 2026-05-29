@@ -1,0 +1,26 @@
+{
+  "chapter": "advanced-probability-synthesis",
+  "definitions": [
+    {
+      "id": "def:advanced-probability-advanced-probability-synthesis",
+      "term": "Advanced Probability Synthesis working object"
+    },
+    {
+      "id": "def:advanced-probability-advanced-probability-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-probability-advanced-probability-synthesis-test",
+      "term": "Advanced Probability Synthesis coverage test",
+      "deps": [
+        "def:advanced-probability-advanced-probability-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-probability-advanced-probability-synthesis",
+    "thm:advanced-probability-advanced-probability-synthesis-test"
+  ]
+}

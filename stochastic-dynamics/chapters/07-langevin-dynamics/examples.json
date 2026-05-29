@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:langevin-dynamics-routing",
+      "problem": "Route a Langevin Dynamics task by naming the object and certificate.",
+      "setup": "Object: a noisy differential equation with damping and fluctuation. Method: identify drift, noise scale, invariant measure, and discretization bias.",
+      "steps": [
+        "Write the chapter object explicitly: a noisy differential equation with damping and fluctuation.",
+        "Carry out the chapter method: identify drift, noise scale, invariant measure, and discretization bias.",
+        "Compare against the boundary case: Euler steps with too-large time step can destroy the intended invariant distribution."
+      ],
+      "answer": "Overdamped Langevin dX=-grad V(X)dt+sqrt(2 beta^{-1})dB targets density proportional to exp(-beta V).",
+      "check": "Euler steps with too-large time step can destroy the intended invariant distribution."
+    },
+    {
+      "id": "ex:langevin-dynamics-calculation",
+      "problem": "Compute or prove the core Langevin Dynamics certificate on a small case.",
+      "setup": "Overdamped Langevin dX=-grad V(X)dt+sqrt(2 beta^{-1})dB targets density proportional to exp(-beta V).",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses identify drift, noise scale, invariant measure, and discretization bias.",
+      "check": "The boundary check is: Euler steps with too-large time step can destroy the intended invariant distribution."
+    }
+  ]
+}

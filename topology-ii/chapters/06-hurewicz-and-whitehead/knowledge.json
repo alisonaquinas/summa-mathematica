@@ -1,0 +1,26 @@
+{
+  "chapter": "hurewicz-and-whitehead",
+  "definitions": [
+    {
+      "id": "def:topology-ii-hurewicz-and-whitehead",
+      "term": "Hurewicz And Whitehead working object"
+    },
+    {
+      "id": "def:topology-ii-hurewicz-and-whitehead-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-ii-hurewicz-and-whitehead-test",
+      "term": "Hurewicz And Whitehead coverage test",
+      "deps": [
+        "def:topology-ii-hurewicz-and-whitehead"
+      ]
+    }
+  ],
+  "exports": [
+    "def:topology-ii-hurewicz-and-whitehead",
+    "thm:topology-ii-hurewicz-and-whitehead-test"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:canonical-forms-concept",
+      "prompt": "State the Canonical Forms object in this form: linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "canonical-forms-concept-repo-authored",
+      "solution_anchor": "sol:canonical-forms-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:canonical-forms-method",
+      "prompt": "Use this method in a small case: compute the invariant polynomial or factorization and verify the basis or norm conditions. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "canonical-forms-method-repo-authored",
+      "solution_anchor": "sol:canonical-forms-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:canonical-forms-boundary",
+      "prompt": "Explain why this case is outside the chapter: Having one eigenvalue repeated algebraically does not guarantee diagonalizability.",
+      "difficulty": "medium",
+      "originality_signature": "canonical-forms-boundary-repo-authored",
+      "solution_anchor": "sol:canonical-forms-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:canonical-forms-concept",
+      "exercise_anchor": "exr:canonical-forms-concept",
+      "solution": "A complete Canonical Forms solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:canonical-forms-method",
+      "exercise_anchor": "exr:canonical-forms-method",
+      "solution": "A complete Canonical Forms solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:canonical-forms-boundary",
+      "exercise_anchor": "exr:canonical-forms-boundary",
+      "solution": "A complete Canonical Forms solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    }
+  ]
+}

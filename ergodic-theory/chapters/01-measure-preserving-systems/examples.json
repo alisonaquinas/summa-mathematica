@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:measure-preserving-systems-routing",
+      "problem": "Route a Measure Preserving Systems task by naming the object and certificate.",
+      "setup": "Object: a probability space (X, Sigma, mu) with a measurable map T satisfying mu(T^{-1}A)=mu(A). Method: check invariance on a generating algebra, then extend to Sigma.",
+      "steps": [
+        "Write the chapter object explicitly: a probability space (X, Sigma, mu) with a measurable map T satisfying mu(T^{-1}A)=mu(A).",
+        "Carry out the chapter method: check invariance on a generating algebra, then extend to Sigma.",
+        "Compare against the boundary case: The map x -> x/2 on [0,1) is measurable but not measure-preserving; the preimage of [0,1/2) has full length."
+      ],
+      "answer": "On [0,1) with Lebesgue measure, T(x)=2x mod 1 preserves measure because the preimage of an interval splits into two intervals with half the length each.",
+      "check": "The map x -> x/2 on [0,1) is measurable but not measure-preserving; the preimage of [0,1/2) has full length."
+    },
+    {
+      "id": "ex:measure-preserving-systems-calculation",
+      "problem": "Compute or prove the core Measure Preserving Systems certificate on a small case.",
+      "setup": "On [0,1) with Lebesgue measure, T(x)=2x mod 1 preserves measure because the preimage of an interval splits into two intervals with half the length each.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses check invariance on a generating algebra, then extend to Sigma.",
+      "check": "The boundary check is: The map x -> x/2 on [0,1) is measurable but not measure-preserving; the preimage of [0,1/2) has full length."
+    }
+  ]
+}

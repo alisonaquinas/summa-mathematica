@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-completions",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-09-completions-qa-2",
+      "term": "Completions QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-completions",
-    "thm:commutative-algebra-completions"
+    "thm:commutative-algebra-completions",
+    "def:commutative-algebra-09-completions-qa-2"
   ]
 }

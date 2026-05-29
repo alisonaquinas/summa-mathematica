@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:graphical-models-for-structure-routing",
+      "problem": "Route a Graphical Models For Structure task by naming the object and certificate.",
+      "setup": "Object: random variables with graph-structured conditional independence assumptions. Method: factorize the joint distribution, run message passing or variable elimination, and check the independence claim.",
+      "steps": [
+        "Write the chapter object explicitly: random variables with graph-structured conditional independence assumptions.",
+        "Carry out the chapter method: factorize the joint distribution, run message passing or variable elimination, and check the independence claim.",
+        "Compare against the boundary case: A graph drawing without a factorization is not a graphical model."
+      ],
+      "answer": "In a chain A-B-C, conditioning on B separates A from C, so inference can pass messages through B.",
+      "check": "A graph drawing without a factorization is not a graphical model."
+    },
+    {
+      "id": "ex:graphical-models-for-structure-calculation",
+      "problem": "Compute or prove the core Graphical Models For Structure certificate on a small case.",
+      "setup": "In a chain A-B-C, conditioning on B separates A from C, so inference can pass messages through B.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses factorize the joint distribution, run message passing or variable elimination, and check the independence claim.",
+      "check": "The boundary check is: A graph drawing without a factorization is not a graphical model."
+    }
+  ]
+}

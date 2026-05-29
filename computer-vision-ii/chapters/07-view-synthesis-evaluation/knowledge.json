@@ -1,0 +1,26 @@
+{
+  "chapter": "view-synthesis-evaluation",
+  "definitions": [
+    {
+      "id": "def:computer-vision-ii-view-synthesis-evaluation",
+      "term": "View Synthesis Evaluation working object"
+    },
+    {
+      "id": "def:computer-vision-ii-view-synthesis-evaluation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-ii-view-synthesis-evaluation-test",
+      "term": "View Synthesis Evaluation coverage test",
+      "deps": [
+        "def:computer-vision-ii-view-synthesis-evaluation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computer-vision-ii-view-synthesis-evaluation",
+    "thm:computer-vision-ii-view-synthesis-evaluation-test"
+  ]
+}

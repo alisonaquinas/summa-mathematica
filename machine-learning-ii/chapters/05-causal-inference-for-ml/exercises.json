@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:causal-inference-for-ml-concept",
+      "prompt": "State the Causal Inference For Ml object in this form: outputs with structure, interventions, rankings, or decision losses. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "causal-inference-for-ml-concept-repo-authored",
+      "solution_anchor": "sol:causal-inference-for-ml-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:causal-inference-for-ml-method",
+      "prompt": "Use this method in a small case: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "causal-inference-for-ml-method-repo-authored",
+      "solution_anchor": "sol:causal-inference-for-ml-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:causal-inference-for-ml-boundary",
+      "prompt": "Explain why this case is outside the chapter: Independent token classification ignores transition constraints in sequence labeling.",
+      "difficulty": "medium",
+      "originality_signature": "causal-inference-for-ml-boundary-repo-authored",
+      "solution_anchor": "sol:causal-inference-for-ml-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:causal-inference-for-ml-concept",
+      "exercise_anchor": "exr:causal-inference-for-ml-concept",
+      "solution": "A complete Causal Inference For Ml solution starts with outputs with structure, interventions, rankings, or decision losses. It then uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. The check is the chapter boundary: Independent token classification ignores transition constraints in sequence labeling."
+    },
+    {
+      "anchor": "sol:causal-inference-for-ml-method",
+      "exercise_anchor": "exr:causal-inference-for-ml-method",
+      "solution": "A complete Causal Inference For Ml solution starts with outputs with structure, interventions, rankings, or decision losses. It then uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. The check is the chapter boundary: Independent token classification ignores transition constraints in sequence labeling."
+    },
+    {
+      "anchor": "sol:causal-inference-for-ml-boundary",
+      "exercise_anchor": "exr:causal-inference-for-ml-boundary",
+      "solution": "A complete Causal Inference For Ml solution starts with outputs with structure, interventions, rankings, or decision losses. It then uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. The check is the chapter boundary: Independent token classification ignores transition constraints in sequence labeling."
+    }
+  ]
+}

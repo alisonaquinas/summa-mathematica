@@ -1,0 +1,26 @@
+{
+  "chapter": "machine-learning-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:machine-learning-ii-machine-learning-ii-synthesis",
+      "term": "Machine Learning Ii Synthesis working object"
+    },
+    {
+      "id": "def:machine-learning-ii-machine-learning-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-ii-machine-learning-ii-synthesis-test",
+      "term": "Machine Learning Ii Synthesis coverage test",
+      "deps": [
+        "def:machine-learning-ii-machine-learning-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-ii-machine-learning-ii-synthesis",
+    "thm:machine-learning-ii-machine-learning-ii-synthesis-test"
+  ]
+}

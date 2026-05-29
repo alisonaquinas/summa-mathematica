@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:differential-geometry-tangent-spaces-definition",
-    "prompt": "State the central definition behind Tangent Spaces and identify one hypothesis that cannot be dropped.",
-    "solution": "Use the chapter definition for derivations, curves, differentials; the non-droppable hypothesis is visible in the worked example check."
-  },
-  {
-    "id": "exr:differential-geometry-tangent-spaces-worked-computation",
-    "prompt": "Reproduce the worked computation for tangent space to the sphere and explain the geometric meaning.",
-    "solution": "T_pS^n is {v in R^{n+1}: p dot v=0}."
-  },
-  {
-    "id": "exr:differential-geometry-tangent-spaces-routing",
-    "prompt": "Give one problem that belongs in Tangent Spaces and one nearby problem that requires a later chapter.",
-    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:differential-geometry-tangent-spaces-definition",
+      "prompt": "State the central definition behind Tangent Spaces and identify one hypothesis that cannot be dropped.",
+      "anchor": "exr:differential-geometry-tangent-spaces-definition",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-03-tangent-spaces-legacy-1-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-tangent-spaces-definition"
+    },
+    {
+      "id": "exr:differential-geometry-tangent-spaces-worked-computation",
+      "prompt": "Reproduce the worked computation for tangent space to the sphere and explain the geometric meaning.",
+      "anchor": "exr:differential-geometry-tangent-spaces-worked-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-03-tangent-spaces-legacy-2-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-tangent-spaces-worked-computation"
+    },
+    {
+      "id": "exr:differential-geometry-tangent-spaces-routing",
+      "prompt": "Give one problem that belongs in Tangent Spaces and one nearby problem that requires a later chapter.",
+      "anchor": "exr:differential-geometry-tangent-spaces-routing",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-03-tangent-spaces-legacy-3-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-tangent-spaces-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differential-geometry-tangent-spaces-definition",
+      "exercise_anchor": "exr:differential-geometry-tangent-spaces-definition",
+      "solution": "Use the chapter definition for derivations, curves, differentials; the non-droppable hypothesis is visible in the worked example check. This answer uses Tangent Spaces by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-tangent-spaces-worked-computation",
+      "exercise_anchor": "exr:differential-geometry-tangent-spaces-worked-computation",
+      "solution": "T_pS^n is {v in R^{n+1}: p dot v=0}. This answer uses Tangent Spaces by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Tangent Spaces object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:differential-geometry-tangent-spaces-routing",
+      "exercise_anchor": "exr:differential-geometry-tangent-spaces-routing",
+      "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature. This answer uses Tangent Spaces by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

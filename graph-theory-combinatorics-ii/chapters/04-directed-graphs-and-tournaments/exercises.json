@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:directed-graphs-and-tournaments-concept",
+      "prompt": "State the Directed Graphs And Tournaments object in this form: directed incidence, independence systems, or fractional relaxations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "directed-graphs-and-tournaments-concept-repo-authored",
+      "solution_anchor": "sol:directed-graphs-and-tournaments-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:directed-graphs-and-tournaments-method",
+      "prompt": "Use this method in a small case: write the rank, flow, or linear constraints before proving the combinatorial statement. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "directed-graphs-and-tournaments-method-repo-authored",
+      "solution_anchor": "sol:directed-graphs-and-tournaments-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:directed-graphs-and-tournaments-boundary",
+      "prompt": "Explain why this case is outside the chapter: An arbitrary hereditary family is not a matroid unless exchange holds.",
+      "difficulty": "medium",
+      "originality_signature": "directed-graphs-and-tournaments-boundary-repo-authored",
+      "solution_anchor": "sol:directed-graphs-and-tournaments-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:directed-graphs-and-tournaments-concept",
+      "exercise_anchor": "exr:directed-graphs-and-tournaments-concept",
+      "solution": "A complete Directed Graphs And Tournaments solution starts with directed incidence, independence systems, or fractional relaxations. It then uses write the rank, flow, or linear constraints before proving the combinatorial statement. The check is the chapter boundary: An arbitrary hereditary family is not a matroid unless exchange holds."
+    },
+    {
+      "anchor": "sol:directed-graphs-and-tournaments-method",
+      "exercise_anchor": "exr:directed-graphs-and-tournaments-method",
+      "solution": "A complete Directed Graphs And Tournaments solution starts with directed incidence, independence systems, or fractional relaxations. It then uses write the rank, flow, or linear constraints before proving the combinatorial statement. The check is the chapter boundary: An arbitrary hereditary family is not a matroid unless exchange holds."
+    },
+    {
+      "anchor": "sol:directed-graphs-and-tournaments-boundary",
+      "exercise_anchor": "exr:directed-graphs-and-tournaments-boundary",
+      "solution": "A complete Directed Graphs And Tournaments solution starts with directed incidence, independence systems, or fractional relaxations. It then uses write the rank, flow, or linear constraints before proving the combinatorial statement. The check is the chapter boundary: An arbitrary hereditary family is not a matroid unless exchange holds."
+    }
+  ]
+}

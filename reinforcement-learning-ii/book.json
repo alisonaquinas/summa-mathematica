@@ -1,0 +1,73 @@
+{
+  "slug": "reinforcement-learning-ii",
+  "title": "Reinforcement Learning II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing bandit, POMDP, hierarchy, multi-agent, and deep RL gaps.",
+  "prerequisites": [
+    "reinforcement-learning"
+  ],
+  "sources": [
+    "reinforcement-learning-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-multi-armed-bandits",
+      "title": "Multi Armed Bandits",
+      "status": "tested"
+    },
+    {
+      "id": "02-contextual-bandits",
+      "title": "Contextual Bandits",
+      "status": "tested"
+    },
+    {
+      "id": "03-pomdps",
+      "title": "Pomdps",
+      "status": "tested"
+    },
+    {
+      "id": "04-belief-state-planning",
+      "title": "Belief State Planning",
+      "status": "tested"
+    },
+    {
+      "id": "05-hierarchical-rl",
+      "title": "Hierarchical Rl",
+      "status": "tested"
+    },
+    {
+      "id": "06-multi-agent-rl",
+      "title": "Multi Agent Rl",
+      "status": "tested"
+    },
+    {
+      "id": "07-deep-q-networks",
+      "title": "Deep Q Networks",
+      "status": "tested"
+    },
+    {
+      "id": "08-policy-optimization-at-depth",
+      "title": "Policy Optimization At Depth",
+      "status": "tested"
+    },
+    {
+      "id": "09-model-based-and-offline-rl",
+      "title": "Model Based And Offline Rl",
+      "status": "tested"
+    },
+    {
+      "id": "10-reinforcement-learning-ii-synthesis",
+      "title": "Reinforcement Learning Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Reinforcement Learning II closes the source coverage gap recorded for reinforcement-learning."
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:homological-algebra-synthesis-concept",
+      "prompt": "State the Homological Algebra Synthesis object in this form: a capstone problem combining at least two named tools from Homological Algebra. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "homological-algebra-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:homological-algebra-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:homological-algebra-synthesis-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "homological-algebra-synthesis-method-repo-authored",
+      "solution_anchor": "sol:homological-algebra-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:homological-algebra-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "homological-algebra-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:homological-algebra-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:homological-algebra-synthesis-concept",
+      "exercise_anchor": "exr:homological-algebra-synthesis-concept",
+      "solution": "A complete Homological Algebra Synthesis solution starts with a capstone problem combining at least two named tools from Homological Algebra. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:homological-algebra-synthesis-method",
+      "exercise_anchor": "exr:homological-algebra-synthesis-method",
+      "solution": "A complete Homological Algebra Synthesis solution starts with a capstone problem combining at least two named tools from Homological Algebra. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:homological-algebra-synthesis-boundary",
+      "exercise_anchor": "exr:homological-algebra-synthesis-boundary",
+      "solution": "A complete Homological Algebra Synthesis solution starts with a capstone problem combining at least two named tools from Homological Algebra. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

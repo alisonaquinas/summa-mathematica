@@ -1,0 +1,26 @@
+{
+  "chapter": "sparse-solvers-and-preconditioning",
+  "definitions": [
+    {
+      "id": "def:numerical-pde-hpc-sparse-solvers-and-preconditioning",
+      "term": "Sparse Solvers And Preconditioning working object"
+    },
+    {
+      "id": "def:numerical-pde-hpc-sparse-solvers-and-preconditioning-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-pde-hpc-sparse-solvers-and-preconditioning-test",
+      "term": "Sparse Solvers And Preconditioning coverage test",
+      "deps": [
+        "def:numerical-pde-hpc-sparse-solvers-and-preconditioning"
+      ]
+    }
+  ],
+  "exports": [
+    "def:numerical-pde-hpc-sparse-solvers-and-preconditioning",
+    "thm:numerical-pde-hpc-sparse-solvers-and-preconditioning-test"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:decision-focused-learning-concept",
+      "prompt": "State the Decision Focused Learning object in this form: outputs with structure, interventions, rankings, or decision losses. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "decision-focused-learning-concept-repo-authored",
+      "solution_anchor": "sol:decision-focused-learning-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:decision-focused-learning-method",
+      "prompt": "Use this method in a small case: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "decision-focused-learning-method-repo-authored",
+      "solution_anchor": "sol:decision-focused-learning-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:decision-focused-learning-boundary",
+      "prompt": "Explain why this case is outside the chapter: Independent token classification ignores transition constraints in sequence labeling.",
+      "difficulty": "medium",
+      "originality_signature": "decision-focused-learning-boundary-repo-authored",
+      "solution_anchor": "sol:decision-focused-learning-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:decision-focused-learning-concept",
+      "exercise_anchor": "exr:decision-focused-learning-concept",
+      "solution": "A complete Decision Focused Learning solution starts with outputs with structure, interventions, rankings, or decision losses. It then uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. The check is the chapter boundary: Independent token classification ignores transition constraints in sequence labeling."
+    },
+    {
+      "anchor": "sol:decision-focused-learning-method",
+      "exercise_anchor": "exr:decision-focused-learning-method",
+      "solution": "A complete Decision Focused Learning solution starts with outputs with structure, interventions, rankings, or decision losses. It then uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. The check is the chapter boundary: Independent token classification ignores transition constraints in sequence labeling."
+    },
+    {
+      "anchor": "sol:decision-focused-learning-boundary",
+      "exercise_anchor": "exr:decision-focused-learning-boundary",
+      "solution": "A complete Decision Focused Learning solution starts with outputs with structure, interventions, rankings, or decision losses. It then uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric. The check is the chapter boundary: Independent token classification ignores transition constraints in sequence labeling."
+    }
+  ]
+}

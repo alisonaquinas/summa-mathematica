@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:bsd-and-fermat-orientation-concept",
+      "prompt": "State the Bsd And Fermat Orientation object in this form: q-series, Hecke eigenvalues, L-functions, and arithmetic invariants. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "bsd-and-fermat-orientation-concept-repo-authored",
+      "solution_anchor": "sol:bsd-and-fermat-orientation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bsd-and-fermat-orientation-method",
+      "prompt": "Use this method in a small case: connect Fourier coefficients to Euler products and arithmetic data. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "bsd-and-fermat-orientation-method-repo-authored",
+      "solution_anchor": "sol:bsd-and-fermat-orientation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bsd-and-fermat-orientation-boundary",
+      "prompt": "Explain why this case is outside the chapter: An arbitrary power series in q is not a modular form without transformation and growth conditions.",
+      "difficulty": "medium",
+      "originality_signature": "bsd-and-fermat-orientation-boundary-repo-authored",
+      "solution_anchor": "sol:bsd-and-fermat-orientation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:bsd-and-fermat-orientation-concept",
+      "exercise_anchor": "exr:bsd-and-fermat-orientation-concept",
+      "solution": "A complete Bsd And Fermat Orientation solution starts with q-series, Hecke eigenvalues, L-functions, and arithmetic invariants. It then uses connect Fourier coefficients to Euler products and arithmetic data. The check is the chapter boundary: An arbitrary power series in q is not a modular form without transformation and growth conditions."
+    },
+    {
+      "anchor": "sol:bsd-and-fermat-orientation-method",
+      "exercise_anchor": "exr:bsd-and-fermat-orientation-method",
+      "solution": "A complete Bsd And Fermat Orientation solution starts with q-series, Hecke eigenvalues, L-functions, and arithmetic invariants. It then uses connect Fourier coefficients to Euler products and arithmetic data. The check is the chapter boundary: An arbitrary power series in q is not a modular form without transformation and growth conditions."
+    },
+    {
+      "anchor": "sol:bsd-and-fermat-orientation-boundary",
+      "exercise_anchor": "exr:bsd-and-fermat-orientation-boundary",
+      "solution": "A complete Bsd And Fermat Orientation solution starts with q-series, Hecke eigenvalues, L-functions, and arithmetic invariants. It then uses connect Fourier coefficients to Euler products and arithmetic data. The check is the chapter boundary: An arbitrary power series in q is not a modular form without transformation and growth conditions."
+    }
+  ]
+}

@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-markov-decision-processes",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-02-markov-decision-processes-qa-2",
+      "term": "Markov Decision Processes QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-markov-decision-processes",
-    "thm:reinforcement-learning-markov-decision-processes"
+    "thm:reinforcement-learning-markov-decision-processes",
+    "def:reinforcement-learning-02-markov-decision-processes-qa-2"
   ]
 }

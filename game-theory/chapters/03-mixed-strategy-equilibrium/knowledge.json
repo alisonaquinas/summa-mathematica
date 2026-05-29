@@ -1,0 +1,26 @@
+{
+  "chapter": "mixed-strategy-equilibrium",
+  "definitions": [
+    {
+      "id": "def:game-theory-mixed-strategy-equilibrium",
+      "term": "Mixed Strategy Equilibrium working object"
+    },
+    {
+      "id": "def:game-theory-mixed-strategy-equilibrium-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-mixed-strategy-equilibrium-test",
+      "term": "Mixed Strategy Equilibrium coverage test",
+      "deps": [
+        "def:game-theory-mixed-strategy-equilibrium"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-mixed-strategy-equilibrium",
+    "thm:game-theory-mixed-strategy-equilibrium-test"
+  ]
+}

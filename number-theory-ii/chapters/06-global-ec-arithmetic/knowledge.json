@@ -1,0 +1,26 @@
+{
+  "chapter": "global-ec-arithmetic",
+  "definitions": [
+    {
+      "id": "def:number-theory-ii-global-ec-arithmetic",
+      "term": "Global Ec Arithmetic working object"
+    },
+    {
+      "id": "def:number-theory-ii-global-ec-arithmetic-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-ii-global-ec-arithmetic-test",
+      "term": "Global Ec Arithmetic coverage test",
+      "deps": [
+        "def:number-theory-ii-global-ec-arithmetic"
+      ]
+    }
+  ],
+  "exports": [
+    "def:number-theory-ii-global-ec-arithmetic",
+    "thm:number-theory-ii-global-ec-arithmetic-test"
+  ]
+}

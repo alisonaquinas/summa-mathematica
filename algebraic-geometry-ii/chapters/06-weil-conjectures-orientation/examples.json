@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:weil-conjectures-orientation-routing",
+      "problem": "Route a Weil Conjectures Orientation task by naming the object and certificate.",
+      "setup": "Object: cohomology theories or categories that compare algebraic and geometric data. Method: choose the site or category, define sheaves/complexes, and track comparison maps.",
+      "steps": [
+        "Write the chapter object explicitly: cohomology theories or categories that compare algebraic and geometric data.",
+        "Carry out the chapter method: choose the site or category, define sheaves/complexes, and track comparison maps.",
+        "Compare against the boundary case: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence."
+      ],
+      "answer": "GAGA compares coherent algebraic sheaves on projective complex varieties with coherent analytic sheaves.",
+      "check": "Analytic intuition on nonproper spaces does not automatically give algebraic equivalence."
+    },
+    {
+      "id": "ex:weil-conjectures-orientation-calculation",
+      "problem": "Compute or prove the core Weil Conjectures Orientation certificate on a small case.",
+      "setup": "GAGA compares coherent algebraic sheaves on projective complex varieties with coherent analytic sheaves.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses choose the site or category, define sheaves/complexes, and track comparison maps.",
+      "check": "The boundary check is: Analytic intuition on nonproper spaces does not automatically give algebraic equivalence."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:quaternionic-linear-algebra-routing",
+      "problem": "Route a Quaternionic Linear Algebra task by naming the object and certificate.",
+      "setup": "Object: a Quaternion Math model involving quaternionic linear algebra with stated objects, maps, and invariants. Method: name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in quaternion math.",
+      "steps": [
+        "Write the chapter object explicitly: a Quaternion Math model involving quaternionic linear algebra with stated objects, maps, and invariants.",
+        "Carry out the chapter method: name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in quaternion math.",
+        "Compare against the boundary case: A task that lacks the stated quaternionic linear algebra object, map, or invariant should be routed to a prerequisite chapter."
+      ],
+      "answer": "Build a small Quaternion Math model for quaternionic linear algebra, compute the named invariant or certificate, and compare the result with the source-map claim for this chapter.",
+      "check": "A task that lacks the stated quaternionic linear algebra object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "id": "ex:quaternionic-linear-algebra-calculation",
+      "problem": "Compute or prove the core Quaternionic Linear Algebra certificate on a small case.",
+      "setup": "Build a small Quaternion Math model for quaternionic linear algebra, compute the named invariant or certificate, and compare the result with the source-map claim for this chapter.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in quaternion math.",
+      "check": "The boundary check is: A task that lacks the stated quaternionic linear algebra object, map, or invariant should be routed to a prerequisite chapter."
+    }
+  ]
+}

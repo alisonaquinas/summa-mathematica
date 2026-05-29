@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:logic-for-ml-boundaries-concept",
+      "prompt": "State the Logic For Ml Boundaries object in this form: a Mathematical Logic model involving logic for ml boundaries with stated objects, maps, and invariants. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "logic-for-ml-boundaries-concept-repo-authored",
+      "solution_anchor": "sol:logic-for-ml-boundaries-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:logic-for-ml-boundaries-method",
+      "prompt": "Use this method in a small case: name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in mathematical logic. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "logic-for-ml-boundaries-method-repo-authored",
+      "solution_anchor": "sol:logic-for-ml-boundaries-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:logic-for-ml-boundaries-boundary",
+      "prompt": "Explain why this case is outside the chapter: A task that lacks the stated logic for ml boundaries object, map, or invariant should be routed to a prerequisite chapter.",
+      "difficulty": "medium",
+      "originality_signature": "logic-for-ml-boundaries-boundary-repo-authored",
+      "solution_anchor": "sol:logic-for-ml-boundaries-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:logic-for-ml-boundaries-concept",
+      "exercise_anchor": "exr:logic-for-ml-boundaries-concept",
+      "solution": "A complete Logic For Ml Boundaries solution starts with a Mathematical Logic model involving logic for ml boundaries with stated objects, maps, and invariants. It then uses name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in mathematical logic. The check is the chapter boundary: A task that lacks the stated logic for ml boundaries object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "anchor": "sol:logic-for-ml-boundaries-method",
+      "exercise_anchor": "exr:logic-for-ml-boundaries-method",
+      "solution": "A complete Logic For Ml Boundaries solution starts with a Mathematical Logic model involving logic for ml boundaries with stated objects, maps, and invariants. It then uses name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in mathematical logic. The check is the chapter boundary: A task that lacks the stated logic for ml boundaries object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "anchor": "sol:logic-for-ml-boundaries-boundary",
+      "exercise_anchor": "exr:logic-for-ml-boundaries-boundary",
+      "solution": "A complete Logic For Ml Boundaries solution starts with a Mathematical Logic model involving logic for ml boundaries with stated objects, maps, and invariants. It then uses name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in mathematical logic. The check is the chapter boundary: A task that lacks the stated logic for ml boundaries object, map, or invariant should be routed to a prerequisite chapter."
+    }
+  ]
+}

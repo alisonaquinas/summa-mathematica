@@ -1,0 +1,26 @@
+{
+  "chapter": "transfinite-induction",
+  "definitions": [
+    {
+      "id": "def:set-theory-foundations-transfinite-induction",
+      "term": "Transfinite Induction working object"
+    },
+    {
+      "id": "def:set-theory-foundations-transfinite-induction-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-theory-foundations-transfinite-induction-test",
+      "term": "Transfinite Induction coverage test",
+      "deps": [
+        "def:set-theory-foundations-transfinite-induction"
+      ]
+    }
+  ],
+  "exports": [
+    "def:set-theory-foundations-transfinite-induction",
+    "thm:set-theory-foundations-transfinite-induction-test"
+  ]
+}

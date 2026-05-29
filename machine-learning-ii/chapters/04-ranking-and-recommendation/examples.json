@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:ranking-and-recommendation-routing",
+      "problem": "Route a Ranking And Recommendation task by naming the object and certificate.",
+      "setup": "Object: items, users, scores, exposure constraints, and ranking metrics. Method: learn a scoring function, sort candidates, and evaluate with NDCG, MAP, or counterfactual exposure-aware metrics.",
+      "steps": [
+        "Write the chapter object explicitly: items, users, scores, exposure constraints, and ranking metrics.",
+        "Carry out the chapter method: learn a scoring function, sort candidates, and evaluate with NDCG, MAP, or counterfactual exposure-aware metrics.",
+        "Compare against the boundary case: Classification accuracy on clicked/not-clicked labels does not evaluate ranking quality."
+      ],
+      "answer": "NDCG discounts relevant items by rank, so moving a relevant item from rank 10 to rank 1 changes the metric more than moving it from 10 to 9.",
+      "check": "Classification accuracy on clicked/not-clicked labels does not evaluate ranking quality."
+    },
+    {
+      "id": "ex:ranking-and-recommendation-calculation",
+      "problem": "Compute or prove the core Ranking And Recommendation certificate on a small case.",
+      "setup": "NDCG discounts relevant items by rank, so moving a relevant item from rank 10 to rank 1 changes the metric more than moving it from 10 to 9.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses learn a scoring function, sort candidates, and evaluate with NDCG, MAP, or counterfactual exposure-aware metrics.",
+      "check": "The boundary check is: Classification accuracy on clicked/not-clicked labels does not evaluate ranking quality."
+    }
+  ]
+}

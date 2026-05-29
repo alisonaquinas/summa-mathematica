@@ -1,0 +1,88 @@
+sources:
+- key: cryptography-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-side-channels-and-leakage
+  source: cryptography-ii-repo-derived
+  source_note: Side Channels And Leakage closes part of the cryptography source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-side-channels-and-leakage#def:cryptography-ii-side-channels-and-leakage
+  - 01-side-channels-and-leakage#thm:cryptography-ii-side-channels-and-leakage-test
+- id: topic-implementation-hardening
+  source: cryptography-ii-repo-derived
+  source_note: Implementation Hardening closes part of the cryptography source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-implementation-hardening#def:cryptography-ii-implementation-hardening
+  - 02-implementation-hardening#thm:cryptography-ii-implementation-hardening-test
+- id: topic-interactive-proofs
+  source: cryptography-ii-repo-derived
+  source_note: Interactive Proofs closes part of the cryptography source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-interactive-proofs#def:cryptography-ii-interactive-proofs
+  - 03-interactive-proofs#thm:cryptography-ii-interactive-proofs-test
+- id: topic-zero-knowledge-proofs
+  source: cryptography-ii-repo-derived
+  source_note: Zero Knowledge Proofs closes part of the cryptography source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-zero-knowledge-proofs#def:cryptography-ii-zero-knowledge-proofs
+  - 04-zero-knowledge-proofs#thm:cryptography-ii-zero-knowledge-proofs-test
+- id: topic-commitments-and-sigma-protocols
+  source: cryptography-ii-repo-derived
+  source_note: Commitments And Sigma Protocols closes part of the cryptography source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-commitments-and-sigma-protocols#def:cryptography-ii-commitments-and-sigma-protocols
+  - 05-commitments-and-sigma-protocols#thm:cryptography-ii-commitments-and-sigma-protocols-test
+- id: topic-lattice-cryptography
+  source: cryptography-ii-repo-derived
+  source_note: Lattice Cryptography closes part of the cryptography source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-lattice-cryptography#def:cryptography-ii-lattice-cryptography
+  - 06-lattice-cryptography#thm:cryptography-ii-lattice-cryptography-test
+- id: topic-code-and-hash-based-cryptography
+  source: cryptography-ii-repo-derived
+  source_note: Code And Hash Based Cryptography closes part of the cryptography source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-code-and-hash-based-cryptography#def:cryptography-ii-code-and-hash-based-cryptography
+  - 07-code-and-hash-based-cryptography#thm:cryptography-ii-code-and-hash-based-cryptography-test
+- id: topic-post-quantum-protocols
+  source: cryptography-ii-repo-derived
+  source_note: Post Quantum Protocols closes part of the cryptography source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-post-quantum-protocols#def:cryptography-ii-post-quantum-protocols
+  - 08-post-quantum-protocols#thm:cryptography-ii-post-quantum-protocols-test
+- id: topic-cryptography-ii-synthesis
+  source: cryptography-ii-repo-derived
+  source_note: Cryptography Ii Synthesis closes part of the cryptography source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-cryptography-ii-synthesis#def:cryptography-ii-cryptography-ii-synthesis
+  - 09-cryptography-ii-synthesis#thm:cryptography-ii-cryptography-ii-synthesis-test

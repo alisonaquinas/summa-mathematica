@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sustainable-and-governed-ml-systems-concept",
+      "prompt": "State the Sustainable And Governed Ml Systems object in this form: a model artifact, serving endpoint, release policy, and operational budget. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "sustainable-and-governed-ml-systems-concept-repo-authored",
+      "solution_anchor": "sol:sustainable-and-governed-ml-systems-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sustainable-and-governed-ml-systems-method",
+      "prompt": "Use this method in a small case: canary the artifact, measure latency and error budgets, document approval, and define rollback triggers. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sustainable-and-governed-ml-systems-method-repo-authored",
+      "solution_anchor": "sol:sustainable-and-governed-ml-systems-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sustainable-and-governed-ml-systems-boundary",
+      "prompt": "Explain why this case is outside the chapter: A serialized model file is not a governed deployment.",
+      "difficulty": "medium",
+      "originality_signature": "sustainable-and-governed-ml-systems-boundary-repo-authored",
+      "solution_anchor": "sol:sustainable-and-governed-ml-systems-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sustainable-and-governed-ml-systems-concept",
+      "exercise_anchor": "exr:sustainable-and-governed-ml-systems-concept",
+      "solution": "A complete Sustainable And Governed Ml Systems solution starts with a model artifact, serving endpoint, release policy, and operational budget. It then uses canary the artifact, measure latency and error budgets, document approval, and define rollback triggers. The check is the chapter boundary: A serialized model file is not a governed deployment."
+    },
+    {
+      "anchor": "sol:sustainable-and-governed-ml-systems-method",
+      "exercise_anchor": "exr:sustainable-and-governed-ml-systems-method",
+      "solution": "A complete Sustainable And Governed Ml Systems solution starts with a model artifact, serving endpoint, release policy, and operational budget. It then uses canary the artifact, measure latency and error budgets, document approval, and define rollback triggers. The check is the chapter boundary: A serialized model file is not a governed deployment."
+    },
+    {
+      "anchor": "sol:sustainable-and-governed-ml-systems-boundary",
+      "exercise_anchor": "exr:sustainable-and-governed-ml-systems-boundary",
+      "solution": "A complete Sustainable And Governed Ml Systems solution starts with a model artifact, serving endpoint, release policy, and operational budget. It then uses canary the artifact, measure latency and error budgets, document approval, and define rollback triggers. The check is the chapter boundary: A serialized model file is not a governed deployment."
+    }
+  ]
+}

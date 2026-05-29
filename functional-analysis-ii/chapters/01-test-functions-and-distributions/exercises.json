@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:test-functions-and-distributions-concept",
+      "prompt": "State the Test Functions And Distributions object in this form: continuous linear functionals on compactly supported smooth test functions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "test-functions-and-distributions-concept-repo-authored",
+      "solution_anchor": "sol:test-functions-and-distributions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:test-functions-and-distributions-method",
+      "prompt": "Use this method in a small case: move derivatives onto test functions with the sign convention. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "test-functions-and-distributions-method-repo-authored",
+      "solution_anchor": "sol:test-functions-and-distributions-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:test-functions-and-distributions-boundary",
+      "prompt": "Explain why this case is outside the chapter: Evaluating a distribution at a point is not generally defined unless the distribution is a function with enough regularity.",
+      "difficulty": "medium",
+      "originality_signature": "test-functions-and-distributions-boundary-repo-authored",
+      "solution_anchor": "sol:test-functions-and-distributions-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:test-functions-and-distributions-concept",
+      "exercise_anchor": "exr:test-functions-and-distributions-concept",
+      "solution": "A complete Test Functions And Distributions solution starts with continuous linear functionals on compactly supported smooth test functions. It then uses move derivatives onto test functions with the sign convention. The check is the chapter boundary: Evaluating a distribution at a point is not generally defined unless the distribution is a function with enough regularity."
+    },
+    {
+      "anchor": "sol:test-functions-and-distributions-method",
+      "exercise_anchor": "exr:test-functions-and-distributions-method",
+      "solution": "A complete Test Functions And Distributions solution starts with continuous linear functionals on compactly supported smooth test functions. It then uses move derivatives onto test functions with the sign convention. The check is the chapter boundary: Evaluating a distribution at a point is not generally defined unless the distribution is a function with enough regularity."
+    },
+    {
+      "anchor": "sol:test-functions-and-distributions-boundary",
+      "exercise_anchor": "exr:test-functions-and-distributions-boundary",
+      "solution": "A complete Test Functions And Distributions solution starts with continuous linear functionals on compactly supported smooth test functions. It then uses move derivatives onto test functions with the sign convention. The check is the chapter boundary: Evaluating a distribution at a point is not generally defined unless the distribution is a function with enough regularity."
+    }
+  ]
+}

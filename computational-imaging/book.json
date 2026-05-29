@@ -16,57 +16,57 @@
     {
       "id": "01-imaging-models",
       "title": "Imaging Models",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "02-radon-transform-and-sinograms",
       "title": "Radon Transform And Sinograms",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "03-fourier-slice-and-fbp",
       "title": "Fourier Slice And FBP",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "04-ct-system-geometries",
       "title": "CT System Geometries",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "05-statistical-ct",
       "title": "Statistical CT",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "06-emission-tomography",
       "title": "Emission Tomography",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "07-regularization",
       "title": "Regularization",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "08-optimization-transfer",
       "title": "Optimization Transfer",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "09-resolution-and-noise",
       "title": "Resolution And Noise",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "10-mr-and-fourier-sample-reconstruction",
       "title": "MR And Fourier Sample Reconstruction",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "11-computational-imaging-synthesis",
       "title": "Computational Imaging Synthesis",
-      "status": "drafted"
+      "status": "tested"
     }
   ],
   "originality": {
@@ -75,5 +75,6 @@
   },
   "exports": [
     "book:computational-imaging"
-  ]
+  ],
+  "replacement_value": "Computational Imaging now provides tested clean-room Summa coverage with source-backed chapters, examples, exercises, knowledge anchors, and audit-ready metadata."
 }

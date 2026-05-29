@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:privacy-security-and-robustness-concept",
+      "prompt": "State the Privacy Security And Robustness object in this form: a deployed ML system with attack surface, private data, and robustness requirements. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "privacy-security-and-robustness-concept-repo-authored",
+      "solution_anchor": "sol:privacy-security-and-robustness-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:privacy-security-and-robustness-method",
+      "prompt": "Use this method in a small case: threat-model training and serving, test adversarial or drift cases, and enforce privacy/security controls. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "privacy-security-and-robustness-method-repo-authored",
+      "solution_anchor": "sol:privacy-security-and-robustness-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:privacy-security-and-robustness-boundary",
+      "prompt": "Explain why this case is outside the chapter: Encrypting storage does not address adversarial examples or training-data leakage by itself.",
+      "difficulty": "medium",
+      "originality_signature": "privacy-security-and-robustness-boundary-repo-authored",
+      "solution_anchor": "sol:privacy-security-and-robustness-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:privacy-security-and-robustness-concept",
+      "exercise_anchor": "exr:privacy-security-and-robustness-concept",
+      "solution": "A complete Privacy Security And Robustness solution starts with a deployed ML system with attack surface, private data, and robustness requirements. It then uses threat-model training and serving, test adversarial or drift cases, and enforce privacy/security controls. The check is the chapter boundary: Encrypting storage does not address adversarial examples or training-data leakage by itself."
+    },
+    {
+      "anchor": "sol:privacy-security-and-robustness-method",
+      "exercise_anchor": "exr:privacy-security-and-robustness-method",
+      "solution": "A complete Privacy Security And Robustness solution starts with a deployed ML system with attack surface, private data, and robustness requirements. It then uses threat-model training and serving, test adversarial or drift cases, and enforce privacy/security controls. The check is the chapter boundary: Encrypting storage does not address adversarial examples or training-data leakage by itself."
+    },
+    {
+      "anchor": "sol:privacy-security-and-robustness-boundary",
+      "exercise_anchor": "exr:privacy-security-and-robustness-boundary",
+      "solution": "A complete Privacy Security And Robustness solution starts with a deployed ML system with attack surface, private data, and robustness requirements. It then uses threat-model training and serving, test adversarial or drift cases, and enforce privacy/security controls. The check is the chapter boundary: Encrypting storage does not address adversarial examples or training-data leakage by itself."
+    }
+  ]
+}

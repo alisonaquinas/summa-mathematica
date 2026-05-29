@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:group-representations-routing",
+      "problem": "Route a Group Representations task by naming the object and certificate.",
+      "setup": "Object: group actions by linear maps and their characters. Method: compute traces, decompose by irreducibles, and use orthogonality or induction formulas.",
+      "steps": [
+        "Write the chapter object explicitly: group actions by linear maps and their characters.",
+        "Carry out the chapter method: compute traces, decompose by irreducibles, and use orthogonality or induction formulas.",
+        "Compare against the boundary case: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+      ],
+      "answer": "For a finite abelian group over C, irreducible representations are one-dimensional and characters form an orthonormal basis of class functions.",
+      "check": "A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "id": "ex:group-representations-calculation",
+      "problem": "Compute or prove the core Group Representations certificate on a small case.",
+      "setup": "For a finite abelian group over C, irreducible representations are one-dimensional and characters form an orthonormal basis of class functions.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas.",
+      "check": "The boundary check is: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    }
+  ]
+}

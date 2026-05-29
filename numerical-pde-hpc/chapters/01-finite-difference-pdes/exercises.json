@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:finite-difference-pdes-concept",
+      "prompt": "State the Finite Difference Pdes object in this form: grid values approximating a PDE solution. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "finite-difference-pdes-concept-repo-authored",
+      "solution_anchor": "sol:finite-difference-pdes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:finite-difference-pdes-method",
+      "prompt": "Use this method in a small case: replace derivatives by difference quotients and check consistency, stability, and convergence. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "finite-difference-pdes-method-repo-authored",
+      "solution_anchor": "sol:finite-difference-pdes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:finite-difference-pdes-boundary",
+      "prompt": "Explain why this case is outside the chapter: A consistent stencil can still diverge if the CFL condition fails.",
+      "difficulty": "medium",
+      "originality_signature": "finite-difference-pdes-boundary-repo-authored",
+      "solution_anchor": "sol:finite-difference-pdes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:finite-difference-pdes-concept",
+      "exercise_anchor": "exr:finite-difference-pdes-concept",
+      "solution": "A complete Finite Difference Pdes solution starts with grid values approximating a PDE solution. It then uses replace derivatives by difference quotients and check consistency, stability, and convergence. The check is the chapter boundary: A consistent stencil can still diverge if the CFL condition fails."
+    },
+    {
+      "anchor": "sol:finite-difference-pdes-method",
+      "exercise_anchor": "exr:finite-difference-pdes-method",
+      "solution": "A complete Finite Difference Pdes solution starts with grid values approximating a PDE solution. It then uses replace derivatives by difference quotients and check consistency, stability, and convergence. The check is the chapter boundary: A consistent stencil can still diverge if the CFL condition fails."
+    },
+    {
+      "anchor": "sol:finite-difference-pdes-boundary",
+      "exercise_anchor": "exr:finite-difference-pdes-boundary",
+      "solution": "A complete Finite Difference Pdes solution starts with grid values approximating a PDE solution. It then uses replace derivatives by difference quotients and check consistency, stability, and convergence. The check is the chapter boundary: A consistent stencil can still diverge if the CFL condition fails."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "brownian-motion",
+  "definitions": [
+    {
+      "id": "def:advanced-probability-brownian-motion",
+      "term": "Brownian Motion working object"
+    },
+    {
+      "id": "def:advanced-probability-brownian-motion-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-probability-brownian-motion-test",
+      "term": "Brownian Motion coverage test",
+      "deps": [
+        "def:advanced-probability-brownian-motion"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-probability-brownian-motion",
+    "thm:advanced-probability-brownian-motion-test"
+  ]
+}

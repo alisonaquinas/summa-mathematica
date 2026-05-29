@@ -1,0 +1,115 @@
+{
+  "book": "mathematical-logic",
+  "exports": [
+    {
+      "anchor": "def:mathematical-logic-syntax-and-semantics",
+      "chapter": "01-syntax-and-semantics",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-syntax-and-semantics-test",
+      "chapter": "01-syntax-and-semantics",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-first-order-logic",
+      "chapter": "02-first-order-logic",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-first-order-logic-test",
+      "chapter": "02-first-order-logic",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-deduction-and-soundness",
+      "chapter": "03-deduction-and-soundness",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-deduction-and-soundness-test",
+      "chapter": "03-deduction-and-soundness",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-completeness-and-compactness",
+      "chapter": "04-completeness-and-compactness",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-completeness-and-compactness-test",
+      "chapter": "04-completeness-and-compactness",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-lowenheim-skolem-and-models",
+      "chapter": "05-lowenheim-skolem-and-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-lowenheim-skolem-and-models-test",
+      "chapter": "05-lowenheim-skolem-and-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-computability-and-decidability",
+      "chapter": "06-computability-and-decidability",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-computability-and-decidability-test",
+      "chapter": "06-computability-and-decidability",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-incompleteness-orientation",
+      "chapter": "07-incompleteness-orientation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-incompleteness-orientation-test",
+      "chapter": "07-incompleteness-orientation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-model-theoretic-types",
+      "chapter": "08-model-theoretic-types",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-model-theoretic-types-test",
+      "chapter": "08-model-theoretic-types",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-modal-and-fuzzy-logic",
+      "chapter": "09-modal-and-fuzzy-logic",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-modal-and-fuzzy-logic-test",
+      "chapter": "09-modal-and-fuzzy-logic",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-logic-for-ml-boundaries",
+      "chapter": "10-logic-for-ml-boundaries",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-logic-for-ml-boundaries-test",
+      "chapter": "10-logic-for-ml-boundaries",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:mathematical-logic-mathematical-logic-synthesis",
+      "chapter": "11-mathematical-logic-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:mathematical-logic-mathematical-logic-synthesis-test",
+      "chapter": "11-mathematical-logic-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

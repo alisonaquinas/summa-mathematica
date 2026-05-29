@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:conformal-geometric-algebra-concept",
+      "prompt": "State the Conformal Geometric Algebra object in this form: vectors and multivectors equipped with a quadratic form. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "conformal-geometric-algebra-concept-repo-authored",
+      "solution_anchor": "sol:conformal-geometric-algebra-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:conformal-geometric-algebra-method",
+      "prompt": "Use this method in a small case: separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "conformal-geometric-algebra-method-repo-authored",
+      "solution_anchor": "sol:conformal-geometric-algebra-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:conformal-geometric-algebra-boundary",
+      "prompt": "Explain why this case is outside the chapter: Matrix multiplication alone does not encode the grade structure of a multivector.",
+      "difficulty": "medium",
+      "originality_signature": "conformal-geometric-algebra-boundary-repo-authored",
+      "solution_anchor": "sol:conformal-geometric-algebra-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:conformal-geometric-algebra-concept",
+      "exercise_anchor": "exr:conformal-geometric-algebra-concept",
+      "solution": "A complete Conformal Geometric Algebra solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:conformal-geometric-algebra-method",
+      "exercise_anchor": "exr:conformal-geometric-algebra-method",
+      "solution": "A complete Conformal Geometric Algebra solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:conformal-geometric-algebra-boundary",
+      "exercise_anchor": "exr:conformal-geometric-algebra-boundary",
+      "solution": "A complete Conformal Geometric Algebra solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    }
+  ]
+}

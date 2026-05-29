@@ -2,57 +2,57 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:03-lti-systems-and-convolution:1",
+      "anchor": "exr:03-lti-systems-and-convolution-1",
       "difficulty": "routine",
       "prompt": "Compute `[1,0,2]*[1,1]`.",
       "originality_signature": "03-lti-systems-and-convolution-routine-clean-room-signal-processing",
-      "solution_anchor": "sol:03-lti-systems-and-convolution:1"
+      "solution_anchor": "sol:03-lti-systems-and-convolution-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:03-lti-systems-and-convolution:2",
+      "anchor": "exr:03-lti-systems-and-convolution-2",
       "difficulty": "medium",
       "prompt": "State the causal LTI impulse-response test.",
       "originality_signature": "03-lti-systems-and-convolution-conceptual-clean-room-signal-processing",
-      "solution_anchor": "sol:03-lti-systems-and-convolution:2"
+      "solution_anchor": "sol:03-lti-systems-and-convolution-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:03-lti-systems-and-convolution:3",
+      "anchor": "exr:03-lti-systems-and-convolution-3",
       "difficulty": "medium",
       "prompt": "Derive convolution from impulse expansion.",
       "originality_signature": "03-lti-systems-and-convolution-derivation-clean-room-signal-processing",
-      "solution_anchor": "sol:03-lti-systems-and-convolution:3"
+      "solution_anchor": "sol:03-lti-systems-and-convolution-3"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:03-lti-systems-and-convolution:4",
+      "anchor": "exr:03-lti-systems-and-convolution-4",
       "difficulty": "challenge",
       "prompt": "Diagnose: every decaying impulse response is stable.",
       "originality_signature": "03-lti-systems-and-convolution-error-diagnosis-clean-room-signal-processing",
-      "solution_anchor": "sol:03-lti-systems-and-convolution:4"
+      "solution_anchor": "sol:03-lti-systems-and-convolution-4"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:03-lti-systems-and-convolution:1",
-      "exercise_anchor": "exr:03-lti-systems-and-convolution:1",
-      "solution": "`[1,1,2,2]`."
+      "anchor": "sol:03-lti-systems-and-convolution-1",
+      "exercise_anchor": "exr:03-lti-systems-and-convolution-1",
+      "solution": "`[1,1,2,2]`. The teaching check is to name the LTI Systems And Convolution object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:03-lti-systems-and-convolution:2",
-      "exercise_anchor": "exr:03-lti-systems-and-convolution:2",
-      "solution": "`h[n]=0` for all `n<0`."
+      "anchor": "sol:03-lti-systems-and-convolution-2",
+      "exercise_anchor": "exr:03-lti-systems-and-convolution-2",
+      "solution": "`h[n]=0` for all `n<0`. The teaching check is to name the LTI Systems And Convolution object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:03-lti-systems-and-convolution:3",
-      "exercise_anchor": "exr:03-lti-systems-and-convolution:3",
-      "solution": "Write `x` as shifted impulses, use linearity and time invariance."
+      "anchor": "sol:03-lti-systems-and-convolution-3",
+      "exercise_anchor": "exr:03-lti-systems-and-convolution-3",
+      "solution": "Write `x` as shifted impulses, use linearity and time invariance. The teaching check is to name the LTI Systems And Convolution object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:03-lti-systems-and-convolution:4",
-      "exercise_anchor": "exr:03-lti-systems-and-convolution:4",
-      "solution": "False. Stability needs absolute summability; harmonic decay is not enough."
+      "anchor": "sol:03-lti-systems-and-convolution-4",
+      "exercise_anchor": "exr:03-lti-systems-and-convolution-4",
+      "solution": "False. Stability needs absolute summability; harmonic decay is not enough. The teaching check is to name the LTI Systems And Convolution object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

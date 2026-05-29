@@ -1,0 +1,26 @@
+{
+  "chapter": "similarity-and-right-triangles",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-similarity-and-right-triangles",
+      "term": "Similarity And Right Triangles working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-similarity-and-right-triangles-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-similarity-and-right-triangles-test",
+      "term": "Similarity And Right Triangles coverage test",
+      "deps": [
+        "def:geometry-trigonometry-similarity-and-right-triangles"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-similarity-and-right-triangles",
+    "thm:geometry-trigonometry-similarity-and-right-triangles-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "field-extensions-review",
+  "definitions": [
+    {
+      "id": "def:galois-theory-field-extensions-review",
+      "term": "Field Extensions Review working object"
+    },
+    {
+      "id": "def:galois-theory-field-extensions-review-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-field-extensions-review-test",
+      "term": "Field Extensions Review coverage test",
+      "deps": [
+        "def:galois-theory-field-extensions-review"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-field-extensions-review",
+    "thm:galois-theory-field-extensions-review-test"
+  ]
+}

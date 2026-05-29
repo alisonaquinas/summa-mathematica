@@ -1,0 +1,26 @@
+{
+  "chapter": "algorithmic-enumeration",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-algorithmic-enumeration",
+      "term": "Algorithmic Enumeration working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-algorithmic-enumeration-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-algorithmic-enumeration-test",
+      "term": "Algorithmic Enumeration coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-algorithmic-enumeration"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-algorithmic-enumeration",
+    "thm:graph-theory-combinatorics-ii-algorithmic-enumeration-test"
+  ]
+}

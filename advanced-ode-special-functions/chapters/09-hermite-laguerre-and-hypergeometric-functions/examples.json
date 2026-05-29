@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:hermite-laguerre-and-hypergeometric-functions-routing",
+      "problem": "Route a Hermite Laguerre And Hypergeometric Functions task by naming the object and certificate.",
+      "setup": "Object: a special-function family defined by an ODE, weight, and normalization. Method: derive recurrence, orthogonality, or series coefficients from the defining equation.",
+      "steps": [
+        "Write the chapter object explicitly: a special-function family defined by an ODE, weight, and normalization.",
+        "Carry out the chapter method: derive recurrence, orthogonality, or series coefficients from the defining equation.",
+        "Compare against the boundary case: Using the wrong weight invalidates the orthogonality calculation."
+      ],
+      "answer": "Legendre polynomials solve ((1-x^2)y')'+l(l+1)y=0 and are orthogonal on [-1,1] with weight 1.",
+      "check": "Using the wrong weight invalidates the orthogonality calculation."
+    },
+    {
+      "id": "ex:hermite-laguerre-and-hypergeometric-functions-calculation",
+      "problem": "Compute or prove the core Hermite Laguerre And Hypergeometric Functions certificate on a small case.",
+      "setup": "Legendre polynomials solve ((1-x^2)y')'+l(l+1)y=0 and are orthogonal on [-1,1] with weight 1.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses derive recurrence, orthogonality, or series coefficients from the defining equation.",
+      "check": "The boundary check is: Using the wrong weight invalidates the orthogonality calculation."
+    }
+  ]
+}

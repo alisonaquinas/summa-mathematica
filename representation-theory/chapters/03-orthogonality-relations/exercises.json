@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:orthogonality-relations-concept",
+      "prompt": "State the Orthogonality Relations object in this form: group actions by linear maps and their characters. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "orthogonality-relations-concept-repo-authored",
+      "solution_anchor": "sol:orthogonality-relations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:orthogonality-relations-method",
+      "prompt": "Use this method in a small case: compute traces, decompose by irreducibles, and use orthogonality or induction formulas. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "orthogonality-relations-method-repo-authored",
+      "solution_anchor": "sol:orthogonality-relations-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:orthogonality-relations-boundary",
+      "prompt": "Explain why this case is outside the chapter: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity.",
+      "difficulty": "medium",
+      "originality_signature": "orthogonality-relations-boundary-repo-authored",
+      "solution_anchor": "sol:orthogonality-relations-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:orthogonality-relations-concept",
+      "exercise_anchor": "exr:orthogonality-relations-concept",
+      "solution": "A complete Orthogonality Relations solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:orthogonality-relations-method",
+      "exercise_anchor": "exr:orthogonality-relations-method",
+      "solution": "A complete Orthogonality Relations solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:orthogonality-relations-boundary",
+      "exercise_anchor": "exr:orthogonality-relations-boundary",
+      "solution": "A complete Orthogonality Relations solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    }
+  ]
+}

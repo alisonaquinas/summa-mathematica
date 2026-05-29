@@ -1,0 +1,26 @@
+{
+  "chapter": "bayesian-games",
+  "definitions": [
+    {
+      "id": "def:game-theory-bayesian-games",
+      "term": "Bayesian Games working object"
+    },
+    {
+      "id": "def:game-theory-bayesian-games-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-bayesian-games-test",
+      "term": "Bayesian Games coverage test",
+      "deps": [
+        "def:game-theory-bayesian-games"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-bayesian-games",
+    "thm:game-theory-bayesian-games-test"
+  ]
+}

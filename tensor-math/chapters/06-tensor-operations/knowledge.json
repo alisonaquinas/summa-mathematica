@@ -1,0 +1,26 @@
+{
+  "chapter": "tensor-operations",
+  "definitions": [
+    {
+      "id": "def:tensor-math-tensor-operations",
+      "term": "Tensor Operations working object"
+    },
+    {
+      "id": "def:tensor-math-tensor-operations-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-tensor-operations-test",
+      "term": "Tensor Operations coverage test",
+      "deps": [
+        "def:tensor-math-tensor-operations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-tensor-operations",
+    "thm:tensor-math-tensor-operations-test"
+  ]
+}

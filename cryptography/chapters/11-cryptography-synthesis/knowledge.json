@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-cryptography-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-11-cryptography-synthesis-qa-2",
+      "term": "Cryptography Synthesis QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-cryptography-synthesis",
-    "thm:cryptography-cryptography-synthesis"
+    "thm:cryptography-cryptography-synthesis",
+    "def:cryptography-11-cryptography-synthesis-qa-2"
   ]
 }

@@ -15,57 +15,57 @@
     {
       "id": "01-security-definitions",
       "title": "Security Definitions",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "02-randomness-and-secret-key-encryption",
       "title": "Randomness And Secret Key Encryption",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "03-block-ciphers-and-modes",
       "title": "Block Ciphers And Modes",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "04-hashes-and-macs",
       "title": "Hashes And MACs",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "05-authenticated-encryption",
       "title": "Authenticated Encryption",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "06-number-theoretic-assumptions",
       "title": "Number Theoretic Assumptions",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "07-public-key-encryption",
       "title": "Public Key Encryption",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "08-digital-signatures",
       "title": "Digital Signatures",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "09-protocol-hygiene",
       "title": "Protocol Hygiene",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "10-post-quantum-and-zero-knowledge-preview",
       "title": "Post Quantum And Zero Knowledge Preview",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "11-cryptography-synthesis",
       "title": "Cryptography Synthesis",
-      "status": "drafted"
+      "status": "tested"
     }
   ],
   "originality": {
@@ -74,5 +74,6 @@
   },
   "exports": [
     "book:cryptography"
-  ]
+  ],
+  "replacement_value": "Cryptography now provides tested clean-room Summa coverage with source-backed chapters, examples, exercises, knowledge anchors, and audit-ready metadata."
 }

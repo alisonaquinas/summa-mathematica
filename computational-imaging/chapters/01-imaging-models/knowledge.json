@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-imaging-models",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-01-imaging-models-qa-2",
+      "term": "Imaging Models QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-imaging-models",
-    "thm:computational-imaging-imaging-models"
+    "thm:computational-imaging-imaging-models",
+    "def:computational-imaging-01-imaging-models-qa-2"
   ]
 }

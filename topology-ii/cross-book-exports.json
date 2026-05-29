@@ -1,0 +1,95 @@
+{
+  "book": "topology-ii",
+  "exports": [
+    {
+      "anchor": "def:topology-ii-simplicial-and-singular-homology",
+      "chapter": "01-simplicial-and-singular-homology",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-ii-simplicial-and-singular-homology-test",
+      "chapter": "01-simplicial-and-singular-homology",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-ii-exact-sequences-in-homology",
+      "chapter": "02-exact-sequences-in-homology",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-ii-exact-sequences-in-homology-test",
+      "chapter": "02-exact-sequences-in-homology",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-ii-cohomology-and-cup-products",
+      "chapter": "03-cohomology-and-cup-products",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-ii-cohomology-and-cup-products-test",
+      "chapter": "03-cohomology-and-cup-products",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-ii-poincare-duality",
+      "chapter": "04-poincare-duality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-ii-poincare-duality-test",
+      "chapter": "04-poincare-duality",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-ii-higher-homotopy-groups",
+      "chapter": "05-higher-homotopy-groups",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-ii-higher-homotopy-groups-test",
+      "chapter": "05-higher-homotopy-groups",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-ii-hurewicz-and-whitehead",
+      "chapter": "06-hurewicz-and-whitehead",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-ii-hurewicz-and-whitehead-test",
+      "chapter": "06-hurewicz-and-whitehead",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-ii-surface-classification",
+      "chapter": "07-surface-classification",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-ii-surface-classification-test",
+      "chapter": "07-surface-classification",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-ii-knot-invariants",
+      "chapter": "08-knot-invariants",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-ii-knot-invariants-test",
+      "chapter": "08-knot-invariants",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:topology-ii-topology-ii-synthesis",
+      "chapter": "09-topology-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:topology-ii-topology-ii-synthesis-test",
+      "chapter": "09-topology-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

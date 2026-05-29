@@ -1,0 +1,26 @@
+{
+  "chapter": "text-classification",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-text-classification",
+      "term": "Text Classification working object"
+    },
+    {
+      "id": "def:natural-language-processing-text-classification-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-text-classification-test",
+      "term": "Text Classification coverage test",
+      "deps": [
+        "def:natural-language-processing-text-classification"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-text-classification",
+    "thm:natural-language-processing-text-classification-test"
+  ]
+}

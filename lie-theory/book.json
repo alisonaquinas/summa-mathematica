@@ -15,62 +15,62 @@
     {
       "id": "01-matrix-lie-groups",
       "title": "Matrix Lie Groups",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "02-exponential-map-and-bch",
       "title": "Exponential Map And BCH",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "03-lie-algebras",
       "title": "Lie Algebras",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "04-solvable-nilpotent-semisimple",
       "title": "Solvable Nilpotent Semisimple",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "05-representations",
       "title": "Representations",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "06-sl2-and-highest-weights",
       "title": "SL2 And Highest Weights",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "07-root-systems",
       "title": "Root Systems",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "08-dynkin-classification",
       "title": "Dynkin Classification",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "09-compact-lie-groups",
       "title": "Compact Lie Groups",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "10-characters-and-weyl-formulas",
       "title": "Characters And Weyl Formulas",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "11-noncompact-and-advanced-routes",
       "title": "Noncompact And Advanced Routes",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "12-lie-theory-synthesis",
       "title": "Lie Theory Synthesis",
-      "status": "drafted"
+      "status": "tested"
     }
   ],
   "originality": {
@@ -79,5 +79,6 @@
   },
   "exports": [
     "book:lie-theory"
-  ]
+  ],
+  "replacement_value": "Lie Theory now provides tested clean-room Summa coverage with source-backed chapters, examples, exercises, knowledge anchors, and audit-ready metadata."
 }

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:mathematical-logic-synthesis-concept",
+      "prompt": "State the Mathematical Logic Synthesis object in this form: a capstone problem combining at least two named tools from Mathematical Logic. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "mathematical-logic-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:mathematical-logic-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:mathematical-logic-synthesis-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "mathematical-logic-synthesis-method-repo-authored",
+      "solution_anchor": "sol:mathematical-logic-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:mathematical-logic-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "mathematical-logic-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:mathematical-logic-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:mathematical-logic-synthesis-concept",
+      "exercise_anchor": "exr:mathematical-logic-synthesis-concept",
+      "solution": "A complete Mathematical Logic Synthesis solution starts with a capstone problem combining at least two named tools from Mathematical Logic. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:mathematical-logic-synthesis-method",
+      "exercise_anchor": "exr:mathematical-logic-synthesis-method",
+      "solution": "A complete Mathematical Logic Synthesis solution starts with a capstone problem combining at least two named tools from Mathematical Logic. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:mathematical-logic-synthesis-boundary",
+      "exercise_anchor": "exr:mathematical-logic-synthesis-boundary",
+      "solution": "A complete Mathematical Logic Synthesis solution starts with a capstone problem combining at least two named tools from Mathematical Logic. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

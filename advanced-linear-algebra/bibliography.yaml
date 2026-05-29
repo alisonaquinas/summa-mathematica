@@ -1,0 +1,12 @@
+advanced-linear-algebra-repo-derived:
+  title: Advanced Linear Algebra Repo-Derived Source Coverage Notes
+  author: math-student-skills maintainers
+  year: 2026
+  url: https://example.test/math-student-skills/advanced-linear-algebra-repo-derived
+  manifest: source-pdf-manifest
+  key: advanced-linear-algebra-repo-derived
+  source_role: conceptual-spine
+  rights_class: repo-derived
+  license: repository-owned
+  access_date: '2026-05-29'
+  note: Repository-owned clean-room remediation notes derived from local audit findings.

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:cohomology-and-cup-products-concept",
+      "prompt": "State the Cohomology And Cup Products object in this form: cochains with coboundary and a cup product. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "cohomology-and-cup-products-concept-repo-authored",
+      "solution_anchor": "sol:cohomology-and-cup-products-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cohomology-and-cup-products-method",
+      "prompt": "Use this method in a small case: compute cohomology classes and then multiply representatives. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "cohomology-and-cup-products-method-repo-authored",
+      "solution_anchor": "sol:cohomology-and-cup-products-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cohomology-and-cup-products-boundary",
+      "prompt": "Explain why this case is outside the chapter: The cup product is defined on cochains but only descends after respecting coboundaries.",
+      "difficulty": "medium",
+      "originality_signature": "cohomology-and-cup-products-boundary-repo-authored",
+      "solution_anchor": "sol:cohomology-and-cup-products-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:cohomology-and-cup-products-concept",
+      "exercise_anchor": "exr:cohomology-and-cup-products-concept",
+      "solution": "A complete Cohomology And Cup Products solution starts with cochains with coboundary and a cup product. It then uses compute cohomology classes and then multiply representatives. The check is the chapter boundary: The cup product is defined on cochains but only descends after respecting coboundaries."
+    },
+    {
+      "anchor": "sol:cohomology-and-cup-products-method",
+      "exercise_anchor": "exr:cohomology-and-cup-products-method",
+      "solution": "A complete Cohomology And Cup Products solution starts with cochains with coboundary and a cup product. It then uses compute cohomology classes and then multiply representatives. The check is the chapter boundary: The cup product is defined on cochains but only descends after respecting coboundaries."
+    },
+    {
+      "anchor": "sol:cohomology-and-cup-products-boundary",
+      "exercise_anchor": "exr:cohomology-and-cup-products-boundary",
+      "solution": "A complete Cohomology And Cup Products solution starts with cochains with coboundary and a cup product. It then uses compute cohomology classes and then multiply representatives. The check is the chapter boundary: The cup product is defined on cochains but only descends after respecting coboundaries."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "auctions-and-mechanism-design",
+  "definitions": [
+    {
+      "id": "def:game-theory-auctions-and-mechanism-design",
+      "term": "Auctions And Mechanism Design working object"
+    },
+    {
+      "id": "def:game-theory-auctions-and-mechanism-design-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-auctions-and-mechanism-design-test",
+      "term": "Auctions And Mechanism Design coverage test",
+      "deps": [
+        "def:game-theory-auctions-and-mechanism-design"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-auctions-and-mechanism-design",
+    "thm:game-theory-auctions-and-mechanism-design-test"
+  ]
+}

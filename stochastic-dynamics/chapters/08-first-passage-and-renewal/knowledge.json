@@ -1,0 +1,26 @@
+{
+  "chapter": "first-passage-and-renewal",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-first-passage-and-renewal",
+      "term": "First Passage And Renewal working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-first-passage-and-renewal-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-first-passage-and-renewal-test",
+      "term": "First Passage And Renewal coverage test",
+      "deps": [
+        "def:stochastic-dynamics-first-passage-and-renewal"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-first-passage-and-renewal",
+    "thm:stochastic-dynamics-first-passage-and-renewal-test"
+  ]
+}

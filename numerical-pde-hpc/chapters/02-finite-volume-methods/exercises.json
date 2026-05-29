@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:finite-volume-methods-concept",
+      "prompt": "State the Finite Volume Methods object in this form: cell averages satisfying a discrete conservation law. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "finite-volume-methods-concept-repo-authored",
+      "solution_anchor": "sol:finite-volume-methods-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:finite-volume-methods-method",
+      "prompt": "Use this method in a small case: integrate over cells and balance numerical fluxes through faces. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "finite-volume-methods-method-repo-authored",
+      "solution_anchor": "sol:finite-volume-methods-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:finite-volume-methods-boundary",
+      "prompt": "Explain why this case is outside the chapter: A pointwise finite-difference update may not conserve total mass.",
+      "difficulty": "medium",
+      "originality_signature": "finite-volume-methods-boundary-repo-authored",
+      "solution_anchor": "sol:finite-volume-methods-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:finite-volume-methods-concept",
+      "exercise_anchor": "exr:finite-volume-methods-concept",
+      "solution": "A complete Finite Volume Methods solution starts with cell averages satisfying a discrete conservation law. It then uses integrate over cells and balance numerical fluxes through faces. The check is the chapter boundary: A pointwise finite-difference update may not conserve total mass."
+    },
+    {
+      "anchor": "sol:finite-volume-methods-method",
+      "exercise_anchor": "exr:finite-volume-methods-method",
+      "solution": "A complete Finite Volume Methods solution starts with cell averages satisfying a discrete conservation law. It then uses integrate over cells and balance numerical fluxes through faces. The check is the chapter boundary: A pointwise finite-difference update may not conserve total mass."
+    },
+    {
+      "anchor": "sol:finite-volume-methods-boundary",
+      "exercise_anchor": "exr:finite-volume-methods-boundary",
+      "solution": "A complete Finite Volume Methods solution starts with cell averages satisfying a discrete conservation law. It then uses integrate over cells and balance numerical fluxes through faces. The check is the chapter boundary: A pointwise finite-difference update may not conserve total mass."
+    }
+  ]
+}

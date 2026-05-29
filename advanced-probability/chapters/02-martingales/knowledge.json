@@ -1,0 +1,26 @@
+{
+  "chapter": "martingales",
+  "definitions": [
+    {
+      "id": "def:advanced-probability-martingales",
+      "term": "Martingales working object"
+    },
+    {
+      "id": "def:advanced-probability-martingales-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-probability-martingales-test",
+      "term": "Martingales coverage test",
+      "deps": [
+        "def:advanced-probability-martingales"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-probability-martingales",
+    "thm:advanced-probability-martingales-test"
+  ]
+}

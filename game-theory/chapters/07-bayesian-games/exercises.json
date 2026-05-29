@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:bayesian-games-concept",
+      "prompt": "State the Bayesian Games object in this form: strategic interaction with information, timing, coalitions, or incentives. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "bayesian-games-concept-repo-authored",
+      "solution_anchor": "sol:bayesian-games-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bayesian-games-method",
+      "prompt": "Use this method in a small case: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "bayesian-games-method-repo-authored",
+      "solution_anchor": "sol:bayesian-games-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bayesian-games-boundary",
+      "prompt": "Explain why this case is outside the chapter: Truthfulness in a second-price auction does not transfer to a first-price auction.",
+      "difficulty": "medium",
+      "originality_signature": "bayesian-games-boundary-repo-authored",
+      "solution_anchor": "sol:bayesian-games-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:bayesian-games-concept",
+      "exercise_anchor": "exr:bayesian-games-concept",
+      "solution": "A complete Bayesian Games solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    },
+    {
+      "anchor": "sol:bayesian-games-method",
+      "exercise_anchor": "exr:bayesian-games-method",
+      "solution": "A complete Bayesian Games solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    },
+    {
+      "anchor": "sol:bayesian-games-boundary",
+      "exercise_anchor": "exr:bayesian-games-boundary",
+      "solution": "A complete Bayesian Games solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    }
+  ]
+}

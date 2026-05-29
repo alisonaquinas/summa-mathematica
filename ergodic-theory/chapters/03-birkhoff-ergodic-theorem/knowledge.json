@@ -1,0 +1,26 @@
+{
+  "chapter": "birkhoff-ergodic-theorem",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-birkhoff-ergodic-theorem",
+      "term": "Birkhoff Ergodic Theorem working object"
+    },
+    {
+      "id": "def:ergodic-theory-birkhoff-ergodic-theorem-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-birkhoff-ergodic-theorem-test",
+      "term": "Birkhoff Ergodic Theorem coverage test",
+      "deps": [
+        "def:ergodic-theory-birkhoff-ergodic-theorem"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-birkhoff-ergodic-theorem",
+    "thm:ergodic-theory-birkhoff-ergodic-theorem-test"
+  ]
+}

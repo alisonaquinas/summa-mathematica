@@ -1,0 +1,26 @@
+{
+  "chapter": "hodge-theory-and-gaga",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-ii-hodge-theory-and-gaga",
+      "term": "Hodge Theory And Gaga working object"
+    },
+    {
+      "id": "def:algebraic-geometry-ii-hodge-theory-and-gaga-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-ii-hodge-theory-and-gaga-test",
+      "term": "Hodge Theory And Gaga coverage test",
+      "deps": [
+        "def:algebraic-geometry-ii-hodge-theory-and-gaga"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-ii-hodge-theory-and-gaga",
+    "thm:algebraic-geometry-ii-hodge-theory-and-gaga-test"
+  ]
+}

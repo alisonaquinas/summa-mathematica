@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:picard-theorems-routing",
+      "problem": "Route a Picard Theorems task by naming the object and certificate.",
+      "setup": "Object: holomorphic functions near essential singularities or entire non-polynomial maps. Method: use omitted-value restrictions to distinguish removable, pole, and essential behavior.",
+      "steps": [
+        "Write the chapter object explicitly: holomorphic functions near essential singularities or entire non-polynomial maps.",
+        "Carry out the chapter method: use omitted-value restrictions to distinguish removable, pole, and essential behavior.",
+        "Compare against the boundary case: A pole tends to infinity and is not governed by the same value-distribution conclusion."
+      ],
+      "answer": "Near an essential singularity, Picard-type behavior says values are assumed with at most exceptional omissions.",
+      "check": "A pole tends to infinity and is not governed by the same value-distribution conclusion."
+    },
+    {
+      "id": "ex:picard-theorems-calculation",
+      "problem": "Compute or prove the core Picard Theorems certificate on a small case.",
+      "setup": "Near an essential singularity, Picard-type behavior says values are assumed with at most exceptional omissions.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses use omitted-value restrictions to distinguish removable, pole, and essential behavior.",
+      "check": "The boundary check is: A pole tends to infinity and is not governed by the same value-distribution conclusion."
+    }
+  ]
+}

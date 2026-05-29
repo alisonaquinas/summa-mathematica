@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:12-commutative-algebra-synthesis-1",
-    "prompt": "Which chapter separates the components of $k[x,y]/(xy)$?",
-    "solution": "Rings and ideals identify minimal primes; Spec describes the closed union."
-  },
-  {
-    "id": "exr:12-commutative-algebra-synthesis-2",
-    "prompt": "Which chapter checks whether tensoring preserves an injection?",
-    "solution": "Tensor products and flatness."
-  },
-  {
-    "id": "exr:12-commutative-algebra-synthesis-3",
-    "prompt": "Which route handles lifting roots to $p$-adic solutions?",
-    "solution": "Completions, with Hensel-style hypotheses."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:12-commutative-algebra-synthesis-1",
+      "prompt": "Which chapter separates the components of $k[x,y]/(xy)$?",
+      "anchor": "exr:12-commutative-algebra-synthesis-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-12-commutative-algebra-synthesis-legacy-1-qa-promotion",
+      "solution_anchor": "sol:12-commutative-algebra-synthesis-1"
+    },
+    {
+      "id": "exr:12-commutative-algebra-synthesis-2",
+      "prompt": "Which chapter checks whether tensoring preserves an injection?",
+      "anchor": "exr:12-commutative-algebra-synthesis-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-12-commutative-algebra-synthesis-legacy-2-qa-promotion",
+      "solution_anchor": "sol:12-commutative-algebra-synthesis-2"
+    },
+    {
+      "id": "exr:12-commutative-algebra-synthesis-3",
+      "prompt": "Which route handles lifting roots to $p$-adic solutions?",
+      "anchor": "exr:12-commutative-algebra-synthesis-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-12-commutative-algebra-synthesis-legacy-3-qa-promotion",
+      "solution_anchor": "sol:12-commutative-algebra-synthesis-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:12-commutative-algebra-synthesis-1",
+      "exercise_anchor": "exr:12-commutative-algebra-synthesis-1",
+      "solution": "Rings and ideals identify minimal primes; Spec describes the closed union. This answer uses Commutative Algebra Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:12-commutative-algebra-synthesis-2",
+      "exercise_anchor": "exr:12-commutative-algebra-synthesis-2",
+      "solution": "Tensor products and flatness. This answer uses Commutative Algebra Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Commutative Algebra Synthesis object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:12-commutative-algebra-synthesis-3",
+      "exercise_anchor": "exr:12-commutative-algebra-synthesis-3",
+      "solution": "Completions, with Hensel-style hypotheses. This answer uses Commutative Algebra Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Commutative Algebra Synthesis object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

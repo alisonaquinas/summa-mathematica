@@ -1,0 +1,26 @@
+{
+  "chapter": "lowenheim-skolem-and-models",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-lowenheim-skolem-and-models",
+      "term": "Lowenheim Skolem And Models working object"
+    },
+    {
+      "id": "def:mathematical-logic-lowenheim-skolem-and-models-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-lowenheim-skolem-and-models-test",
+      "term": "Lowenheim Skolem And Models coverage test",
+      "deps": [
+        "def:mathematical-logic-lowenheim-skolem-and-models"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-lowenheim-skolem-and-models",
+    "thm:mathematical-logic-lowenheim-skolem-and-models-test"
+  ]
+}

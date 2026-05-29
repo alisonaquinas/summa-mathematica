@@ -1,0 +1,26 @@
+{
+  "chapter": "random-number-generation",
+  "definitions": [
+    {
+      "id": "def:seminumerical-algorithms-random-number-generation",
+      "term": "Random Number Generation working object"
+    },
+    {
+      "id": "def:seminumerical-algorithms-random-number-generation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:seminumerical-algorithms-random-number-generation-test",
+      "term": "Random Number Generation coverage test",
+      "deps": [
+        "def:seminumerical-algorithms-random-number-generation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:seminumerical-algorithms-random-number-generation",
+    "thm:seminumerical-algorithms-random-number-generation-test"
+  ]
+}

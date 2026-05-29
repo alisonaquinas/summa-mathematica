@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:martingales-routing",
+      "problem": "Route a Martingales task by naming the object and certificate.",
+      "setup": "Object: adapted processes with E[M_{n+1}|F_n]=M_n. Method: condition on present information and verify integrability before using stopping.",
+      "steps": [
+        "Write the chapter object explicitly: adapted processes with E[M_{n+1}|F_n]=M_n.",
+        "Carry out the chapter method: condition on present information and verify integrability before using stopping.",
+        "Compare against the boundary case: Optional stopping can fail without boundedness or integrability hypotheses."
+      ],
+      "answer": "For fair coin increments X_i, M_n=sum_{i=1}^n X_i is a martingale because the next increment has conditional mean zero.",
+      "check": "Optional stopping can fail without boundedness or integrability hypotheses."
+    },
+    {
+      "id": "ex:martingales-calculation",
+      "problem": "Compute or prove the core Martingales certificate on a small case.",
+      "setup": "For fair coin increments X_i, M_n=sum_{i=1}^n X_i is a martingale because the next increment has conditional mean zero.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses condition on present information and verify integrability before using stopping.",
+      "check": "The boundary check is: Optional stopping can fail without boundedness or integrability hypotheses."
+    }
+  ]
+}

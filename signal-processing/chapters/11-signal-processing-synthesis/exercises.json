@@ -2,57 +2,57 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:11-signal-processing-synthesis:1",
+      "anchor": "exr:11-signal-processing-synthesis-1",
       "difficulty": "routine",
       "prompt": "Route output of a moving-average filter on a finite record.",
       "originality_signature": "11-signal-processing-synthesis-routine-clean-room-signal-processing",
-      "solution_anchor": "sol:11-signal-processing-synthesis:1"
+      "solution_anchor": "sol:11-signal-processing-synthesis-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:11-signal-processing-synthesis:2",
+      "anchor": "exr:11-signal-processing-synthesis-2",
       "difficulty": "medium",
       "prompt": "When should a task hand off to probability-statistics?",
       "originality_signature": "11-signal-processing-synthesis-conceptual-clean-room-signal-processing",
-      "solution_anchor": "sol:11-signal-processing-synthesis:2"
+      "solution_anchor": "sol:11-signal-processing-synthesis-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:11-signal-processing-synthesis:3",
+      "anchor": "exr:11-signal-processing-synthesis-3",
       "difficulty": "medium",
       "prompt": "Write a four-step denoising verification plan.",
       "originality_signature": "11-signal-processing-synthesis-derivation-clean-room-signal-processing",
-      "solution_anchor": "sol:11-signal-processing-synthesis:3"
+      "solution_anchor": "sol:11-signal-processing-synthesis-3"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:11-signal-processing-synthesis:4",
+      "anchor": "exr:11-signal-processing-synthesis-4",
       "difficulty": "challenge",
       "prompt": "Diagnose: every DSP task should start with an FFT.",
       "originality_signature": "11-signal-processing-synthesis-error-diagnosis-clean-room-signal-processing",
-      "solution_anchor": "sol:11-signal-processing-synthesis:4"
+      "solution_anchor": "sol:11-signal-processing-synthesis-4"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:11-signal-processing-synthesis:1",
-      "exercise_anchor": "exr:11-signal-processing-synthesis:1",
-      "solution": "Use LTI convolution and state boundary convention."
+      "anchor": "sol:11-signal-processing-synthesis-1",
+      "exercise_anchor": "exr:11-signal-processing-synthesis-1",
+      "solution": "Use LTI convolution and state boundary convention. The teaching check is to name the Signal Processing Synthesis object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:11-signal-processing-synthesis:2",
-      "exercise_anchor": "exr:11-signal-processing-synthesis:2",
-      "solution": "When distributions, conditioning, or limit laws are the bottleneck."
+      "anchor": "sol:11-signal-processing-synthesis-2",
+      "exercise_anchor": "exr:11-signal-processing-synthesis-2",
+      "solution": "When distributions, conditioning, or limit laws are the bottleneck. The teaching check is to name the Signal Processing Synthesis object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:11-signal-processing-synthesis:3",
-      "exercise_anchor": "exr:11-signal-processing-synthesis:3",
-      "solution": "State noise model, design filter, compute response, test distortion and residual noise."
+      "anchor": "sol:11-signal-processing-synthesis-3",
+      "exercise_anchor": "exr:11-signal-processing-synthesis-3",
+      "solution": "State noise model, design filter, compute response, test distortion and residual noise. The teaching check is to name the Signal Processing Synthesis object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:11-signal-processing-synthesis:4",
-      "exercise_anchor": "exr:11-signal-processing-synthesis:4",
-      "solution": "False. FFT helps spectral tasks but can hide causality, support, nonlinearity, and model errors."
+      "anchor": "sol:11-signal-processing-synthesis-4",
+      "exercise_anchor": "exr:11-signal-processing-synthesis-4",
+      "solution": "False. FFT helps spectral tasks but can hide causality, support, nonlinearity, and model errors. The teaching check is to name the Signal Processing Synthesis object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

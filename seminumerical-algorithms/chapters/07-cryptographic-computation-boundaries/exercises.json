@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:cryptographic-computation-boundaries-concept",
+      "prompt": "State the Cryptographic Computation Boundaries object in this form: a numerical representation, recurrence, arithmetic algorithm, or statistical test. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "cryptographic-computation-boundaries-concept-repo-authored",
+      "solution_anchor": "sol:cryptographic-computation-boundaries-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cryptographic-computation-boundaries-method",
+      "prompt": "Use this method in a small case: state the recurrence or operation count, then test period, error, or residue behavior. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "cryptographic-computation-boundaries-method-repo-authored",
+      "solution_anchor": "sol:cryptographic-computation-boundaries-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cryptographic-computation-boundaries-boundary",
+      "prompt": "Explain why this case is outside the chapter: A sequence that looks irregular in ten samples may still have a short period.",
+      "difficulty": "medium",
+      "originality_signature": "cryptographic-computation-boundaries-boundary-repo-authored",
+      "solution_anchor": "sol:cryptographic-computation-boundaries-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:cryptographic-computation-boundaries-concept",
+      "exercise_anchor": "exr:cryptographic-computation-boundaries-concept",
+      "solution": "A complete Cryptographic Computation Boundaries solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    },
+    {
+      "anchor": "sol:cryptographic-computation-boundaries-method",
+      "exercise_anchor": "exr:cryptographic-computation-boundaries-method",
+      "solution": "A complete Cryptographic Computation Boundaries solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    },
+    {
+      "anchor": "sol:cryptographic-computation-boundaries-boundary",
+      "exercise_anchor": "exr:cryptographic-computation-boundaries-boundary",
+      "solution": "A complete Cryptographic Computation Boundaries solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    }
+  ]
+}

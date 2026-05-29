@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:contextual-bandits-concept",
+      "prompt": "State the Contextual Bandits object in this form: contexts x_t, actions a_t, rewards r_t, and a policy class mapping contexts to actions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "contextual-bandits-concept-repo-authored",
+      "solution_anchor": "sol:contextual-bandits-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:contextual-bandits-method",
+      "prompt": "Use this method in a small case: estimate reward for each action conditional on context and choose exploration through confidence or posterior uncertainty. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "contextual-bandits-method-repo-authored",
+      "solution_anchor": "sol:contextual-bandits-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:contextual-bandits-boundary",
+      "prompt": "Explain why this case is outside the chapter: Plain UCB without context ignores which user or state produced the reward.",
+      "difficulty": "medium",
+      "originality_signature": "contextual-bandits-boundary-repo-authored",
+      "solution_anchor": "sol:contextual-bandits-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:contextual-bandits-concept",
+      "exercise_anchor": "exr:contextual-bandits-concept",
+      "solution": "A complete Contextual Bandits solution starts with contexts x_t, actions a_t, rewards r_t, and a policy class mapping contexts to actions. It then uses estimate reward for each action conditional on context and choose exploration through confidence or posterior uncertainty. The check is the chapter boundary: Plain UCB without context ignores which user or state produced the reward."
+    },
+    {
+      "anchor": "sol:contextual-bandits-method",
+      "exercise_anchor": "exr:contextual-bandits-method",
+      "solution": "A complete Contextual Bandits solution starts with contexts x_t, actions a_t, rewards r_t, and a policy class mapping contexts to actions. It then uses estimate reward for each action conditional on context and choose exploration through confidence or posterior uncertainty. The check is the chapter boundary: Plain UCB without context ignores which user or state produced the reward."
+    },
+    {
+      "anchor": "sol:contextual-bandits-boundary",
+      "exercise_anchor": "exr:contextual-bandits-boundary",
+      "solution": "A complete Contextual Bandits solution starts with contexts x_t, actions a_t, rewards r_t, and a policy class mapping contexts to actions. It then uses estimate reward for each action conditional on context and choose exploration through confidence or posterior uncertainty. The check is the chapter boundary: Plain UCB without context ignores which user or state produced the reward."
+    }
+  ]
+}

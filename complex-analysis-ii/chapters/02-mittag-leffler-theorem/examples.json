@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:mittag-leffler-theorem-routing",
+      "problem": "Route a Mittag Leffler Theorem task by naming the object and certificate.",
+      "setup": "Object: meromorphic functions with prescribed principal parts. Method: subtract local principal parts and add convergence corrections.",
+      "steps": [
+        "Write the chapter object explicitly: meromorphic functions with prescribed principal parts.",
+        "Carry out the chapter method: subtract local principal parts and add convergence corrections.",
+        "Compare against the boundary case: Specifying residues without convergence control does not define a global meromorphic function."
+      ],
+      "answer": "A function with simple poles of residue 1 at integers is built by summing corrected principal parts.",
+      "check": "Specifying residues without convergence control does not define a global meromorphic function."
+    },
+    {
+      "id": "ex:mittag-leffler-theorem-calculation",
+      "problem": "Compute or prove the core Mittag Leffler Theorem certificate on a small case.",
+      "setup": "A function with simple poles of residue 1 at integers is built by summing corrected principal parts.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses subtract local principal parts and add convergence corrections.",
+      "check": "The boundary check is: Specifying residues without convergence control does not define a global meromorphic function."
+    }
+  ]
+}

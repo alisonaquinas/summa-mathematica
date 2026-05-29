@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:distributed-training-concept",
+      "prompt": "State the Distributed Training object in this form: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "distributed-training-concept-repo-authored",
+      "solution_anchor": "sol:distributed-training-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:distributed-training-method",
+      "prompt": "Use this method in a small case: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "distributed-training-method-repo-authored",
+      "solution_anchor": "sol:distributed-training-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:distributed-training-boundary",
+      "prompt": "Explain why this case is outside the chapter: A notebook accuracy score is not a deployable ML system.",
+      "difficulty": "medium",
+      "originality_signature": "distributed-training-boundary-repo-authored",
+      "solution_anchor": "sol:distributed-training-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:distributed-training-concept",
+      "exercise_anchor": "exr:distributed-training-concept",
+      "solution": "A complete Distributed Training solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    },
+    {
+      "anchor": "sol:distributed-training-method",
+      "exercise_anchor": "exr:distributed-training-method",
+      "solution": "A complete Distributed Training solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    },
+    {
+      "anchor": "sol:distributed-training-boundary",
+      "exercise_anchor": "exr:distributed-training-boundary",
+      "solution": "A complete Distributed Training solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    }
+  ]
+}

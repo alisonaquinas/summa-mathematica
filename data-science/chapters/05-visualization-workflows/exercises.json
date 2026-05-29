@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:visualization-workflows-concept",
+      "prompt": "State the Visualization Workflows object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "visualization-workflows-concept-repo-authored",
+      "solution_anchor": "sol:visualization-workflows-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:visualization-workflows-method",
+      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "visualization-workflows-method-repo-authored",
+      "solution_anchor": "sol:visualization-workflows-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:visualization-workflows-boundary",
+      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "difficulty": "medium",
+      "originality_signature": "visualization-workflows-boundary-repo-authored",
+      "solution_anchor": "sol:visualization-workflows-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:visualization-workflows-concept",
+      "exercise_anchor": "exr:visualization-workflows-concept",
+      "solution": "A complete Visualization Workflows solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:visualization-workflows-method",
+      "exercise_anchor": "exr:visualization-workflows-method",
+      "solution": "A complete Visualization Workflows solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:visualization-workflows-boundary",
+      "exercise_anchor": "exr:visualization-workflows-boundary",
+      "solution": "A complete Visualization Workflows solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    }
+  ]
+}

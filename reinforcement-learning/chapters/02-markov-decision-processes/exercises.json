@@ -5,24 +5,41 @@
       "anchor": "exr:reinforcement-learning-markov-decision-processes-kernel",
       "difficulty": "routine",
       "originality_signature": "check-transition-kernel-row-validity",
-      "solution_anchor": "sol:reinforcement-learning-markov-decision-processes-kernel"
+      "solution_anchor": "sol:reinforcement-learning-markov-decision-processes-kernel",
+      "prompt": "Use Markov Decision Processes to compute or explain a concrete case, name the state/object and hypotheses, and identify one boundary case."
     },
     {
       "type": "modeling",
       "anchor": "exr:reinforcement-learning-markov-decision-processes-state",
       "difficulty": "medium",
       "originality_signature": "diagnose-hidden-variable-markov-assumption-failure",
-      "solution_anchor": "sol:reinforcement-learning-markov-decision-processes-state"
+      "solution_anchor": "sol:reinforcement-learning-markov-decision-processes-state",
+      "prompt": "Use Markov Decision Processes to compute or explain a concrete case, name the state/object and hypotheses, and identify one boundary case."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:reinforcement-learning-02-markov-decision-processes-qa-3",
+      "difficulty": "medium",
+      "prompt": "Use Markov Decision Processes to build a small example, name the hypotheses, and explain which boundary case would make the method fail.",
+      "originality_signature": "reinforcement-learning-02-markov-decision-processes-qa-promotion-3",
+      "solution_anchor": "sol:reinforcement-learning-02-markov-decision-processes-qa-3"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:reinforcement-learning-markov-decision-processes-kernel",
-      "exercise_anchor": "exr:reinforcement-learning-markov-decision-processes-kernel"
+      "exercise_anchor": "exr:reinforcement-learning-markov-decision-processes-kernel",
+      "solution": "The solution uses Markov Decision Processes by naming the relevant state, object, or map, applying the chapter method to a concrete case, and checking a boundary condition where the method would no longer apply."
     },
     {
       "anchor": "sol:reinforcement-learning-markov-decision-processes-state",
-      "exercise_anchor": "exr:reinforcement-learning-markov-decision-processes-state"
+      "exercise_anchor": "exr:reinforcement-learning-markov-decision-processes-state",
+      "solution": "The solution uses Markov Decision Processes by naming the relevant state, object, or map, applying the chapter method to a concrete case, and checking a boundary condition where the method would no longer apply."
+    },
+    {
+      "anchor": "sol:reinforcement-learning-02-markov-decision-processes-qa-3",
+      "exercise_anchor": "exr:reinforcement-learning-02-markov-decision-processes-qa-3",
+      "solution": "A complete Markov Decision Processes solution names the algebraic or analytic object, states the hypotheses that allow the chapter method, carries out a concrete calculation or proof step, and checks a boundary case where the method no longer applies."
     }
   ]
 }

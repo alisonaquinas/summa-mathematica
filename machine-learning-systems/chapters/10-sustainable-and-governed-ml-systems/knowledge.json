@@ -1,0 +1,26 @@
+{
+  "chapter": "sustainable-and-governed-ml-systems",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-sustainable-and-governed-ml-systems",
+      "term": "Sustainable And Governed Ml Systems working object"
+    },
+    {
+      "id": "def:machine-learning-systems-sustainable-and-governed-ml-systems-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-sustainable-and-governed-ml-systems-test",
+      "term": "Sustainable And Governed Ml Systems coverage test",
+      "deps": [
+        "def:machine-learning-systems-sustainable-and-governed-ml-systems"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-sustainable-and-governed-ml-systems",
+    "thm:machine-learning-systems-sustainable-and-governed-ml-systems-test"
+  ]
+}

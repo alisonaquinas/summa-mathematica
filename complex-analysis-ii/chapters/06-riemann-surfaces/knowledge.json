@@ -1,0 +1,26 @@
+{
+  "chapter": "riemann-surfaces",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-ii-riemann-surfaces",
+      "term": "Riemann Surfaces working object"
+    },
+    {
+      "id": "def:complex-analysis-ii-riemann-surfaces-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-ii-riemann-surfaces-test",
+      "term": "Riemann Surfaces coverage test",
+      "deps": [
+        "def:complex-analysis-ii-riemann-surfaces"
+      ]
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-ii-riemann-surfaces",
+    "thm:complex-analysis-ii-riemann-surfaces-test"
+  ]
+}

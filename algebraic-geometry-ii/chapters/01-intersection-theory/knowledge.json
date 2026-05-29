@@ -1,0 +1,26 @@
+{
+  "chapter": "intersection-theory",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-ii-intersection-theory",
+      "term": "Intersection Theory working object"
+    },
+    {
+      "id": "def:algebraic-geometry-ii-intersection-theory-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-ii-intersection-theory-test",
+      "term": "Intersection Theory coverage test",
+      "deps": [
+        "def:algebraic-geometry-ii-intersection-theory"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-ii-intersection-theory",
+    "thm:algebraic-geometry-ii-intersection-theory-test"
+  ]
+}

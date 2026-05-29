@@ -1,0 +1,26 @@
+{
+  "chapter": "set-theory-synthesis",
+  "definitions": [
+    {
+      "id": "def:set-theory-foundations-set-theory-synthesis",
+      "term": "Set Theory Synthesis working object"
+    },
+    {
+      "id": "def:set-theory-foundations-set-theory-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-theory-foundations-set-theory-synthesis-test",
+      "term": "Set Theory Synthesis coverage test",
+      "deps": [
+        "def:set-theory-foundations-set-theory-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:set-theory-foundations-set-theory-synthesis",
+    "thm:set-theory-foundations-set-theory-synthesis-test"
+  ]
+}

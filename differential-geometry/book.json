@@ -15,62 +15,62 @@
     {
       "id": "01-smooth-manifolds",
       "title": "Smooth Manifolds",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "02-submanifolds-and-regular-values",
       "title": "Submanifolds And Regular Values",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "03-tangent-spaces",
       "title": "Tangent Spaces",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "04-vector-fields-and-flows",
       "title": "Vector Fields And Flows",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "05-bundles-and-tensors",
       "title": "Bundles And Tensors",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "06-differential-forms",
       "title": "Differential Forms",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "07-integration-and-de-rham",
       "title": "Integration And De Rham",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "08-riemannian-metrics",
       "title": "Riemannian Metrics",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "09-connections-and-geodesics",
       "title": "Connections And Geodesics",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "10-curvature",
       "title": "Curvature",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "11-lie-groups-and-bundles",
       "title": "Lie Groups And Bundles",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "12-differential-geometry-synthesis",
       "title": "Differential Geometry Synthesis",
-      "status": "drafted"
+      "status": "tested"
     }
   ],
   "originality": {
@@ -79,5 +79,6 @@
   },
   "exports": [
     "book:differential-geometry"
-  ]
+  ],
+  "replacement_value": "Differential Geometry now provides tested clean-room Summa coverage with source-backed chapters, examples, exercises, knowledge anchors, and audit-ready metadata."
 }

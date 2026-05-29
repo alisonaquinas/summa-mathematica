@@ -1,0 +1,26 @@
+{
+  "chapter": "frameworks-and-computation-graphs",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-frameworks-and-computation-graphs",
+      "term": "Frameworks And Computation Graphs working object"
+    },
+    {
+      "id": "def:machine-learning-systems-frameworks-and-computation-graphs-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-frameworks-and-computation-graphs-test",
+      "term": "Frameworks And Computation Graphs coverage test",
+      "deps": [
+        "def:machine-learning-systems-frameworks-and-computation-graphs"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-frameworks-and-computation-graphs",
+    "thm:machine-learning-systems-frameworks-and-computation-graphs-test"
+  ]
+}

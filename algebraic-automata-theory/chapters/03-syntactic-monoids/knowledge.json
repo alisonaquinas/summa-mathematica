@@ -1,0 +1,26 @@
+{
+  "chapter": "syntactic-monoids",
+  "definitions": [
+    {
+      "id": "def:algebraic-automata-theory-syntactic-monoids",
+      "term": "Syntactic Monoids working object"
+    },
+    {
+      "id": "def:algebraic-automata-theory-syntactic-monoids-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-automata-theory-syntactic-monoids-test",
+      "term": "Syntactic Monoids coverage test",
+      "deps": [
+        "def:algebraic-automata-theory-syntactic-monoids"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-automata-theory-syntactic-monoids",
+    "thm:algebraic-automata-theory-syntactic-monoids-test"
+  ]
+}

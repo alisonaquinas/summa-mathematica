@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:spectral-theorem-for-unbounded-operators-routing",
+      "problem": "Route a Spectral Theorem For Unbounded Operators task by naming the object and certificate.",
+      "setup": "Object: a self-adjoint unbounded operator with dense domain and spectral measure. Method: state the domain, verify self-adjointness, and represent the operator through integration against its spectral measure.",
+      "steps": [
+        "Write the chapter object explicitly: a self-adjoint unbounded operator with dense domain and spectral measure.",
+        "Carry out the chapter method: state the domain, verify self-adjointness, and represent the operator through integration against its spectral measure.",
+        "Compare against the boundary case: A symmetric differential expression is not self-adjoint until its domain is fixed."
+      ],
+      "answer": "The multiplication operator (Mf)(x)=x f(x) on L2(R) is self-adjoint on functions with x f in L2 and has spectrum R.",
+      "check": "A symmetric differential expression is not self-adjoint until its domain is fixed."
+    },
+    {
+      "id": "ex:spectral-theorem-for-unbounded-operators-calculation",
+      "problem": "Compute or prove the core Spectral Theorem For Unbounded Operators certificate on a small case.",
+      "setup": "The multiplication operator (Mf)(x)=x f(x) on L2(R) is self-adjoint on functions with x f in L2 and has spectrum R.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses state the domain, verify self-adjointness, and represent the operator through integration against its spectral measure.",
+      "check": "The boundary check is: A symmetric differential expression is not self-adjoint until its domain is fixed."
+    }
+  ]
+}

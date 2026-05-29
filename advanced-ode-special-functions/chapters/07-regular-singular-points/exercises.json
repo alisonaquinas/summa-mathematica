@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:regular-singular-points-concept",
+      "prompt": "State the Regular Singular Points object in this form: a linear ODE near a singular point with controlled pole order. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "regular-singular-points-concept-repo-authored",
+      "solution_anchor": "sol:regular-singular-points-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:regular-singular-points-method",
+      "prompt": "Use this method in a small case: form the indicial equation and build Frobenius series. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "regular-singular-points-method-repo-authored",
+      "solution_anchor": "sol:regular-singular-points-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:regular-singular-points-boundary",
+      "prompt": "Explain why this case is outside the chapter: An irregular singular point may require asymptotic methods rather than Frobenius series.",
+      "difficulty": "medium",
+      "originality_signature": "regular-singular-points-boundary-repo-authored",
+      "solution_anchor": "sol:regular-singular-points-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:regular-singular-points-concept",
+      "exercise_anchor": "exr:regular-singular-points-concept",
+      "solution": "A complete Regular Singular Points solution starts with a linear ODE near a singular point with controlled pole order. It then uses form the indicial equation and build Frobenius series. The check is the chapter boundary: An irregular singular point may require asymptotic methods rather than Frobenius series."
+    },
+    {
+      "anchor": "sol:regular-singular-points-method",
+      "exercise_anchor": "exr:regular-singular-points-method",
+      "solution": "A complete Regular Singular Points solution starts with a linear ODE near a singular point with controlled pole order. It then uses form the indicial equation and build Frobenius series. The check is the chapter boundary: An irregular singular point may require asymptotic methods rather than Frobenius series."
+    },
+    {
+      "anchor": "sol:regular-singular-points-boundary",
+      "exercise_anchor": "exr:regular-singular-points-boundary",
+      "solution": "A complete Regular Singular Points solution starts with a linear ODE near a singular point with controlled pole order. It then uses form the indicial equation and build Frobenius series. The check is the chapter boundary: An irregular singular point may require asymptotic methods rather than Frobenius series."
+    }
+  ]
+}

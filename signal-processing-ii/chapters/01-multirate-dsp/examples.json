@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:multirate-dsp-routing",
+      "problem": "Route a Multirate Dsp task by naming the object and certificate.",
+      "setup": "Object: sample-rate changes, analysis filters, synthesis filters, and aliasing terms. Method: polyphase-decompose the filters and check perfect-reconstruction identities.",
+      "steps": [
+        "Write the chapter object explicitly: sample-rate changes, analysis filters, synthesis filters, and aliasing terms.",
+        "Carry out the chapter method: polyphase-decompose the filters and check perfect-reconstruction identities.",
+        "Compare against the boundary case: Dropping every other sample without filtering is not a valid decimator for arbitrary signals."
+      ],
+      "answer": "Downsampling by 2 folds the spectrum; a low-pass anti-aliasing filter is needed before decimation.",
+      "check": "Dropping every other sample without filtering is not a valid decimator for arbitrary signals."
+    },
+    {
+      "id": "ex:multirate-dsp-calculation",
+      "problem": "Compute or prove the core Multirate Dsp certificate on a small case.",
+      "setup": "Downsampling by 2 folds the spectrum; a low-pass anti-aliasing filter is needed before decimation.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses polyphase-decompose the filters and check perfect-reconstruction identities.",
+      "check": "The boundary check is: Dropping every other sample without filtering is not a valid decimator for arbitrary signals."
+    }
+  ]
+}

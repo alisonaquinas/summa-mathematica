@@ -1,6 +1,12 @@
-# bibliography.yaml
-# First-pass source index. The load-bearing source spine is currently
-# `docs/algebraic-geometry-source-notes.md` plus `sources/algebraic-geometry/`.
-#
-# Full bibliography entries should be added when this draft is promoted to a
-# replacement-quality book with verified source rights.
+algebraic-geometry-source-notes:
+  title: Algebraic Geometry Repository Source Notes
+  author: math-student-skills maintainers
+  year: 2026
+  url: https://example.test/math-student-skills/algebraic-geometry-source-notes
+  manifest: source-pdf-manifest
+  key: algebraic-geometry-source-notes
+  source_role: conceptual-spine
+  rights_class: repo-derived
+  license: repository-owned
+  access_date: '2026-05-29'
+  note: Clean-room repository source notes for the Algebraic Geometry Summa book.

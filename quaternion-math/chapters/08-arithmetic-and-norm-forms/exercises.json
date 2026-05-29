@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:arithmetic-and-norm-forms-concept",
+      "prompt": "State the Arithmetic And Norm Forms object in this form: quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "arithmetic-and-norm-forms-concept-repo-authored",
+      "solution_anchor": "sol:arithmetic-and-norm-forms-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:arithmetic-and-norm-forms-method",
+      "prompt": "Use this method in a small case: compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "arithmetic-and-norm-forms-method-repo-authored",
+      "solution_anchor": "sol:arithmetic-and-norm-forms-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:arithmetic-and-norm-forms-boundary",
+      "prompt": "Explain why this case is outside the chapter: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction.",
+      "difficulty": "medium",
+      "originality_signature": "arithmetic-and-norm-forms-boundary-repo-authored",
+      "solution_anchor": "sol:arithmetic-and-norm-forms-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:arithmetic-and-norm-forms-concept",
+      "exercise_anchor": "exr:arithmetic-and-norm-forms-concept",
+      "solution": "A complete Arithmetic And Norm Forms solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:arithmetic-and-norm-forms-method",
+      "exercise_anchor": "exr:arithmetic-and-norm-forms-method",
+      "solution": "A complete Arithmetic And Norm Forms solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:arithmetic-and-norm-forms-boundary",
+      "exercise_anchor": "exr:arithmetic-and-norm-forms-boundary",
+      "solution": "A complete Arithmetic And Norm Forms solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    }
+  ]
+}

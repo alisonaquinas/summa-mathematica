@@ -1,0 +1,26 @@
+{
+  "chapter": "ricci-flow",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-ii-ricci-flow",
+      "term": "Ricci Flow working object"
+    },
+    {
+      "id": "def:differential-geometry-ii-ricci-flow-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-ii-ricci-flow-test",
+      "term": "Ricci Flow coverage test",
+      "deps": [
+        "def:differential-geometry-ii-ricci-flow"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-ii-ricci-flow",
+    "thm:differential-geometry-ii-ricci-flow-test"
+  ]
+}

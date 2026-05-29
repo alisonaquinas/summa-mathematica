@@ -1,0 +1,26 @@
+{
+  "chapter": "matroids-and-arboricity",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-matroids-and-arboricity",
+      "term": "Matroids And Arboricity working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-matroids-and-arboricity-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-matroids-and-arboricity-test",
+      "term": "Matroids And Arboricity coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-matroids-and-arboricity"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-matroids-and-arboricity",
+    "thm:graph-theory-combinatorics-ii-matroids-and-arboricity-test"
+  ]
+}

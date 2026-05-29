@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:adaptive-filtering-at-depth-concept",
+      "prompt": "State the Adaptive Filtering At Depth object in this form: hidden states inferred from noisy observations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "adaptive-filtering-at-depth-concept-repo-authored",
+      "solution_anchor": "sol:adaptive-filtering-at-depth-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:adaptive-filtering-at-depth-method",
+      "prompt": "Use this method in a small case: alternate prediction and update; smoothing conditions on future observations too. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "adaptive-filtering-at-depth-method-repo-authored",
+      "solution_anchor": "sol:adaptive-filtering-at-depth-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:adaptive-filtering-at-depth-boundary",
+      "prompt": "Explain why this case is outside the chapter: Using future data in a filter is actually smoothing and changes the information set.",
+      "difficulty": "medium",
+      "originality_signature": "adaptive-filtering-at-depth-boundary-repo-authored",
+      "solution_anchor": "sol:adaptive-filtering-at-depth-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:adaptive-filtering-at-depth-concept",
+      "exercise_anchor": "exr:adaptive-filtering-at-depth-concept",
+      "solution": "A complete Adaptive Filtering At Depth solution starts with hidden states inferred from noisy observations. It then uses alternate prediction and update; smoothing conditions on future observations too. The check is the chapter boundary: Using future data in a filter is actually smoothing and changes the information set."
+    },
+    {
+      "anchor": "sol:adaptive-filtering-at-depth-method",
+      "exercise_anchor": "exr:adaptive-filtering-at-depth-method",
+      "solution": "A complete Adaptive Filtering At Depth solution starts with hidden states inferred from noisy observations. It then uses alternate prediction and update; smoothing conditions on future observations too. The check is the chapter boundary: Using future data in a filter is actually smoothing and changes the information set."
+    },
+    {
+      "anchor": "sol:adaptive-filtering-at-depth-boundary",
+      "exercise_anchor": "exr:adaptive-filtering-at-depth-boundary",
+      "solution": "A complete Adaptive Filtering At Depth solution starts with hidden states inferred from noisy observations. It then uses alternate prediction and update; smoothing conditions on future observations too. The check is the chapter boundary: Using future data in a filter is actually smoothing and changes the information set."
+    }
+  ]
+}

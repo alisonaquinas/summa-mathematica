@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:krohn-rhodes-orientation-routing",
+      "problem": "Route a Krohn Rhodes Orientation task by naming the object and certificate.",
+      "setup": "Object: a language, automaton, transition monoid, or profinite approximation. Method: build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants.",
+      "steps": [
+        "Write the chapter object explicitly: a language, automaton, transition monoid, or profinite approximation.",
+        "Carry out the chapter method: build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants.",
+        "Compare against the boundary case: A finite sample of accepted strings does not determine the regular language."
+      ],
+      "answer": "For the language of binary strings with even parity, Myhill-Nerode has two classes and the syntactic monoid is the two-element parity group.",
+      "check": "A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "id": "ex:krohn-rhodes-orientation-calculation",
+      "problem": "Compute or prove the core Krohn Rhodes Orientation certificate on a small case.",
+      "setup": "For the language of binary strings with even parity, Myhill-Nerode has two classes and the syntactic monoid is the two-element parity group.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants.",
+      "check": "The boundary check is: A finite sample of accepted strings does not determine the regular language."
+    }
+  ]
+}

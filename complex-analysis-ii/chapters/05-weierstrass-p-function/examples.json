@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:weierstrass-p-function-routing",
+      "problem": "Route a Weierstrass P Function task by naming the object and certificate.",
+      "setup": "Object: entire functions represented by controlled infinite products. Method: choose primary factors so the product converges with prescribed zeros.",
+      "steps": [
+        "Write the chapter object explicitly: entire functions represented by controlled infinite products.",
+        "Carry out the chapter method: choose primary factors so the product converges with prescribed zeros.",
+        "Compare against the boundary case: Multiplying arbitrary linear factors can diverge without convergence factors."
+      ],
+      "answer": "The sine product has zeros at the integers after scaling and illustrates how zero data can determine an entire function up to a nonvanishing factor.",
+      "check": "Multiplying arbitrary linear factors can diverge without convergence factors."
+    },
+    {
+      "id": "ex:weierstrass-p-function-calculation",
+      "problem": "Compute or prove the core Weierstrass P Function certificate on a small case.",
+      "setup": "The sine product has zeros at the integers after scaling and illustrates how zero data can determine an entire function up to a nonvanishing factor.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses choose primary factors so the product converges with prescribed zeros.",
+      "check": "The boundary check is: Multiplying arbitrary linear factors can diverge without convergence factors."
+    }
+  ]
+}

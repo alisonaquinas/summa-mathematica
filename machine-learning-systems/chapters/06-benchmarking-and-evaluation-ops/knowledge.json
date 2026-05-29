@@ -1,0 +1,26 @@
+{
+  "chapter": "benchmarking-and-evaluation-ops",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-benchmarking-and-evaluation-ops",
+      "term": "Benchmarking And Evaluation Ops working object"
+    },
+    {
+      "id": "def:machine-learning-systems-benchmarking-and-evaluation-ops-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-benchmarking-and-evaluation-ops-test",
+      "term": "Benchmarking And Evaluation Ops coverage test",
+      "deps": [
+        "def:machine-learning-systems-benchmarking-and-evaluation-ops"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-benchmarking-and-evaluation-ops",
+    "thm:machine-learning-systems-benchmarking-and-evaluation-ops-test"
+  ]
+}

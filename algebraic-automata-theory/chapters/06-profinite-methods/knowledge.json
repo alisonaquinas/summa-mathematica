@@ -1,0 +1,26 @@
+{
+  "chapter": "profinite-methods",
+  "definitions": [
+    {
+      "id": "def:algebraic-automata-theory-profinite-methods",
+      "term": "Profinite Methods working object"
+    },
+    {
+      "id": "def:algebraic-automata-theory-profinite-methods-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-automata-theory-profinite-methods-test",
+      "term": "Profinite Methods coverage test",
+      "deps": [
+        "def:algebraic-automata-theory-profinite-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-automata-theory-profinite-methods",
+    "thm:algebraic-automata-theory-profinite-methods-test"
+  ]
+}

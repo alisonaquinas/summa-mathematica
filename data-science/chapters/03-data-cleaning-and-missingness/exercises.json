@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:data-cleaning-and-missingness-concept",
+      "prompt": "State the Data Cleaning And Missingness object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "data-cleaning-and-missingness-concept-repo-authored",
+      "solution_anchor": "sol:data-cleaning-and-missingness-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:data-cleaning-and-missingness-method",
+      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "data-cleaning-and-missingness-method-repo-authored",
+      "solution_anchor": "sol:data-cleaning-and-missingness-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:data-cleaning-and-missingness-boundary",
+      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "difficulty": "medium",
+      "originality_signature": "data-cleaning-and-missingness-boundary-repo-authored",
+      "solution_anchor": "sol:data-cleaning-and-missingness-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:data-cleaning-and-missingness-concept",
+      "exercise_anchor": "exr:data-cleaning-and-missingness-concept",
+      "solution": "A complete Data Cleaning And Missingness solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:data-cleaning-and-missingness-method",
+      "exercise_anchor": "exr:data-cleaning-and-missingness-method",
+      "solution": "A complete Data Cleaning And Missingness solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:data-cleaning-and-missingness-boundary",
+      "exercise_anchor": "exr:data-cleaning-and-missingness-boundary",
+      "solution": "A complete Data Cleaning And Missingness solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    }
+  ]
+}

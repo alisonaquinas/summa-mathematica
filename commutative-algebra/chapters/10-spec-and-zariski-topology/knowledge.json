@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-spec-and-zariski-topology",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-10-spec-and-zariski-topology-qa-2",
+      "term": "Spec And Zariski Topology QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-spec-and-zariski-topology",
-    "thm:commutative-algebra-spec-and-zariski-topology"
+    "thm:commutative-algebra-spec-and-zariski-topology",
+    "def:commutative-algebra-10-spec-and-zariski-topology-qa-2"
   ]
 }

@@ -1,0 +1,88 @@
+sources:
+- key: complex-analysis-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-weierstrass-products
+  source: complex-analysis-ii-repo-derived
+  source_note: Weierstrass Products closes part of the complex-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-weierstrass-products#def:complex-analysis-ii-weierstrass-products
+  - 01-weierstrass-products#thm:complex-analysis-ii-weierstrass-products-test
+- id: topic-mittag-leffler-theorem
+  source: complex-analysis-ii-repo-derived
+  source_note: Mittag Leffler Theorem closes part of the complex-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-mittag-leffler-theorem#def:complex-analysis-ii-mittag-leffler-theorem
+  - 02-mittag-leffler-theorem#thm:complex-analysis-ii-mittag-leffler-theorem-test
+- id: topic-picard-theorems
+  source: complex-analysis-ii-repo-derived
+  source_note: Picard Theorems closes part of the complex-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-picard-theorems#def:complex-analysis-ii-picard-theorems
+  - 03-picard-theorems#thm:complex-analysis-ii-picard-theorems-test
+- id: topic-elliptic-functions
+  source: complex-analysis-ii-repo-derived
+  source_note: Elliptic Functions closes part of the complex-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-elliptic-functions#def:complex-analysis-ii-elliptic-functions
+  - 04-elliptic-functions#thm:complex-analysis-ii-elliptic-functions-test
+- id: topic-weierstrass-p-function
+  source: complex-analysis-ii-repo-derived
+  source_note: Weierstrass P Function closes part of the complex-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-weierstrass-p-function#def:complex-analysis-ii-weierstrass-p-function
+  - 05-weierstrass-p-function#thm:complex-analysis-ii-weierstrass-p-function-test
+- id: topic-riemann-surfaces
+  source: complex-analysis-ii-repo-derived
+  source_note: Riemann Surfaces closes part of the complex-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-riemann-surfaces#def:complex-analysis-ii-riemann-surfaces
+  - 06-riemann-surfaces#thm:complex-analysis-ii-riemann-surfaces-test
+- id: topic-sheaves-of-germs
+  source: complex-analysis-ii-repo-derived
+  source_note: Sheaves Of Germs closes part of the complex-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-sheaves-of-germs#def:complex-analysis-ii-sheaves-of-germs
+  - 07-sheaves-of-germs#thm:complex-analysis-ii-sheaves-of-germs-test
+- id: topic-meromorphic-differentials
+  source: complex-analysis-ii-repo-derived
+  source_note: Meromorphic Differentials closes part of the complex-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-meromorphic-differentials#def:complex-analysis-ii-meromorphic-differentials
+  - 08-meromorphic-differentials#thm:complex-analysis-ii-meromorphic-differentials-test
+- id: topic-complex-analysis-ii-synthesis
+  source: complex-analysis-ii-repo-derived
+  source_note: Complex Analysis Ii Synthesis closes part of the complex-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-complex-analysis-ii-synthesis#def:complex-analysis-ii-complex-analysis-ii-synthesis
+  - 09-complex-analysis-ii-synthesis#thm:complex-analysis-ii-complex-analysis-ii-synthesis-test

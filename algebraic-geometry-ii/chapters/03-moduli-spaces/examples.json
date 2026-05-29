@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:moduli-spaces-routing",
+      "problem": "Route a Moduli Spaces task by naming the object and certificate.",
+      "setup": "Object: families of geometric objects classified up to isomorphism with a functor of points. Method: state what a test scheme maps to and identify automorphisms or stability constraints.",
+      "steps": [
+        "Write the chapter object explicitly: families of geometric objects classified up to isomorphism with a functor of points.",
+        "Carry out the chapter method: state what a test scheme maps to and identify automorphisms or stability constraints.",
+        "Compare against the boundary case: A list of equations is not a moduli space until families and equivalence are specified."
+      ],
+      "answer": "The Hilbert scheme records subschemes of projective space with a fixed Hilbert polynomial.",
+      "check": "A list of equations is not a moduli space until families and equivalence are specified."
+    },
+    {
+      "id": "ex:moduli-spaces-calculation",
+      "problem": "Compute or prove the core Moduli Spaces certificate on a small case.",
+      "setup": "The Hilbert scheme records subschemes of projective space with a fixed Hilbert polynomial.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses state what a test scheme maps to and identify automorphisms or stability constraints.",
+      "check": "The boundary check is: A list of equations is not a moduli space until families and equivalence are specified."
+    }
+  ]
+}

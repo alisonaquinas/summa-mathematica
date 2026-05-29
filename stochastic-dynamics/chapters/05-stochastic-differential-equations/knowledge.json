@@ -1,0 +1,26 @@
+{
+  "chapter": "stochastic-differential-equations",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-stochastic-differential-equations",
+      "term": "Stochastic Differential Equations working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-stochastic-differential-equations-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-stochastic-differential-equations-test",
+      "term": "Stochastic Differential Equations coverage test",
+      "deps": [
+        "def:stochastic-dynamics-stochastic-differential-equations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-stochastic-differential-equations",
+    "thm:stochastic-dynamics-stochastic-differential-equations-test"
+  ]
+}

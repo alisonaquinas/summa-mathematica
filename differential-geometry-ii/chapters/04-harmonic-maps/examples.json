@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:harmonic-maps-routing",
+      "problem": "Route a Harmonic Maps task by naming the object and certificate.",
+      "setup": "Object: a smooth map between Riemannian manifolds minimizing energy. Method: write the energy functional, vary it, and obtain the tension-field equation.",
+      "steps": [
+        "Write the chapter object explicitly: a smooth map between Riemannian manifolds minimizing energy.",
+        "Carry out the chapter method: write the energy functional, vary it, and obtain the tension-field equation.",
+        "Compare against the boundary case: A length-minimizing curve and an arbitrary smooth map solve different variational problems."
+      ],
+      "answer": "A geodesic is the one-dimensional domain case of a harmonic map because critical energy paths satisfy the geodesic equation.",
+      "check": "A length-minimizing curve and an arbitrary smooth map solve different variational problems."
+    },
+    {
+      "id": "ex:harmonic-maps-calculation",
+      "problem": "Compute or prove the core Harmonic Maps certificate on a small case.",
+      "setup": "A geodesic is the one-dimensional domain case of a harmonic map because critical energy paths satisfy the geodesic equation.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write the energy functional, vary it, and obtain the tension-field equation.",
+      "check": "The boundary check is: A length-minimizing curve and an arbitrary smooth map solve different variational problems."
+    }
+  ]
+}

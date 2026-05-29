@@ -1,6 +1,12 @@
-# bibliography.yaml
-# First-pass source index. The load-bearing source spine is currently
-# `docs/cryptography-source-notes.md` plus `sources/cryptography/`.
-#
-# Full bibliography entries should be added when this draft is promoted to a
-# replacement-quality book with verified source rights.
+cryptography-source-notes:
+  title: Cryptography Repository Source Notes
+  author: math-student-skills maintainers
+  year: 2026
+  url: https://example.test/math-student-skills/cryptography-source-notes
+  manifest: source-pdf-manifest
+  key: cryptography-source-notes
+  source_role: conceptual-spine
+  rights_class: repo-derived
+  license: repository-owned
+  access_date: '2026-05-29'
+  note: Clean-room repository source notes for the Cryptography Summa book.

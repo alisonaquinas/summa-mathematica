@@ -1,6 +1,6 @@
 # Book test report — `algebraic-geometry`
 
-**Generated:** 2026-05-29T17:10:02+00:00
+**Generated:** 2026-05-29T21:49:34+00:00
 
 ## Gate A (build/render)
 
@@ -53,13 +53,7 @@ LaTeX balance: OK
 
 **Book:** `algebraic-geometry`
 
-## Warnings
-
-- WARNING: source-algebraic-geometry-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\algebraic-geometry-source-notes.txt, skipping
-
 **Result: PASS** — no n-gram matches found.
-
-WARNING: source-algebraic-geometry-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\algebraic-geometry-source-notes.txt, skipping
 ```
 
 ## Gate E (coverage)
@@ -77,11 +71,11 @@ WARNING: source-algebraic-geometry-source-notes has no normalized text companion
 | algebraic-geometry-source-notes | yes | yes | n/a |
 
 ## Warnings
-- WARNING: could not resolve family for source 'algebraic-geometry-source-notes'; skipping load-bearing check
+- WARNING: no source-notes file found for family 'summa-algebraic-geometry' (expected summa-algebraic-geometry-source-notes.md); skipping load-bearing check
 
 All checks passed.
 
-WARNING: could not resolve family for source 'algebraic-geometry-source-notes'; skipping load-bearing check
+WARNING: no source-notes file found for family 'summa-algebraic-geometry' (expected summa-algebraic-geometry-source-notes.md); skipping load-bearing check
 ```
 
 ## Summary

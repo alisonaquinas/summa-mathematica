@@ -1,0 +1,74 @@
+{
+  "slug": "algebraic-automata-theory",
+  "title": "Algebraic Automata Theory",
+  "version": "1.0.0",
+  "scope_statement": "P0 missing direct book for automata, syntactic algebra, and profinite methods.",
+  "prerequisites": [
+    "abstract-algebra",
+    "data-structures-algorithms"
+  ],
+  "sources": [
+    "algebraic-automata-theory-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-finite-automata-and-regular-languages",
+      "title": "Finite Automata And Regular Languages",
+      "status": "tested"
+    },
+    {
+      "id": "02-myhill-nerode-theorem",
+      "title": "Myhill Nerode Theorem",
+      "status": "tested"
+    },
+    {
+      "id": "03-syntactic-monoids",
+      "title": "Syntactic Monoids",
+      "status": "tested"
+    },
+    {
+      "id": "04-regular-operations-and-varieties",
+      "title": "Regular Operations And Varieties",
+      "status": "tested"
+    },
+    {
+      "id": "05-krohn-rhodes-orientation",
+      "title": "Krohn Rhodes Orientation",
+      "status": "tested"
+    },
+    {
+      "id": "06-profinite-methods",
+      "title": "Profinite Methods",
+      "status": "tested"
+    },
+    {
+      "id": "07-cellular-automata",
+      "title": "Cellular Automata",
+      "status": "tested"
+    },
+    {
+      "id": "08-weighted-tree-and-omega-automata",
+      "title": "Weighted Tree And Omega Automata",
+      "status": "tested"
+    },
+    {
+      "id": "09-automata-learning",
+      "title": "Automata Learning",
+      "status": "tested"
+    },
+    {
+      "id": "10-algebraic-automata-synthesis",
+      "title": "Algebraic Automata Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Algebraic Automata Theory closes the source coverage gap recorded for algebraic-automata-theory."
+}

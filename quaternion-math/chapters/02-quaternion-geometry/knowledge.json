@@ -1,0 +1,26 @@
+{
+  "chapter": "quaternion-geometry",
+  "definitions": [
+    {
+      "id": "def:quaternion-math-quaternion-geometry",
+      "term": "Quaternion Geometry working object"
+    },
+    {
+      "id": "def:quaternion-math-quaternion-geometry-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:quaternion-math-quaternion-geometry-test",
+      "term": "Quaternion Geometry coverage test",
+      "deps": [
+        "def:quaternion-math-quaternion-geometry"
+      ]
+    }
+  ],
+  "exports": [
+    "def:quaternion-math-quaternion-geometry",
+    "thm:quaternion-math-quaternion-geometry-test"
+  ]
+}

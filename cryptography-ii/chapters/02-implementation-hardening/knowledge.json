@@ -1,0 +1,26 @@
+{
+  "chapter": "implementation-hardening",
+  "definitions": [
+    {
+      "id": "def:cryptography-ii-implementation-hardening",
+      "term": "Implementation Hardening working object"
+    },
+    {
+      "id": "def:cryptography-ii-implementation-hardening-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-ii-implementation-hardening-test",
+      "term": "Implementation Hardening coverage test",
+      "deps": [
+        "def:cryptography-ii-implementation-hardening"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-ii-implementation-hardening",
+    "thm:cryptography-ii-implementation-hardening-test"
+  ]
+}

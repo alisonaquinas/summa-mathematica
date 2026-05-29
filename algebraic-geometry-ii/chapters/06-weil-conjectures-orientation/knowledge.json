@@ -1,0 +1,26 @@
+{
+  "chapter": "weil-conjectures-orientation",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-ii-weil-conjectures-orientation",
+      "term": "Weil Conjectures Orientation working object"
+    },
+    {
+      "id": "def:algebraic-geometry-ii-weil-conjectures-orientation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-ii-weil-conjectures-orientation-test",
+      "term": "Weil Conjectures Orientation coverage test",
+      "deps": [
+        "def:algebraic-geometry-ii-weil-conjectures-orientation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-ii-weil-conjectures-orientation",
+    "thm:algebraic-geometry-ii-weil-conjectures-orientation-test"
+  ]
+}

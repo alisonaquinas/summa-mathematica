@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:weak-derivatives-and-traces-concept",
+      "prompt": "State the Weak Derivatives And Traces object in this form: functions with weak derivatives controlled in L^p. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "weak-derivatives-and-traces-concept-repo-authored",
+      "solution_anchor": "sol:weak-derivatives-and-traces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weak-derivatives-and-traces-method",
+      "prompt": "Use this method in a small case: test derivatives against compactly supported smooth functions and use norm estimates. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "weak-derivatives-and-traces-method-repo-authored",
+      "solution_anchor": "sol:weak-derivatives-and-traces-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weak-derivatives-and-traces-boundary",
+      "prompt": "Explain why this case is outside the chapter: Pointwise differentiability everywhere is not required for Sobolev membership.",
+      "difficulty": "medium",
+      "originality_signature": "weak-derivatives-and-traces-boundary-repo-authored",
+      "solution_anchor": "sol:weak-derivatives-and-traces-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:weak-derivatives-and-traces-concept",
+      "exercise_anchor": "exr:weak-derivatives-and-traces-concept",
+      "solution": "A complete Weak Derivatives And Traces solution starts with functions with weak derivatives controlled in L^p. It then uses test derivatives against compactly supported smooth functions and use norm estimates. The check is the chapter boundary: Pointwise differentiability everywhere is not required for Sobolev membership."
+    },
+    {
+      "anchor": "sol:weak-derivatives-and-traces-method",
+      "exercise_anchor": "exr:weak-derivatives-and-traces-method",
+      "solution": "A complete Weak Derivatives And Traces solution starts with functions with weak derivatives controlled in L^p. It then uses test derivatives against compactly supported smooth functions and use norm estimates. The check is the chapter boundary: Pointwise differentiability everywhere is not required for Sobolev membership."
+    },
+    {
+      "anchor": "sol:weak-derivatives-and-traces-boundary",
+      "exercise_anchor": "exr:weak-derivatives-and-traces-boundary",
+      "solution": "A complete Weak Derivatives And Traces solution starts with functions with weak derivatives controlled in L^p. It then uses test derivatives against compactly supported smooth functions and use norm estimates. The check is the chapter boundary: Pointwise differentiability everywhere is not required for Sobolev membership."
+    }
+  ]
+}

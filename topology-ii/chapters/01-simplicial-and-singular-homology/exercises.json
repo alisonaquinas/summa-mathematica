@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:simplicial-and-singular-homology-concept",
+      "prompt": "State the Simplicial And Singular Homology object in this form: chains, cycles, boundaries, and quotient groups H_n=Z_n/B_n. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "simplicial-and-singular-homology-concept-repo-authored",
+      "solution_anchor": "sol:simplicial-and-singular-homology-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:simplicial-and-singular-homology-method",
+      "prompt": "Use this method in a small case: compute kernels and images of boundary maps. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "simplicial-and-singular-homology-method-repo-authored",
+      "solution_anchor": "sol:simplicial-and-singular-homology-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:simplicial-and-singular-homology-boundary",
+      "prompt": "Explain why this case is outside the chapter: Counting holes by drawing alone fails when boundary maps identify cycles.",
+      "difficulty": "medium",
+      "originality_signature": "simplicial-and-singular-homology-boundary-repo-authored",
+      "solution_anchor": "sol:simplicial-and-singular-homology-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:simplicial-and-singular-homology-concept",
+      "exercise_anchor": "exr:simplicial-and-singular-homology-concept",
+      "solution": "A complete Simplicial And Singular Homology solution starts with chains, cycles, boundaries, and quotient groups H_n=Z_n/B_n. It then uses compute kernels and images of boundary maps. The check is the chapter boundary: Counting holes by drawing alone fails when boundary maps identify cycles."
+    },
+    {
+      "anchor": "sol:simplicial-and-singular-homology-method",
+      "exercise_anchor": "exr:simplicial-and-singular-homology-method",
+      "solution": "A complete Simplicial And Singular Homology solution starts with chains, cycles, boundaries, and quotient groups H_n=Z_n/B_n. It then uses compute kernels and images of boundary maps. The check is the chapter boundary: Counting holes by drawing alone fails when boundary maps identify cycles."
+    },
+    {
+      "anchor": "sol:simplicial-and-singular-homology-boundary",
+      "exercise_anchor": "exr:simplicial-and-singular-homology-boundary",
+      "solution": "A complete Simplicial And Singular Homology solution starts with chains, cycles, boundaries, and quotient groups H_n=Z_n/B_n. It then uses compute kernels and images of boundary maps. The check is the chapter boundary: Counting holes by drawing alone fails when boundary maps identify cycles."
+    }
+  ]
+}

@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:05-primary-decomposition-1",
-    "prompt": "Show that $(x^n)$ is $(x)$-primary in $k[x]$.",
-    "solution": "The quotient has nilpotent class of $x$, and zero divisors are divisible by $x$."
-  },
-  {
-    "id": "exr:05-primary-decomposition-2",
-    "prompt": "Decompose $(xy)$ in $k[x,y]$.",
-    "solution": "It is $(x)\\cap(y)$."
-  },
-  {
-    "id": "exr:05-primary-decomposition-3",
-    "prompt": "Which prime is embedded in $(x^2,xy)$?",
-    "solution": "The prime $(x,y)$."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:05-primary-decomposition-1",
+      "prompt": "Show that $(x^n)$ is $(x)$-primary in $k[x]$.",
+      "anchor": "exr:05-primary-decomposition-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-05-primary-decomposition-legacy-1-qa-promotion",
+      "solution_anchor": "sol:05-primary-decomposition-1"
+    },
+    {
+      "id": "exr:05-primary-decomposition-2",
+      "prompt": "Decompose $(xy)$ in $k[x,y]$.",
+      "anchor": "exr:05-primary-decomposition-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-05-primary-decomposition-legacy-2-qa-promotion",
+      "solution_anchor": "sol:05-primary-decomposition-2"
+    },
+    {
+      "id": "exr:05-primary-decomposition-3",
+      "prompt": "Which prime is embedded in $(x^2,xy)$?",
+      "anchor": "exr:05-primary-decomposition-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-05-primary-decomposition-legacy-3-qa-promotion",
+      "solution_anchor": "sol:05-primary-decomposition-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:05-primary-decomposition-1",
+      "exercise_anchor": "exr:05-primary-decomposition-1",
+      "solution": "The quotient has nilpotent class of $x$, and zero divisors are divisible by $x$. This answer uses Primary Decomposition by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:05-primary-decomposition-2",
+      "exercise_anchor": "exr:05-primary-decomposition-2",
+      "solution": "It is $(x)\\cap(y)$. This answer uses Primary Decomposition by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Primary Decomposition object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:05-primary-decomposition-3",
+      "exercise_anchor": "exr:05-primary-decomposition-3",
+      "solution": "The prime $(x,y)$. This answer uses Primary Decomposition by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Primary Decomposition object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-monte-carlo-and-td-prediction",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-05-monte-carlo-and-td-prediction-qa-2",
+      "term": "Monte Carlo And TD Prediction QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-monte-carlo-and-td-prediction",
-    "thm:reinforcement-learning-monte-carlo-and-td-prediction"
+    "thm:reinforcement-learning-monte-carlo-and-td-prediction",
+    "def:reinforcement-learning-05-monte-carlo-and-td-prediction-qa-2"
   ]
 }

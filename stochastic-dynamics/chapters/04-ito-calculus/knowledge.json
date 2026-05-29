@@ -1,0 +1,26 @@
+{
+  "chapter": "ito-calculus",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-ito-calculus",
+      "term": "Ito Calculus working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-ito-calculus-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-ito-calculus-test",
+      "term": "Ito Calculus coverage test",
+      "deps": [
+        "def:stochastic-dynamics-ito-calculus"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-ito-calculus",
+    "thm:stochastic-dynamics-ito-calculus-test"
+  ]
+}

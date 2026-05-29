@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:filtering-and-smoothing-routing",
+      "problem": "Route a Filtering And Smoothing task by naming the object and certificate.",
+      "setup": "Object: conditional distributions of hidden states given observations. Method: perform prediction, likelihood update, and backward smoothing when future observations are included.",
+      "steps": [
+        "Write the chapter object explicitly: conditional distributions of hidden states given observations.",
+        "Carry out the chapter method: perform prediction, likelihood update, and backward smoothing when future observations are included.",
+        "Compare against the boundary case: Conditioning on future observations changes filtering into smoothing."
+      ],
+      "answer": "In a hidden Markov model, the forward recursion multiplies the predicted state distribution by the observation likelihood and normalizes.",
+      "check": "Conditioning on future observations changes filtering into smoothing."
+    },
+    {
+      "id": "ex:filtering-and-smoothing-calculation",
+      "problem": "Compute or prove the core Filtering And Smoothing certificate on a small case.",
+      "setup": "In a hidden Markov model, the forward recursion multiplies the predicted state distribution by the observation likelihood and normalizes.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses perform prediction, likelihood update, and backward smoothing when future observations are included.",
+      "check": "The boundary check is: Conditioning on future observations changes filtering into smoothing."
+    }
+  ]
+}

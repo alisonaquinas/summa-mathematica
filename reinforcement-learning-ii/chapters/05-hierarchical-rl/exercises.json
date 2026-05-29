@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hierarchical-rl-concept",
+      "prompt": "State the Hierarchical Rl object in this form: states or beliefs, actions, rewards, policies, and uncertainty about value. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "hierarchical-rl-concept-repo-authored",
+      "solution_anchor": "sol:hierarchical-rl-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hierarchical-rl-method",
+      "prompt": "Use this method in a small case: write the update or planning equation and compare regret, value, or off-policy error. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "hierarchical-rl-method-repo-authored",
+      "solution_anchor": "sol:hierarchical-rl-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hierarchical-rl-boundary",
+      "prompt": "Explain why this case is outside the chapter: Greedy selection can stop exploring and lock onto a bad arm after early noise.",
+      "difficulty": "medium",
+      "originality_signature": "hierarchical-rl-boundary-repo-authored",
+      "solution_anchor": "sol:hierarchical-rl-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hierarchical-rl-concept",
+      "exercise_anchor": "exr:hierarchical-rl-concept",
+      "solution": "A complete Hierarchical Rl solution starts with states or beliefs, actions, rewards, policies, and uncertainty about value. It then uses write the update or planning equation and compare regret, value, or off-policy error. The check is the chapter boundary: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    },
+    {
+      "anchor": "sol:hierarchical-rl-method",
+      "exercise_anchor": "exr:hierarchical-rl-method",
+      "solution": "A complete Hierarchical Rl solution starts with states or beliefs, actions, rewards, policies, and uncertainty about value. It then uses write the update or planning equation and compare regret, value, or off-policy error. The check is the chapter boundary: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    },
+    {
+      "anchor": "sol:hierarchical-rl-boundary",
+      "exercise_anchor": "exr:hierarchical-rl-boundary",
+      "solution": "A complete Hierarchical Rl solution starts with states or beliefs, actions, rewards, policies, and uncertainty about value. It then uses write the update or planning equation and compare regret, value, or off-policy error. The check is the chapter boundary: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    }
+  ]
+}

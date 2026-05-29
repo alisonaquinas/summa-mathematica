@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:algorithmic-enumeration-routing",
+      "problem": "Route a Algorithmic Enumeration task by naming the object and certificate.",
+      "setup": "Object: a discrete class, constraint system, or forced-structure problem. Method: encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate.",
+      "steps": [
+        "Write the chapter object explicitly: a discrete class, constraint system, or forced-structure problem.",
+        "Carry out the chapter method: encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate.",
+        "Compare against the boundary case: Listing small cases does not prove a Ramsey threshold."
+      ],
+      "answer": "Binary strings with no adjacent ones have generating function satisfying A_n=A_{n-1}+A_{n-2}.",
+      "check": "Listing small cases does not prove a Ramsey threshold."
+    },
+    {
+      "id": "ex:algorithmic-enumeration-calculation",
+      "problem": "Compute or prove the core Algorithmic Enumeration certificate on a small case.",
+      "setup": "Binary strings with no adjacent ones have generating function satisfying A_n=A_{n-1}+A_{n-2}.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses encode objects by generating functions, clauses, or color classes and extract a counting or existence certificate.",
+      "check": "The boundary check is: Listing small cases does not prove a Ramsey threshold."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:homogeneous-dynamics-preview-concept",
+      "prompt": "State the Homogeneous Dynamics Preview object in this form: flows on quotient spaces G/Gamma. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "homogeneous-dynamics-preview-concept-repo-authored",
+      "solution_anchor": "sol:homogeneous-dynamics-preview-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:homogeneous-dynamics-preview-method",
+      "prompt": "Use this method in a small case: use invariant measures and orbit closures to connect algebraic subgroups with dynamics. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "homogeneous-dynamics-preview-method-repo-authored",
+      "solution_anchor": "sol:homogeneous-dynamics-preview-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:homogeneous-dynamics-preview-boundary",
+      "prompt": "Explain why this case is outside the chapter: A compact group rotation need not exhibit the same orbit-rigidity behavior.",
+      "difficulty": "medium",
+      "originality_signature": "homogeneous-dynamics-preview-boundary-repo-authored",
+      "solution_anchor": "sol:homogeneous-dynamics-preview-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:homogeneous-dynamics-preview-concept",
+      "exercise_anchor": "exr:homogeneous-dynamics-preview-concept",
+      "solution": "A complete Homogeneous Dynamics Preview solution starts with flows on quotient spaces G/Gamma. It then uses use invariant measures and orbit closures to connect algebraic subgroups with dynamics. The check is the chapter boundary: A compact group rotation need not exhibit the same orbit-rigidity behavior."
+    },
+    {
+      "anchor": "sol:homogeneous-dynamics-preview-method",
+      "exercise_anchor": "exr:homogeneous-dynamics-preview-method",
+      "solution": "A complete Homogeneous Dynamics Preview solution starts with flows on quotient spaces G/Gamma. It then uses use invariant measures and orbit closures to connect algebraic subgroups with dynamics. The check is the chapter boundary: A compact group rotation need not exhibit the same orbit-rigidity behavior."
+    },
+    {
+      "anchor": "sol:homogeneous-dynamics-preview-boundary",
+      "exercise_anchor": "exr:homogeneous-dynamics-preview-boundary",
+      "solution": "A complete Homogeneous Dynamics Preview solution starts with flows on quotient spaces G/Gamma. It then uses use invariant measures and orbit closures to connect algebraic subgroups with dynamics. The check is the chapter boundary: A compact group rotation need not exhibit the same orbit-rigidity behavior."
+    }
+  ]
+}

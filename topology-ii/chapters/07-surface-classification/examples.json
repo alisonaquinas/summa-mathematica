@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:surface-classification-routing",
+      "problem": "Route a Surface Classification task by naming the object and certificate.",
+      "setup": "Object: compact connected surfaces classified by orientability, boundary, and Euler characteristic. Method: cut into polygons, identify edge-pairing data, and compute genus or crosscap count.",
+      "steps": [
+        "Write the chapter object explicitly: compact connected surfaces classified by orientability, boundary, and Euler characteristic.",
+        "Carry out the chapter method: cut into polygons, identify edge-pairing data, and compute genus or crosscap count.",
+        "Compare against the boundary case: A planar drawing with a handle hidden by edge identifications cannot be classified by visual inspection alone."
+      ],
+      "answer": "A closed orientable genus-g surface has Euler characteristic 2-2g, so a torus has characteristic 0.",
+      "check": "A planar drawing with a handle hidden by edge identifications cannot be classified by visual inspection alone."
+    },
+    {
+      "id": "ex:surface-classification-calculation",
+      "problem": "Compute or prove the core Surface Classification certificate on a small case.",
+      "setup": "A closed orientable genus-g surface has Euler characteristic 2-2g, so a torus has characteristic 0.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses cut into polygons, identify edge-pairing data, and compute genus or crosscap count.",
+      "check": "The boundary check is: A planar drawing with a handle hidden by edge identifications cannot be classified by visual inspection alone."
+    }
+  ]
+}

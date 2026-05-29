@@ -1,0 +1,70 @@
+{
+  "slug": "quaternion-math",
+  "title": "Quaternion Math",
+  "version": "1.0.0",
+  "scope_statement": "P0 missing direct book for quaternion algebra, rotations, analysis, and arithmetic.",
+  "prerequisites": [
+    "linear-algebra",
+    "complex-analysis",
+    "lie-theory"
+  ],
+  "sources": [
+    "quaternion-math-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-quaternion-algebra",
+      "title": "Quaternion Algebra",
+      "status": "tested"
+    },
+    {
+      "id": "02-quaternion-geometry",
+      "title": "Quaternion Geometry",
+      "status": "tested"
+    },
+    {
+      "id": "03-rotations-and-su2-so3",
+      "title": "Rotations And Su2 So3",
+      "status": "tested"
+    },
+    {
+      "id": "04-rigid-body-kinematics",
+      "title": "Rigid Body Kinematics",
+      "status": "tested"
+    },
+    {
+      "id": "05-quaternionic-linear-algebra",
+      "title": "Quaternionic Linear Algebra",
+      "status": "tested"
+    },
+    {
+      "id": "06-fueter-analysis",
+      "title": "Fueter Analysis",
+      "status": "tested"
+    },
+    {
+      "id": "07-quaternion-algebras-and-orders",
+      "title": "Quaternion Algebras And Orders",
+      "status": "tested"
+    },
+    {
+      "id": "08-arithmetic-and-norm-forms",
+      "title": "Arithmetic And Norm Forms",
+      "status": "tested"
+    },
+    {
+      "id": "09-applications-and-synthesis",
+      "title": "Applications And Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Quaternion Math closes the source coverage gap recorded for quaternion-math."
+}

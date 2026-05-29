@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:inner-product-operators-routing",
+      "problem": "Route a Inner Product Operators task by naming the object and certificate.",
+      "setup": "Object: linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. Method: compute the invariant polynomial or factorization and verify the basis or norm conditions.",
+      "steps": [
+        "Write the chapter object explicitly: linear operators, polynomial invariants, forms, decompositions, and perturbation bounds.",
+        "Carry out the chapter method: compute the invariant polynomial or factorization and verify the basis or norm conditions.",
+        "Compare against the boundary case: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+      ],
+      "answer": "A 2x2 Jordan block with eigenvalue lambda has minimal polynomial (t-lambda)^2, not t-lambda.",
+      "check": "Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "id": "ex:inner-product-operators-calculation",
+      "problem": "Compute or prove the core Inner Product Operators certificate on a small case.",
+      "setup": "A 2x2 Jordan block with eigenvalue lambda has minimal polynomial (t-lambda)^2, not t-lambda.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute the invariant polynomial or factorization and verify the basis or norm conditions.",
+      "check": "The boundary check is: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    }
+  ]
+}

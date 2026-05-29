@@ -1,0 +1,26 @@
+{
+  "chapter": "representation-rings",
+  "definitions": [
+    {
+      "id": "def:representation-theory-representation-rings",
+      "term": "Representation Rings working object"
+    },
+    {
+      "id": "def:representation-theory-representation-rings-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:representation-theory-representation-rings-test",
+      "term": "Representation Rings coverage test",
+      "deps": [
+        "def:representation-theory-representation-rings"
+      ]
+    }
+  ],
+  "exports": [
+    "def:representation-theory-representation-rings",
+    "thm:representation-theory-representation-rings-test"
+  ]
+}

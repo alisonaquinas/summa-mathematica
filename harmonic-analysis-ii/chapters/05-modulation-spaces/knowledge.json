@@ -1,0 +1,26 @@
+{
+  "chapter": "modulation-spaces",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-modulation-spaces",
+      "term": "Modulation Spaces working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-modulation-spaces-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-modulation-spaces-test",
+      "term": "Modulation Spaces coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-modulation-spaces"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-modulation-spaces",
+    "thm:harmonic-analysis-ii-modulation-spaces-test"
+  ]
+}

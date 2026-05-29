@@ -1,0 +1,26 @@
+{
+  "chapter": "graph-combinatorics-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis",
+      "term": "Graph Combinatorics Ii Synthesis working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis-test",
+      "term": "Graph Combinatorics Ii Synthesis coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis",
+    "thm:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis-test"
+  ]
+}

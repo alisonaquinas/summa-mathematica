@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:entropy-and-generators-routing",
+      "problem": "Route a Entropy And Generators task by naming the object and certificate.",
+      "setup": "Object: finite measurable partitions and their refinements under a transformation. Method: compute normalized information growth H(P vee ... vee T^{-n}P)/n.",
+      "steps": [
+        "Write the chapter object explicitly: finite measurable partitions and their refinements under a transformation.",
+        "Carry out the chapter method: compute normalized information growth H(P vee ... vee T^{-n}P)/n.",
+        "Compare against the boundary case: Counting symbols without probabilities misses entropy for biased shifts."
+      ],
+      "answer": "The two-shift with fair symbols has entropy log 2 because each length-n cylinder has probability 2^{-n}.",
+      "check": "Counting symbols without probabilities misses entropy for biased shifts."
+    },
+    {
+      "id": "ex:entropy-and-generators-calculation",
+      "problem": "Compute or prove the core Entropy And Generators certificate on a small case.",
+      "setup": "The two-shift with fair symbols has entropy log 2 because each length-n cylinder has probability 2^{-n}.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute normalized information growth H(P vee ... vee T^{-n}P)/n.",
+      "check": "The boundary check is: Counting symbols without probabilities misses entropy for biased shifts."
+    }
+  ]
+}

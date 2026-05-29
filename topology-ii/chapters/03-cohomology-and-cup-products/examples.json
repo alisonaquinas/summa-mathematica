@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:cohomology-and-cup-products-routing",
+      "problem": "Route a Cohomology And Cup Products task by naming the object and certificate.",
+      "setup": "Object: cochains with coboundary and a cup product. Method: compute cohomology classes and then multiply representatives.",
+      "steps": [
+        "Write the chapter object explicitly: cochains with coboundary and a cup product.",
+        "Carry out the chapter method: compute cohomology classes and then multiply representatives.",
+        "Compare against the boundary case: The cup product is defined on cochains but only descends after respecting coboundaries."
+      ],
+      "answer": "On a torus, two degree-one classes cup to a degree-two orientation class.",
+      "check": "The cup product is defined on cochains but only descends after respecting coboundaries."
+    },
+    {
+      "id": "ex:cohomology-and-cup-products-calculation",
+      "problem": "Compute or prove the core Cohomology And Cup Products certificate on a small case.",
+      "setup": "On a torus, two degree-one classes cup to a degree-two orientation class.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute cohomology classes and then multiply representatives.",
+      "check": "The boundary check is: The cup product is defined on cochains but only descends after respecting coboundaries."
+    }
+  ]
+}

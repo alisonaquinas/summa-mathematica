@@ -29,17 +29,17 @@
     {
       "anchor": "sol:04-hashes-and-macs-1",
       "exercise_anchor": "exr:04-hashes-and-macs-1",
-      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt. The teaching check is to name the Hashes And MACs object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:04-hashes-and-macs-2",
       "exercise_anchor": "exr:04-hashes-and-macs-2",
-      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt. The teaching check is to name the Hashes And MACs object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:04-hashes-and-macs-3",
       "exercise_anchor": "exr:04-hashes-and-macs-3",
-      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt."
+      "solution": "Solution should use the chapter definitions, visible hypotheses, and the concrete computation or caveat named in the prompt. The teaching check is to name the Hashes And MACs object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

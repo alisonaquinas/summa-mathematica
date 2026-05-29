@@ -13,62 +13,62 @@
     {
       "id": "01-rings-and-ideals",
       "title": "Rings And Ideals",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "02-modules-and-exactness",
       "title": "Modules And Exactness",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "03-localization",
       "title": "Localization",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "04-tensor-products-and-flatness",
       "title": "Tensor Products And Flatness",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "05-primary-decomposition",
       "title": "Primary Decomposition",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "06-integral-extensions",
       "title": "Integral Extensions",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "07-noetherian-and-artinian-rings",
       "title": "Noetherian And Artinian Rings",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "08-dimension-theory",
       "title": "Dimension Theory",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "09-completions",
       "title": "Completions",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "10-spec-and-zariski-topology",
       "title": "Spec And Zariski Topology",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "11-homological-preview",
       "title": "Homological Preview",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "12-commutative-algebra-synthesis",
       "title": "Commutative Algebra Synthesis",
-      "status": "drafted"
+      "status": "tested"
     }
   ],
   "originality": {
@@ -77,5 +77,6 @@
   },
   "exports": [
     "book:commutative-algebra"
-  ]
+  ],
+  "replacement_value": "Commutative Algebra now provides tested clean-room Summa coverage with source-backed chapters, examples, exercises, knowledge anchors, and audit-ready metadata."
 }

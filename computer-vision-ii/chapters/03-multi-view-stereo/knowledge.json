@@ -1,0 +1,26 @@
+{
+  "chapter": "multi-view-stereo",
+  "definitions": [
+    {
+      "id": "def:computer-vision-ii-multi-view-stereo",
+      "term": "Multi View Stereo working object"
+    },
+    {
+      "id": "def:computer-vision-ii-multi-view-stereo-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-ii-multi-view-stereo-test",
+      "term": "Multi View Stereo coverage test",
+      "deps": [
+        "def:computer-vision-ii-multi-view-stereo"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computer-vision-ii-multi-view-stereo",
+    "thm:computer-vision-ii-multi-view-stereo-test"
+  ]
+}

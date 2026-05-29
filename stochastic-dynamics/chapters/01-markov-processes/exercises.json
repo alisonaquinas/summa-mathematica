@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:markov-processes-concept",
+      "prompt": "State the Markov Processes object in this form: states with transition probabilities P(X_{n+1}=j | X_n=i). Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "markov-processes-concept-repo-authored",
+      "solution_anchor": "sol:markov-processes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:markov-processes-method",
+      "prompt": "Use this method in a small case: use the Markov property to multiply kernels and compute distributions. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "markov-processes-method-repo-authored",
+      "solution_anchor": "sol:markov-processes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:markov-processes-boundary",
+      "prompt": "Explain why this case is outside the chapter: A process depending on X_{n-1} is not first-order Markov until the state is enlarged.",
+      "difficulty": "medium",
+      "originality_signature": "markov-processes-boundary-repo-authored",
+      "solution_anchor": "sol:markov-processes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:markov-processes-concept",
+      "exercise_anchor": "exr:markov-processes-concept",
+      "solution": "A complete Markov Processes solution starts with states with transition probabilities P(X_{n+1}=j | X_n=i). It then uses use the Markov property to multiply kernels and compute distributions. The check is the chapter boundary: A process depending on X_{n-1} is not first-order Markov until the state is enlarged."
+    },
+    {
+      "anchor": "sol:markov-processes-method",
+      "exercise_anchor": "exr:markov-processes-method",
+      "solution": "A complete Markov Processes solution starts with states with transition probabilities P(X_{n+1}=j | X_n=i). It then uses use the Markov property to multiply kernels and compute distributions. The check is the chapter boundary: A process depending on X_{n-1} is not first-order Markov until the state is enlarged."
+    },
+    {
+      "anchor": "sol:markov-processes-boundary",
+      "exercise_anchor": "exr:markov-processes-boundary",
+      "solution": "A complete Markov Processes solution starts with states with transition probabilities P(X_{n+1}=j | X_n=i). It then uses use the Markov property to multiply kernels and compute distributions. The check is the chapter boundary: A process depending on X_{n-1} is not first-order Markov until the state is enlarged."
+    }
+  ]
+}

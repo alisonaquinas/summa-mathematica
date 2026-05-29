@@ -1,0 +1,87 @@
+sources:
+- key: topology-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-simplicial-and-singular-homology
+  source: topology-ii-repo-derived
+  source_note: Simplicial And Singular Homology closes part of the topology source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-simplicial-and-singular-homology#def:topology-ii-simplicial-and-singular-homology
+  - 01-simplicial-and-singular-homology#thm:topology-ii-simplicial-and-singular-homology-test
+- id: topic-exact-sequences-in-homology
+  source: topology-ii-repo-derived
+  source_note: Exact Sequences In Homology closes part of the topology source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-exact-sequences-in-homology#def:topology-ii-exact-sequences-in-homology
+  - 02-exact-sequences-in-homology#thm:topology-ii-exact-sequences-in-homology-test
+- id: topic-cohomology-and-cup-products
+  source: topology-ii-repo-derived
+  source_note: Cohomology And Cup Products closes part of the topology source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-cohomology-and-cup-products#def:topology-ii-cohomology-and-cup-products
+  - 03-cohomology-and-cup-products#thm:topology-ii-cohomology-and-cup-products-test
+- id: topic-poincare-duality
+  source: topology-ii-repo-derived
+  source_note: Poincare Duality closes part of the topology source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-poincare-duality#def:topology-ii-poincare-duality
+  - 04-poincare-duality#thm:topology-ii-poincare-duality-test
+- id: topic-higher-homotopy-groups
+  source: topology-ii-repo-derived
+  source_note: Higher Homotopy Groups closes part of the topology source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-higher-homotopy-groups#def:topology-ii-higher-homotopy-groups
+  - 05-higher-homotopy-groups#thm:topology-ii-higher-homotopy-groups-test
+- id: topic-hurewicz-and-whitehead
+  source: topology-ii-repo-derived
+  source_note: Hurewicz And Whitehead closes part of the topology source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-hurewicz-and-whitehead#def:topology-ii-hurewicz-and-whitehead
+  - 06-hurewicz-and-whitehead#thm:topology-ii-hurewicz-and-whitehead-test
+- id: topic-surface-classification
+  source: topology-ii-repo-derived
+  source_note: Surface Classification closes part of the topology source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-surface-classification#def:topology-ii-surface-classification
+  - 07-surface-classification#thm:topology-ii-surface-classification-test
+- id: topic-knot-invariants
+  source: topology-ii-repo-derived
+  source_note: Knot Invariants closes part of the topology source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-knot-invariants#def:topology-ii-knot-invariants
+  - 08-knot-invariants#thm:topology-ii-knot-invariants-test
+- id: topic-topology-ii-synthesis
+  source: topology-ii-repo-derived
+  source_note: Topology Ii Synthesis closes part of the topology source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-topology-ii-synthesis#def:topology-ii-topology-ii-synthesis
+  - 09-topology-ii-synthesis#thm:topology-ii-topology-ii-synthesis-test

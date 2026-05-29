@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:microlocal-analysis-preview-concept",
+      "prompt": "State the Microlocal Analysis Preview object in this form: Fourier support, wave packets, or oscillatory integrals. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "microlocal-analysis-preview-concept-repo-authored",
+      "solution_anchor": "sol:microlocal-analysis-preview-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:microlocal-analysis-preview-method",
+      "prompt": "Use this method in a small case: localize in frequency/space and estimate how packets propagate. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "microlocal-analysis-preview-method-repo-authored",
+      "solution_anchor": "sol:microlocal-analysis-preview-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:microlocal-analysis-preview-boundary",
+      "prompt": "Explain why this case is outside the chapter: A pointwise Fourier bound is not the same as a spacetime dispersive estimate.",
+      "difficulty": "medium",
+      "originality_signature": "microlocal-analysis-preview-boundary-repo-authored",
+      "solution_anchor": "sol:microlocal-analysis-preview-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:microlocal-analysis-preview-concept",
+      "exercise_anchor": "exr:microlocal-analysis-preview-concept",
+      "solution": "A complete Microlocal Analysis Preview solution starts with Fourier support, wave packets, or oscillatory integrals. It then uses localize in frequency/space and estimate how packets propagate. The check is the chapter boundary: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    },
+    {
+      "anchor": "sol:microlocal-analysis-preview-method",
+      "exercise_anchor": "exr:microlocal-analysis-preview-method",
+      "solution": "A complete Microlocal Analysis Preview solution starts with Fourier support, wave packets, or oscillatory integrals. It then uses localize in frequency/space and estimate how packets propagate. The check is the chapter boundary: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    },
+    {
+      "anchor": "sol:microlocal-analysis-preview-boundary",
+      "exercise_anchor": "exr:microlocal-analysis-preview-boundary",
+      "solution": "A complete Microlocal Analysis Preview solution starts with Fourier support, wave packets, or oscillatory integrals. It then uses localize in frequency/space and estimate how packets propagate. The check is the chapter boundary: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    }
+  ]
+}

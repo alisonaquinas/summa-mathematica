@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:linear-systems-and-fundamental-matrices-routing",
+      "problem": "Route a Linear Systems And Fundamental Matrices task by naming the object and certificate.",
+      "setup": "Object: a matrix ODE x'=A(t)x with a fundamental matrix Phi(t). Method: solve Phi'=A Phi, normalize Phi(t0)=I, and use Liouville's formula for det Phi.",
+      "steps": [
+        "Write the chapter object explicitly: a matrix ODE x'=A(t)x with a fundamental matrix Phi(t).",
+        "Carry out the chapter method: solve Phi'=A Phi, normalize Phi(t0)=I, and use Liouville's formula for det Phi.",
+        "Compare against the boundary case: Solving each scalar component independently fails when A has coupled off-diagonal terms."
+      ],
+      "answer": "For constant A, Phi(t)=exp((t-t0)A); det Phi(t)=exp((t-t0)tr A).",
+      "check": "Solving each scalar component independently fails when A has coupled off-diagonal terms."
+    },
+    {
+      "id": "ex:linear-systems-and-fundamental-matrices-calculation",
+      "problem": "Compute or prove the core Linear Systems And Fundamental Matrices certificate on a small case.",
+      "setup": "For constant A, Phi(t)=exp((t-t0)A); det Phi(t)=exp((t-t0)tr A).",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses solve Phi'=A Phi, normalize Phi(t0)=I, and use Liouville's formula for det Phi.",
+      "check": "The boundary check is: Solving each scalar component independently fails when A has coupled off-diagonal terms."
+    }
+  ]
+}

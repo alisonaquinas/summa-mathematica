@@ -1,0 +1,26 @@
+{
+  "chapter": "existence-and-continuation",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-existence-and-continuation",
+      "term": "Existence And Continuation working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-existence-and-continuation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-existence-and-continuation-test",
+      "term": "Existence And Continuation coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-existence-and-continuation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-existence-and-continuation",
+    "thm:advanced-ode-special-functions-existence-and-continuation-test"
+  ]
+}

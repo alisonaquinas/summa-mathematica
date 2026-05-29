@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:deep-q-networks-concept",
+      "prompt": "State the Deep Q Networks object in this form: states or beliefs, actions, rewards, policies, and uncertainty about value. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "deep-q-networks-concept-repo-authored",
+      "solution_anchor": "sol:deep-q-networks-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deep-q-networks-method",
+      "prompt": "Use this method in a small case: write the update or planning equation and compare regret, value, or off-policy error. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "deep-q-networks-method-repo-authored",
+      "solution_anchor": "sol:deep-q-networks-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deep-q-networks-boundary",
+      "prompt": "Explain why this case is outside the chapter: Greedy selection can stop exploring and lock onto a bad arm after early noise.",
+      "difficulty": "medium",
+      "originality_signature": "deep-q-networks-boundary-repo-authored",
+      "solution_anchor": "sol:deep-q-networks-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:deep-q-networks-concept",
+      "exercise_anchor": "exr:deep-q-networks-concept",
+      "solution": "A complete Deep Q Networks solution starts with states or beliefs, actions, rewards, policies, and uncertainty about value. It then uses write the update or planning equation and compare regret, value, or off-policy error. The check is the chapter boundary: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    },
+    {
+      "anchor": "sol:deep-q-networks-method",
+      "exercise_anchor": "exr:deep-q-networks-method",
+      "solution": "A complete Deep Q Networks solution starts with states or beliefs, actions, rewards, policies, and uncertainty about value. It then uses write the update or planning equation and compare regret, value, or off-policy error. The check is the chapter boundary: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    },
+    {
+      "anchor": "sol:deep-q-networks-boundary",
+      "exercise_anchor": "exr:deep-q-networks-boundary",
+      "solution": "A complete Deep Q Networks solution starts with states or beliefs, actions, rewards, policies, and uncertainty about value. It then uses write the update or planning equation and compare regret, value, or off-policy error. The check is the chapter boundary: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    }
+  ]
+}

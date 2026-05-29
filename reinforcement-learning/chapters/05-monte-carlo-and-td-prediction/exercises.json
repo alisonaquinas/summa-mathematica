@@ -5,24 +5,41 @@
       "anchor": "exr:reinforcement-learning-monte-carlo-and-td-prediction-td-error",
       "difficulty": "routine",
       "originality_signature": "compute-td-zero-error-and-update",
-      "solution_anchor": "sol:reinforcement-learning-monte-carlo-and-td-prediction-td-error"
+      "solution_anchor": "sol:reinforcement-learning-monte-carlo-and-td-prediction-td-error",
+      "prompt": "Use Monte Carlo And TD Prediction to compute or explain a concrete case, name the state/object and hypotheses, and identify one boundary case."
     },
     {
       "type": "conceptual",
       "anchor": "exr:reinforcement-learning-monte-carlo-and-td-prediction-traces",
       "difficulty": "medium",
       "originality_signature": "explain-eligibility-trace-credit-decay-at-episode-end",
-      "solution_anchor": "sol:reinforcement-learning-monte-carlo-and-td-prediction-traces"
+      "solution_anchor": "sol:reinforcement-learning-monte-carlo-and-td-prediction-traces",
+      "prompt": "Use Monte Carlo And TD Prediction to compute or explain a concrete case, name the state/object and hypotheses, and identify one boundary case."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:reinforcement-learning-05-monte-carlo-and-td-prediction-qa-3",
+      "difficulty": "medium",
+      "prompt": "Use Monte Carlo And TD Prediction to build a small example, name the hypotheses, and explain which boundary case would make the method fail.",
+      "originality_signature": "reinforcement-learning-05-monte-carlo-and-td-prediction-qa-promotion-3",
+      "solution_anchor": "sol:reinforcement-learning-05-monte-carlo-and-td-prediction-qa-3"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:reinforcement-learning-monte-carlo-and-td-prediction-td-error",
-      "exercise_anchor": "exr:reinforcement-learning-monte-carlo-and-td-prediction-td-error"
+      "exercise_anchor": "exr:reinforcement-learning-monte-carlo-and-td-prediction-td-error",
+      "solution": "The solution uses Monte Carlo And TD Prediction by naming the relevant state, object, or map, applying the chapter method to a concrete case, and checking a boundary condition where the method would no longer apply."
     },
     {
       "anchor": "sol:reinforcement-learning-monte-carlo-and-td-prediction-traces",
-      "exercise_anchor": "exr:reinforcement-learning-monte-carlo-and-td-prediction-traces"
+      "exercise_anchor": "exr:reinforcement-learning-monte-carlo-and-td-prediction-traces",
+      "solution": "The solution uses Monte Carlo And TD Prediction by naming the relevant state, object, or map, applying the chapter method to a concrete case, and checking a boundary condition where the method would no longer apply."
+    },
+    {
+      "anchor": "sol:reinforcement-learning-05-monte-carlo-and-td-prediction-qa-3",
+      "exercise_anchor": "exr:reinforcement-learning-05-monte-carlo-and-td-prediction-qa-3",
+      "solution": "A complete Monte Carlo And TD Prediction solution names the algebraic or analytic object, states the hypotheses that allow the chapter method, carries out a concrete calculation or proof step, and checks a boundary case where the method no longer applies."
     }
   ]
 }

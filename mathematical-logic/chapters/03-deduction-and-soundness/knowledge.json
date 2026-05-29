@@ -1,0 +1,26 @@
+{
+  "chapter": "deduction-and-soundness",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-deduction-and-soundness",
+      "term": "Deduction And Soundness working object"
+    },
+    {
+      "id": "def:mathematical-logic-deduction-and-soundness-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-deduction-and-soundness-test",
+      "term": "Deduction And Soundness coverage test",
+      "deps": [
+        "def:mathematical-logic-deduction-and-soundness"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-deduction-and-soundness",
+    "thm:mathematical-logic-deduction-and-soundness-test"
+  ]
+}

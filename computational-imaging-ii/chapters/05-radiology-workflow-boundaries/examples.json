@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:radiology-workflow-boundaries-routing",
+      "problem": "Route a Radiology Workflow Boundaries task by naming the object and certificate.",
+      "setup": "Object: an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary. Method: map where the algorithm enters the workflow and evaluate the task-relevant endpoint.",
+      "steps": [
+        "Write the chapter object explicitly: an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary.",
+        "Carry out the chapter method: map where the algorithm enters the workflow and evaluate the task-relevant endpoint.",
+        "Compare against the boundary case: Improving image similarity does not prove clinical workflow benefit."
+      ],
+      "answer": "A triage model is assessed by time-to-review and sensitivity at the operating threshold, not only by pixel loss.",
+      "check": "Improving image similarity does not prove clinical workflow benefit."
+    },
+    {
+      "id": "ex:radiology-workflow-boundaries-calculation",
+      "problem": "Compute or prove the core Radiology Workflow Boundaries certificate on a small case.",
+      "setup": "A triage model is assessed by time-to-review and sensitivity at the operating threshold, not only by pixel loss.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses map where the algorithm enters the workflow and evaluate the task-relevant endpoint.",
+      "check": "The boundary check is: Improving image similarity does not prove clinical workflow benefit."
+    }
+  ]
+}

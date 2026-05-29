@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:first-passage-and-renewal-concept",
+      "prompt": "State the First Passage And Renewal object in this form: hitting times and interarrival times. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "first-passage-and-renewal-concept-repo-authored",
+      "solution_anchor": "sol:first-passage-and-renewal-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:first-passage-and-renewal-method",
+      "prompt": "Use this method in a small case: write survival, hazard, or renewal equations before taking expectations. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "first-passage-and-renewal-method-repo-authored",
+      "solution_anchor": "sol:first-passage-and-renewal-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:first-passage-and-renewal-boundary",
+      "prompt": "Explain why this case is outside the chapter: A heavy-tailed renewal process may not have the same linear mean behavior.",
+      "difficulty": "medium",
+      "originality_signature": "first-passage-and-renewal-boundary-repo-authored",
+      "solution_anchor": "sol:first-passage-and-renewal-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:first-passage-and-renewal-concept",
+      "exercise_anchor": "exr:first-passage-and-renewal-concept",
+      "solution": "A complete First Passage And Renewal solution starts with hitting times and interarrival times. It then uses write survival, hazard, or renewal equations before taking expectations. The check is the chapter boundary: A heavy-tailed renewal process may not have the same linear mean behavior."
+    },
+    {
+      "anchor": "sol:first-passage-and-renewal-method",
+      "exercise_anchor": "exr:first-passage-and-renewal-method",
+      "solution": "A complete First Passage And Renewal solution starts with hitting times and interarrival times. It then uses write survival, hazard, or renewal equations before taking expectations. The check is the chapter boundary: A heavy-tailed renewal process may not have the same linear mean behavior."
+    },
+    {
+      "anchor": "sol:first-passage-and-renewal-boundary",
+      "exercise_anchor": "exr:first-passage-and-renewal-boundary",
+      "solution": "A complete First Passage And Renewal solution starts with hitting times and interarrival times. It then uses write survival, hazard, or renewal equations before taking expectations. The check is the chapter boundary: A heavy-tailed renewal process may not have the same linear mean behavior."
+    }
+  ]
+}

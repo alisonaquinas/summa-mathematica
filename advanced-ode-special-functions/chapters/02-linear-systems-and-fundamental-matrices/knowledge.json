@@ -1,0 +1,26 @@
+{
+  "chapter": "linear-systems-and-fundamental-matrices",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-linear-systems-and-fundamental-matrices",
+      "term": "Linear Systems And Fundamental Matrices working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-linear-systems-and-fundamental-matrices-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-linear-systems-and-fundamental-matrices-test",
+      "term": "Linear Systems And Fundamental Matrices coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-linear-systems-and-fundamental-matrices"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-linear-systems-and-fundamental-matrices",
+    "thm:advanced-ode-special-functions-linear-systems-and-fundamental-matrices-test"
+  ]
+}

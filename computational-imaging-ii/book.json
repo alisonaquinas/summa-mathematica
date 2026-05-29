@@ -1,0 +1,69 @@
+{
+  "slug": "computational-imaging-ii",
+  "title": "Computational Imaging II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing artifacts, hardware, task quality, and deep reconstruction gaps.",
+  "prerequisites": [
+    "computational-imaging",
+    "computer-vision"
+  ],
+  "sources": [
+    "computational-imaging-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-scanner-artifacts",
+      "title": "Scanner Artifacts",
+      "status": "tested"
+    },
+    {
+      "id": "02-hardware-system-models",
+      "title": "Hardware System Models",
+      "status": "tested"
+    },
+    {
+      "id": "03-task-based-image-quality",
+      "title": "Task Based Image Quality",
+      "status": "tested"
+    },
+    {
+      "id": "04-deep-learning-reconstruction",
+      "title": "Deep Learning Reconstruction",
+      "status": "tested"
+    },
+    {
+      "id": "05-radiology-workflow-boundaries",
+      "title": "Radiology Workflow Boundaries",
+      "status": "tested"
+    },
+    {
+      "id": "06-advanced-mr-reconstruction",
+      "title": "Advanced Mr Reconstruction",
+      "status": "tested"
+    },
+    {
+      "id": "07-advanced-emission-tomography",
+      "title": "Advanced Emission Tomography",
+      "status": "tested"
+    },
+    {
+      "id": "08-registration-and-segmentation-interfaces",
+      "title": "Registration And Segmentation Interfaces",
+      "status": "tested"
+    },
+    {
+      "id": "09-computational-imaging-ii-synthesis",
+      "title": "Computational Imaging Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Computational Imaging II closes the source coverage gap recorded for computational-imaging."
+}

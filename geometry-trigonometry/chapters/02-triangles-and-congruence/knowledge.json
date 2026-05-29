@@ -1,0 +1,26 @@
+{
+  "chapter": "triangles-and-congruence",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-triangles-and-congruence",
+      "term": "Triangles And Congruence working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-triangles-and-congruence-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-triangles-and-congruence-test",
+      "term": "Triangles And Congruence coverage test",
+      "deps": [
+        "def:geometry-trigonometry-triangles-and-congruence"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-triangles-and-congruence",
+    "thm:geometry-trigonometry-triangles-and-congruence-test"
+  ]
+}

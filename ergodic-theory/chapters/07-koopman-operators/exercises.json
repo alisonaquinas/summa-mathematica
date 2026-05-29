@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:koopman-operators-concept",
+      "prompt": "State the Koopman Operators object in this form: the operator Uf=f o T acting on an L2 space. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "koopman-operators-concept-repo-authored",
+      "solution_anchor": "sol:koopman-operators-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:koopman-operators-method",
+      "prompt": "Use this method in a small case: translate dynamics into spectral data of U. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "koopman-operators-method-repo-authored",
+      "solution_anchor": "sol:koopman-operators-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:koopman-operators-boundary",
+      "prompt": "Explain why this case is outside the chapter: The Perron-Frobenius transfer operator acts on densities, not on observables in the same direction.",
+      "difficulty": "medium",
+      "originality_signature": "koopman-operators-boundary-repo-authored",
+      "solution_anchor": "sol:koopman-operators-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:koopman-operators-concept",
+      "exercise_anchor": "exr:koopman-operators-concept",
+      "solution": "A complete Koopman Operators solution starts with the operator Uf=f o T acting on an L2 space. It then uses translate dynamics into spectral data of U. The check is the chapter boundary: The Perron-Frobenius transfer operator acts on densities, not on observables in the same direction."
+    },
+    {
+      "anchor": "sol:koopman-operators-method",
+      "exercise_anchor": "exr:koopman-operators-method",
+      "solution": "A complete Koopman Operators solution starts with the operator Uf=f o T acting on an L2 space. It then uses translate dynamics into spectral data of U. The check is the chapter boundary: The Perron-Frobenius transfer operator acts on densities, not on observables in the same direction."
+    },
+    {
+      "anchor": "sol:koopman-operators-boundary",
+      "exercise_anchor": "exr:koopman-operators-boundary",
+      "solution": "A complete Koopman Operators solution starts with the operator Uf=f o T acting on an L2 space. It then uses translate dynamics into spectral data of U. The check is the chapter boundary: The Perron-Frobenius transfer operator acts on densities, not on observables in the same direction."
+    }
+  ]
+}

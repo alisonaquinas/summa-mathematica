@@ -1,0 +1,74 @@
+{
+  "slug": "geometric-algebra",
+  "title": "Geometric Algebra",
+  "version": "1.0.0",
+  "scope_statement": "P0 missing direct book for Clifford algebras, multivectors, rotors, and geometric calculus.",
+  "prerequisites": [
+    "linear-algebra",
+    "differential-geometry"
+  ],
+  "sources": [
+    "geometric-algebra-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-quadratic-forms-and-clifford-algebras",
+      "title": "Quadratic Forms And Clifford Algebras",
+      "status": "tested"
+    },
+    {
+      "id": "02-vectors-bivectors-and-multivectors",
+      "title": "Vectors Bivectors And Multivectors",
+      "status": "tested"
+    },
+    {
+      "id": "03-geometric-product",
+      "title": "Geometric Product",
+      "status": "tested"
+    },
+    {
+      "id": "04-outer-product-and-duality",
+      "title": "Outer Product And Duality",
+      "status": "tested"
+    },
+    {
+      "id": "05-rotors-and-reflections",
+      "title": "Rotors And Reflections",
+      "status": "tested"
+    },
+    {
+      "id": "06-pin-and-spin-groups",
+      "title": "Pin And Spin Groups",
+      "status": "tested"
+    },
+    {
+      "id": "07-conformal-geometric-algebra",
+      "title": "Conformal Geometric Algebra",
+      "status": "tested"
+    },
+    {
+      "id": "08-geometric-calculus",
+      "title": "Geometric Calculus",
+      "status": "tested"
+    },
+    {
+      "id": "09-spacetime-algebra",
+      "title": "Spacetime Algebra",
+      "status": "tested"
+    },
+    {
+      "id": "10-geometric-algebra-synthesis",
+      "title": "Geometric Algebra Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Geometric Algebra closes the source coverage gap recorded for geometric-algebra."
+}

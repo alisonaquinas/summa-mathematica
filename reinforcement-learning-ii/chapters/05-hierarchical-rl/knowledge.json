@@ -1,0 +1,26 @@
+{
+  "chapter": "hierarchical-rl",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-ii-hierarchical-rl",
+      "term": "Hierarchical Rl working object"
+    },
+    {
+      "id": "def:reinforcement-learning-ii-hierarchical-rl-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-ii-hierarchical-rl-test",
+      "term": "Hierarchical Rl coverage test",
+      "deps": [
+        "def:reinforcement-learning-ii-hierarchical-rl"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-ii-hierarchical-rl",
+    "thm:reinforcement-learning-ii-hierarchical-rl-test"
+  ]
+}

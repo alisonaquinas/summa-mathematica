@@ -1,0 +1,26 @@
+{
+  "chapter": "axioms-and-classes",
+  "definitions": [
+    {
+      "id": "def:set-theory-foundations-axioms-and-classes",
+      "term": "Axioms And Classes working object"
+    },
+    {
+      "id": "def:set-theory-foundations-axioms-and-classes-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-theory-foundations-axioms-and-classes-test",
+      "term": "Axioms And Classes coverage test",
+      "deps": [
+        "def:set-theory-foundations-axioms-and-classes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:set-theory-foundations-axioms-and-classes",
+    "thm:set-theory-foundations-axioms-and-classes-test"
+  ]
+}

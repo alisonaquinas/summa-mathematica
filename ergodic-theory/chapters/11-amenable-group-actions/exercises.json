@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:amenable-group-actions-concept",
+      "prompt": "State the Amenable Group Actions object in this form: an action of an amenable group equipped with a Folner sequence. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "amenable-group-actions-concept-repo-authored",
+      "solution_anchor": "sol:amenable-group-actions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:amenable-group-actions-method",
+      "prompt": "Use this method in a small case: replace time intervals by Folner sets and prove averages are insensitive to boundary terms. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "amenable-group-actions-method-repo-authored",
+      "solution_anchor": "sol:amenable-group-actions-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:amenable-group-actions-boundary",
+      "prompt": "Explain why this case is outside the chapter: Using arbitrary growing sets can break the averaging theorem when boundary size is not negligible.",
+      "difficulty": "medium",
+      "originality_signature": "amenable-group-actions-boundary-repo-authored",
+      "solution_anchor": "sol:amenable-group-actions-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:amenable-group-actions-concept",
+      "exercise_anchor": "exr:amenable-group-actions-concept",
+      "solution": "A complete Amenable Group Actions solution starts with an action of an amenable group equipped with a Folner sequence. It then uses replace time intervals by Folner sets and prove averages are insensitive to boundary terms. The check is the chapter boundary: Using arbitrary growing sets can break the averaging theorem when boundary size is not negligible."
+    },
+    {
+      "anchor": "sol:amenable-group-actions-method",
+      "exercise_anchor": "exr:amenable-group-actions-method",
+      "solution": "A complete Amenable Group Actions solution starts with an action of an amenable group equipped with a Folner sequence. It then uses replace time intervals by Folner sets and prove averages are insensitive to boundary terms. The check is the chapter boundary: Using arbitrary growing sets can break the averaging theorem when boundary size is not negligible."
+    },
+    {
+      "anchor": "sol:amenable-group-actions-boundary",
+      "exercise_anchor": "exr:amenable-group-actions-boundary",
+      "solution": "A complete Amenable Group Actions solution starts with an action of an amenable group equipped with a Folner sequence. It then uses replace time intervals by Folner sets and prove averages are insensitive to boundary terms. The check is the chapter boundary: Using arbitrary growing sets can break the averaging theorem when boundary size is not negligible."
+    }
+  ]
+}

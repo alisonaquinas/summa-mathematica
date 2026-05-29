@@ -1,0 +1,26 @@
+{
+  "chapter": "myhill-nerode-theorem",
+  "definitions": [
+    {
+      "id": "def:algebraic-automata-theory-myhill-nerode-theorem",
+      "term": "Myhill Nerode Theorem working object"
+    },
+    {
+      "id": "def:algebraic-automata-theory-myhill-nerode-theorem-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-automata-theory-myhill-nerode-theorem-test",
+      "term": "Myhill Nerode Theorem coverage test",
+      "deps": [
+        "def:algebraic-automata-theory-myhill-nerode-theorem"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-automata-theory-myhill-nerode-theorem",
+    "thm:algebraic-automata-theory-myhill-nerode-theorem-test"
+  ]
+}

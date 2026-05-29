@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:information-extraction-concept",
+      "prompt": "State the Information Extraction object in this form: linguistic labels, features, parse states, or semantic roles. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "information-extraction-concept-repo-authored",
+      "solution_anchor": "sol:information-extraction-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:information-extraction-method",
+      "prompt": "Use this method in a small case: construct features or grammar rules, decode the best label structure, and evaluate against annotated data. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "information-extraction-method-repo-authored",
+      "solution_anchor": "sol:information-extraction-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:information-extraction-boundary",
+      "prompt": "Explain why this case is outside the chapter: High document accuracy does not prove named-entity spans are correct.",
+      "difficulty": "medium",
+      "originality_signature": "information-extraction-boundary-repo-authored",
+      "solution_anchor": "sol:information-extraction-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:information-extraction-concept",
+      "exercise_anchor": "exr:information-extraction-concept",
+      "solution": "A complete Information Extraction solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+    },
+    {
+      "anchor": "sol:information-extraction-method",
+      "exercise_anchor": "exr:information-extraction-method",
+      "solution": "A complete Information Extraction solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+    },
+    {
+      "anchor": "sol:information-extraction-boundary",
+      "exercise_anchor": "exr:information-extraction-boundary",
+      "solution": "A complete Information Extraction solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+    }
+  ]
+}

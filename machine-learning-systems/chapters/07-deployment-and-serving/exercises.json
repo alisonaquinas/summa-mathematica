@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:deployment-and-serving-concept",
+      "prompt": "State the Deployment And Serving object in this form: a model artifact, serving endpoint, release policy, and operational budget. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "deployment-and-serving-concept-repo-authored",
+      "solution_anchor": "sol:deployment-and-serving-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deployment-and-serving-method",
+      "prompt": "Use this method in a small case: canary the artifact, measure latency and error budgets, document approval, and define rollback triggers. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "deployment-and-serving-method-repo-authored",
+      "solution_anchor": "sol:deployment-and-serving-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deployment-and-serving-boundary",
+      "prompt": "Explain why this case is outside the chapter: A serialized model file is not a governed deployment.",
+      "difficulty": "medium",
+      "originality_signature": "deployment-and-serving-boundary-repo-authored",
+      "solution_anchor": "sol:deployment-and-serving-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:deployment-and-serving-concept",
+      "exercise_anchor": "exr:deployment-and-serving-concept",
+      "solution": "A complete Deployment And Serving solution starts with a model artifact, serving endpoint, release policy, and operational budget. It then uses canary the artifact, measure latency and error budgets, document approval, and define rollback triggers. The check is the chapter boundary: A serialized model file is not a governed deployment."
+    },
+    {
+      "anchor": "sol:deployment-and-serving-method",
+      "exercise_anchor": "exr:deployment-and-serving-method",
+      "solution": "A complete Deployment And Serving solution starts with a model artifact, serving endpoint, release policy, and operational budget. It then uses canary the artifact, measure latency and error budgets, document approval, and define rollback triggers. The check is the chapter boundary: A serialized model file is not a governed deployment."
+    },
+    {
+      "anchor": "sol:deployment-and-serving-boundary",
+      "exercise_anchor": "exr:deployment-and-serving-boundary",
+      "solution": "A complete Deployment And Serving solution starts with a model artifact, serving endpoint, release policy, and operational budget. It then uses canary the artifact, measure latency and error budgets, document approval, and define rollback triggers. The check is the chapter boundary: A serialized model file is not a governed deployment."
+    }
+  ]
+}

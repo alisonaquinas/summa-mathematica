@@ -1,6 +1,6 @@
 # Book test report — `commutative-algebra`
 
-**Generated:** 2026-05-29T17:06:55+00:00
+**Generated:** 2026-05-29T21:49:35+00:00
 
 ## Gate A (build/render)
 
@@ -53,13 +53,7 @@ LaTeX balance: OK
 
 **Book:** `commutative-algebra`
 
-## Warnings
-
-- WARNING: source-commutative-algebra-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\commutative-algebra-source-notes.txt, skipping
-
 **Result: PASS** — no n-gram matches found.
-
-WARNING: source-commutative-algebra-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\commutative-algebra-source-notes.txt, skipping
 ```
 
 ## Gate E (coverage)
@@ -77,11 +71,11 @@ WARNING: source-commutative-algebra-source-notes has no normalized text companio
 | commutative-algebra-source-notes | yes | yes | n/a |
 
 ## Warnings
-- WARNING: could not resolve family for source 'commutative-algebra-source-notes'; skipping load-bearing check
+- WARNING: no source-notes file found for family 'summa-commutative-algebra' (expected summa-commutative-algebra-source-notes.md); skipping load-bearing check
 
 All checks passed.
 
-WARNING: could not resolve family for source 'commutative-algebra-source-notes'; skipping load-bearing check
+WARNING: no source-notes file found for family 'summa-commutative-algebra' (expected summa-commutative-algebra-source-notes.md); skipping load-bearing check
 ```
 
 ## Summary

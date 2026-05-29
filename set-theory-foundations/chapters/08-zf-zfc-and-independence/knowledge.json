@@ -1,0 +1,26 @@
+{
+  "chapter": "zf-zfc-and-independence",
+  "definitions": [
+    {
+      "id": "def:set-theory-foundations-zf-zfc-and-independence",
+      "term": "Zf Zfc And Independence working object"
+    },
+    {
+      "id": "def:set-theory-foundations-zf-zfc-and-independence-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-theory-foundations-zf-zfc-and-independence-test",
+      "term": "Zf Zfc And Independence coverage test",
+      "deps": [
+        "def:set-theory-foundations-zf-zfc-and-independence"
+      ]
+    }
+  ],
+  "exports": [
+    "def:set-theory-foundations-zf-zfc-and-independence",
+    "thm:set-theory-foundations-zf-zfc-and-independence-test"
+  ]
+}

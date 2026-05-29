@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:beamforming-routing",
+      "problem": "Route a Beamforming task by naming the object and certificate.",
+      "setup": "Object: sensor positions, steering vectors, delays, and aperture geometry. Method: form the array manifold and choose weights that pass a look direction while suppressing interference.",
+      "steps": [
+        "Write the chapter object explicitly: sensor positions, steering vectors, delays, and aperture geometry.",
+        "Carry out the chapter method: form the array manifold and choose weights that pass a look direction while suppressing interference.",
+        "Compare against the boundary case: Averaging sensors without phase alignment can cancel the desired signal."
+      ],
+      "answer": "A delay-and-sum beamformer aligns phases for a plane wave from the target angle before averaging sensors.",
+      "check": "Averaging sensors without phase alignment can cancel the desired signal."
+    },
+    {
+      "id": "ex:beamforming-calculation",
+      "problem": "Compute or prove the core Beamforming certificate on a small case.",
+      "setup": "A delay-and-sum beamformer aligns phases for a plane wave from the target angle before averaging sensors.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses form the array manifold and choose weights that pass a look direction while suppressing interference.",
+      "check": "The boundary check is: Averaging sensors without phase alignment can cancel the desired signal."
+    }
+  ]
+}

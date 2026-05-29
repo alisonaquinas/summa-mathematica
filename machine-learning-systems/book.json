@@ -1,0 +1,79 @@
+{
+  "slug": "machine-learning-systems",
+  "title": "Machine Learning Systems",
+  "version": "1.0.0",
+  "scope_statement": "P1 partial family needing production ML system coverage.",
+  "prerequisites": [
+    "machine-learning",
+    "data-structures-algorithms"
+  ],
+  "sources": [
+    "machine-learning-systems-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-ml-system-lifecycle",
+      "title": "Ml System Lifecycle",
+      "status": "tested"
+    },
+    {
+      "id": "02-data-pipelines-and-feature-stores",
+      "title": "Data Pipelines And Feature Stores",
+      "status": "tested"
+    },
+    {
+      "id": "03-frameworks-and-computation-graphs",
+      "title": "Frameworks And Computation Graphs",
+      "status": "tested"
+    },
+    {
+      "id": "04-distributed-training",
+      "title": "Distributed Training",
+      "status": "tested"
+    },
+    {
+      "id": "05-model-compression-and-acceleration",
+      "title": "Model Compression And Acceleration",
+      "status": "tested"
+    },
+    {
+      "id": "06-benchmarking-and-evaluation-ops",
+      "title": "Benchmarking And Evaluation Ops",
+      "status": "tested"
+    },
+    {
+      "id": "07-deployment-and-serving",
+      "title": "Deployment And Serving",
+      "status": "tested"
+    },
+    {
+      "id": "08-monitoring-drift-and-rollbacks",
+      "title": "Monitoring Drift And Rollbacks",
+      "status": "tested"
+    },
+    {
+      "id": "09-privacy-security-and-robustness",
+      "title": "Privacy Security And Robustness",
+      "status": "tested"
+    },
+    {
+      "id": "10-sustainable-and-governed-ml-systems",
+      "title": "Sustainable And Governed Ml Systems",
+      "status": "tested"
+    },
+    {
+      "id": "11-ml-systems-synthesis",
+      "title": "Ml Systems Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Machine Learning Systems closes the source coverage gap recorded for machine-learning-systems."
+}

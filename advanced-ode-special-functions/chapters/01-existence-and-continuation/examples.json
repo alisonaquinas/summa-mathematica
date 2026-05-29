@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:existence-and-continuation-routing",
+      "problem": "Route a Existence And Continuation task by naming the object and certificate.",
+      "setup": "Object: an initial-value problem y'=f(t,y), y(t0)=y0 with a local Lipschitz condition. Method: apply Picard iteration locally and continue the solution until the interval endpoint or norm blow-up obstruction appears.",
+      "steps": [
+        "Write the chapter object explicitly: an initial-value problem y'=f(t,y), y(t0)=y0 with a local Lipschitz condition.",
+        "Carry out the chapter method: apply Picard iteration locally and continue the solution until the interval endpoint or norm blow-up obstruction appears.",
+        "Compare against the boundary case: A formal slope field picture is not an existence theorem without a Lipschitz or compactness hypothesis."
+      ],
+      "answer": "For y'=y^2, y(0)=1, the solution y=1/(1-t) exists on (-infinity,1); continuation stops at t=1 because the norm blows up.",
+      "check": "A formal slope field picture is not an existence theorem without a Lipschitz or compactness hypothesis."
+    },
+    {
+      "id": "ex:existence-and-continuation-calculation",
+      "problem": "Compute or prove the core Existence And Continuation certificate on a small case.",
+      "setup": "For y'=y^2, y(0)=1, the solution y=1/(1-t) exists on (-infinity,1); continuation stops at t=1 because the norm blows up.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses apply Picard iteration locally and continue the solution until the interval endpoint or norm blow-up obstruction appears.",
+      "check": "The boundary check is: A formal slope field picture is not an existence theorem without a Lipschitz or compactness hypothesis."
+    }
+  ]
+}

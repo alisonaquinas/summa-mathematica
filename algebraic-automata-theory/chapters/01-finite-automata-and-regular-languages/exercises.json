@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:finite-automata-and-regular-languages-concept",
+      "prompt": "State the Finite Automata And Regular Languages object in this form: a language, automaton, transition monoid, or profinite approximation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "finite-automata-and-regular-languages-concept-repo-authored",
+      "solution_anchor": "sol:finite-automata-and-regular-languages-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:finite-automata-and-regular-languages-method",
+      "prompt": "Use this method in a small case: build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "finite-automata-and-regular-languages-method-repo-authored",
+      "solution_anchor": "sol:finite-automata-and-regular-languages-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:finite-automata-and-regular-languages-boundary",
+      "prompt": "Explain why this case is outside the chapter: A finite sample of accepted strings does not determine the regular language.",
+      "difficulty": "medium",
+      "originality_signature": "finite-automata-and-regular-languages-boundary-repo-authored",
+      "solution_anchor": "sol:finite-automata-and-regular-languages-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:finite-automata-and-regular-languages-concept",
+      "exercise_anchor": "exr:finite-automata-and-regular-languages-concept",
+      "solution": "A complete Finite Automata And Regular Languages solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:finite-automata-and-regular-languages-method",
+      "exercise_anchor": "exr:finite-automata-and-regular-languages-method",
+      "solution": "A complete Finite Automata And Regular Languages solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:finite-automata-and-regular-languages-boundary",
+      "exercise_anchor": "exr:finite-automata-and-regular-languages-boundary",
+      "solution": "A complete Finite Automata And Regular Languages solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    }
+  ]
+}

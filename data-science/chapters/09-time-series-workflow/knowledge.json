@@ -1,0 +1,26 @@
+{
+  "chapter": "time-series-workflow",
+  "definitions": [
+    {
+      "id": "def:data-science-time-series-workflow",
+      "term": "Time Series Workflow working object"
+    },
+    {
+      "id": "def:data-science-time-series-workflow-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-time-series-workflow-test",
+      "term": "Time Series Workflow coverage test",
+      "deps": [
+        "def:data-science-time-series-workflow"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-time-series-workflow",
+    "thm:data-science-time-series-workflow-test"
+  ]
+}

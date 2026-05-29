@@ -1,0 +1,26 @@
+{
+  "chapter": "harmonic-analysis-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-harmonic-analysis-ii-synthesis",
+      "term": "Harmonic Analysis Ii Synthesis working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-harmonic-analysis-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-harmonic-analysis-ii-synthesis-test",
+      "term": "Harmonic Analysis Ii Synthesis coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-harmonic-analysis-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-harmonic-analysis-ii-synthesis",
+    "thm:harmonic-analysis-ii-harmonic-analysis-ii-synthesis-test"
+  ]
+}

@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-protocol-hygiene",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-09-protocol-hygiene-qa-2",
+      "term": "Protocol Hygiene QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-protocol-hygiene",
-    "thm:cryptography-protocol-hygiene"
+    "thm:cryptography-protocol-hygiene",
+    "def:cryptography-09-protocol-hygiene-qa-2"
   ]
 }

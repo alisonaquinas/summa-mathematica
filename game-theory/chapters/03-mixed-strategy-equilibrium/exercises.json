@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:mixed-strategy-equilibrium-concept",
+      "prompt": "State the Mixed Strategy Equilibrium object in this form: players, actions, payoff functions, and best-response correspondences. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "mixed-strategy-equilibrium-concept-repo-authored",
+      "solution_anchor": "sol:mixed-strategy-equilibrium-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:mixed-strategy-equilibrium-method",
+      "prompt": "Use this method in a small case: write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "mixed-strategy-equilibrium-method-repo-authored",
+      "solution_anchor": "sol:mixed-strategy-equilibrium-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:mixed-strategy-equilibrium-boundary",
+      "prompt": "Explain why this case is outside the chapter: Choosing the action with highest payoff in one cell is not an equilibrium calculation.",
+      "difficulty": "medium",
+      "originality_signature": "mixed-strategy-equilibrium-boundary-repo-authored",
+      "solution_anchor": "sol:mixed-strategy-equilibrium-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:mixed-strategy-equilibrium-concept",
+      "exercise_anchor": "exr:mixed-strategy-equilibrium-concept",
+      "solution": "A complete Mixed Strategy Equilibrium solution starts with players, actions, payoff functions, and best-response correspondences. It then uses write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses. The check is the chapter boundary: Choosing the action with highest payoff in one cell is not an equilibrium calculation."
+    },
+    {
+      "anchor": "sol:mixed-strategy-equilibrium-method",
+      "exercise_anchor": "exr:mixed-strategy-equilibrium-method",
+      "solution": "A complete Mixed Strategy Equilibrium solution starts with players, actions, payoff functions, and best-response correspondences. It then uses write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses. The check is the chapter boundary: Choosing the action with highest payoff in one cell is not an equilibrium calculation."
+    },
+    {
+      "anchor": "sol:mixed-strategy-equilibrium-boundary",
+      "exercise_anchor": "exr:mixed-strategy-equilibrium-boundary",
+      "solution": "A complete Mixed Strategy Equilibrium solution starts with players, actions, payoff functions, and best-response correspondences. It then uses write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses. The check is the chapter boundary: Choosing the action with highest payoff in one cell is not an equilibrium calculation."
+    }
+  ]
+}

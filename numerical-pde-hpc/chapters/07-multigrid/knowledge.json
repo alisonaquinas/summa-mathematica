@@ -1,0 +1,26 @@
+{
+  "chapter": "multigrid",
+  "definitions": [
+    {
+      "id": "def:numerical-pde-hpc-multigrid",
+      "term": "Multigrid working object"
+    },
+    {
+      "id": "def:numerical-pde-hpc-multigrid-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-pde-hpc-multigrid-test",
+      "term": "Multigrid coverage test",
+      "deps": [
+        "def:numerical-pde-hpc-multigrid"
+      ]
+    }
+  ],
+  "exports": [
+    "def:numerical-pde-hpc-multigrid",
+    "thm:numerical-pde-hpc-multigrid-test"
+  ]
+}

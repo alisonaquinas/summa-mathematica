@@ -1,0 +1,26 @@
+{
+  "chapter": "homological-algebra-synthesis",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-homological-algebra-synthesis",
+      "term": "Homological Algebra Synthesis working object"
+    },
+    {
+      "id": "def:homological-algebra-homological-algebra-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-homological-algebra-synthesis-test",
+      "term": "Homological Algebra Synthesis coverage test",
+      "deps": [
+        "def:homological-algebra-homological-algebra-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-homological-algebra-synthesis",
+    "thm:homological-algebra-homological-algebra-synthesis-test"
+  ]
+}

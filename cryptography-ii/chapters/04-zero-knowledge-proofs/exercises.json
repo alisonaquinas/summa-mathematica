@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:zero-knowledge-proofs-concept",
+      "prompt": "State the Zero Knowledge Proofs object in this form: prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "zero-knowledge-proofs-concept-repo-authored",
+      "solution_anchor": "sol:zero-knowledge-proofs-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:zero-knowledge-proofs-method",
+      "prompt": "Use this method in a small case: write the message flow and prove simulation or extraction. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "zero-knowledge-proofs-method-repo-authored",
+      "solution_anchor": "sol:zero-knowledge-proofs-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:zero-knowledge-proofs-boundary",
+      "prompt": "Explain why this case is outside the chapter: Hiding the witness informally is not a zero-knowledge proof without a simulator argument.",
+      "difficulty": "medium",
+      "originality_signature": "zero-knowledge-proofs-boundary-repo-authored",
+      "solution_anchor": "sol:zero-knowledge-proofs-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:zero-knowledge-proofs-concept",
+      "exercise_anchor": "exr:zero-knowledge-proofs-concept",
+      "solution": "A complete Zero Knowledge Proofs solution starts with prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. It then uses write the message flow and prove simulation or extraction. The check is the chapter boundary: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    },
+    {
+      "anchor": "sol:zero-knowledge-proofs-method",
+      "exercise_anchor": "exr:zero-knowledge-proofs-method",
+      "solution": "A complete Zero Knowledge Proofs solution starts with prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. It then uses write the message flow and prove simulation or extraction. The check is the chapter boundary: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    },
+    {
+      "anchor": "sol:zero-knowledge-proofs-boundary",
+      "exercise_anchor": "exr:zero-knowledge-proofs-boundary",
+      "solution": "A complete Zero Knowledge Proofs solution starts with prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. It then uses write the message flow and prove simulation or extraction. The check is the chapter boundary: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    }
+  ]
+}

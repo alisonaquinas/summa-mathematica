@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:elliptic-curve-reduction-types-routing",
+      "problem": "Route a Elliptic Curve Reduction Types task by naming the object and certificate.",
+      "setup": "Object: meromorphic functions doubly periodic with respect to a lattice. Method: use the fundamental parallelogram to count zeros, poles, and residues.",
+      "steps": [
+        "Write the chapter object explicitly: meromorphic functions doubly periodic with respect to a lattice.",
+        "Carry out the chapter method: use the fundamental parallelogram to count zeros, poles, and residues.",
+        "Compare against the boundary case: A singly periodic trigonometric function is not elliptic without a second independent period."
+      ],
+      "answer": "An elliptic function has total residue zero in a fundamental parallelogram because opposite edges cancel under periodicity.",
+      "check": "A singly periodic trigonometric function is not elliptic without a second independent period."
+    },
+    {
+      "id": "ex:elliptic-curve-reduction-types-calculation",
+      "problem": "Compute or prove the core Elliptic Curve Reduction Types certificate on a small case.",
+      "setup": "An elliptic function has total residue zero in a fundamental parallelogram because opposite edges cancel under periodicity.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses use the fundamental parallelogram to count zeros, poles, and residues.",
+      "check": "The boundary check is: A singly periodic trigonometric function is not elliptic without a second independent period."
+    }
+  ]
+}

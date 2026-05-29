@@ -1,0 +1,68 @@
+{
+  "slug": "set-theory-foundations",
+  "title": "Set Theory Foundations",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing axiomatic set theory gaps from proof-and-sets.",
+  "prerequisites": [
+    "proof-and-sets"
+  ],
+  "sources": [
+    "set-theory-foundations-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-axioms-and-classes",
+      "title": "Axioms And Classes",
+      "status": "tested"
+    },
+    {
+      "id": "02-ordinals",
+      "title": "Ordinals",
+      "status": "tested"
+    },
+    {
+      "id": "03-transfinite-induction",
+      "title": "Transfinite Induction",
+      "status": "tested"
+    },
+    {
+      "id": "04-transfinite-recursion",
+      "title": "Transfinite Recursion",
+      "status": "tested"
+    },
+    {
+      "id": "05-cardinal-arithmetic",
+      "title": "Cardinal Arithmetic",
+      "status": "tested"
+    },
+    {
+      "id": "06-choice-and-zorns-lemma",
+      "title": "Choice And Zorns Lemma",
+      "status": "tested"
+    },
+    {
+      "id": "07-replacement-and-rank",
+      "title": "Replacement And Rank",
+      "status": "tested"
+    },
+    {
+      "id": "08-zf-zfc-and-independence",
+      "title": "Zf Zfc And Independence",
+      "status": "tested"
+    },
+    {
+      "id": "09-set-theory-synthesis",
+      "title": "Set Theory Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Set Theory Foundations closes the source coverage gap recorded for proof."
+}

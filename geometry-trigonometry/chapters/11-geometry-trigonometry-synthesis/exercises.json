@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:geometry-trigonometry-synthesis-concept",
+      "prompt": "State the Geometry Trigonometry Synthesis object in this form: a capstone problem combining at least two named tools from Geometry And Trigonometry. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "geometry-trigonometry-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:geometry-trigonometry-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:geometry-trigonometry-synthesis-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "geometry-trigonometry-synthesis-method-repo-authored",
+      "solution_anchor": "sol:geometry-trigonometry-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:geometry-trigonometry-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "geometry-trigonometry-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:geometry-trigonometry-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:geometry-trigonometry-synthesis-concept",
+      "exercise_anchor": "exr:geometry-trigonometry-synthesis-concept",
+      "solution": "A complete Geometry Trigonometry Synthesis solution starts with a capstone problem combining at least two named tools from Geometry And Trigonometry. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:geometry-trigonometry-synthesis-method",
+      "exercise_anchor": "exr:geometry-trigonometry-synthesis-method",
+      "solution": "A complete Geometry Trigonometry Synthesis solution starts with a capstone problem combining at least two named tools from Geometry And Trigonometry. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:geometry-trigonometry-synthesis-boundary",
+      "exercise_anchor": "exr:geometry-trigonometry-synthesis-boundary",
+      "solution": "A complete Geometry Trigonometry Synthesis solution starts with a capstone problem combining at least two named tools from Geometry And Trigonometry. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

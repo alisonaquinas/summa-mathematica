@@ -1,0 +1,26 @@
+{
+  "chapter": "information-extraction",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-information-extraction",
+      "term": "Information Extraction working object"
+    },
+    {
+      "id": "def:natural-language-processing-information-extraction-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-information-extraction-test",
+      "term": "Information Extraction coverage test",
+      "deps": [
+        "def:natural-language-processing-information-extraction"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-information-extraction",
+    "thm:natural-language-processing-information-extraction-test"
+  ]
+}

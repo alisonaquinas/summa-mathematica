@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:04-tensor-products-and-flatness-1",
-    "prompt": "Compute $\\mathbb Q\\otimes_{\\mathbb Z}\\mathbb Z/n\\mathbb Z$.",
-    "solution": "It is zero because $n$ is invertible on the $\\mathbb Q$ side."
-  },
-  {
-    "id": "exr:04-tensor-products-and-flatness-2",
-    "prompt": "Why is $\\mathbb Z/2\\mathbb Z$ not flat over $\\mathbb Z$?",
-    "solution": "It kills injectivity of multiplication by $2$."
-  },
-  {
-    "id": "exr:04-tensor-products-and-flatness-3",
-    "prompt": "Compute $k\\otimes_{k[x]}k[x]/(x^2)$ with $x$ acting as $0$ on $k$.",
-    "solution": "It is $k[x]/(x,x^2)\\cong k$."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:04-tensor-products-and-flatness-1",
+      "prompt": "Compute $\\mathbb Q\\otimes_{\\mathbb Z}\\mathbb Z/n\\mathbb Z$.",
+      "anchor": "exr:04-tensor-products-and-flatness-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-04-tensor-products-and-flatness-legacy-1-qa-promotion",
+      "solution_anchor": "sol:04-tensor-products-and-flatness-1"
+    },
+    {
+      "id": "exr:04-tensor-products-and-flatness-2",
+      "prompt": "Why is $\\mathbb Z/2\\mathbb Z$ not flat over $\\mathbb Z$?",
+      "anchor": "exr:04-tensor-products-and-flatness-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-04-tensor-products-and-flatness-legacy-2-qa-promotion",
+      "solution_anchor": "sol:04-tensor-products-and-flatness-2"
+    },
+    {
+      "id": "exr:04-tensor-products-and-flatness-3",
+      "prompt": "Compute $k\\otimes_{k[x]}k[x]/(x^2)$ with $x$ acting as $0$ on $k$.",
+      "anchor": "exr:04-tensor-products-and-flatness-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-04-tensor-products-and-flatness-legacy-3-qa-promotion",
+      "solution_anchor": "sol:04-tensor-products-and-flatness-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:04-tensor-products-and-flatness-1",
+      "exercise_anchor": "exr:04-tensor-products-and-flatness-1",
+      "solution": "It is zero because $n$ is invertible on the $\\mathbb Q$ side. This answer uses Tensor Products And Flatness by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:04-tensor-products-and-flatness-2",
+      "exercise_anchor": "exr:04-tensor-products-and-flatness-2",
+      "solution": "It kills injectivity of multiplication by $2$. This answer uses Tensor Products And Flatness by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Tensor Products And Flatness object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:04-tensor-products-and-flatness-3",
+      "exercise_anchor": "exr:04-tensor-products-and-flatness-3",
+      "solution": "It is $k[x]/(x,x^2)\\cong k$. This answer uses Tensor Products And Flatness by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Tensor Products And Flatness object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

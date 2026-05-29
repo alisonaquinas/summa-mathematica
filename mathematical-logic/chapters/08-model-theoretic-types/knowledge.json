@@ -1,0 +1,26 @@
+{
+  "chapter": "model-theoretic-types",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-model-theoretic-types",
+      "term": "Model Theoretic Types working object"
+    },
+    {
+      "id": "def:mathematical-logic-model-theoretic-types-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-model-theoretic-types-test",
+      "term": "Model Theoretic Types coverage test",
+      "deps": [
+        "def:mathematical-logic-model-theoretic-types"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-model-theoretic-types",
+    "thm:mathematical-logic-model-theoretic-types-test"
+  ]
+}

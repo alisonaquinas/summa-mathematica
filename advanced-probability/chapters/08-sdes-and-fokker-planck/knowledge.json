@@ -1,0 +1,26 @@
+{
+  "chapter": "sdes-and-fokker-planck",
+  "definitions": [
+    {
+      "id": "def:advanced-probability-sdes-and-fokker-planck",
+      "term": "Sdes And Fokker Planck working object"
+    },
+    {
+      "id": "def:advanced-probability-sdes-and-fokker-planck-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-probability-sdes-and-fokker-planck-test",
+      "term": "Sdes And Fokker Planck coverage test",
+      "deps": [
+        "def:advanced-probability-sdes-and-fokker-planck"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-probability-sdes-and-fokker-planck",
+    "thm:advanced-probability-sdes-and-fokker-planck-test"
+  ]
+}

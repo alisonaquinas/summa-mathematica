@@ -1,0 +1,95 @@
+{
+  "book": "machine-learning-ii",
+  "exports": [
+    {
+      "anchor": "def:machine-learning-ii-structured-prediction",
+      "chapter": "01-structured-prediction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-ii-structured-prediction-test",
+      "chapter": "01-structured-prediction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-ii-sequence-labeling",
+      "chapter": "02-sequence-labeling",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-ii-sequence-labeling-test",
+      "chapter": "02-sequence-labeling",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-ii-graphical-models-for-structure",
+      "chapter": "03-graphical-models-for-structure",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-ii-graphical-models-for-structure-test",
+      "chapter": "03-graphical-models-for-structure",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-ii-ranking-and-recommendation",
+      "chapter": "04-ranking-and-recommendation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-ii-ranking-and-recommendation-test",
+      "chapter": "04-ranking-and-recommendation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-ii-causal-inference-for-ml",
+      "chapter": "05-causal-inference-for-ml",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-ii-causal-inference-for-ml-test",
+      "chapter": "05-causal-inference-for-ml",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-ii-decision-focused-learning",
+      "chapter": "06-decision-focused-learning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-ii-decision-focused-learning-test",
+      "chapter": "06-decision-focused-learning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-ii-offline-policy-evaluation",
+      "chapter": "07-offline-policy-evaluation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-ii-offline-policy-evaluation-test",
+      "chapter": "07-offline-policy-evaluation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-ii-deployment-boundary-routing",
+      "chapter": "08-deployment-boundary-routing",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-ii-deployment-boundary-routing-test",
+      "chapter": "08-deployment-boundary-routing",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-ii-machine-learning-ii-synthesis",
+      "chapter": "09-machine-learning-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-ii-machine-learning-ii-synthesis-test",
+      "chapter": "09-machine-learning-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

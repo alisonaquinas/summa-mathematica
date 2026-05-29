@@ -1,0 +1,26 @@
+{
+  "chapter": "logic-for-ml-boundaries",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-logic-for-ml-boundaries",
+      "term": "Logic For Ml Boundaries working object"
+    },
+    {
+      "id": "def:mathematical-logic-logic-for-ml-boundaries-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-logic-for-ml-boundaries-test",
+      "term": "Logic For Ml Boundaries coverage test",
+      "deps": [
+        "def:mathematical-logic-logic-for-ml-boundaries"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-logic-for-ml-boundaries",
+    "thm:mathematical-logic-logic-for-ml-boundaries-test"
+  ]
+}

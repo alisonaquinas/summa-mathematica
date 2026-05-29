@@ -1,0 +1,26 @@
+{
+  "chapter": "symplectic-manifolds",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-ii-symplectic-manifolds",
+      "term": "Symplectic Manifolds working object"
+    },
+    {
+      "id": "def:differential-geometry-ii-symplectic-manifolds-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-ii-symplectic-manifolds-test",
+      "term": "Symplectic Manifolds coverage test",
+      "deps": [
+        "def:differential-geometry-ii-symplectic-manifolds"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-ii-symplectic-manifolds",
+    "thm:differential-geometry-ii-symplectic-manifolds-test"
+  ]
+}

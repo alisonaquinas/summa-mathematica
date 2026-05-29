@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:tokenization-and-normalization-routing",
+      "problem": "Route a Tokenization And Normalization task by naming the object and certificate.",
+      "setup": "Object: documents, tokens, lexicons, and normalization rules. Method: define token boundaries, apply deterministic cleanup, and record how counts change.",
+      "steps": [
+        "Write the chapter object explicitly: documents, tokens, lexicons, and normalization rules.",
+        "Carry out the chapter method: define token boundaries, apply deterministic cleanup, and record how counts change.",
+        "Compare against the boundary case: A regex that works on one sentence is not a corpus preprocessing policy."
+      ],
+      "answer": "Lowercasing, Unicode normalization, and splitting contractions change a vocabulary table before any model is trained.",
+      "check": "A regex that works on one sentence is not a corpus preprocessing policy."
+    },
+    {
+      "id": "ex:tokenization-and-normalization-calculation",
+      "problem": "Compute or prove the core Tokenization And Normalization certificate on a small case.",
+      "setup": "Lowercasing, Unicode normalization, and splitting contractions change a vocabulary table before any model is trained.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses define token boundaries, apply deterministic cleanup, and record how counts change.",
+      "check": "The boundary check is: A regex that works on one sentence is not a corpus preprocessing policy."
+    }
+  ]
+}

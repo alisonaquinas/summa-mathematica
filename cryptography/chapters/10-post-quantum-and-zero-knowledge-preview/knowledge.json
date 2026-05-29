@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-post-quantum-and-zero-knowledge-preview",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-10-post-quantum-and-zero-knowledge-preview-qa-2",
+      "term": "Post Quantum And Zero Knowledge Preview QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-post-quantum-and-zero-knowledge-preview",
-    "thm:cryptography-post-quantum-and-zero-knowledge-preview"
+    "thm:cryptography-post-quantum-and-zero-knowledge-preview",
+    "def:cryptography-10-post-quantum-and-zero-knowledge-preview-qa-2"
   ]
 }

@@ -1,0 +1,78 @@
+{
+  "slug": "galois-theory",
+  "title": "Galois Theory",
+  "version": "1.0.0",
+  "scope_statement": "P1 partial family beyond abstract algebra field-extension chapters.",
+  "prerequisites": [
+    "abstract-algebra"
+  ],
+  "sources": [
+    "galois-theory-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-field-extensions-review",
+      "title": "Field Extensions Review",
+      "status": "tested"
+    },
+    {
+      "id": "02-normal-and-separable-extensions",
+      "title": "Normal And Separable Extensions",
+      "status": "tested"
+    },
+    {
+      "id": "03-galois-groups",
+      "title": "Galois Groups",
+      "status": "tested"
+    },
+    {
+      "id": "04-fundamental-correspondence",
+      "title": "Fundamental Correspondence",
+      "status": "tested"
+    },
+    {
+      "id": "05-solvability-by-radicals",
+      "title": "Solvability By Radicals",
+      "status": "tested"
+    },
+    {
+      "id": "06-cyclotomic-extensions",
+      "title": "Cyclotomic Extensions",
+      "status": "tested"
+    },
+    {
+      "id": "07-finite-fields-and-applications",
+      "title": "Finite Fields And Applications",
+      "status": "tested"
+    },
+    {
+      "id": "08-infinite-and-profinite-galois-theory",
+      "title": "Infinite And Profinite Galois Theory",
+      "status": "tested"
+    },
+    {
+      "id": "09-computational-galois-theory",
+      "title": "Computational Galois Theory",
+      "status": "tested"
+    },
+    {
+      "id": "10-galois-cohomology-preview",
+      "title": "Galois Cohomology Preview",
+      "status": "tested"
+    },
+    {
+      "id": "11-galois-theory-synthesis",
+      "title": "Galois Theory Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Galois Theory closes the source coverage gap recorded for galois-theory."
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sobolev-spaces-concept",
+      "prompt": "State the Sobolev Spaces object in this form: functions with weak derivatives controlled in L^p. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "sobolev-spaces-concept-repo-authored",
+      "solution_anchor": "sol:sobolev-spaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sobolev-spaces-method",
+      "prompt": "Use this method in a small case: test derivatives against compactly supported smooth functions and use norm estimates. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sobolev-spaces-method-repo-authored",
+      "solution_anchor": "sol:sobolev-spaces-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sobolev-spaces-boundary",
+      "prompt": "Explain why this case is outside the chapter: Pointwise differentiability everywhere is not required for Sobolev membership.",
+      "difficulty": "medium",
+      "originality_signature": "sobolev-spaces-boundary-repo-authored",
+      "solution_anchor": "sol:sobolev-spaces-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sobolev-spaces-concept",
+      "exercise_anchor": "exr:sobolev-spaces-concept",
+      "solution": "A complete Sobolev Spaces solution starts with functions with weak derivatives controlled in L^p. It then uses test derivatives against compactly supported smooth functions and use norm estimates. The check is the chapter boundary: Pointwise differentiability everywhere is not required for Sobolev membership."
+    },
+    {
+      "anchor": "sol:sobolev-spaces-method",
+      "exercise_anchor": "exr:sobolev-spaces-method",
+      "solution": "A complete Sobolev Spaces solution starts with functions with weak derivatives controlled in L^p. It then uses test derivatives against compactly supported smooth functions and use norm estimates. The check is the chapter boundary: Pointwise differentiability everywhere is not required for Sobolev membership."
+    },
+    {
+      "anchor": "sol:sobolev-spaces-boundary",
+      "exercise_anchor": "exr:sobolev-spaces-boundary",
+      "solution": "A complete Sobolev Spaces solution starts with functions with weak derivatives controlled in L^p. It then uses test derivatives against compactly supported smooth functions and use norm estimates. The check is the chapter boundary: Pointwise differentiability everywhere is not required for Sobolev membership."
+    }
+  ]
+}

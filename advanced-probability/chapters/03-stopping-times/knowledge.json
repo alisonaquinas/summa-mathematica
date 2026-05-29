@@ -1,0 +1,26 @@
+{
+  "chapter": "stopping-times",
+  "definitions": [
+    {
+      "id": "def:advanced-probability-stopping-times",
+      "term": "Stopping Times working object"
+    },
+    {
+      "id": "def:advanced-probability-stopping-times-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-probability-stopping-times-test",
+      "term": "Stopping Times coverage test",
+      "deps": [
+        "def:advanced-probability-stopping-times"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-probability-stopping-times",
+    "thm:advanced-probability-stopping-times-test"
+  ]
+}

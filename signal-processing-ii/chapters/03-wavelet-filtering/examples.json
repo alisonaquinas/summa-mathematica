@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:wavelet-filtering-routing",
+      "problem": "Route a Wavelet Filtering task by naming the object and certificate.",
+      "setup": "Object: hidden states inferred from noisy observations. Method: alternate prediction and update; smoothing conditions on future observations too.",
+      "steps": [
+        "Write the chapter object explicitly: hidden states inferred from noisy observations.",
+        "Carry out the chapter method: alternate prediction and update; smoothing conditions on future observations too.",
+        "Compare against the boundary case: Using future data in a filter is actually smoothing and changes the information set."
+      ],
+      "answer": "A Kalman filter predicts x_{t|t-1}=A x_{t-1|t-1} and then updates with the innovation y_t-Hx_{t|t-1}.",
+      "check": "Using future data in a filter is actually smoothing and changes the information set."
+    },
+    {
+      "id": "ex:wavelet-filtering-calculation",
+      "problem": "Compute or prove the core Wavelet Filtering certificate on a small case.",
+      "setup": "A Kalman filter predicts x_{t|t-1}=A x_{t-1|t-1} and then updates with the innovation y_t-Hx_{t|t-1}.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses alternate prediction and update; smoothing conditions on future observations too.",
+      "check": "The boundary check is: Using future data in a filter is actually smoothing and changes the information set."
+    }
+  ]
+}

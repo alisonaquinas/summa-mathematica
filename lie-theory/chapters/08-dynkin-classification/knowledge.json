@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-dynkin-classification",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-08-dynkin-classification-qa-2",
+      "term": "Dynkin Classification QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-dynkin-classification",
-    "thm:lie-theory-dynkin-classification"
+    "thm:lie-theory-dynkin-classification",
+    "def:lie-theory-08-dynkin-classification-qa-2"
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "chapter": "lattice-cryptography",
+  "definitions": [
+    {
+      "id": "def:cryptography-ii-lattice-cryptography",
+      "term": "Lattice Cryptography working object"
+    },
+    {
+      "id": "def:cryptography-ii-lattice-cryptography-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-ii-lattice-cryptography-test",
+      "term": "Lattice Cryptography coverage test",
+      "deps": [
+        "def:cryptography-ii-lattice-cryptography"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-ii-lattice-cryptography",
+    "thm:cryptography-ii-lattice-cryptography-test"
+  ]
+}

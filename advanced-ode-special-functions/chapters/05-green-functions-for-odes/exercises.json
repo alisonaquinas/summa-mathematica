@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:green-functions-for-odes-concept",
+      "prompt": "State the Green Functions For Odes object in this form: an inverse kernel G(x,xi) for a linear differential operator with boundary conditions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "green-functions-for-odes-concept-repo-authored",
+      "solution_anchor": "sol:green-functions-for-odes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:green-functions-for-odes-method",
+      "prompt": "Use this method in a small case: solve homogeneous equations on each side of xi and impose continuity plus a jump condition. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "green-functions-for-odes-method-repo-authored",
+      "solution_anchor": "sol:green-functions-for-odes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:green-functions-for-odes-boundary",
+      "prompt": "Explain why this case is outside the chapter: A kernel with the wrong jump solves the homogeneous equation but not the forced problem.",
+      "difficulty": "medium",
+      "originality_signature": "green-functions-for-odes-boundary-repo-authored",
+      "solution_anchor": "sol:green-functions-for-odes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:green-functions-for-odes-concept",
+      "exercise_anchor": "exr:green-functions-for-odes-concept",
+      "solution": "A complete Green Functions For Odes solution starts with an inverse kernel G(x,xi) for a linear differential operator with boundary conditions. It then uses solve homogeneous equations on each side of xi and impose continuity plus a jump condition. The check is the chapter boundary: A kernel with the wrong jump solves the homogeneous equation but not the forced problem."
+    },
+    {
+      "anchor": "sol:green-functions-for-odes-method",
+      "exercise_anchor": "exr:green-functions-for-odes-method",
+      "solution": "A complete Green Functions For Odes solution starts with an inverse kernel G(x,xi) for a linear differential operator with boundary conditions. It then uses solve homogeneous equations on each side of xi and impose continuity plus a jump condition. The check is the chapter boundary: A kernel with the wrong jump solves the homogeneous equation but not the forced problem."
+    },
+    {
+      "anchor": "sol:green-functions-for-odes-boundary",
+      "exercise_anchor": "exr:green-functions-for-odes-boundary",
+      "solution": "A complete Green Functions For Odes solution starts with an inverse kernel G(x,xi) for a linear differential operator with boundary conditions. It then uses solve homogeneous equations on each side of xi and impose continuity plus a jump condition. The check is the chapter boundary: A kernel with the wrong jump solves the homogeneous equation but not the forced problem."
+    }
+  ]
+}

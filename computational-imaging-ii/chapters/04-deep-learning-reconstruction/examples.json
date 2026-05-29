@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:deep-learning-reconstruction-routing",
+      "problem": "Route a Deep Learning Reconstruction task by naming the object and certificate.",
+      "setup": "Object: a learned reconstruction map combining measurement data, forward model, training loss, and task metric. Method: unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts.",
+      "steps": [
+        "Write the chapter object explicitly: a learned reconstruction map combining measurement data, forward model, training loss, and task metric.",
+        "Carry out the chapter method: unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts.",
+        "Compare against the boundary case: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+      ],
+      "answer": "An unrolled MRI network alternates learned denoising blocks with data-consistency steps against the measured k-space samples.",
+      "check": "A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+    },
+    {
+      "id": "ex:deep-learning-reconstruction-calculation",
+      "problem": "Compute or prove the core Deep Learning Reconstruction certificate on a small case.",
+      "setup": "An unrolled MRI network alternates learned denoising blocks with data-consistency steps against the measured k-space samples.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts.",
+      "check": "The boundary check is: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:higher-homotopy-groups-routing",
+      "problem": "Route a Higher Homotopy Groups task by naming the object and certificate.",
+      "setup": "Object: homotopy classes of based maps S^n -> X for n greater than 1. Method: choose basepoints, compose maps by pinch maps, and compare with homology through Hurewicz only when hypotheses hold.",
+      "steps": [
+        "Write the chapter object explicitly: homotopy classes of based maps S^n -> X for n greater than 1.",
+        "Carry out the chapter method: choose basepoints, compose maps by pinch maps, and compare with homology through Hurewicz only when hypotheses hold.",
+        "Compare against the boundary case: The fundamental group alone cannot detect pi_2 information."
+      ],
+      "answer": "The group pi_2(S^2) is Z, detected by the degree of maps S^2 -> S^2.",
+      "check": "The fundamental group alone cannot detect pi_2 information."
+    },
+    {
+      "id": "ex:higher-homotopy-groups-calculation",
+      "problem": "Compute or prove the core Higher Homotopy Groups certificate on a small case.",
+      "setup": "The group pi_2(S^2) is Z, detected by the degree of maps S^2 -> S^2.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses choose basepoints, compose maps by pinch maps, and compare with homology through Hurewicz only when hypotheses hold.",
+      "check": "The boundary check is: The fundamental group alone cannot detect pi_2 information."
+    }
+  ]
+}

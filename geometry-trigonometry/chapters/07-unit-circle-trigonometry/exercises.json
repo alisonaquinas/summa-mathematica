@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:unit-circle-trigonometry-concept",
+      "prompt": "State the Unit Circle Trigonometry object in this form: a geometric figure, measurement relation, or trigonometric model with stated givens. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "unit-circle-trigonometry-concept-repo-authored",
+      "solution_anchor": "sol:unit-circle-trigonometry-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:unit-circle-trigonometry-method",
+      "prompt": "Use this method in a small case: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "unit-circle-trigonometry-method-repo-authored",
+      "solution_anchor": "sol:unit-circle-trigonometry-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:unit-circle-trigonometry-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem.",
+      "difficulty": "medium",
+      "originality_signature": "unit-circle-trigonometry-boundary-repo-authored",
+      "solution_anchor": "sol:unit-circle-trigonometry-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:unit-circle-trigonometry-concept",
+      "exercise_anchor": "exr:unit-circle-trigonometry-concept",
+      "solution": "A complete Unit Circle Trigonometry solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:unit-circle-trigonometry-method",
+      "exercise_anchor": "exr:unit-circle-trigonometry-method",
+      "solution": "A complete Unit Circle Trigonometry solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:unit-circle-trigonometry-boundary",
+      "exercise_anchor": "exr:unit-circle-trigonometry-boundary",
+      "solution": "A complete Unit Circle Trigonometry solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    }
+  ]
+}

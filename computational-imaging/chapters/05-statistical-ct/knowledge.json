@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-statistical-ct",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-05-statistical-ct-qa-2",
+      "term": "Statistical CT QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-statistical-ct",
-    "thm:computational-imaging-statistical-ct"
+    "thm:computational-imaging-statistical-ct",
+    "def:computational-imaging-05-statistical-ct-qa-2"
   ]
 }

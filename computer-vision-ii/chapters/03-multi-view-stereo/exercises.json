@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:multi-view-stereo-concept",
+      "prompt": "State the Multi View Stereo object in this form: cameras, image observations, 3D points, and reprojection residuals. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "multi-view-stereo-concept-repo-authored",
+      "solution_anchor": "sol:multi-view-stereo-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:multi-view-stereo-method",
+      "prompt": "Use this method in a small case: calibrate cameras, triangulate points, then minimize summed reprojection error. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "multi-view-stereo-method-repo-authored",
+      "solution_anchor": "sol:multi-view-stereo-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:multi-view-stereo-boundary",
+      "prompt": "Explain why this case is outside the chapter: A visually aligned image pair is not a calibrated reconstruction without camera geometry.",
+      "difficulty": "medium",
+      "originality_signature": "multi-view-stereo-boundary-repo-authored",
+      "solution_anchor": "sol:multi-view-stereo-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:multi-view-stereo-concept",
+      "exercise_anchor": "exr:multi-view-stereo-concept",
+      "solution": "A complete Multi View Stereo solution starts with cameras, image observations, 3D points, and reprojection residuals. It then uses calibrate cameras, triangulate points, then minimize summed reprojection error. The check is the chapter boundary: A visually aligned image pair is not a calibrated reconstruction without camera geometry."
+    },
+    {
+      "anchor": "sol:multi-view-stereo-method",
+      "exercise_anchor": "exr:multi-view-stereo-method",
+      "solution": "A complete Multi View Stereo solution starts with cameras, image observations, 3D points, and reprojection residuals. It then uses calibrate cameras, triangulate points, then minimize summed reprojection error. The check is the chapter boundary: A visually aligned image pair is not a calibrated reconstruction without camera geometry."
+    },
+    {
+      "anchor": "sol:multi-view-stereo-boundary",
+      "exercise_anchor": "exr:multi-view-stereo-boundary",
+      "solution": "A complete Multi View Stereo solution starts with cameras, image observations, 3D points, and reprojection residuals. It then uses calibrate cameras, triangulate points, then minimize summed reprojection error. The check is the chapter boundary: A visually aligned image pair is not a calibrated reconstruction without camera geometry."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "book": "galois-theory",
+  "exports": [
+    {
+      "anchor": "def:galois-theory-field-extensions-review",
+      "chapter": "01-field-extensions-review",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-field-extensions-review-test",
+      "chapter": "01-field-extensions-review",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-normal-and-separable-extensions",
+      "chapter": "02-normal-and-separable-extensions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-normal-and-separable-extensions-test",
+      "chapter": "02-normal-and-separable-extensions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-galois-groups",
+      "chapter": "03-galois-groups",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-galois-groups-test",
+      "chapter": "03-galois-groups",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-fundamental-correspondence",
+      "chapter": "04-fundamental-correspondence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-fundamental-correspondence-test",
+      "chapter": "04-fundamental-correspondence",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-solvability-by-radicals",
+      "chapter": "05-solvability-by-radicals",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-solvability-by-radicals-test",
+      "chapter": "05-solvability-by-radicals",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-cyclotomic-extensions",
+      "chapter": "06-cyclotomic-extensions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-cyclotomic-extensions-test",
+      "chapter": "06-cyclotomic-extensions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-finite-fields-and-applications",
+      "chapter": "07-finite-fields-and-applications",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-finite-fields-and-applications-test",
+      "chapter": "07-finite-fields-and-applications",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-infinite-and-profinite-galois-theory",
+      "chapter": "08-infinite-and-profinite-galois-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-infinite-and-profinite-galois-theory-test",
+      "chapter": "08-infinite-and-profinite-galois-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-computational-galois-theory",
+      "chapter": "09-computational-galois-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-computational-galois-theory-test",
+      "chapter": "09-computational-galois-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-galois-cohomology-preview",
+      "chapter": "10-galois-cohomology-preview",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-galois-cohomology-preview-test",
+      "chapter": "10-galois-cohomology-preview",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:galois-theory-galois-theory-synthesis",
+      "chapter": "11-galois-theory-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:galois-theory-galois-theory-synthesis-test",
+      "chapter": "11-galois-theory-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

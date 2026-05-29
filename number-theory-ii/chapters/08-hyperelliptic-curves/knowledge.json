@@ -1,0 +1,26 @@
+{
+  "chapter": "hyperelliptic-curves",
+  "definitions": [
+    {
+      "id": "def:number-theory-ii-hyperelliptic-curves",
+      "term": "Hyperelliptic Curves working object"
+    },
+    {
+      "id": "def:number-theory-ii-hyperelliptic-curves-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-ii-hyperelliptic-curves-test",
+      "term": "Hyperelliptic Curves coverage test",
+      "deps": [
+        "def:number-theory-ii-hyperelliptic-curves"
+      ]
+    }
+  ],
+  "exports": [
+    "def:number-theory-ii-hyperelliptic-curves",
+    "thm:number-theory-ii-hyperelliptic-curves-test"
+  ]
+}

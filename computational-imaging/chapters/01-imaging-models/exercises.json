@@ -1,22 +1,62 @@
-[
-  {
-    "id": "exr:computational-imaging-imaging-models-model",
-    "prompt": "Write the explicit model for Imaging Models, naming forward model, system matrix, noise model.",
-    "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term."
-  },
-  {
-    "id": "exr:computational-imaging-imaging-models-computation",
-    "prompt": "Carry out the chapter computation: derive a system matrix and noise-weighted data term.",
-    "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation."
-  },
-  {
-    "id": "exr:computational-imaging-imaging-models-boundary",
-    "prompt": "Give one example that belongs in Imaging Models and one similar-looking example that should route elsewhere.",
-    "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership."
-  },
-  {
-    "id": "exr:computational-imaging-imaging-models-source-map",
-    "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
-    "solution": "The supporting lane is statistical image reconstruction and modality-specific reconstruction; the chapter is a clean-room synthesis of operators, objectives, and workflows."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:computational-imaging-imaging-models-model",
+      "prompt": "Write the explicit model for Imaging Models, naming forward model, system matrix, noise model.",
+      "anchor": "exr:computational-imaging-imaging-models-model",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-01-imaging-models-legacy-1-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-imaging-models-model"
+    },
+    {
+      "id": "exr:computational-imaging-imaging-models-computation",
+      "prompt": "Carry out the chapter computation: derive a system matrix and noise-weighted data term.",
+      "anchor": "exr:computational-imaging-imaging-models-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-01-imaging-models-legacy-2-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-imaging-models-computation"
+    },
+    {
+      "id": "exr:computational-imaging-imaging-models-boundary",
+      "prompt": "Give one example that belongs in Imaging Models and one similar-looking example that should route elsewhere.",
+      "anchor": "exr:computational-imaging-imaging-models-boundary",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-01-imaging-models-legacy-3-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-imaging-models-boundary"
+    },
+    {
+      "id": "exr:computational-imaging-imaging-models-source-map",
+      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "anchor": "exr:computational-imaging-imaging-models-source-map",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-01-imaging-models-legacy-4-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-imaging-models-source-map"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:computational-imaging-imaging-models-model",
+      "exercise_anchor": "exr:computational-imaging-imaging-models-model",
+      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Imaging Models by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:computational-imaging-imaging-models-computation",
+      "exercise_anchor": "exr:computational-imaging-imaging-models-computation",
+      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Imaging Models by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:computational-imaging-imaging-models-boundary",
+      "exercise_anchor": "exr:computational-imaging-imaging-models-boundary",
+      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Imaging Models by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:computational-imaging-imaging-models-source-map",
+      "exercise_anchor": "exr:computational-imaging-imaging-models-source-map",
+      "solution": "The supporting lane is statistical image reconstruction and modality-specific reconstruction; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Imaging Models by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

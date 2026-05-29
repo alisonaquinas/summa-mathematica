@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:spectral-methods-routing",
+      "problem": "Route a Spectral Methods task by naming the object and certificate.",
+      "setup": "Object: correlations int f(T^n x)g(x)dmu and spectral measures. Method: show correlations factor or identify an obstruction from eigenfunctions.",
+      "steps": [
+        "Write the chapter object explicitly: correlations int f(T^n x)g(x)dmu and spectral measures.",
+        "Carry out the chapter method: show correlations factor or identify an obstruction from eigenfunctions.",
+        "Compare against the boundary case: Ergodicity alone does not force correlation decay."
+      ],
+      "answer": "A Bernoulli shift makes separated cylinder events independent once the shift gap exceeds the cylinder length.",
+      "check": "Ergodicity alone does not force correlation decay."
+    },
+    {
+      "id": "ex:spectral-methods-calculation",
+      "problem": "Compute or prove the core Spectral Methods certificate on a small case.",
+      "setup": "A Bernoulli shift makes separated cylinder events independent once the shift gap exceeds the cylinder length.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses show correlations factor or identify an obstruction from eigenfunctions.",
+      "check": "The boundary check is: Ergodicity alone does not force correlation decay."
+    }
+  ]
+}

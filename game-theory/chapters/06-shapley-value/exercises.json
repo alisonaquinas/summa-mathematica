@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:shapley-value-concept",
+      "prompt": "State the Shapley Value object in this form: strategic interaction with information, timing, coalitions, or incentives. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "shapley-value-concept-repo-authored",
+      "solution_anchor": "sol:shapley-value-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:shapley-value-method",
+      "prompt": "Use this method in a small case: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "shapley-value-method-repo-authored",
+      "solution_anchor": "sol:shapley-value-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:shapley-value-boundary",
+      "prompt": "Explain why this case is outside the chapter: Truthfulness in a second-price auction does not transfer to a first-price auction.",
+      "difficulty": "medium",
+      "originality_signature": "shapley-value-boundary-repo-authored",
+      "solution_anchor": "sol:shapley-value-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:shapley-value-concept",
+      "exercise_anchor": "exr:shapley-value-concept",
+      "solution": "A complete Shapley Value solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    },
+    {
+      "anchor": "sol:shapley-value-method",
+      "exercise_anchor": "exr:shapley-value-method",
+      "solution": "A complete Shapley Value solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    },
+    {
+      "anchor": "sol:shapley-value-boundary",
+      "exercise_anchor": "exr:shapley-value-boundary",
+      "solution": "A complete Shapley Value solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    }
+  ]
+}

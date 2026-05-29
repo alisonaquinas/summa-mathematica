@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:hurewicz-and-whitehead-routing",
+      "problem": "Route a Hurewicz And Whitehead task by naming the object and certificate.",
+      "setup": "Object: an algebraic-topology invariant for hurewicz and whitehead built from spaces, maps, chains, or homotopies. Method: build the invariant, compute it on a small space, and prove it is preserved by the relevant equivalence.",
+      "steps": [
+        "Write the chapter object explicitly: an algebraic-topology invariant for hurewicz and whitehead built from spaces, maps, chains, or homotopies.",
+        "Carry out the chapter method: build the invariant, compute it on a small space, and prove it is preserved by the relevant equivalence.",
+        "Compare against the boundary case: A picture of a hole is not a homology computation without chains and boundaries."
+      ],
+      "answer": "A circle has one fundamental one-cycle; computing the boundary map gives H_1(S^1)=Z.",
+      "check": "A picture of a hole is not a homology computation without chains and boundaries."
+    },
+    {
+      "id": "ex:hurewicz-and-whitehead-calculation",
+      "problem": "Compute or prove the core Hurewicz And Whitehead certificate on a small case.",
+      "setup": "A circle has one fundamental one-cycle; computing the boundary map gives H_1(S^1)=Z.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses build the invariant, compute it on a small space, and prove it is preserved by the relevant equivalence.",
+      "check": "The boundary check is: A picture of a hole is not a homology computation without chains and boundaries."
+    }
+  ]
+}

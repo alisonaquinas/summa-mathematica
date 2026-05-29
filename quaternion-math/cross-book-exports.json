@@ -1,0 +1,95 @@
+{
+  "book": "quaternion-math",
+  "exports": [
+    {
+      "anchor": "def:quaternion-math-quaternion-algebra",
+      "chapter": "01-quaternion-algebra",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quaternion-math-quaternion-algebra-test",
+      "chapter": "01-quaternion-algebra",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:quaternion-math-quaternion-geometry",
+      "chapter": "02-quaternion-geometry",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quaternion-math-quaternion-geometry-test",
+      "chapter": "02-quaternion-geometry",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:quaternion-math-rotations-and-su2-so3",
+      "chapter": "03-rotations-and-su2-so3",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quaternion-math-rotations-and-su2-so3-test",
+      "chapter": "03-rotations-and-su2-so3",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:quaternion-math-rigid-body-kinematics",
+      "chapter": "04-rigid-body-kinematics",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quaternion-math-rigid-body-kinematics-test",
+      "chapter": "04-rigid-body-kinematics",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:quaternion-math-quaternionic-linear-algebra",
+      "chapter": "05-quaternionic-linear-algebra",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quaternion-math-quaternionic-linear-algebra-test",
+      "chapter": "05-quaternionic-linear-algebra",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:quaternion-math-fueter-analysis",
+      "chapter": "06-fueter-analysis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quaternion-math-fueter-analysis-test",
+      "chapter": "06-fueter-analysis",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:quaternion-math-quaternion-algebras-and-orders",
+      "chapter": "07-quaternion-algebras-and-orders",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quaternion-math-quaternion-algebras-and-orders-test",
+      "chapter": "07-quaternion-algebras-and-orders",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:quaternion-math-arithmetic-and-norm-forms",
+      "chapter": "08-arithmetic-and-norm-forms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quaternion-math-arithmetic-and-norm-forms-test",
+      "chapter": "08-arithmetic-and-norm-forms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:quaternion-math-applications-and-synthesis",
+      "chapter": "09-applications-and-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:quaternion-math-applications-and-synthesis-test",
+      "chapter": "09-applications-and-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

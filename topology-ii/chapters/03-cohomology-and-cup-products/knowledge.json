@@ -1,0 +1,26 @@
+{
+  "chapter": "cohomology-and-cup-products",
+  "definitions": [
+    {
+      "id": "def:topology-ii-cohomology-and-cup-products",
+      "term": "Cohomology And Cup Products working object"
+    },
+    {
+      "id": "def:topology-ii-cohomology-and-cup-products-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-ii-cohomology-and-cup-products-test",
+      "term": "Cohomology And Cup Products coverage test",
+      "deps": [
+        "def:topology-ii-cohomology-and-cup-products"
+      ]
+    }
+  ],
+  "exports": [
+    "def:topology-ii-cohomology-and-cup-products",
+    "thm:topology-ii-cohomology-and-cup-products-test"
+  ]
+}

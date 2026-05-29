@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:cp-and-tucker-decompositions-concept",
+      "prompt": "State the Cp And Tucker Decompositions object in this form: multilinear maps, tensor products, index positions, and decompositions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "cp-and-tucker-decompositions-concept-repo-authored",
+      "solution_anchor": "sol:cp-and-tucker-decompositions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cp-and-tucker-decompositions-method",
+      "prompt": "Use this method in a small case: state the variance of each slot, transform bases correctly, and compute contractions or ranks. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "cp-and-tucker-decompositions-method-repo-authored",
+      "solution_anchor": "sol:cp-and-tucker-decompositions-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:cp-and-tucker-decompositions-boundary",
+      "prompt": "Explain why this case is outside the chapter: Treating every indexed array as a tensor ignores transformation laws.",
+      "difficulty": "medium",
+      "originality_signature": "cp-and-tucker-decompositions-boundary-repo-authored",
+      "solution_anchor": "sol:cp-and-tucker-decompositions-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:cp-and-tucker-decompositions-concept",
+      "exercise_anchor": "exr:cp-and-tucker-decompositions-concept",
+      "solution": "A complete Cp And Tucker Decompositions solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:cp-and-tucker-decompositions-method",
+      "exercise_anchor": "exr:cp-and-tucker-decompositions-method",
+      "solution": "A complete Cp And Tucker Decompositions solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:cp-and-tucker-decompositions-boundary",
+      "exercise_anchor": "exr:cp-and-tucker-decompositions-boundary",
+      "solution": "A complete Cp And Tucker Decompositions solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    }
+  ]
+}

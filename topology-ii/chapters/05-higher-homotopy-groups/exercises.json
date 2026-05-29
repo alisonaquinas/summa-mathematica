@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:higher-homotopy-groups-concept",
+      "prompt": "State the Higher Homotopy Groups object in this form: homotopy classes of based maps S^n -> X for n greater than 1. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "higher-homotopy-groups-concept-repo-authored",
+      "solution_anchor": "sol:higher-homotopy-groups-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:higher-homotopy-groups-method",
+      "prompt": "Use this method in a small case: choose basepoints, compose maps by pinch maps, and compare with homology through Hurewicz only when hypotheses hold. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "higher-homotopy-groups-method-repo-authored",
+      "solution_anchor": "sol:higher-homotopy-groups-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:higher-homotopy-groups-boundary",
+      "prompt": "Explain why this case is outside the chapter: The fundamental group alone cannot detect pi_2 information.",
+      "difficulty": "medium",
+      "originality_signature": "higher-homotopy-groups-boundary-repo-authored",
+      "solution_anchor": "sol:higher-homotopy-groups-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:higher-homotopy-groups-concept",
+      "exercise_anchor": "exr:higher-homotopy-groups-concept",
+      "solution": "A complete Higher Homotopy Groups solution starts with homotopy classes of based maps S^n -> X for n greater than 1. It then uses choose basepoints, compose maps by pinch maps, and compare with homology through Hurewicz only when hypotheses hold. The check is the chapter boundary: The fundamental group alone cannot detect pi_2 information."
+    },
+    {
+      "anchor": "sol:higher-homotopy-groups-method",
+      "exercise_anchor": "exr:higher-homotopy-groups-method",
+      "solution": "A complete Higher Homotopy Groups solution starts with homotopy classes of based maps S^n -> X for n greater than 1. It then uses choose basepoints, compose maps by pinch maps, and compare with homology through Hurewicz only when hypotheses hold. The check is the chapter boundary: The fundamental group alone cannot detect pi_2 information."
+    },
+    {
+      "anchor": "sol:higher-homotopy-groups-boundary",
+      "exercise_anchor": "exr:higher-homotopy-groups-boundary",
+      "solution": "A complete Higher Homotopy Groups solution starts with homotopy classes of based maps S^n -> X for n greater than 1. It then uses choose basepoints, compose maps by pinch maps, and compare with homology through Hurewicz only when hypotheses hold. The check is the chapter boundary: The fundamental group alone cannot detect pi_2 information."
+    }
+  ]
+}

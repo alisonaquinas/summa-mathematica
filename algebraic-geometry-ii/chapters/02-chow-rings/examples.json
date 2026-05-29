@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:chow-rings-routing",
+      "problem": "Route a Chow Rings task by naming the object and certificate.",
+      "setup": "Object: cycles modulo rational equivalence and their intersection products. Method: represent cycles, move them when needed, and compute product classes.",
+      "steps": [
+        "Write the chapter object explicitly: cycles modulo rational equivalence and their intersection products.",
+        "Carry out the chapter method: represent cycles, move them when needed, and compute product classes.",
+        "Compare against the boundary case: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product."
+      ],
+      "answer": "In projective plane, two distinct lines meet in one point, so the hyperplane class satisfies H.H=1.",
+      "check": "Counting set-theoretic intersection points without multiplicity gives the wrong intersection product."
+    },
+    {
+      "id": "ex:chow-rings-calculation",
+      "problem": "Compute or prove the core Chow Rings certificate on a small case.",
+      "setup": "In projective plane, two distinct lines meet in one point, so the hyperplane class satisfies H.H=1.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses represent cycles, move them when needed, and compute product classes.",
+      "check": "The boundary check is: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product."
+    }
+  ]
+}

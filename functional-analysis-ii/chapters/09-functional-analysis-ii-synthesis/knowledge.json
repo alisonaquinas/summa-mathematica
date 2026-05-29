@@ -1,0 +1,26 @@
+{
+  "chapter": "functional-analysis-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-ii-functional-analysis-ii-synthesis",
+      "term": "Functional Analysis Ii Synthesis working object"
+    },
+    {
+      "id": "def:functional-analysis-ii-functional-analysis-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-ii-functional-analysis-ii-synthesis-test",
+      "term": "Functional Analysis Ii Synthesis coverage test",
+      "deps": [
+        "def:functional-analysis-ii-functional-analysis-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-ii-functional-analysis-ii-synthesis",
+    "thm:functional-analysis-ii-functional-analysis-ii-synthesis-test"
+  ]
+}

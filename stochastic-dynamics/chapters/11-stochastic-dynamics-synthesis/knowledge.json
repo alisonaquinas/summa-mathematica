@@ -1,0 +1,26 @@
+{
+  "chapter": "stochastic-dynamics-synthesis",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-stochastic-dynamics-synthesis",
+      "term": "Stochastic Dynamics Synthesis working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-stochastic-dynamics-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-stochastic-dynamics-synthesis-test",
+      "term": "Stochastic Dynamics Synthesis coverage test",
+      "deps": [
+        "def:stochastic-dynamics-stochastic-dynamics-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-stochastic-dynamics-synthesis",
+    "thm:stochastic-dynamics-stochastic-dynamics-synthesis-test"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "book": "computational-imaging-ii",
+  "exports": [
+    {
+      "anchor": "def:computational-imaging-ii-scanner-artifacts",
+      "chapter": "01-scanner-artifacts",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computational-imaging-ii-scanner-artifacts-test",
+      "chapter": "01-scanner-artifacts",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computational-imaging-ii-hardware-system-models",
+      "chapter": "02-hardware-system-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computational-imaging-ii-hardware-system-models-test",
+      "chapter": "02-hardware-system-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computational-imaging-ii-task-based-image-quality",
+      "chapter": "03-task-based-image-quality",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computational-imaging-ii-task-based-image-quality-test",
+      "chapter": "03-task-based-image-quality",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computational-imaging-ii-deep-learning-reconstruction",
+      "chapter": "04-deep-learning-reconstruction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computational-imaging-ii-deep-learning-reconstruction-test",
+      "chapter": "04-deep-learning-reconstruction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computational-imaging-ii-radiology-workflow-boundaries",
+      "chapter": "05-radiology-workflow-boundaries",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computational-imaging-ii-radiology-workflow-boundaries-test",
+      "chapter": "05-radiology-workflow-boundaries",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computational-imaging-ii-advanced-mr-reconstruction",
+      "chapter": "06-advanced-mr-reconstruction",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computational-imaging-ii-advanced-mr-reconstruction-test",
+      "chapter": "06-advanced-mr-reconstruction",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computational-imaging-ii-advanced-emission-tomography",
+      "chapter": "07-advanced-emission-tomography",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computational-imaging-ii-advanced-emission-tomography-test",
+      "chapter": "07-advanced-emission-tomography",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computational-imaging-ii-registration-and-segmentation-interfaces",
+      "chapter": "08-registration-and-segmentation-interfaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computational-imaging-ii-registration-and-segmentation-interfaces-test",
+      "chapter": "08-registration-and-segmentation-interfaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:computational-imaging-ii-computational-imaging-ii-synthesis",
+      "chapter": "09-computational-imaging-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:computational-imaging-ii-computational-imaging-ii-synthesis-test",
+      "chapter": "09-computational-imaging-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

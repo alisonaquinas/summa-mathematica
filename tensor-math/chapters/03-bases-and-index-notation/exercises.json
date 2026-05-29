@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:bases-and-index-notation-concept",
+      "prompt": "State the Bases And Index Notation object in this form: multilinear maps, tensor products, index positions, and decompositions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "bases-and-index-notation-concept-repo-authored",
+      "solution_anchor": "sol:bases-and-index-notation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bases-and-index-notation-method",
+      "prompt": "Use this method in a small case: state the variance of each slot, transform bases correctly, and compute contractions or ranks. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "bases-and-index-notation-method-repo-authored",
+      "solution_anchor": "sol:bases-and-index-notation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bases-and-index-notation-boundary",
+      "prompt": "Explain why this case is outside the chapter: Treating every indexed array as a tensor ignores transformation laws.",
+      "difficulty": "medium",
+      "originality_signature": "bases-and-index-notation-boundary-repo-authored",
+      "solution_anchor": "sol:bases-and-index-notation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:bases-and-index-notation-concept",
+      "exercise_anchor": "exr:bases-and-index-notation-concept",
+      "solution": "A complete Bases And Index Notation solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:bases-and-index-notation-method",
+      "exercise_anchor": "exr:bases-and-index-notation-method",
+      "solution": "A complete Bases And Index Notation solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:bases-and-index-notation-boundary",
+      "exercise_anchor": "exr:bases-and-index-notation-boundary",
+      "solution": "A complete Bases And Index Notation solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:graph-combinatorics-ii-synthesis-concept",
+      "prompt": "State the Graph Combinatorics Ii Synthesis object in this form: a capstone problem combining at least two named tools from Graph Theory And Combinatorics II. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "graph-combinatorics-ii-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:graph-combinatorics-ii-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:graph-combinatorics-ii-synthesis-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "graph-combinatorics-ii-synthesis-method-repo-authored",
+      "solution_anchor": "sol:graph-combinatorics-ii-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:graph-combinatorics-ii-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "graph-combinatorics-ii-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:graph-combinatorics-ii-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:graph-combinatorics-ii-synthesis-concept",
+      "exercise_anchor": "exr:graph-combinatorics-ii-synthesis-concept",
+      "solution": "A complete Graph Combinatorics Ii Synthesis solution starts with a capstone problem combining at least two named tools from Graph Theory And Combinatorics II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:graph-combinatorics-ii-synthesis-method",
+      "exercise_anchor": "exr:graph-combinatorics-ii-synthesis-method",
+      "solution": "A complete Graph Combinatorics Ii Synthesis solution starts with a capstone problem combining at least two named tools from Graph Theory And Combinatorics II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:graph-combinatorics-ii-synthesis-boundary",
+      "exercise_anchor": "exr:graph-combinatorics-ii-synthesis-boundary",
+      "solution": "A complete Graph Combinatorics Ii Synthesis solution starts with a capstone problem combining at least two named tools from Graph Theory And Combinatorics II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

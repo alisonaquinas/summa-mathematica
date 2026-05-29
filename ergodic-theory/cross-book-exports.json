@@ -1,0 +1,135 @@
+{
+  "book": "ergodic-theory",
+  "exports": [
+    {
+      "anchor": "def:ergodic-theory-measure-preserving-systems",
+      "chapter": "01-measure-preserving-systems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-measure-preserving-systems-test",
+      "chapter": "01-measure-preserving-systems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-recurrence",
+      "chapter": "02-recurrence",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-recurrence-test",
+      "chapter": "02-recurrence",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-birkhoff-ergodic-theorem",
+      "chapter": "03-birkhoff-ergodic-theorem",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-birkhoff-ergodic-theorem-test",
+      "chapter": "03-birkhoff-ergodic-theorem",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-mean-ergodic-theorem",
+      "chapter": "04-mean-ergodic-theorem",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-mean-ergodic-theorem-test",
+      "chapter": "04-mean-ergodic-theorem",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-entropy-and-generators",
+      "chapter": "05-entropy-and-generators",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-entropy-and-generators-test",
+      "chapter": "05-entropy-and-generators",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-symbolic-dynamics",
+      "chapter": "06-symbolic-dynamics",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-symbolic-dynamics-test",
+      "chapter": "06-symbolic-dynamics",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-koopman-operators",
+      "chapter": "07-koopman-operators",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-koopman-operators-test",
+      "chapter": "07-koopman-operators",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-mixing-and-spectral-methods",
+      "chapter": "08-mixing-and-spectral-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-mixing-and-spectral-methods-test",
+      "chapter": "08-mixing-and-spectral-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-homogeneous-dynamics-preview",
+      "chapter": "09-homogeneous-dynamics-preview",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-homogeneous-dynamics-preview-test",
+      "chapter": "09-homogeneous-dynamics-preview",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-smooth-ergodic-theory",
+      "chapter": "10-smooth-ergodic-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-smooth-ergodic-theory-test",
+      "chapter": "10-smooth-ergodic-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-amenable-group-actions",
+      "chapter": "11-amenable-group-actions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-amenable-group-actions-test",
+      "chapter": "11-amenable-group-actions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-infinite-measure-ergodic-theory",
+      "chapter": "12-infinite-measure-ergodic-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-infinite-measure-ergodic-theory-test",
+      "chapter": "12-infinite-measure-ergodic-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:ergodic-theory-ergodic-theory-synthesis",
+      "chapter": "13-ergodic-theory-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:ergodic-theory-ergodic-theory-synthesis-test",
+      "chapter": "13-ergodic-theory-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

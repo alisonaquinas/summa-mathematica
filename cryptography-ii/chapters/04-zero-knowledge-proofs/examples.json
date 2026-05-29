@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:zero-knowledge-proofs-routing",
+      "problem": "Route a Zero Knowledge Proofs task by naming the object and certificate.",
+      "setup": "Object: prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. Method: write the message flow and prove simulation or extraction.",
+      "steps": [
+        "Write the chapter object explicitly: prover, verifier, transcript, and completeness/soundness/zero-knowledge claims.",
+        "Carry out the chapter method: write the message flow and prove simulation or extraction.",
+        "Compare against the boundary case: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+      ],
+      "answer": "In Schnorr identification, the prover commits R=g^r, answers z=r+cx, and the verifier checks g^z=R y^c.",
+      "check": "Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    },
+    {
+      "id": "ex:zero-knowledge-proofs-calculation",
+      "problem": "Compute or prove the core Zero Knowledge Proofs certificate on a small case.",
+      "setup": "In Schnorr identification, the prover commits R=g^r, answers z=r+cx, and the verifier checks g^z=R y^c.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write the message flow and prove simulation or extraction.",
+      "check": "The boundary check is: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "conformal-geometric-algebra",
+  "definitions": [
+    {
+      "id": "def:geometric-algebra-conformal-geometric-algebra",
+      "term": "Conformal Geometric Algebra working object"
+    },
+    {
+      "id": "def:geometric-algebra-conformal-geometric-algebra-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometric-algebra-conformal-geometric-algebra-test",
+      "term": "Conformal Geometric Algebra coverage test",
+      "deps": [
+        "def:geometric-algebra-conformal-geometric-algebra"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometric-algebra-conformal-geometric-algebra",
+    "thm:geometric-algebra-conformal-geometric-algebra-test"
+  ]
+}

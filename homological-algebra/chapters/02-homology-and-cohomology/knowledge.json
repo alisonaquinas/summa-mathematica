@@ -1,0 +1,26 @@
+{
+  "chapter": "homology-and-cohomology",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-homology-and-cohomology",
+      "term": "Homology And Cohomology working object"
+    },
+    {
+      "id": "def:homological-algebra-homology-and-cohomology-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-homology-and-cohomology-test",
+      "term": "Homology And Cohomology coverage test",
+      "deps": [
+        "def:homological-algebra-homology-and-cohomology"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-homology-and-cohomology",
+    "thm:homological-algebra-homology-and-cohomology-test"
+  ]
+}

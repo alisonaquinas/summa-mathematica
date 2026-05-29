@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:analytic-combinatorics-concept",
+      "prompt": "State the Analytic Combinatorics object in this form: a combinatorial class encoded by a generating function. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "analytic-combinatorics-concept-repo-authored",
+      "solution_anchor": "sol:analytic-combinatorics-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:analytic-combinatorics-method",
+      "prompt": "Use this method in a small case: derive the functional equation, locate dominant singularities, and extract coefficient asymptotics. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "analytic-combinatorics-method-repo-authored",
+      "solution_anchor": "sol:analytic-combinatorics-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:analytic-combinatorics-boundary",
+      "prompt": "Explain why this case is outside the chapter: A recurrence without singularity or coefficient analysis is not analytic combinatorics.",
+      "difficulty": "medium",
+      "originality_signature": "analytic-combinatorics-boundary-repo-authored",
+      "solution_anchor": "sol:analytic-combinatorics-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:analytic-combinatorics-concept",
+      "exercise_anchor": "exr:analytic-combinatorics-concept",
+      "solution": "A complete Analytic Combinatorics solution starts with a combinatorial class encoded by a generating function. It then uses derive the functional equation, locate dominant singularities, and extract coefficient asymptotics. The check is the chapter boundary: A recurrence without singularity or coefficient analysis is not analytic combinatorics."
+    },
+    {
+      "anchor": "sol:analytic-combinatorics-method",
+      "exercise_anchor": "exr:analytic-combinatorics-method",
+      "solution": "A complete Analytic Combinatorics solution starts with a combinatorial class encoded by a generating function. It then uses derive the functional equation, locate dominant singularities, and extract coefficient asymptotics. The check is the chapter boundary: A recurrence without singularity or coefficient analysis is not analytic combinatorics."
+    },
+    {
+      "anchor": "sol:analytic-combinatorics-boundary",
+      "exercise_anchor": "exr:analytic-combinatorics-boundary",
+      "solution": "A complete Analytic Combinatorics solution starts with a combinatorial class encoded by a generating function. It then uses derive the functional equation, locate dominant singularities, and extract coefficient asymptotics. The check is the chapter boundary: A recurrence without singularity or coefficient analysis is not analytic combinatorics."
+    }
+  ]
+}

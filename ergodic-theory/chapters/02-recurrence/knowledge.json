@@ -1,0 +1,26 @@
+{
+  "chapter": "recurrence",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-recurrence",
+      "term": "Recurrence working object"
+    },
+    {
+      "id": "def:ergodic-theory-recurrence-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-recurrence-test",
+      "term": "Recurrence coverage test",
+      "deps": [
+        "def:ergodic-theory-recurrence"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-recurrence",
+    "thm:ergodic-theory-recurrence-test"
+  ]
+}

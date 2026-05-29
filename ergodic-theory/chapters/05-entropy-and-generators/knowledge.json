@@ -1,0 +1,26 @@
+{
+  "chapter": "entropy-and-generators",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-entropy-and-generators",
+      "term": "Entropy And Generators working object"
+    },
+    {
+      "id": "def:ergodic-theory-entropy-and-generators-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-entropy-and-generators-test",
+      "term": "Entropy And Generators coverage test",
+      "deps": [
+        "def:ergodic-theory-entropy-and-generators"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-entropy-and-generators",
+    "thm:ergodic-theory-entropy-and-generators-test"
+  ]
+}

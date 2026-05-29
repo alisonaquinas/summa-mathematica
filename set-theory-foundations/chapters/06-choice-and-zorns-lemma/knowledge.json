@@ -1,0 +1,26 @@
+{
+  "chapter": "choice-and-zorns-lemma",
+  "definitions": [
+    {
+      "id": "def:set-theory-foundations-choice-and-zorns-lemma",
+      "term": "Choice And Zorns Lemma working object"
+    },
+    {
+      "id": "def:set-theory-foundations-choice-and-zorns-lemma-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-theory-foundations-choice-and-zorns-lemma-test",
+      "term": "Choice And Zorns Lemma coverage test",
+      "deps": [
+        "def:set-theory-foundations-choice-and-zorns-lemma"
+      ]
+    }
+  ],
+  "exports": [
+    "def:set-theory-foundations-choice-and-zorns-lemma",
+    "thm:set-theory-foundations-choice-and-zorns-lemma-test"
+  ]
+}

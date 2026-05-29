@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:time-series-workflow-concept",
+      "prompt": "State the Time Series Workflow object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "time-series-workflow-concept-repo-authored",
+      "solution_anchor": "sol:time-series-workflow-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:time-series-workflow-method",
+      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "time-series-workflow-method-repo-authored",
+      "solution_anchor": "sol:time-series-workflow-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:time-series-workflow-boundary",
+      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "difficulty": "medium",
+      "originality_signature": "time-series-workflow-boundary-repo-authored",
+      "solution_anchor": "sol:time-series-workflow-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:time-series-workflow-concept",
+      "exercise_anchor": "exr:time-series-workflow-concept",
+      "solution": "A complete Time Series Workflow solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:time-series-workflow-method",
+      "exercise_anchor": "exr:time-series-workflow-method",
+      "solution": "A complete Time Series Workflow solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:time-series-workflow-boundary",
+      "exercise_anchor": "exr:time-series-workflow-boundary",
+      "solution": "A complete Time Series Workflow solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hermite-laguerre-and-hypergeometric-functions-concept",
+      "prompt": "State the Hermite Laguerre And Hypergeometric Functions object in this form: a special-function family defined by an ODE, weight, and normalization. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "hermite-laguerre-and-hypergeometric-functions-concept-repo-authored",
+      "solution_anchor": "sol:hermite-laguerre-and-hypergeometric-functions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hermite-laguerre-and-hypergeometric-functions-method",
+      "prompt": "Use this method in a small case: derive recurrence, orthogonality, or series coefficients from the defining equation. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "hermite-laguerre-and-hypergeometric-functions-method-repo-authored",
+      "solution_anchor": "sol:hermite-laguerre-and-hypergeometric-functions-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hermite-laguerre-and-hypergeometric-functions-boundary",
+      "prompt": "Explain why this case is outside the chapter: Using the wrong weight invalidates the orthogonality calculation.",
+      "difficulty": "medium",
+      "originality_signature": "hermite-laguerre-and-hypergeometric-functions-boundary-repo-authored",
+      "solution_anchor": "sol:hermite-laguerre-and-hypergeometric-functions-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hermite-laguerre-and-hypergeometric-functions-concept",
+      "exercise_anchor": "exr:hermite-laguerre-and-hypergeometric-functions-concept",
+      "solution": "A complete Hermite Laguerre And Hypergeometric Functions solution starts with a special-function family defined by an ODE, weight, and normalization. It then uses derive recurrence, orthogonality, or series coefficients from the defining equation. The check is the chapter boundary: Using the wrong weight invalidates the orthogonality calculation."
+    },
+    {
+      "anchor": "sol:hermite-laguerre-and-hypergeometric-functions-method",
+      "exercise_anchor": "exr:hermite-laguerre-and-hypergeometric-functions-method",
+      "solution": "A complete Hermite Laguerre And Hypergeometric Functions solution starts with a special-function family defined by an ODE, weight, and normalization. It then uses derive recurrence, orthogonality, or series coefficients from the defining equation. The check is the chapter boundary: Using the wrong weight invalidates the orthogonality calculation."
+    },
+    {
+      "anchor": "sol:hermite-laguerre-and-hypergeometric-functions-boundary",
+      "exercise_anchor": "exr:hermite-laguerre-and-hypergeometric-functions-boundary",
+      "solution": "A complete Hermite Laguerre And Hypergeometric Functions solution starts with a special-function family defined by an ODE, weight, and normalization. It then uses derive recurrence, orthogonality, or series coefficients from the defining equation. The check is the chapter boundary: Using the wrong weight invalidates the orthogonality calculation."
+    }
+  ]
+}

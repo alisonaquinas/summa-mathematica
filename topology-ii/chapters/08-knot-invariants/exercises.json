@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:knot-invariants-concept",
+      "prompt": "State the Knot Invariants object in this form: an embedded circle in S^3 or R^3 studied through diagrams and invariants. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "knot-invariants-concept-repo-authored",
+      "solution_anchor": "sol:knot-invariants-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:knot-invariants-method",
+      "prompt": "Use this method in a small case: choose a diagram, apply Reidemeister-invariant calculations, and compare invariant values. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "knot-invariants-method-repo-authored",
+      "solution_anchor": "sol:knot-invariants-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:knot-invariants-boundary",
+      "prompt": "Explain why this case is outside the chapter: Crossing number in one diagram is not automatically the knot's minimal crossing number.",
+      "difficulty": "medium",
+      "originality_signature": "knot-invariants-boundary-repo-authored",
+      "solution_anchor": "sol:knot-invariants-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:knot-invariants-concept",
+      "exercise_anchor": "exr:knot-invariants-concept",
+      "solution": "A complete Knot Invariants solution starts with an embedded circle in S^3 or R^3 studied through diagrams and invariants. It then uses choose a diagram, apply Reidemeister-invariant calculations, and compare invariant values. The check is the chapter boundary: Crossing number in one diagram is not automatically the knot's minimal crossing number."
+    },
+    {
+      "anchor": "sol:knot-invariants-method",
+      "exercise_anchor": "exr:knot-invariants-method",
+      "solution": "A complete Knot Invariants solution starts with an embedded circle in S^3 or R^3 studied through diagrams and invariants. It then uses choose a diagram, apply Reidemeister-invariant calculations, and compare invariant values. The check is the chapter boundary: Crossing number in one diagram is not automatically the knot's minimal crossing number."
+    },
+    {
+      "anchor": "sol:knot-invariants-boundary",
+      "exercise_anchor": "exr:knot-invariants-boundary",
+      "solution": "A complete Knot Invariants solution starts with an embedded circle in S^3 or R^3 studied through diagrams and invariants. It then uses choose a diagram, apply Reidemeister-invariant calculations, and compare invariant values. The check is the chapter boundary: Crossing number in one diagram is not automatically the knot's minimal crossing number."
+    }
+  ]
+}

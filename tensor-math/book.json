@@ -1,0 +1,74 @@
+{
+  "slug": "tensor-math",
+  "title": "Tensor Math",
+  "version": "1.0.0",
+  "scope_statement": "P1 partial family needing explicit tensor notation and multilinear methods.",
+  "prerequisites": [
+    "linear-algebra",
+    "differential-geometry"
+  ],
+  "sources": [
+    "tensor-math-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-multilinear-maps",
+      "title": "Multilinear Maps",
+      "status": "tested"
+    },
+    {
+      "id": "02-tensor-products",
+      "title": "Tensor Products",
+      "status": "tested"
+    },
+    {
+      "id": "03-bases-and-index-notation",
+      "title": "Bases And Index Notation",
+      "status": "tested"
+    },
+    {
+      "id": "04-covariance-and-contravariance",
+      "title": "Covariance And Contravariance",
+      "status": "tested"
+    },
+    {
+      "id": "05-metric-tensors",
+      "title": "Metric Tensors",
+      "status": "tested"
+    },
+    {
+      "id": "06-tensor-operations",
+      "title": "Tensor Operations",
+      "status": "tested"
+    },
+    {
+      "id": "07-tensor-rank-and-flattenings",
+      "title": "Tensor Rank And Flattenings",
+      "status": "tested"
+    },
+    {
+      "id": "08-cp-and-tucker-decompositions",
+      "title": "Cp And Tucker Decompositions",
+      "status": "tested"
+    },
+    {
+      "id": "09-secant-varieties-preview",
+      "title": "Secant Varieties Preview",
+      "status": "tested"
+    },
+    {
+      "id": "10-tensor-math-synthesis",
+      "title": "Tensor Math Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Tensor Math closes the source coverage gap recorded for tensor-math."
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "cardinal-arithmetic",
+  "definitions": [
+    {
+      "id": "def:set-theory-foundations-cardinal-arithmetic",
+      "term": "Cardinal Arithmetic working object"
+    },
+    {
+      "id": "def:set-theory-foundations-cardinal-arithmetic-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-theory-foundations-cardinal-arithmetic-test",
+      "term": "Cardinal Arithmetic coverage test",
+      "deps": [
+        "def:set-theory-foundations-cardinal-arithmetic"
+      ]
+    }
+  ],
+  "exports": [
+    "def:set-theory-foundations-cardinal-arithmetic",
+    "thm:set-theory-foundations-cardinal-arithmetic-test"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:laplacians-and-random-walks-concept",
+      "prompt": "State the Laplacians And Random Walks object in this form: a graph matrix such as the adjacency matrix or Laplacian. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "laplacians-and-random-walks-concept-repo-authored",
+      "solution_anchor": "sol:laplacians-and-random-walks-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:laplacians-and-random-walks-method",
+      "prompt": "Use this method in a small case: compute eigenvalues and connect them to cuts, walks, or expansion. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "laplacians-and-random-walks-method-repo-authored",
+      "solution_anchor": "sol:laplacians-and-random-walks-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:laplacians-and-random-walks-boundary",
+      "prompt": "Explain why this case is outside the chapter: A high vertex degree alone does not certify expansion.",
+      "difficulty": "medium",
+      "originality_signature": "laplacians-and-random-walks-boundary-repo-authored",
+      "solution_anchor": "sol:laplacians-and-random-walks-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:laplacians-and-random-walks-concept",
+      "exercise_anchor": "exr:laplacians-and-random-walks-concept",
+      "solution": "A complete Laplacians And Random Walks solution starts with a graph matrix such as the adjacency matrix or Laplacian. It then uses compute eigenvalues and connect them to cuts, walks, or expansion. The check is the chapter boundary: A high vertex degree alone does not certify expansion."
+    },
+    {
+      "anchor": "sol:laplacians-and-random-walks-method",
+      "exercise_anchor": "exr:laplacians-and-random-walks-method",
+      "solution": "A complete Laplacians And Random Walks solution starts with a graph matrix such as the adjacency matrix or Laplacian. It then uses compute eigenvalues and connect them to cuts, walks, or expansion. The check is the chapter boundary: A high vertex degree alone does not certify expansion."
+    },
+    {
+      "anchor": "sol:laplacians-and-random-walks-boundary",
+      "exercise_anchor": "exr:laplacians-and-random-walks-boundary",
+      "solution": "A complete Laplacians And Random Walks solution starts with a graph matrix such as the adjacency matrix or Laplacian. It then uses compute eigenvalues and connect them to cuts, walks, or expansion. The check is the chapter boundary: A high vertex degree alone does not certify expansion."
+    }
+  ]
+}

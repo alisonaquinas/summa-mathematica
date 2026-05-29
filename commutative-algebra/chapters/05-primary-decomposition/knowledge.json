@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-primary-decomposition",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-05-primary-decomposition-qa-2",
+      "term": "Primary Decomposition QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-primary-decomposition",
-    "thm:commutative-algebra-primary-decomposition"
+    "thm:commutative-algebra-primary-decomposition",
+    "def:commutative-algebra-05-primary-decomposition-qa-2"
   ]
 }

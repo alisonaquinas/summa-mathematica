@@ -1,0 +1,105 @@
+{
+  "book": "advanced-ode-special-functions",
+  "exports": [
+    {
+      "anchor": "def:advanced-ode-special-functions-existence-and-continuation",
+      "chapter": "01-existence-and-continuation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-existence-and-continuation-test",
+      "chapter": "01-existence-and-continuation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-ode-special-functions-linear-systems-and-fundamental-matrices",
+      "chapter": "02-linear-systems-and-fundamental-matrices",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-linear-systems-and-fundamental-matrices-test",
+      "chapter": "02-linear-systems-and-fundamental-matrices",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-ode-special-functions-sturm-comparison",
+      "chapter": "03-sturm-comparison",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-sturm-comparison-test",
+      "chapter": "03-sturm-comparison",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-ode-special-functions-sturm-liouville-theory",
+      "chapter": "04-sturm-liouville-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-sturm-liouville-theory-test",
+      "chapter": "04-sturm-liouville-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-ode-special-functions-green-functions-for-odes",
+      "chapter": "05-green-functions-for-odes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-green-functions-for-odes-test",
+      "chapter": "05-green-functions-for-odes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-ode-special-functions-floquet-theory",
+      "chapter": "06-floquet-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-floquet-theory-test",
+      "chapter": "06-floquet-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-ode-special-functions-regular-singular-points",
+      "chapter": "07-regular-singular-points",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-regular-singular-points-test",
+      "chapter": "07-regular-singular-points",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-ode-special-functions-legendre-and-bessel-functions",
+      "chapter": "08-legendre-and-bessel-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-legendre-and-bessel-functions-test",
+      "chapter": "08-legendre-and-bessel-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions",
+      "chapter": "09-hermite-laguerre-and-hypergeometric-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-hermite-laguerre-and-hypergeometric-functions-test",
+      "chapter": "09-hermite-laguerre-and-hypergeometric-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-ode-special-functions-advanced-ode-synthesis",
+      "chapter": "10-advanced-ode-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-ode-special-functions-advanced-ode-synthesis-test",
+      "chapter": "10-advanced-ode-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

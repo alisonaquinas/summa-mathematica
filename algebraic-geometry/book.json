@@ -15,62 +15,62 @@
     {
       "id": "01-affine-varieties",
       "title": "Affine Varieties",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "02-projective-varieties",
       "title": "Projective Varieties",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "03-morphisms-and-rational-maps",
       "title": "Morphisms And Rational Maps",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "04-dimension-and-smoothness",
       "title": "Dimension And Smoothness",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "05-schemes-and-spec",
       "title": "Schemes And Spec",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "06-scheme-morphisms",
       "title": "Scheme Morphisms",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "07-divisors-and-line-bundles",
       "title": "Divisors And Line Bundles",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "08-sheaf-cohomology",
       "title": "Sheaf Cohomology",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "09-curves-and-riemann-roch",
       "title": "Curves And Riemann Roch",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "10-toric-varieties",
       "title": "Toric Varieties",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "11-moduli-and-intersection-preview",
       "title": "Moduli And Intersection Preview",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "12-algebraic-geometry-synthesis",
       "title": "Algebraic Geometry Synthesis",
-      "status": "drafted"
+      "status": "tested"
     }
   ],
   "originality": {
@@ -79,5 +79,6 @@
   },
   "exports": [
     "book:algebraic-geometry"
-  ]
+  ],
+  "replacement_value": "Algebraic Geometry provides clean-room teaching coverage for varieties, schemes, sheaves, divisors, curves, toric examples, and the prerequisite spine for Algebraic Geometry II."
 }

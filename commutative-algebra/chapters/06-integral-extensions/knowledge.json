@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-integral-extensions",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-06-integral-extensions-qa-2",
+      "term": "Integral Extensions QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-integral-extensions",
-    "thm:commutative-algebra-integral-extensions"
+    "thm:commutative-algebra-integral-extensions",
+    "def:commutative-algebra-06-integral-extensions-qa-2"
   ]
 }

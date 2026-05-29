@@ -1,0 +1,26 @@
+{
+  "chapter": "bases-and-index-notation",
+  "definitions": [
+    {
+      "id": "def:tensor-math-bases-and-index-notation",
+      "term": "Bases And Index Notation working object"
+    },
+    {
+      "id": "def:tensor-math-bases-and-index-notation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-bases-and-index-notation-test",
+      "term": "Bases And Index Notation coverage test",
+      "deps": [
+        "def:tensor-math-bases-and-index-notation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-bases-and-index-notation",
+    "thm:tensor-math-bases-and-index-notation-test"
+  ]
+}

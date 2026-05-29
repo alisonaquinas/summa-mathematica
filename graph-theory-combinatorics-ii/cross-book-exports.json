@@ -1,0 +1,115 @@
+{
+  "book": "graph-theory-combinatorics-ii",
+  "exports": [
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-spectral-graph-theory",
+      "chapter": "01-spectral-graph-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-spectral-graph-theory-test",
+      "chapter": "01-spectral-graph-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-laplacians-and-random-walks",
+      "chapter": "02-laplacians-and-random-walks",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-laplacians-and-random-walks-test",
+      "chapter": "02-laplacians-and-random-walks",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-expanders-and-sparsification",
+      "chapter": "03-expanders-and-sparsification",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-expanders-and-sparsification-test",
+      "chapter": "03-expanders-and-sparsification",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-directed-graphs-and-tournaments",
+      "chapter": "04-directed-graphs-and-tournaments",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-directed-graphs-and-tournaments-test",
+      "chapter": "04-directed-graphs-and-tournaments",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-matroids-and-arboricity",
+      "chapter": "05-matroids-and-arboricity",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-matroids-and-arboricity-test",
+      "chapter": "05-matroids-and-arboricity",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-fractional-coloring-and-matching",
+      "chapter": "06-fractional-coloring-and-matching",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-fractional-coloring-and-matching-test",
+      "chapter": "06-fractional-coloring-and-matching",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-algorithmic-enumeration",
+      "chapter": "07-algorithmic-enumeration",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-algorithmic-enumeration-test",
+      "chapter": "07-algorithmic-enumeration",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-sat-csp-and-exact-cover",
+      "chapter": "08-sat-csp-and-exact-cover",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-sat-csp-and-exact-cover-test",
+      "chapter": "08-sat-csp-and-exact-cover",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-analytic-combinatorics",
+      "chapter": "09-analytic-combinatorics",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-analytic-combinatorics-test",
+      "chapter": "09-analytic-combinatorics",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods",
+      "chapter": "10-ramsey-and-hypergraph-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-ramsey-and-hypergraph-methods-test",
+      "chapter": "10-ramsey-and-hypergraph-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis",
+      "chapter": "11-graph-combinatorics-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:graph-theory-combinatorics-ii-graph-combinatorics-ii-synthesis-test",
+      "chapter": "11-graph-combinatorics-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-regularization",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-07-regularization-qa-2",
+      "term": "Regularization QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-regularization",
-    "thm:computational-imaging-regularization"
+    "thm:computational-imaging-regularization",
+    "def:computational-imaging-07-regularization-qa-2"
   ]
 }

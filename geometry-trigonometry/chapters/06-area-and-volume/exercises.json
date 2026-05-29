@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:area-and-volume-concept",
+      "prompt": "State the Area And Volume object in this form: a geometric figure, measurement relation, or trigonometric model with stated givens. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "area-and-volume-concept-repo-authored",
+      "solution_anchor": "sol:area-and-volume-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:area-and-volume-method",
+      "prompt": "Use this method in a small case: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "area-and-volume-method-repo-authored",
+      "solution_anchor": "sol:area-and-volume-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:area-and-volume-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem.",
+      "difficulty": "medium",
+      "originality_signature": "area-and-volume-boundary-repo-authored",
+      "solution_anchor": "sol:area-and-volume-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:area-and-volume-concept",
+      "exercise_anchor": "exr:area-and-volume-concept",
+      "solution": "A complete Area And Volume solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:area-and-volume-method",
+      "exercise_anchor": "exr:area-and-volume-method",
+      "solution": "A complete Area And Volume solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:area-and-volume-boundary",
+      "exercise_anchor": "exr:area-and-volume-boundary",
+      "solution": "A complete Area And Volume solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    }
+  ]
+}

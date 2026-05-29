@@ -1,0 +1,99 @@
+sources:
+- key: number-theory-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-modular-forms
+  source: number-theory-ii-repo-derived
+  source_note: Modular Forms closes part of the number-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-modular-forms#def:number-theory-ii-modular-forms
+  - 01-modular-forms#thm:number-theory-ii-modular-forms-test
+- id: topic-l-functions
+  source: number-theory-ii-repo-derived
+  source_note: L Functions closes part of the number-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-l-functions#def:number-theory-ii-l-functions
+  - 02-l-functions#thm:number-theory-ii-l-functions-test
+- id: topic-bsd-and-fermat-orientation
+  source: number-theory-ii-repo-derived
+  source_note: Bsd And Fermat Orientation closes part of the number-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-bsd-and-fermat-orientation#def:number-theory-ii-bsd-and-fermat-orientation
+  - 03-bsd-and-fermat-orientation#thm:number-theory-ii-bsd-and-fermat-orientation-test
+- id: topic-local-fields
+  source: number-theory-ii-repo-derived
+  source_note: Local Fields closes part of the number-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-local-fields#def:number-theory-ii-local-fields
+  - 04-local-fields#thm:number-theory-ii-local-fields-test
+- id: topic-elliptic-curve-reduction-types
+  source: number-theory-ii-repo-derived
+  source_note: Elliptic Curve Reduction Types closes part of the number-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-elliptic-curve-reduction-types#def:number-theory-ii-elliptic-curve-reduction-types
+  - 05-elliptic-curve-reduction-types#thm:number-theory-ii-elliptic-curve-reduction-types-test
+- id: topic-global-ec-arithmetic
+  source: number-theory-ii-repo-derived
+  source_note: Global Ec Arithmetic closes part of the number-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-global-ec-arithmetic#def:number-theory-ii-global-ec-arithmetic
+  - 06-global-ec-arithmetic#thm:number-theory-ii-global-ec-arithmetic-test
+- id: topic-p-adic-l-functions
+  source: number-theory-ii-repo-derived
+  source_note: P Adic L Functions closes part of the number-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-p-adic-l-functions#def:number-theory-ii-p-adic-l-functions
+  - 07-p-adic-l-functions#thm:number-theory-ii-p-adic-l-functions-test
+- id: topic-hyperelliptic-curves
+  source: number-theory-ii-repo-derived
+  source_note: Hyperelliptic Curves closes part of the number-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-hyperelliptic-curves#def:number-theory-ii-hyperelliptic-curves
+  - 08-hyperelliptic-curves#thm:number-theory-ii-hyperelliptic-curves-test
+- id: topic-higher-genus-and-k3-calabi-yau-boundaries
+  source: number-theory-ii-repo-derived
+  source_note: Higher Genus And K3 Calabi Yau Boundaries closes part of the number-theory
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-higher-genus-and-k3-calabi-yau-boundaries#def:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries
+  - 09-higher-genus-and-k3-calabi-yau-boundaries#thm:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries-test
+- id: topic-number-theory-ii-synthesis
+  source: number-theory-ii-repo-derived
+  source_note: Number Theory Ii Synthesis closes part of the number-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-number-theory-ii-synthesis#def:number-theory-ii-number-theory-ii-synthesis
+  - 10-number-theory-ii-synthesis#thm:number-theory-ii-number-theory-ii-synthesis-test

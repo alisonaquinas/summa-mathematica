@@ -1,0 +1,79 @@
+{
+  "slug": "homological-algebra",
+  "title": "Homological Algebra",
+  "version": "1.0.0",
+  "scope_statement": "P1 partial family beyond commutative algebra and algebraic geometry previews.",
+  "prerequisites": [
+    "abstract-algebra",
+    "commutative-algebra"
+  ],
+  "sources": [
+    "homological-algebra-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-chain-complexes",
+      "title": "Chain Complexes",
+      "status": "tested"
+    },
+    {
+      "id": "02-homology-and-cohomology",
+      "title": "Homology And Cohomology",
+      "status": "tested"
+    },
+    {
+      "id": "03-exact-sequences-and-diagram-lemmas",
+      "title": "Exact Sequences And Diagram Lemmas",
+      "status": "tested"
+    },
+    {
+      "id": "04-projective-and-injective-objects",
+      "title": "Projective And Injective Objects",
+      "status": "tested"
+    },
+    {
+      "id": "05-derived-functors",
+      "title": "Derived Functors",
+      "status": "tested"
+    },
+    {
+      "id": "06-tor-and-ext",
+      "title": "Tor And Ext",
+      "status": "tested"
+    },
+    {
+      "id": "07-resolutions",
+      "title": "Resolutions",
+      "status": "tested"
+    },
+    {
+      "id": "08-spectral-sequence-orientation",
+      "title": "Spectral Sequence Orientation",
+      "status": "tested"
+    },
+    {
+      "id": "09-derived-categories-preview",
+      "title": "Derived Categories Preview",
+      "status": "tested"
+    },
+    {
+      "id": "10-applications-to-algebra-and-geometry",
+      "title": "Applications To Algebra And Geometry",
+      "status": "tested"
+    },
+    {
+      "id": "11-homological-algebra-synthesis",
+      "title": "Homological Algebra Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Homological Algebra closes the source coverage gap recorded for homological-algebra."
+}

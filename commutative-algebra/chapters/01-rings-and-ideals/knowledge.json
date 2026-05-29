@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-rings-and-ideals",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-01-rings-and-ideals-qa-2",
+      "term": "Rings And Ideals QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-rings-and-ideals",
-    "thm:commutative-algebra-rings-and-ideals"
+    "thm:commutative-algebra-rings-and-ideals",
+    "def:commutative-algebra-01-rings-and-ideals-qa-2"
   ]
 }

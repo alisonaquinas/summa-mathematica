@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:differential-geometry-riemannian-metrics-definition",
-    "prompt": "State the central definition behind Riemannian Metrics and identify one hypothesis that cannot be dropped.",
-    "solution": "Use the chapter definition for metrics, length, volume; the non-droppable hypothesis is visible in the worked example check."
-  },
-  {
-    "id": "exr:differential-geometry-riemannian-metrics-worked-computation",
-    "prompt": "Reproduce the worked computation for euclidean metric in polar coordinates and explain the geometric meaning.",
-    "solution": "The speed is sqrt((r')^2+r^2(theta')^2) and area density is r dr dtheta for r>0."
-  },
-  {
-    "id": "exr:differential-geometry-riemannian-metrics-routing",
-    "prompt": "Give one problem that belongs in Riemannian Metrics and one nearby problem that requires a later chapter.",
-    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:differential-geometry-riemannian-metrics-definition",
+      "prompt": "State the central definition behind Riemannian Metrics and identify one hypothesis that cannot be dropped.",
+      "anchor": "exr:differential-geometry-riemannian-metrics-definition",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-08-riemannian-metrics-legacy-1-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-riemannian-metrics-definition"
+    },
+    {
+      "id": "exr:differential-geometry-riemannian-metrics-worked-computation",
+      "prompt": "Reproduce the worked computation for euclidean metric in polar coordinates and explain the geometric meaning.",
+      "anchor": "exr:differential-geometry-riemannian-metrics-worked-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-08-riemannian-metrics-legacy-2-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-riemannian-metrics-worked-computation"
+    },
+    {
+      "id": "exr:differential-geometry-riemannian-metrics-routing",
+      "prompt": "Give one problem that belongs in Riemannian Metrics and one nearby problem that requires a later chapter.",
+      "anchor": "exr:differential-geometry-riemannian-metrics-routing",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-08-riemannian-metrics-legacy-3-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-riemannian-metrics-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differential-geometry-riemannian-metrics-definition",
+      "exercise_anchor": "exr:differential-geometry-riemannian-metrics-definition",
+      "solution": "Use the chapter definition for metrics, length, volume; the non-droppable hypothesis is visible in the worked example check. This answer uses Riemannian Metrics by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-riemannian-metrics-worked-computation",
+      "exercise_anchor": "exr:differential-geometry-riemannian-metrics-worked-computation",
+      "solution": "The speed is sqrt((r')^2+r^2(theta')^2) and area density is r dr dtheta for r>0. This answer uses Riemannian Metrics by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-riemannian-metrics-routing",
+      "exercise_anchor": "exr:differential-geometry-riemannian-metrics-routing",
+      "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature. This answer uses Riemannian Metrics by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:parallel-cost-models-routing",
+      "problem": "Route a Parallel Cost Models task by naming the object and certificate.",
+      "setup": "Object: a parallel PDE solver with work, communication, memory, and synchronization costs. Method: separate flop count from halo exchange, estimate strong or weak scaling, and identify the bottleneck.",
+      "steps": [
+        "Write the chapter object explicitly: a parallel PDE solver with work, communication, memory, and synchronization costs.",
+        "Carry out the chapter method: separate flop count from halo exchange, estimate strong or weak scaling, and identify the bottleneck.",
+        "Compare against the boundary case: Counting flops alone misses communication-dominated scaling failure."
+      ],
+      "answer": "A 2D domain decomposition for a five-point stencil communicates boundary rows each step while interior updates scale with subdomain area.",
+      "check": "Counting flops alone misses communication-dominated scaling failure."
+    },
+    {
+      "id": "ex:parallel-cost-models-calculation",
+      "problem": "Compute or prove the core Parallel Cost Models certificate on a small case.",
+      "setup": "A 2D domain decomposition for a five-point stencil communicates boundary rows each step while interior updates scale with subdomain area.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses separate flop count from halo exchange, estimate strong or weak scaling, and identify the bottleneck.",
+      "check": "The boundary check is: Counting flops alone misses communication-dominated scaling failure."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "tensor-math-synthesis",
+  "definitions": [
+    {
+      "id": "def:tensor-math-tensor-math-synthesis",
+      "term": "Tensor Math Synthesis working object"
+    },
+    {
+      "id": "def:tensor-math-tensor-math-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-tensor-math-synthesis-test",
+      "term": "Tensor Math Synthesis coverage test",
+      "deps": [
+        "def:tensor-math-tensor-math-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-tensor-math-synthesis",
+    "thm:tensor-math-tensor-math-synthesis-test"
+  ]
+}

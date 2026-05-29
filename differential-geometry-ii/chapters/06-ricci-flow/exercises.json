@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:ricci-flow-concept",
+      "prompt": "State the Ricci Flow object in this form: a time-dependent Riemannian metric satisfying d g/dt = -2 Ric(g). Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "ricci-flow-concept-repo-authored",
+      "solution_anchor": "sol:ricci-flow-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ricci-flow-method",
+      "prompt": "Use this method in a small case: track curvature and volume normalization while identifying singularity formation. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "ricci-flow-method-repo-authored",
+      "solution_anchor": "sol:ricci-flow-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ricci-flow-boundary",
+      "prompt": "Explain why this case is outside the chapter: Heat flow of a scalar function is not Ricci flow of a metric.",
+      "difficulty": "medium",
+      "originality_signature": "ricci-flow-boundary-repo-authored",
+      "solution_anchor": "sol:ricci-flow-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ricci-flow-concept",
+      "exercise_anchor": "exr:ricci-flow-concept",
+      "solution": "A complete Ricci Flow solution starts with a time-dependent Riemannian metric satisfying d g/dt = -2 Ric(g). It then uses track curvature and volume normalization while identifying singularity formation. The check is the chapter boundary: Heat flow of a scalar function is not Ricci flow of a metric."
+    },
+    {
+      "anchor": "sol:ricci-flow-method",
+      "exercise_anchor": "exr:ricci-flow-method",
+      "solution": "A complete Ricci Flow solution starts with a time-dependent Riemannian metric satisfying d g/dt = -2 Ric(g). It then uses track curvature and volume normalization while identifying singularity formation. The check is the chapter boundary: Heat flow of a scalar function is not Ricci flow of a metric."
+    },
+    {
+      "anchor": "sol:ricci-flow-boundary",
+      "exercise_anchor": "exr:ricci-flow-boundary",
+      "solution": "A complete Ricci Flow solution starts with a time-dependent Riemannian metric satisfying d g/dt = -2 Ric(g). It then uses track curvature and volume normalization while identifying singularity formation. The check is the chapter boundary: Heat flow of a scalar function is not Ricci flow of a metric."
+    }
+  ]
+}

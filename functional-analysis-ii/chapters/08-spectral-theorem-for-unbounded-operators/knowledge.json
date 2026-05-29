@@ -1,0 +1,26 @@
+{
+  "chapter": "spectral-theorem-for-unbounded-operators",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-ii-spectral-theorem-for-unbounded-operators",
+      "term": "Spectral Theorem For Unbounded Operators working object"
+    },
+    {
+      "id": "def:functional-analysis-ii-spectral-theorem-for-unbounded-operators-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-ii-spectral-theorem-for-unbounded-operators-test",
+      "term": "Spectral Theorem For Unbounded Operators coverage test",
+      "deps": [
+        "def:functional-analysis-ii-spectral-theorem-for-unbounded-operators"
+      ]
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-ii-spectral-theorem-for-unbounded-operators",
+    "thm:functional-analysis-ii-spectral-theorem-for-unbounded-operators-test"
+  ]
+}

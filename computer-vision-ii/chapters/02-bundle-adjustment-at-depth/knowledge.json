@@ -1,0 +1,26 @@
+{
+  "chapter": "bundle-adjustment-at-depth",
+  "definitions": [
+    {
+      "id": "def:computer-vision-ii-bundle-adjustment-at-depth",
+      "term": "Bundle Adjustment At Depth working object"
+    },
+    {
+      "id": "def:computer-vision-ii-bundle-adjustment-at-depth-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-ii-bundle-adjustment-at-depth-test",
+      "term": "Bundle Adjustment At Depth coverage test",
+      "deps": [
+        "def:computer-vision-ii-bundle-adjustment-at-depth"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computer-vision-ii-bundle-adjustment-at-depth",
+    "thm:computer-vision-ii-bundle-adjustment-at-depth-test"
+  ]
+}

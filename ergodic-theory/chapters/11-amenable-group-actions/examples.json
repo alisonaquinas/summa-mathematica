@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:amenable-group-actions-routing",
+      "problem": "Route a Amenable Group Actions task by naming the object and certificate.",
+      "setup": "Object: an action of an amenable group equipped with a Folner sequence. Method: replace time intervals by Folner sets and prove averages are insensitive to boundary terms.",
+      "steps": [
+        "Write the chapter object explicitly: an action of an amenable group equipped with a Folner sequence.",
+        "Carry out the chapter method: replace time intervals by Folner sets and prove averages are insensitive to boundary terms.",
+        "Compare against the boundary case: Using arbitrary growing sets can break the averaging theorem when boundary size is not negligible."
+      ],
+      "answer": "For a Z^2 action, square averages over [-n,n]^2 have boundary-to-volume ratio tending to zero.",
+      "check": "Using arbitrary growing sets can break the averaging theorem when boundary size is not negligible."
+    },
+    {
+      "id": "ex:amenable-group-actions-calculation",
+      "problem": "Compute or prove the core Amenable Group Actions certificate on a small case.",
+      "setup": "For a Z^2 action, square averages over [-n,n]^2 have boundary-to-volume ratio tending to zero.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses replace time intervals by Folner sets and prove averages are insensitive to boundary terms.",
+      "check": "The boundary check is: Using arbitrary growing sets can break the averaging theorem when boundary size is not negligible."
+    }
+  ]
+}

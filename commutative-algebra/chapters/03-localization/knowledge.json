@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-localization",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-03-localization-qa-2",
+      "term": "Localization QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-localization",
-    "thm:commutative-algebra-localization"
+    "thm:commutative-algebra-localization",
+    "def:commutative-algebra-03-localization-qa-2"
   ]
 }

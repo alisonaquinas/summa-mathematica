@@ -1,0 +1,26 @@
+{
+  "chapter": "circles",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-circles",
+      "term": "Circles working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-circles-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-circles-test",
+      "term": "Circles coverage test",
+      "deps": [
+        "def:geometry-trigonometry-circles"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-circles",
+    "thm:geometry-trigonometry-circles-test"
+  ]
+}

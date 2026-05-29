@@ -1,0 +1,26 @@
+{
+  "chapter": "vectors-bivectors-and-multivectors",
+  "definitions": [
+    {
+      "id": "def:geometric-algebra-vectors-bivectors-and-multivectors",
+      "term": "Vectors Bivectors And Multivectors working object"
+    },
+    {
+      "id": "def:geometric-algebra-vectors-bivectors-and-multivectors-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometric-algebra-vectors-bivectors-and-multivectors-test",
+      "term": "Vectors Bivectors And Multivectors coverage test",
+      "deps": [
+        "def:geometric-algebra-vectors-bivectors-and-multivectors"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometric-algebra-vectors-bivectors-and-multivectors",
+    "thm:geometric-algebra-vectors-bivectors-and-multivectors-test"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "book": "functional-analysis-ii",
+  "exports": [
+    {
+      "anchor": "def:functional-analysis-ii-test-functions-and-distributions",
+      "chapter": "01-test-functions-and-distributions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-ii-test-functions-and-distributions-test",
+      "chapter": "01-test-functions-and-distributions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-ii-sobolev-spaces",
+      "chapter": "02-sobolev-spaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-ii-sobolev-spaces-test",
+      "chapter": "02-sobolev-spaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-ii-weak-derivatives-and-traces",
+      "chapter": "03-weak-derivatives-and-traces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-ii-weak-derivatives-and-traces-test",
+      "chapter": "03-weak-derivatives-and-traces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-ii-lax-milgram-and-variational-methods",
+      "chapter": "04-lax-milgram-and-variational-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-ii-lax-milgram-and-variational-methods-test",
+      "chapter": "04-lax-milgram-and-variational-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-ii-unbounded-operators",
+      "chapter": "05-unbounded-operators",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-ii-unbounded-operators-test",
+      "chapter": "05-unbounded-operators",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-ii-self-adjoint-extensions",
+      "chapter": "06-self-adjoint-extensions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-ii-self-adjoint-extensions-test",
+      "chapter": "06-self-adjoint-extensions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-ii-semigroups",
+      "chapter": "07-semigroups",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-ii-semigroups-test",
+      "chapter": "07-semigroups",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-ii-spectral-theorem-for-unbounded-operators",
+      "chapter": "08-spectral-theorem-for-unbounded-operators",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-ii-spectral-theorem-for-unbounded-operators-test",
+      "chapter": "08-spectral-theorem-for-unbounded-operators",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:functional-analysis-ii-functional-analysis-ii-synthesis",
+      "chapter": "09-functional-analysis-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:functional-analysis-ii-functional-analysis-ii-synthesis-test",
+      "chapter": "09-functional-analysis-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "book": "algebraic-automata-theory",
+  "exports": [
+    {
+      "anchor": "def:algebraic-automata-theory-finite-automata-and-regular-languages",
+      "chapter": "01-finite-automata-and-regular-languages",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-finite-automata-and-regular-languages-test",
+      "chapter": "01-finite-automata-and-regular-languages",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-automata-theory-myhill-nerode-theorem",
+      "chapter": "02-myhill-nerode-theorem",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-myhill-nerode-theorem-test",
+      "chapter": "02-myhill-nerode-theorem",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-automata-theory-syntactic-monoids",
+      "chapter": "03-syntactic-monoids",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-syntactic-monoids-test",
+      "chapter": "03-syntactic-monoids",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-automata-theory-regular-operations-and-varieties",
+      "chapter": "04-regular-operations-and-varieties",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-regular-operations-and-varieties-test",
+      "chapter": "04-regular-operations-and-varieties",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-automata-theory-krohn-rhodes-orientation",
+      "chapter": "05-krohn-rhodes-orientation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-krohn-rhodes-orientation-test",
+      "chapter": "05-krohn-rhodes-orientation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-automata-theory-profinite-methods",
+      "chapter": "06-profinite-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-profinite-methods-test",
+      "chapter": "06-profinite-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-automata-theory-cellular-automata",
+      "chapter": "07-cellular-automata",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-cellular-automata-test",
+      "chapter": "07-cellular-automata",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-automata-theory-weighted-tree-and-omega-automata",
+      "chapter": "08-weighted-tree-and-omega-automata",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-weighted-tree-and-omega-automata-test",
+      "chapter": "08-weighted-tree-and-omega-automata",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-automata-theory-automata-learning",
+      "chapter": "09-automata-learning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-automata-learning-test",
+      "chapter": "09-automata-learning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:algebraic-automata-theory-algebraic-automata-synthesis",
+      "chapter": "10-algebraic-automata-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:algebraic-automata-theory-algebraic-automata-synthesis-test",
+      "chapter": "10-algebraic-automata-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

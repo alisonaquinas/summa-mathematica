@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:graphical-models-for-structure-concept",
+      "prompt": "State the Graphical Models For Structure object in this form: random variables with graph-structured conditional independence assumptions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "graphical-models-for-structure-concept-repo-authored",
+      "solution_anchor": "sol:graphical-models-for-structure-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:graphical-models-for-structure-method",
+      "prompt": "Use this method in a small case: factorize the joint distribution, run message passing or variable elimination, and check the independence claim. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "graphical-models-for-structure-method-repo-authored",
+      "solution_anchor": "sol:graphical-models-for-structure-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:graphical-models-for-structure-boundary",
+      "prompt": "Explain why this case is outside the chapter: A graph drawing without a factorization is not a graphical model.",
+      "difficulty": "medium",
+      "originality_signature": "graphical-models-for-structure-boundary-repo-authored",
+      "solution_anchor": "sol:graphical-models-for-structure-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:graphical-models-for-structure-concept",
+      "exercise_anchor": "exr:graphical-models-for-structure-concept",
+      "solution": "A complete Graphical Models For Structure solution starts with random variables with graph-structured conditional independence assumptions. It then uses factorize the joint distribution, run message passing or variable elimination, and check the independence claim. The check is the chapter boundary: A graph drawing without a factorization is not a graphical model."
+    },
+    {
+      "anchor": "sol:graphical-models-for-structure-method",
+      "exercise_anchor": "exr:graphical-models-for-structure-method",
+      "solution": "A complete Graphical Models For Structure solution starts with random variables with graph-structured conditional independence assumptions. It then uses factorize the joint distribution, run message passing or variable elimination, and check the independence claim. The check is the chapter boundary: A graph drawing without a factorization is not a graphical model."
+    },
+    {
+      "anchor": "sol:graphical-models-for-structure-boundary",
+      "exercise_anchor": "exr:graphical-models-for-structure-boundary",
+      "solution": "A complete Graphical Models For Structure solution starts with random variables with graph-structured conditional independence assumptions. It then uses factorize the joint distribution, run message passing or variable elimination, and check the independence claim. The check is the chapter boundary: A graph drawing without a factorization is not a graphical model."
+    }
+  ]
+}

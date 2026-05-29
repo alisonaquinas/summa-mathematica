@@ -1,0 +1,26 @@
+{
+  "chapter": "floquet-theory",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-floquet-theory",
+      "term": "Floquet Theory working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-floquet-theory-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-floquet-theory-test",
+      "term": "Floquet Theory coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-floquet-theory"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-floquet-theory",
+    "thm:advanced-ode-special-functions-floquet-theory-test"
+  ]
+}

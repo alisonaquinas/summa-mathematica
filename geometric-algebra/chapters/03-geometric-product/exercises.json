@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:geometric-product-concept",
+      "prompt": "State the Geometric Product object in this form: vectors and multivectors equipped with a quadratic form. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "geometric-product-concept-repo-authored",
+      "solution_anchor": "sol:geometric-product-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:geometric-product-method",
+      "prompt": "Use this method in a small case: separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "geometric-product-method-repo-authored",
+      "solution_anchor": "sol:geometric-product-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:geometric-product-boundary",
+      "prompt": "Explain why this case is outside the chapter: Matrix multiplication alone does not encode the grade structure of a multivector.",
+      "difficulty": "medium",
+      "originality_signature": "geometric-product-boundary-repo-authored",
+      "solution_anchor": "sol:geometric-product-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:geometric-product-concept",
+      "exercise_anchor": "exr:geometric-product-concept",
+      "solution": "A complete Geometric Product solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:geometric-product-method",
+      "exercise_anchor": "exr:geometric-product-method",
+      "solution": "A complete Geometric Product solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:geometric-product-boundary",
+      "exercise_anchor": "exr:geometric-product-boundary",
+      "solution": "A complete Geometric Product solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    }
+  ]
+}

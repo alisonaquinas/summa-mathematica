@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:linear-systems-and-fundamental-matrices-concept",
+      "prompt": "State the Linear Systems And Fundamental Matrices object in this form: a matrix ODE x'=A(t)x with a fundamental matrix Phi(t). Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "linear-systems-and-fundamental-matrices-concept-repo-authored",
+      "solution_anchor": "sol:linear-systems-and-fundamental-matrices-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:linear-systems-and-fundamental-matrices-method",
+      "prompt": "Use this method in a small case: solve Phi'=A Phi, normalize Phi(t0)=I, and use Liouville's formula for det Phi. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "linear-systems-and-fundamental-matrices-method-repo-authored",
+      "solution_anchor": "sol:linear-systems-and-fundamental-matrices-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:linear-systems-and-fundamental-matrices-boundary",
+      "prompt": "Explain why this case is outside the chapter: Solving each scalar component independently fails when A has coupled off-diagonal terms.",
+      "difficulty": "medium",
+      "originality_signature": "linear-systems-and-fundamental-matrices-boundary-repo-authored",
+      "solution_anchor": "sol:linear-systems-and-fundamental-matrices-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:linear-systems-and-fundamental-matrices-concept",
+      "exercise_anchor": "exr:linear-systems-and-fundamental-matrices-concept",
+      "solution": "A complete Linear Systems And Fundamental Matrices solution starts with a matrix ODE x'=A(t)x with a fundamental matrix Phi(t). It then uses solve Phi'=A Phi, normalize Phi(t0)=I, and use Liouville's formula for det Phi. The check is the chapter boundary: Solving each scalar component independently fails when A has coupled off-diagonal terms."
+    },
+    {
+      "anchor": "sol:linear-systems-and-fundamental-matrices-method",
+      "exercise_anchor": "exr:linear-systems-and-fundamental-matrices-method",
+      "solution": "A complete Linear Systems And Fundamental Matrices solution starts with a matrix ODE x'=A(t)x with a fundamental matrix Phi(t). It then uses solve Phi'=A Phi, normalize Phi(t0)=I, and use Liouville's formula for det Phi. The check is the chapter boundary: Solving each scalar component independently fails when A has coupled off-diagonal terms."
+    },
+    {
+      "anchor": "sol:linear-systems-and-fundamental-matrices-boundary",
+      "exercise_anchor": "exr:linear-systems-and-fundamental-matrices-boundary",
+      "solution": "A complete Linear Systems And Fundamental Matrices solution starts with a matrix ODE x'=A(t)x with a fundamental matrix Phi(t). It then uses solve Phi'=A Phi, normalize Phi(t0)=I, and use Liouville's formula for det Phi. The check is the chapter boundary: Solving each scalar component independently fails when A has coupled off-diagonal terms."
+    }
+  ]
+}

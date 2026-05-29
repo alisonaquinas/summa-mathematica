@@ -1,0 +1,26 @@
+{
+  "chapter": "group-representations",
+  "definitions": [
+    {
+      "id": "def:representation-theory-group-representations",
+      "term": "Group Representations working object"
+    },
+    {
+      "id": "def:representation-theory-group-representations-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:representation-theory-group-representations-test",
+      "term": "Group Representations coverage test",
+      "deps": [
+        "def:representation-theory-group-representations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:representation-theory-group-representations",
+    "thm:representation-theory-group-representations-test"
+  ]
+}

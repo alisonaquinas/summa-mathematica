@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:circles-concept",
+      "prompt": "State the Circles object in this form: a geometric figure, measurement relation, or trigonometric model with stated givens. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "circles-concept-repo-authored",
+      "solution_anchor": "sol:circles-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:circles-method",
+      "prompt": "Use this method in a small case: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "circles-method-repo-authored",
+      "solution_anchor": "sol:circles-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:circles-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem.",
+      "difficulty": "medium",
+      "originality_signature": "circles-boundary-repo-authored",
+      "solution_anchor": "sol:circles-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:circles-concept",
+      "exercise_anchor": "exr:circles-concept",
+      "solution": "A complete Circles solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:circles-method",
+      "exercise_anchor": "exr:circles-method",
+      "solution": "A complete Circles solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:circles-boundary",
+      "exercise_anchor": "exr:circles-boundary",
+      "solution": "A complete Circles solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    }
+  ]
+}

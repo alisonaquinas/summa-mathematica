@@ -9,6 +9,11 @@
         "curvature forms"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-11-lie-groups-and-bundles-qa-2",
+      "term": "Lie Groups And Bundles QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-lie-groups-and-bundles",
-    "thm:differential-geometry-lie-groups-and-bundles"
+    "thm:differential-geometry-lie-groups-and-bundles",
+    "def:differential-geometry-11-lie-groups-and-bundles-qa-2"
   ]
 }

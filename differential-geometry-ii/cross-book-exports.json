@@ -1,0 +1,105 @@
+{
+  "book": "differential-geometry-ii",
+  "exports": [
+    {
+      "anchor": "def:differential-geometry-ii-symplectic-manifolds",
+      "chapter": "01-symplectic-manifolds",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-symplectic-manifolds-test",
+      "chapter": "01-symplectic-manifolds",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-geometry-ii-hamiltonian-dynamics",
+      "chapter": "02-hamiltonian-dynamics",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-hamiltonian-dynamics-test",
+      "chapter": "02-hamiltonian-dynamics",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-geometry-ii-complex-and-kahler-manifolds",
+      "chapter": "03-complex-and-kahler-manifolds",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-complex-and-kahler-manifolds-test",
+      "chapter": "03-complex-and-kahler-manifolds",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-geometry-ii-harmonic-maps",
+      "chapter": "04-harmonic-maps",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-harmonic-maps-test",
+      "chapter": "04-harmonic-maps",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-geometry-ii-geometric-pde",
+      "chapter": "05-geometric-pde",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-geometric-pde-test",
+      "chapter": "05-geometric-pde",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-geometry-ii-ricci-flow",
+      "chapter": "06-ricci-flow",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-ricci-flow-test",
+      "chapter": "06-ricci-flow",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-geometry-ii-mean-curvature-flow",
+      "chapter": "07-mean-curvature-flow",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-mean-curvature-flow-test",
+      "chapter": "07-mean-curvature-flow",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-geometry-ii-connections-and-gauge-theory",
+      "chapter": "08-connections-and-gauge-theory",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-connections-and-gauge-theory-test",
+      "chapter": "08-connections-and-gauge-theory",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-geometry-ii-characteristic-classes",
+      "chapter": "09-characteristic-classes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-characteristic-classes-test",
+      "chapter": "09-characteristic-classes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:differential-geometry-ii-differential-geometry-ii-synthesis",
+      "chapter": "10-differential-geometry-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:differential-geometry-ii-differential-geometry-ii-synthesis-test",
+      "chapter": "10-differential-geometry-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

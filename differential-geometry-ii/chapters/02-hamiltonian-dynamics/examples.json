@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:hamiltonian-dynamics-routing",
+      "problem": "Route a Hamiltonian Dynamics task by naming the object and certificate.",
+      "setup": "Object: a geometric structure or flow for hamiltonian dynamics on a smooth manifold. Method: write the form, metric, connection, curvature, or evolution equation and check invariance or compatibility.",
+      "steps": [
+        "Write the chapter object explicitly: a geometric structure or flow for hamiltonian dynamics on a smooth manifold.",
+        "Carry out the chapter method: write the form, metric, connection, curvature, or evolution equation and check invariance or compatibility.",
+        "Compare against the boundary case: Coordinate formulas without a tensorial or geometric compatibility check do not define the structure."
+      ],
+      "answer": "Hamiltonian dynamics on (R^{2n}, sum dq_i wedge dp_i) is determined by inserting the Hamiltonian vector field into the symplectic form.",
+      "check": "Coordinate formulas without a tensorial or geometric compatibility check do not define the structure."
+    },
+    {
+      "id": "ex:hamiltonian-dynamics-calculation",
+      "problem": "Compute or prove the core Hamiltonian Dynamics certificate on a small case.",
+      "setup": "Hamiltonian dynamics on (R^{2n}, sum dq_i wedge dp_i) is determined by inserting the Hamiltonian vector field into the symplectic form.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write the form, metric, connection, curvature, or evolution equation and check invariance or compatibility.",
+      "check": "The boundary check is: Coordinate formulas without a tensorial or geometric compatibility check do not define the structure."
+    }
+  ]
+}

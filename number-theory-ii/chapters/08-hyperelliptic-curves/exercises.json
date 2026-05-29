@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hyperelliptic-curves-concept",
+      "prompt": "State the Hyperelliptic Curves object in this form: a curve y^2=f(x) of genus at least 2 with rational, local, or divisor data. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "hyperelliptic-curves-concept-repo-authored",
+      "solution_anchor": "sol:hyperelliptic-curves-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hyperelliptic-curves-method",
+      "prompt": "Use this method in a small case: study branch points, divisor classes, and local solubility before asking for rational points. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "hyperelliptic-curves-method-repo-authored",
+      "solution_anchor": "sol:hyperelliptic-curves-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hyperelliptic-curves-boundary",
+      "prompt": "Explain why this case is outside the chapter: Elliptic-curve group law formulas do not directly transfer to a genus-2 Jacobian without divisor-class machinery.",
+      "difficulty": "medium",
+      "originality_signature": "hyperelliptic-curves-boundary-repo-authored",
+      "solution_anchor": "sol:hyperelliptic-curves-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hyperelliptic-curves-concept",
+      "exercise_anchor": "exr:hyperelliptic-curves-concept",
+      "solution": "A complete Hyperelliptic Curves solution starts with a curve y^2=f(x) of genus at least 2 with rational, local, or divisor data. It then uses study branch points, divisor classes, and local solubility before asking for rational points. The check is the chapter boundary: Elliptic-curve group law formulas do not directly transfer to a genus-2 Jacobian without divisor-class machinery."
+    },
+    {
+      "anchor": "sol:hyperelliptic-curves-method",
+      "exercise_anchor": "exr:hyperelliptic-curves-method",
+      "solution": "A complete Hyperelliptic Curves solution starts with a curve y^2=f(x) of genus at least 2 with rational, local, or divisor data. It then uses study branch points, divisor classes, and local solubility before asking for rational points. The check is the chapter boundary: Elliptic-curve group law formulas do not directly transfer to a genus-2 Jacobian without divisor-class machinery."
+    },
+    {
+      "anchor": "sol:hyperelliptic-curves-boundary",
+      "exercise_anchor": "exr:hyperelliptic-curves-boundary",
+      "solution": "A complete Hyperelliptic Curves solution starts with a curve y^2=f(x) of genus at least 2 with rational, local, or divisor data. It then uses study branch points, divisor classes, and local solubility before asking for rational points. The check is the chapter boundary: Elliptic-curve group law formulas do not directly transfer to a genus-2 Jacobian without divisor-class machinery."
+    }
+  ]
+}

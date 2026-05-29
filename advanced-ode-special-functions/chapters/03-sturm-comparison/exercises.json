@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sturm-comparison-concept",
+      "prompt": "State the Sturm Comparison object in this form: a second-order linear ODE with separated boundary conditions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "sturm-comparison-concept-repo-authored",
+      "solution_anchor": "sol:sturm-comparison-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sturm-comparison-method",
+      "prompt": "Use this method in a small case: compare zeros or solve the eigenvalue boundary problem. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sturm-comparison-method-repo-authored",
+      "solution_anchor": "sol:sturm-comparison-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sturm-comparison-boundary",
+      "prompt": "Explain why this case is outside the chapter: Changing to Neumann boundary conditions changes the spectrum and cannot reuse the same answer.",
+      "difficulty": "medium",
+      "originality_signature": "sturm-comparison-boundary-repo-authored",
+      "solution_anchor": "sol:sturm-comparison-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sturm-comparison-concept",
+      "exercise_anchor": "exr:sturm-comparison-concept",
+      "solution": "A complete Sturm Comparison solution starts with a second-order linear ODE with separated boundary conditions. It then uses compare zeros or solve the eigenvalue boundary problem. The check is the chapter boundary: Changing to Neumann boundary conditions changes the spectrum and cannot reuse the same answer."
+    },
+    {
+      "anchor": "sol:sturm-comparison-method",
+      "exercise_anchor": "exr:sturm-comparison-method",
+      "solution": "A complete Sturm Comparison solution starts with a second-order linear ODE with separated boundary conditions. It then uses compare zeros or solve the eigenvalue boundary problem. The check is the chapter boundary: Changing to Neumann boundary conditions changes the spectrum and cannot reuse the same answer."
+    },
+    {
+      "anchor": "sol:sturm-comparison-boundary",
+      "exercise_anchor": "exr:sturm-comparison-boundary",
+      "solution": "A complete Sturm Comparison solution starts with a second-order linear ODE with separated boundary conditions. It then uses compare zeros or solve the eigenvalue boundary problem. The check is the chapter boundary: Changing to Neumann boundary conditions changes the spectrum and cannot reuse the same answer."
+    }
+  ]
+}

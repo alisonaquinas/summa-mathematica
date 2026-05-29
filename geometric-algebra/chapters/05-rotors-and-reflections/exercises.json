@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:rotors-and-reflections-concept",
+      "prompt": "State the Rotors And Reflections object in this form: vectors and multivectors equipped with a quadratic form. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "rotors-and-reflections-concept-repo-authored",
+      "solution_anchor": "sol:rotors-and-reflections-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:rotors-and-reflections-method",
+      "prompt": "Use this method in a small case: separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "rotors-and-reflections-method-repo-authored",
+      "solution_anchor": "sol:rotors-and-reflections-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:rotors-and-reflections-boundary",
+      "prompt": "Explain why this case is outside the chapter: Matrix multiplication alone does not encode the grade structure of a multivector.",
+      "difficulty": "medium",
+      "originality_signature": "rotors-and-reflections-boundary-repo-authored",
+      "solution_anchor": "sol:rotors-and-reflections-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:rotors-and-reflections-concept",
+      "exercise_anchor": "exr:rotors-and-reflections-concept",
+      "solution": "A complete Rotors And Reflections solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:rotors-and-reflections-method",
+      "exercise_anchor": "exr:rotors-and-reflections-method",
+      "solution": "A complete Rotors And Reflections solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:rotors-and-reflections-boundary",
+      "exercise_anchor": "exr:rotors-and-reflections-boundary",
+      "solution": "A complete Rotors And Reflections solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    }
+  ]
+}

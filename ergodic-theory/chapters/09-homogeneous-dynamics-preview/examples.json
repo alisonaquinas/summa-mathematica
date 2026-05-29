@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:homogeneous-dynamics-preview-routing",
+      "problem": "Route a Homogeneous Dynamics Preview task by naming the object and certificate.",
+      "setup": "Object: flows on quotient spaces G/Gamma. Method: use invariant measures and orbit closures to connect algebraic subgroups with dynamics.",
+      "steps": [
+        "Write the chapter object explicitly: flows on quotient spaces G/Gamma.",
+        "Carry out the chapter method: use invariant measures and orbit closures to connect algebraic subgroups with dynamics.",
+        "Compare against the boundary case: A compact group rotation need not exhibit the same orbit-rigidity behavior."
+      ],
+      "answer": "A unipotent flow on a finite-volume quotient is studied through invariant Haar-type measures on orbit closures.",
+      "check": "A compact group rotation need not exhibit the same orbit-rigidity behavior."
+    },
+    {
+      "id": "ex:homogeneous-dynamics-preview-calculation",
+      "problem": "Compute or prove the core Homogeneous Dynamics Preview certificate on a small case.",
+      "setup": "A unipotent flow on a finite-volume quotient is studied through invariant Haar-type measures on orbit closures.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses use invariant measures and orbit closures to connect algebraic subgroups with dynamics.",
+      "check": "The boundary check is: A compact group rotation need not exhibit the same orbit-rigidity behavior."
+    }
+  ]
+}

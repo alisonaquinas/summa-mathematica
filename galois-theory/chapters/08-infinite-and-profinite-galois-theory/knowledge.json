@@ -1,0 +1,26 @@
+{
+  "chapter": "infinite-and-profinite-galois-theory",
+  "definitions": [
+    {
+      "id": "def:galois-theory-infinite-and-profinite-galois-theory",
+      "term": "Infinite And Profinite Galois Theory working object"
+    },
+    {
+      "id": "def:galois-theory-infinite-and-profinite-galois-theory-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-infinite-and-profinite-galois-theory-test",
+      "term": "Infinite And Profinite Galois Theory coverage test",
+      "deps": [
+        "def:galois-theory-infinite-and-profinite-galois-theory"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-infinite-and-profinite-galois-theory",
+    "thm:galois-theory-infinite-and-profinite-galois-theory-test"
+  ]
+}

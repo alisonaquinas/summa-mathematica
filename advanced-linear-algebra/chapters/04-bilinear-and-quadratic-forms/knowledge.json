@@ -1,0 +1,26 @@
+{
+  "chapter": "bilinear-and-quadratic-forms",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-bilinear-and-quadratic-forms",
+      "term": "Bilinear And Quadratic Forms working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-bilinear-and-quadratic-forms-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-bilinear-and-quadratic-forms-test",
+      "term": "Bilinear And Quadratic Forms coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-bilinear-and-quadratic-forms"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-bilinear-and-quadratic-forms",
+    "thm:advanced-linear-algebra-bilinear-and-quadratic-forms-test"
+  ]
+}

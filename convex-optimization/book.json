@@ -15,57 +15,57 @@
     {
       "id": "01-convex-sets",
       "title": "Convex Sets",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "02-convex-functions",
       "title": "Convex Functions",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "03-convex-problems",
       "title": "Convex Problems",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "04-duality",
       "title": "Duality",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "05-kkt-conditions",
       "title": "KKT Conditions",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "06-gradient-and-subgradient-methods",
       "title": "Gradient And Subgradient Methods",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "07-proximal-and-splitting-methods",
       "title": "Proximal And Splitting Methods",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "08-newton-and-interior-point-methods",
       "title": "Newton And Interior Point Methods",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "09-applications",
       "title": "Applications",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "10-online-and-stochastic-optimization",
       "title": "Online And Stochastic Optimization",
-      "status": "drafted"
+      "status": "tested"
     },
     {
       "id": "11-convex-optimization-synthesis",
       "title": "Convex Optimization Synthesis",
-      "status": "drafted"
+      "status": "tested"
     }
   ],
   "originality": {
@@ -74,5 +74,6 @@
   },
   "exports": [
     "book:convex-optimization"
-  ]
+  ],
+  "replacement_value": "Convex Optimization now provides tested clean-room Summa coverage with source-backed chapters, examples, exercises, knowledge anchors, and audit-ready metadata."
 }

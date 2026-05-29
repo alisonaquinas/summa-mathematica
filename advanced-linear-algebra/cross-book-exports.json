@@ -1,0 +1,105 @@
+{
+  "book": "advanced-linear-algebra",
+  "exports": [
+    {
+      "anchor": "def:advanced-linear-algebra-canonical-forms",
+      "chapter": "01-canonical-forms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-canonical-forms-test",
+      "chapter": "01-canonical-forms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-linear-algebra-minimal-and-characteristic-polynomials",
+      "chapter": "02-minimal-and-characteristic-polynomials",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-minimal-and-characteristic-polynomials-test",
+      "chapter": "02-minimal-and-characteristic-polynomials",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-linear-algebra-jordan-and-rational-forms",
+      "chapter": "03-jordan-and-rational-forms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-jordan-and-rational-forms-test",
+      "chapter": "03-jordan-and-rational-forms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-linear-algebra-bilinear-and-quadratic-forms",
+      "chapter": "04-bilinear-and-quadratic-forms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-bilinear-and-quadratic-forms-test",
+      "chapter": "04-bilinear-and-quadratic-forms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-linear-algebra-inner-product-operators",
+      "chapter": "05-inner-product-operators",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-inner-product-operators-test",
+      "chapter": "05-inner-product-operators",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-linear-algebra-spectral-theorems",
+      "chapter": "06-spectral-theorems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-spectral-theorems-test",
+      "chapter": "06-spectral-theorems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-linear-algebra-singular-value-decomposition",
+      "chapter": "07-singular-value-decomposition",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-singular-value-decomposition-test",
+      "chapter": "07-singular-value-decomposition",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-linear-algebra-matrix-decompositions",
+      "chapter": "08-matrix-decompositions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-matrix-decompositions-test",
+      "chapter": "08-matrix-decompositions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-linear-algebra-operator-norms-and-perturbation",
+      "chapter": "09-operator-norms-and-perturbation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-operator-norms-and-perturbation-test",
+      "chapter": "09-operator-norms-and-perturbation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:advanced-linear-algebra-advanced-linear-algebra-synthesis",
+      "chapter": "10-advanced-linear-algebra-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:advanced-linear-algebra-advanced-linear-algebra-synthesis-test",
+      "chapter": "10-advanced-linear-algebra-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

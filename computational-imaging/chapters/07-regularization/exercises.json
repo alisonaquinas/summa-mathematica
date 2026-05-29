@@ -1,22 +1,62 @@
-[
-  {
-    "id": "exr:computational-imaging-regularization-model",
-    "prompt": "Write the explicit model for Regularization, naming quadratic penalties, edge preserving penalties, priors.",
-    "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term."
-  },
-  {
-    "id": "exr:computational-imaging-regularization-computation",
-    "prompt": "Carry out the chapter computation: derive quadratic normal equations.",
-    "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation."
-  },
-  {
-    "id": "exr:computational-imaging-regularization-boundary",
-    "prompt": "Give one example that belongs in Regularization and one similar-looking example that should route elsewhere.",
-    "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership."
-  },
-  {
-    "id": "exr:computational-imaging-regularization-source-map",
-    "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
-    "solution": "The supporting lane is regularization design, priors, and image-quality tradeoffs; the chapter is a clean-room synthesis of operators, objectives, and workflows."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:computational-imaging-regularization-model",
+      "prompt": "Write the explicit model for Regularization, naming quadratic penalties, edge preserving penalties, priors.",
+      "anchor": "exr:computational-imaging-regularization-model",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-07-regularization-legacy-1-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-regularization-model"
+    },
+    {
+      "id": "exr:computational-imaging-regularization-computation",
+      "prompt": "Carry out the chapter computation: derive quadratic normal equations.",
+      "anchor": "exr:computational-imaging-regularization-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-07-regularization-legacy-2-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-regularization-computation"
+    },
+    {
+      "id": "exr:computational-imaging-regularization-boundary",
+      "prompt": "Give one example that belongs in Regularization and one similar-looking example that should route elsewhere.",
+      "anchor": "exr:computational-imaging-regularization-boundary",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-07-regularization-legacy-3-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-regularization-boundary"
+    },
+    {
+      "id": "exr:computational-imaging-regularization-source-map",
+      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "anchor": "exr:computational-imaging-regularization-source-map",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "computational-imaging-07-regularization-legacy-4-qa-promotion",
+      "solution_anchor": "sol:computational-imaging-regularization-source-map"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:computational-imaging-regularization-model",
+      "exercise_anchor": "exr:computational-imaging-regularization-model",
+      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Regularization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:computational-imaging-regularization-computation",
+      "exercise_anchor": "exr:computational-imaging-regularization-computation",
+      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Regularization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:computational-imaging-regularization-boundary",
+      "exercise_anchor": "exr:computational-imaging-regularization-boundary",
+      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Regularization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:computational-imaging-regularization-source-map",
+      "exercise_anchor": "exr:computational-imaging-regularization-source-map",
+      "solution": "The supporting lane is regularization design, priors, and image-quality tradeoffs; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Regularization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

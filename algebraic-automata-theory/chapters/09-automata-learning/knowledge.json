@@ -1,0 +1,26 @@
+{
+  "chapter": "automata-learning",
+  "definitions": [
+    {
+      "id": "def:algebraic-automata-theory-automata-learning",
+      "term": "Automata Learning working object"
+    },
+    {
+      "id": "def:algebraic-automata-theory-automata-learning-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-automata-theory-automata-learning-test",
+      "term": "Automata Learning coverage test",
+      "deps": [
+        "def:algebraic-automata-theory-automata-learning"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-automata-theory-automata-learning",
+    "thm:algebraic-automata-theory-automata-learning-test"
+  ]
+}

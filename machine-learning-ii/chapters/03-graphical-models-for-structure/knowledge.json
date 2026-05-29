@@ -1,0 +1,26 @@
+{
+  "chapter": "graphical-models-for-structure",
+  "definitions": [
+    {
+      "id": "def:machine-learning-ii-graphical-models-for-structure",
+      "term": "Graphical Models For Structure working object"
+    },
+    {
+      "id": "def:machine-learning-ii-graphical-models-for-structure-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-ii-graphical-models-for-structure-test",
+      "term": "Graphical Models For Structure coverage test",
+      "deps": [
+        "def:machine-learning-ii-graphical-models-for-structure"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-ii-graphical-models-for-structure",
+    "thm:machine-learning-ii-graphical-models-for-structure-test"
+  ]
+}

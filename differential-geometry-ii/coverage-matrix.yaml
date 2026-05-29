@@ -1,0 +1,102 @@
+sources:
+- key: differential-geometry-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-symplectic-manifolds
+  source: differential-geometry-ii-repo-derived
+  source_note: Symplectic Manifolds closes part of the differential-geometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-symplectic-manifolds#def:differential-geometry-ii-symplectic-manifolds
+  - 01-symplectic-manifolds#thm:differential-geometry-ii-symplectic-manifolds-test
+- id: topic-hamiltonian-dynamics
+  source: differential-geometry-ii-repo-derived
+  source_note: Hamiltonian Dynamics closes part of the differential-geometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-hamiltonian-dynamics#def:differential-geometry-ii-hamiltonian-dynamics
+  - 02-hamiltonian-dynamics#thm:differential-geometry-ii-hamiltonian-dynamics-test
+- id: topic-complex-and-kahler-manifolds
+  source: differential-geometry-ii-repo-derived
+  source_note: Complex And Kahler Manifolds closes part of the differential-geometry
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-complex-and-kahler-manifolds#def:differential-geometry-ii-complex-and-kahler-manifolds
+  - 03-complex-and-kahler-manifolds#thm:differential-geometry-ii-complex-and-kahler-manifolds-test
+- id: topic-harmonic-maps
+  source: differential-geometry-ii-repo-derived
+  source_note: Harmonic Maps closes part of the differential-geometry source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-harmonic-maps#def:differential-geometry-ii-harmonic-maps
+  - 04-harmonic-maps#thm:differential-geometry-ii-harmonic-maps-test
+- id: topic-geometric-pde
+  source: differential-geometry-ii-repo-derived
+  source_note: Geometric Pde closes part of the differential-geometry source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-geometric-pde#def:differential-geometry-ii-geometric-pde
+  - 05-geometric-pde#thm:differential-geometry-ii-geometric-pde-test
+- id: topic-ricci-flow
+  source: differential-geometry-ii-repo-derived
+  source_note: Ricci Flow closes part of the differential-geometry source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-ricci-flow#def:differential-geometry-ii-ricci-flow
+  - 06-ricci-flow#thm:differential-geometry-ii-ricci-flow-test
+- id: topic-mean-curvature-flow
+  source: differential-geometry-ii-repo-derived
+  source_note: Mean Curvature Flow closes part of the differential-geometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-mean-curvature-flow#def:differential-geometry-ii-mean-curvature-flow
+  - 07-mean-curvature-flow#thm:differential-geometry-ii-mean-curvature-flow-test
+- id: topic-connections-and-gauge-theory
+  source: differential-geometry-ii-repo-derived
+  source_note: Connections And Gauge Theory closes part of the differential-geometry
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-connections-and-gauge-theory#def:differential-geometry-ii-connections-and-gauge-theory
+  - 08-connections-and-gauge-theory#thm:differential-geometry-ii-connections-and-gauge-theory-test
+- id: topic-characteristic-classes
+  source: differential-geometry-ii-repo-derived
+  source_note: Characteristic Classes closes part of the differential-geometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-characteristic-classes#def:differential-geometry-ii-characteristic-classes
+  - 09-characteristic-classes#thm:differential-geometry-ii-characteristic-classes-test
+- id: topic-differential-geometry-ii-synthesis
+  source: differential-geometry-ii-repo-derived
+  source_note: Differential Geometry Ii Synthesis closes part of the differential-geometry
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-differential-geometry-ii-synthesis#def:differential-geometry-ii-differential-geometry-ii-synthesis
+  - 10-differential-geometry-ii-synthesis#thm:differential-geometry-ii-differential-geometry-ii-synthesis-test

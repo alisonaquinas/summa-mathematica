@@ -1,0 +1,105 @@
+{
+  "book": "number-theory-ii",
+  "exports": [
+    {
+      "anchor": "def:number-theory-ii-modular-forms",
+      "chapter": "01-modular-forms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-modular-forms-test",
+      "chapter": "01-modular-forms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-ii-l-functions",
+      "chapter": "02-l-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-l-functions-test",
+      "chapter": "02-l-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-ii-bsd-and-fermat-orientation",
+      "chapter": "03-bsd-and-fermat-orientation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-bsd-and-fermat-orientation-test",
+      "chapter": "03-bsd-and-fermat-orientation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-ii-local-fields",
+      "chapter": "04-local-fields",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-local-fields-test",
+      "chapter": "04-local-fields",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-ii-elliptic-curve-reduction-types",
+      "chapter": "05-elliptic-curve-reduction-types",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-elliptic-curve-reduction-types-test",
+      "chapter": "05-elliptic-curve-reduction-types",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-ii-global-ec-arithmetic",
+      "chapter": "06-global-ec-arithmetic",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-global-ec-arithmetic-test",
+      "chapter": "06-global-ec-arithmetic",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-ii-p-adic-l-functions",
+      "chapter": "07-p-adic-l-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-p-adic-l-functions-test",
+      "chapter": "07-p-adic-l-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-ii-hyperelliptic-curves",
+      "chapter": "08-hyperelliptic-curves",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-hyperelliptic-curves-test",
+      "chapter": "08-hyperelliptic-curves",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries",
+      "chapter": "09-higher-genus-and-k3-calabi-yau-boundaries",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-higher-genus-and-k3-calabi-yau-boundaries-test",
+      "chapter": "09-higher-genus-and-k3-calabi-yau-boundaries",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:number-theory-ii-number-theory-ii-synthesis",
+      "chapter": "10-number-theory-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:number-theory-ii-number-theory-ii-synthesis-test",
+      "chapter": "10-number-theory-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

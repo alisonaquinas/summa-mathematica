@@ -1,0 +1,26 @@
+{
+  "chapter": "feature-extraction",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-feature-extraction",
+      "term": "Feature Extraction working object"
+    },
+    {
+      "id": "def:natural-language-processing-feature-extraction-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-feature-extraction-test",
+      "term": "Feature Extraction coverage test",
+      "deps": [
+        "def:natural-language-processing-feature-extraction"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-feature-extraction",
+    "thm:natural-language-processing-feature-extraction-test"
+  ]
+}

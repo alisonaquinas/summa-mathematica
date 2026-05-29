@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:restriction-and-strichartz-concept",
+      "prompt": "State the Restriction And Strichartz object in this form: Fourier support, wave packets, or oscillatory integrals. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "restriction-and-strichartz-concept-repo-authored",
+      "solution_anchor": "sol:restriction-and-strichartz-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:restriction-and-strichartz-method",
+      "prompt": "Use this method in a small case: localize in frequency/space and estimate how packets propagate. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "restriction-and-strichartz-method-repo-authored",
+      "solution_anchor": "sol:restriction-and-strichartz-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:restriction-and-strichartz-boundary",
+      "prompt": "Explain why this case is outside the chapter: A pointwise Fourier bound is not the same as a spacetime dispersive estimate.",
+      "difficulty": "medium",
+      "originality_signature": "restriction-and-strichartz-boundary-repo-authored",
+      "solution_anchor": "sol:restriction-and-strichartz-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:restriction-and-strichartz-concept",
+      "exercise_anchor": "exr:restriction-and-strichartz-concept",
+      "solution": "A complete Restriction And Strichartz solution starts with Fourier support, wave packets, or oscillatory integrals. It then uses localize in frequency/space and estimate how packets propagate. The check is the chapter boundary: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    },
+    {
+      "anchor": "sol:restriction-and-strichartz-method",
+      "exercise_anchor": "exr:restriction-and-strichartz-method",
+      "solution": "A complete Restriction And Strichartz solution starts with Fourier support, wave packets, or oscillatory integrals. It then uses localize in frequency/space and estimate how packets propagate. The check is the chapter boundary: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    },
+    {
+      "anchor": "sol:restriction-and-strichartz-boundary",
+      "exercise_anchor": "exr:restriction-and-strichartz-boundary",
+      "solution": "A complete Restriction And Strichartz solution starts with Fourier support, wave packets, or oscillatory integrals. It then uses localize in frequency/space and estimate how packets propagate. The check is the chapter boundary: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    }
+  ]
+}

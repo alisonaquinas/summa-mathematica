@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:expanders-and-sparsification-concept",
+      "prompt": "State the Expanders And Sparsification object in this form: a graph matrix such as the adjacency matrix or Laplacian. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "expanders-and-sparsification-concept-repo-authored",
+      "solution_anchor": "sol:expanders-and-sparsification-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:expanders-and-sparsification-method",
+      "prompt": "Use this method in a small case: compute eigenvalues and connect them to cuts, walks, or expansion. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "expanders-and-sparsification-method-repo-authored",
+      "solution_anchor": "sol:expanders-and-sparsification-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:expanders-and-sparsification-boundary",
+      "prompt": "Explain why this case is outside the chapter: A high vertex degree alone does not certify expansion.",
+      "difficulty": "medium",
+      "originality_signature": "expanders-and-sparsification-boundary-repo-authored",
+      "solution_anchor": "sol:expanders-and-sparsification-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:expanders-and-sparsification-concept",
+      "exercise_anchor": "exr:expanders-and-sparsification-concept",
+      "solution": "A complete Expanders And Sparsification solution starts with a graph matrix such as the adjacency matrix or Laplacian. It then uses compute eigenvalues and connect them to cuts, walks, or expansion. The check is the chapter boundary: A high vertex degree alone does not certify expansion."
+    },
+    {
+      "anchor": "sol:expanders-and-sparsification-method",
+      "exercise_anchor": "exr:expanders-and-sparsification-method",
+      "solution": "A complete Expanders And Sparsification solution starts with a graph matrix such as the adjacency matrix or Laplacian. It then uses compute eigenvalues and connect them to cuts, walks, or expansion. The check is the chapter boundary: A high vertex degree alone does not certify expansion."
+    },
+    {
+      "anchor": "sol:expanders-and-sparsification-boundary",
+      "exercise_anchor": "exr:expanders-and-sparsification-boundary",
+      "solution": "A complete Expanders And Sparsification solution starts with a graph matrix such as the adjacency matrix or Laplacian. It then uses compute eigenvalues and connect them to cuts, walks, or expansion. The check is the chapter boundary: A high vertex degree alone does not certify expansion."
+    }
+  ]
+}

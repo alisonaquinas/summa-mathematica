@@ -1,0 +1,26 @@
+{
+  "chapter": "normal-and-separable-extensions",
+  "definitions": [
+    {
+      "id": "def:galois-theory-normal-and-separable-extensions",
+      "term": "Normal And Separable Extensions working object"
+    },
+    {
+      "id": "def:galois-theory-normal-and-separable-extensions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-normal-and-separable-extensions-test",
+      "term": "Normal And Separable Extensions coverage test",
+      "deps": [
+        "def:galois-theory-normal-and-separable-extensions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-normal-and-separable-extensions",
+    "thm:galois-theory-normal-and-separable-extensions-test"
+  ]
+}

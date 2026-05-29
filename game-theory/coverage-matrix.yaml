@@ -1,0 +1,99 @@
+sources:
+- key: game-theory-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-strategic-form-games
+  source: game-theory-repo-derived
+  source_note: Strategic Form Games closes part of the game-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-strategic-form-games#def:game-theory-strategic-form-games
+  - 01-strategic-form-games#thm:game-theory-strategic-form-games-test
+- id: topic-dominance-and-best-responses
+  source: game-theory-repo-derived
+  source_note: Dominance And Best Responses closes part of the game-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-dominance-and-best-responses#def:game-theory-dominance-and-best-responses
+  - 02-dominance-and-best-responses#thm:game-theory-dominance-and-best-responses-test
+- id: topic-mixed-strategy-equilibrium
+  source: game-theory-repo-derived
+  source_note: Mixed Strategy Equilibrium closes part of the game-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-mixed-strategy-equilibrium#def:game-theory-mixed-strategy-equilibrium
+  - 03-mixed-strategy-equilibrium#thm:game-theory-mixed-strategy-equilibrium-test
+- id: topic-extensive-form-games
+  source: game-theory-repo-derived
+  source_note: Extensive Form Games closes part of the game-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-extensive-form-games#def:game-theory-extensive-form-games
+  - 04-extensive-form-games#thm:game-theory-extensive-form-games-test
+- id: topic-bargaining-and-cooperative-games
+  source: game-theory-repo-derived
+  source_note: Bargaining And Cooperative Games closes part of the game-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-bargaining-and-cooperative-games#def:game-theory-bargaining-and-cooperative-games
+  - 05-bargaining-and-cooperative-games#thm:game-theory-bargaining-and-cooperative-games-test
+- id: topic-shapley-value
+  source: game-theory-repo-derived
+  source_note: Shapley Value closes part of the game-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-shapley-value#def:game-theory-shapley-value
+  - 06-shapley-value#thm:game-theory-shapley-value-test
+- id: topic-bayesian-games
+  source: game-theory-repo-derived
+  source_note: Bayesian Games closes part of the game-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-bayesian-games#def:game-theory-bayesian-games
+  - 07-bayesian-games#thm:game-theory-bayesian-games-test
+- id: topic-auctions-and-mechanism-design
+  source: game-theory-repo-derived
+  source_note: Auctions And Mechanism Design closes part of the game-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-auctions-and-mechanism-design#def:game-theory-auctions-and-mechanism-design
+  - 08-auctions-and-mechanism-design#thm:game-theory-auctions-and-mechanism-design-test
+- id: topic-repeated-and-evolutionary-games
+  source: game-theory-repo-derived
+  source_note: Repeated And Evolutionary Games closes part of the game-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-repeated-and-evolutionary-games#def:game-theory-repeated-and-evolutionary-games
+  - 09-repeated-and-evolutionary-games#thm:game-theory-repeated-and-evolutionary-games-test
+- id: topic-game-theory-synthesis
+  source: game-theory-repo-derived
+  source_note: Game Theory Synthesis closes part of the game-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-game-theory-synthesis#def:game-theory-game-theory-synthesis
+  - 10-game-theory-synthesis#thm:game-theory-game-theory-synthesis-test

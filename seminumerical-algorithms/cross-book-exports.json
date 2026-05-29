@@ -1,0 +1,85 @@
+{
+  "book": "seminumerical-algorithms",
+  "exports": [
+    {
+      "anchor": "def:seminumerical-algorithms-random-number-generation",
+      "chapter": "01-random-number-generation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:seminumerical-algorithms-random-number-generation-test",
+      "chapter": "01-random-number-generation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:seminumerical-algorithms-statistical-tests-for-randomness",
+      "chapter": "02-statistical-tests-for-randomness",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:seminumerical-algorithms-statistical-tests-for-randomness-test",
+      "chapter": "02-statistical-tests-for-randomness",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:seminumerical-algorithms-integer-arithmetic-algorithms",
+      "chapter": "03-integer-arithmetic-algorithms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:seminumerical-algorithms-integer-arithmetic-algorithms-test",
+      "chapter": "03-integer-arithmetic-algorithms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:seminumerical-algorithms-floating-point-algorithms",
+      "chapter": "04-floating-point-algorithms",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:seminumerical-algorithms-floating-point-algorithms-test",
+      "chapter": "04-floating-point-algorithms",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:seminumerical-algorithms-polynomial-arithmetic",
+      "chapter": "05-polynomial-arithmetic",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:seminumerical-algorithms-polynomial-arithmetic-test",
+      "chapter": "05-polynomial-arithmetic",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:seminumerical-algorithms-modular-and-residue-methods",
+      "chapter": "06-modular-and-residue-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:seminumerical-algorithms-modular-and-residue-methods-test",
+      "chapter": "06-modular-and-residue-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:seminumerical-algorithms-cryptographic-computation-boundaries",
+      "chapter": "07-cryptographic-computation-boundaries",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:seminumerical-algorithms-cryptographic-computation-boundaries-test",
+      "chapter": "07-cryptographic-computation-boundaries",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:seminumerical-algorithms-seminumerical-algorithms-synthesis",
+      "chapter": "08-seminumerical-algorithms-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:seminumerical-algorithms-seminumerical-algorithms-synthesis-test",
+      "chapter": "08-seminumerical-algorithms-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

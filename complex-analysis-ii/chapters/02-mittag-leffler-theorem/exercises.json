@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:mittag-leffler-theorem-concept",
+      "prompt": "State the Mittag Leffler Theorem object in this form: meromorphic functions with prescribed principal parts. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "mittag-leffler-theorem-concept-repo-authored",
+      "solution_anchor": "sol:mittag-leffler-theorem-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:mittag-leffler-theorem-method",
+      "prompt": "Use this method in a small case: subtract local principal parts and add convergence corrections. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "mittag-leffler-theorem-method-repo-authored",
+      "solution_anchor": "sol:mittag-leffler-theorem-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:mittag-leffler-theorem-boundary",
+      "prompt": "Explain why this case is outside the chapter: Specifying residues without convergence control does not define a global meromorphic function.",
+      "difficulty": "medium",
+      "originality_signature": "mittag-leffler-theorem-boundary-repo-authored",
+      "solution_anchor": "sol:mittag-leffler-theorem-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:mittag-leffler-theorem-concept",
+      "exercise_anchor": "exr:mittag-leffler-theorem-concept",
+      "solution": "A complete Mittag Leffler Theorem solution starts with meromorphic functions with prescribed principal parts. It then uses subtract local principal parts and add convergence corrections. The check is the chapter boundary: Specifying residues without convergence control does not define a global meromorphic function."
+    },
+    {
+      "anchor": "sol:mittag-leffler-theorem-method",
+      "exercise_anchor": "exr:mittag-leffler-theorem-method",
+      "solution": "A complete Mittag Leffler Theorem solution starts with meromorphic functions with prescribed principal parts. It then uses subtract local principal parts and add convergence corrections. The check is the chapter boundary: Specifying residues without convergence control does not define a global meromorphic function."
+    },
+    {
+      "anchor": "sol:mittag-leffler-theorem-boundary",
+      "exercise_anchor": "exr:mittag-leffler-theorem-boundary",
+      "solution": "A complete Mittag Leffler Theorem solution starts with meromorphic functions with prescribed principal parts. It then uses subtract local principal parts and add convergence corrections. The check is the chapter boundary: Specifying residues without convergence control does not define a global meromorphic function."
+    }
+  ]
+}

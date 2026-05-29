@@ -1,0 +1,26 @@
+{
+  "chapter": "surface-classification",
+  "definitions": [
+    {
+      "id": "def:topology-ii-surface-classification",
+      "term": "Surface Classification working object"
+    },
+    {
+      "id": "def:topology-ii-surface-classification-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-ii-surface-classification-test",
+      "term": "Surface Classification coverage test",
+      "deps": [
+        "def:topology-ii-surface-classification"
+      ]
+    }
+  ],
+  "exports": [
+    "def:topology-ii-surface-classification",
+    "thm:topology-ii-surface-classification-test"
+  ]
+}

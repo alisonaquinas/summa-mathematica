@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:differential-geometry-curvature-definition",
-    "prompt": "State the central definition behind Curvature and identify one hypothesis that cannot be dropped.",
-    "solution": "Use the chapter definition for Riemann tensor, Ricci curvature, sectional curvature; the non-droppable hypothesis is visible in the worked example check."
-  },
-  {
-    "id": "exr:differential-geometry-curvature-worked-computation",
-    "prompt": "Reproduce the worked computation for unit sphere sectional curvature and explain the geometric meaning.",
-    "solution": "The unit sphere has constant sectional curvature 1; radius a gives curvature 1/a^2."
-  },
-  {
-    "id": "exr:differential-geometry-curvature-routing",
-    "prompt": "Give one problem that belongs in Curvature and one nearby problem that requires a later chapter.",
-    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:differential-geometry-curvature-definition",
+      "prompt": "State the central definition behind Curvature and identify one hypothesis that cannot be dropped.",
+      "anchor": "exr:differential-geometry-curvature-definition",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-10-curvature-legacy-1-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-curvature-definition"
+    },
+    {
+      "id": "exr:differential-geometry-curvature-worked-computation",
+      "prompt": "Reproduce the worked computation for unit sphere sectional curvature and explain the geometric meaning.",
+      "anchor": "exr:differential-geometry-curvature-worked-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-10-curvature-legacy-2-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-curvature-worked-computation"
+    },
+    {
+      "id": "exr:differential-geometry-curvature-routing",
+      "prompt": "Give one problem that belongs in Curvature and one nearby problem that requires a later chapter.",
+      "anchor": "exr:differential-geometry-curvature-routing",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-10-curvature-legacy-3-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-curvature-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differential-geometry-curvature-definition",
+      "exercise_anchor": "exr:differential-geometry-curvature-definition",
+      "solution": "Use the chapter definition for Riemann tensor, Ricci curvature, sectional curvature; the non-droppable hypothesis is visible in the worked example check. This answer uses Curvature by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-curvature-worked-computation",
+      "exercise_anchor": "exr:differential-geometry-curvature-worked-computation",
+      "solution": "The unit sphere has constant sectional curvature 1; radius a gives curvature 1/a^2. This answer uses Curvature by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-curvature-routing",
+      "exercise_anchor": "exr:differential-geometry-curvature-routing",
+      "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature. This answer uses Curvature by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

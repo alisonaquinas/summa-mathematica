@@ -1,0 +1,26 @@
+{
+  "chapter": "polynomial-arithmetic",
+  "definitions": [
+    {
+      "id": "def:seminumerical-algorithms-polynomial-arithmetic",
+      "term": "Polynomial Arithmetic working object"
+    },
+    {
+      "id": "def:seminumerical-algorithms-polynomial-arithmetic-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:seminumerical-algorithms-polynomial-arithmetic-test",
+      "term": "Polynomial Arithmetic coverage test",
+      "deps": [
+        "def:seminumerical-algorithms-polynomial-arithmetic"
+      ]
+    }
+  ],
+  "exports": [
+    "def:seminumerical-algorithms-polynomial-arithmetic",
+    "thm:seminumerical-algorithms-polynomial-arithmetic-test"
+  ]
+}

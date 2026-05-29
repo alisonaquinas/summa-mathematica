@@ -55,7 +55,7 @@
     {
       "anchor": "sol:ag-curves-and-riemann-roch-3",
       "exercise_anchor": "exr:ag-curves-and-riemann-roch-3",
-      "solution": "`ell(D)=5+1-2=4`."
+      "solution": "Because `deg D=5` and `2g-2=2`, the hypothesis `deg D>2g-2` makes the dual correction term vanish. Riemann-Roch gives `ell(D)=deg D+1-g=5+1-2=4`. The conclusion depends on checking the degree bound before dropping the `ell(K-D)` term."
     },
     {
       "anchor": "sol:ag-curves-and-riemann-roch-4",

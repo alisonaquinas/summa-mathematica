@@ -1,0 +1,74 @@
+{
+  "slug": "numerical-pde-hpc",
+  "title": "Numerical PDE And HPC",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing numerical PDE and high-performance solver gaps.",
+  "prerequisites": [
+    "numerical-analysis",
+    "partial-differential-equations"
+  ],
+  "sources": [
+    "numerical-pde-hpc-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-finite-difference-pdes",
+      "title": "Finite Difference Pdes",
+      "status": "tested"
+    },
+    {
+      "id": "02-finite-volume-methods",
+      "title": "Finite Volume Methods",
+      "status": "tested"
+    },
+    {
+      "id": "03-finite-element-methods",
+      "title": "Finite Element Methods",
+      "status": "tested"
+    },
+    {
+      "id": "04-spectral-methods",
+      "title": "Spectral Methods",
+      "status": "tested"
+    },
+    {
+      "id": "05-stability-and-cfl",
+      "title": "Stability And Cfl",
+      "status": "tested"
+    },
+    {
+      "id": "06-sparse-solvers-and-preconditioning",
+      "title": "Sparse Solvers And Preconditioning",
+      "status": "tested"
+    },
+    {
+      "id": "07-multigrid",
+      "title": "Multigrid",
+      "status": "tested"
+    },
+    {
+      "id": "08-parallel-cost-models",
+      "title": "Parallel Cost Models",
+      "status": "tested"
+    },
+    {
+      "id": "09-moving-meshes",
+      "title": "Moving Meshes",
+      "status": "tested"
+    },
+    {
+      "id": "10-numerical-pde-hpc-synthesis",
+      "title": "Numerical Pde Hpc Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Numerical PDE And HPC closes the source coverage gap recorded for numerical-analysis."
+}

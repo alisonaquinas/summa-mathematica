@@ -1,0 +1,26 @@
+{
+  "chapter": "image-based-rendering",
+  "definitions": [
+    {
+      "id": "def:computer-vision-ii-image-based-rendering",
+      "term": "Image Based Rendering working object"
+    },
+    {
+      "id": "def:computer-vision-ii-image-based-rendering-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-ii-image-based-rendering-test",
+      "term": "Image Based Rendering coverage test",
+      "deps": [
+        "def:computer-vision-ii-image-based-rendering"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computer-vision-ii-image-based-rendering",
+    "thm:computer-vision-ii-image-based-rendering-test"
+  ]
+}

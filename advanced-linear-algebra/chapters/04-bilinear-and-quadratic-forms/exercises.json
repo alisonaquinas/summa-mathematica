@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:bilinear-and-quadratic-forms-concept",
+      "prompt": "State the Bilinear And Quadratic Forms object in this form: vectors and multivectors equipped with a quadratic form. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "bilinear-and-quadratic-forms-concept-repo-authored",
+      "solution_anchor": "sol:bilinear-and-quadratic-forms-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bilinear-and-quadratic-forms-method",
+      "prompt": "Use this method in a small case: separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "bilinear-and-quadratic-forms-method-repo-authored",
+      "solution_anchor": "sol:bilinear-and-quadratic-forms-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:bilinear-and-quadratic-forms-boundary",
+      "prompt": "Explain why this case is outside the chapter: Matrix multiplication alone does not encode the grade structure of a multivector.",
+      "difficulty": "medium",
+      "originality_signature": "bilinear-and-quadratic-forms-boundary-repo-authored",
+      "solution_anchor": "sol:bilinear-and-quadratic-forms-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:bilinear-and-quadratic-forms-concept",
+      "exercise_anchor": "exr:bilinear-and-quadratic-forms-concept",
+      "solution": "A complete Bilinear And Quadratic Forms solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:bilinear-and-quadratic-forms-method",
+      "exercise_anchor": "exr:bilinear-and-quadratic-forms-method",
+      "solution": "A complete Bilinear And Quadratic Forms solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:bilinear-and-quadratic-forms-boundary",
+      "exercise_anchor": "exr:bilinear-and-quadratic-forms-boundary",
+      "solution": "A complete Bilinear And Quadratic Forms solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hamiltonian-dynamics-concept",
+      "prompt": "State the Hamiltonian Dynamics object in this form: a geometric structure or flow for hamiltonian dynamics on a smooth manifold. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "hamiltonian-dynamics-concept-repo-authored",
+      "solution_anchor": "sol:hamiltonian-dynamics-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hamiltonian-dynamics-method",
+      "prompt": "Use this method in a small case: write the form, metric, connection, curvature, or evolution equation and check invariance or compatibility. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "hamiltonian-dynamics-method-repo-authored",
+      "solution_anchor": "sol:hamiltonian-dynamics-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hamiltonian-dynamics-boundary",
+      "prompt": "Explain why this case is outside the chapter: Coordinate formulas without a tensorial or geometric compatibility check do not define the structure.",
+      "difficulty": "medium",
+      "originality_signature": "hamiltonian-dynamics-boundary-repo-authored",
+      "solution_anchor": "sol:hamiltonian-dynamics-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hamiltonian-dynamics-concept",
+      "exercise_anchor": "exr:hamiltonian-dynamics-concept",
+      "solution": "A complete Hamiltonian Dynamics solution starts with a geometric structure or flow for hamiltonian dynamics on a smooth manifold. It then uses write the form, metric, connection, curvature, or evolution equation and check invariance or compatibility. The check is the chapter boundary: Coordinate formulas without a tensorial or geometric compatibility check do not define the structure."
+    },
+    {
+      "anchor": "sol:hamiltonian-dynamics-method",
+      "exercise_anchor": "exr:hamiltonian-dynamics-method",
+      "solution": "A complete Hamiltonian Dynamics solution starts with a geometric structure or flow for hamiltonian dynamics on a smooth manifold. It then uses write the form, metric, connection, curvature, or evolution equation and check invariance or compatibility. The check is the chapter boundary: Coordinate formulas without a tensorial or geometric compatibility check do not define the structure."
+    },
+    {
+      "anchor": "sol:hamiltonian-dynamics-boundary",
+      "exercise_anchor": "exr:hamiltonian-dynamics-boundary",
+      "solution": "A complete Hamiltonian Dynamics solution starts with a geometric structure or flow for hamiltonian dynamics on a smooth manifold. It then uses write the form, metric, connection, curvature, or evolution equation and check invariance or compatibility. The check is the chapter boundary: Coordinate formulas without a tensorial or geometric compatibility check do not define the structure."
+    }
+  ]
+}

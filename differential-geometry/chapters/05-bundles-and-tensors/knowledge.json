@@ -9,6 +9,11 @@
         "tensor fields"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-05-bundles-and-tensors-qa-2",
+      "term": "Bundles And Tensors QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-bundles-and-tensors",
-    "thm:differential-geometry-bundles-and-tensors"
+    "thm:differential-geometry-bundles-and-tensors",
+    "def:differential-geometry-05-bundles-and-tensors-qa-2"
   ]
 }

@@ -1,0 +1,68 @@
+{
+  "slug": "signal-processing-ii",
+  "title": "Signal Processing II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing multirate, array, synthetic aperture, and color science gaps.",
+  "prerequisites": [
+    "signal-processing"
+  ],
+  "sources": [
+    "signal-processing-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-multirate-dsp",
+      "title": "Multirate Dsp",
+      "status": "tested"
+    },
+    {
+      "id": "02-filter-banks",
+      "title": "Filter Banks",
+      "status": "tested"
+    },
+    {
+      "id": "03-wavelet-filtering",
+      "title": "Wavelet Filtering",
+      "status": "tested"
+    },
+    {
+      "id": "04-array-processing",
+      "title": "Array Processing",
+      "status": "tested"
+    },
+    {
+      "id": "05-beamforming",
+      "title": "Beamforming",
+      "status": "tested"
+    },
+    {
+      "id": "06-synthetic-aperture-processing",
+      "title": "Synthetic Aperture Processing",
+      "status": "tested"
+    },
+    {
+      "id": "07-adaptive-filtering-at-depth",
+      "title": "Adaptive Filtering At Depth",
+      "status": "tested"
+    },
+    {
+      "id": "08-color-science-and-icc",
+      "title": "Color Science And Icc",
+      "status": "tested"
+    },
+    {
+      "id": "09-signal-processing-ii-synthesis",
+      "title": "Signal Processing Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Signal Processing II closes the source coverage gap recorded for signal-processing."
+}

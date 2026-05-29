@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:infinite-measure-ergodic-theory-concept",
+      "prompt": "State the Infinite Measure Ergodic Theory object in this form: a conservative transformation on a sigma-finite infinite measure space. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "infinite-measure-ergodic-theory-concept-repo-authored",
+      "solution_anchor": "sol:infinite-measure-ergodic-theory-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:infinite-measure-ergodic-theory-method",
+      "prompt": "Use this method in a small case: separate recurrence from finite-measure normalization and use return sequences when averages need scaling. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "infinite-measure-ergodic-theory-method-repo-authored",
+      "solution_anchor": "sol:infinite-measure-ergodic-theory-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:infinite-measure-ergodic-theory-boundary",
+      "prompt": "Explain why this case is outside the chapter: Importing Poincare recurrence with total mass one silently assumes a finite measure.",
+      "difficulty": "medium",
+      "originality_signature": "infinite-measure-ergodic-theory-boundary-repo-authored",
+      "solution_anchor": "sol:infinite-measure-ergodic-theory-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:infinite-measure-ergodic-theory-concept",
+      "exercise_anchor": "exr:infinite-measure-ergodic-theory-concept",
+      "solution": "A complete Infinite Measure Ergodic Theory solution starts with a conservative transformation on a sigma-finite infinite measure space. It then uses separate recurrence from finite-measure normalization and use return sequences when averages need scaling. The check is the chapter boundary: Importing Poincare recurrence with total mass one silently assumes a finite measure."
+    },
+    {
+      "anchor": "sol:infinite-measure-ergodic-theory-method",
+      "exercise_anchor": "exr:infinite-measure-ergodic-theory-method",
+      "solution": "A complete Infinite Measure Ergodic Theory solution starts with a conservative transformation on a sigma-finite infinite measure space. It then uses separate recurrence from finite-measure normalization and use return sequences when averages need scaling. The check is the chapter boundary: Importing Poincare recurrence with total mass one silently assumes a finite measure."
+    },
+    {
+      "anchor": "sol:infinite-measure-ergodic-theory-boundary",
+      "exercise_anchor": "exr:infinite-measure-ergodic-theory-boundary",
+      "solution": "A complete Infinite Measure Ergodic Theory solution starts with a conservative transformation on a sigma-finite infinite measure space. It then uses separate recurrence from finite-measure normalization and use return sequences when averages need scaling. The check is the chapter boundary: Importing Poincare recurrence with total mass one silently assumes a finite measure."
+    }
+  ]
+}

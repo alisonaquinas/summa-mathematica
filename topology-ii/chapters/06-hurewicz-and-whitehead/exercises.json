@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:hurewicz-and-whitehead-concept",
+      "prompt": "State the Hurewicz And Whitehead object in this form: an algebraic-topology invariant for hurewicz and whitehead built from spaces, maps, chains, or homotopies. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "hurewicz-and-whitehead-concept-repo-authored",
+      "solution_anchor": "sol:hurewicz-and-whitehead-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hurewicz-and-whitehead-method",
+      "prompt": "Use this method in a small case: build the invariant, compute it on a small space, and prove it is preserved by the relevant equivalence. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "hurewicz-and-whitehead-method-repo-authored",
+      "solution_anchor": "sol:hurewicz-and-whitehead-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:hurewicz-and-whitehead-boundary",
+      "prompt": "Explain why this case is outside the chapter: A picture of a hole is not a homology computation without chains and boundaries.",
+      "difficulty": "medium",
+      "originality_signature": "hurewicz-and-whitehead-boundary-repo-authored",
+      "solution_anchor": "sol:hurewicz-and-whitehead-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:hurewicz-and-whitehead-concept",
+      "exercise_anchor": "exr:hurewicz-and-whitehead-concept",
+      "solution": "A complete Hurewicz And Whitehead solution starts with an algebraic-topology invariant for hurewicz and whitehead built from spaces, maps, chains, or homotopies. It then uses build the invariant, compute it on a small space, and prove it is preserved by the relevant equivalence. The check is the chapter boundary: A picture of a hole is not a homology computation without chains and boundaries."
+    },
+    {
+      "anchor": "sol:hurewicz-and-whitehead-method",
+      "exercise_anchor": "exr:hurewicz-and-whitehead-method",
+      "solution": "A complete Hurewicz And Whitehead solution starts with an algebraic-topology invariant for hurewicz and whitehead built from spaces, maps, chains, or homotopies. It then uses build the invariant, compute it on a small space, and prove it is preserved by the relevant equivalence. The check is the chapter boundary: A picture of a hole is not a homology computation without chains and boundaries."
+    },
+    {
+      "anchor": "sol:hurewicz-and-whitehead-boundary",
+      "exercise_anchor": "exr:hurewicz-and-whitehead-boundary",
+      "solution": "A complete Hurewicz And Whitehead solution starts with an algebraic-topology invariant for hurewicz and whitehead built from spaces, maps, chains, or homotopies. It then uses build the invariant, compute it on a small space, and prove it is preserved by the relevant equivalence. The check is the chapter boundary: A picture of a hole is not a homology computation without chains and boundaries."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "poincare-duality",
+  "definitions": [
+    {
+      "id": "def:topology-ii-poincare-duality",
+      "term": "Poincare Duality working object"
+    },
+    {
+      "id": "def:topology-ii-poincare-duality-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-ii-poincare-duality-test",
+      "term": "Poincare Duality coverage test",
+      "deps": [
+        "def:topology-ii-poincare-duality"
+      ]
+    }
+  ],
+  "exports": [
+    "def:topology-ii-poincare-duality",
+    "thm:topology-ii-poincare-duality-test"
+  ]
+}

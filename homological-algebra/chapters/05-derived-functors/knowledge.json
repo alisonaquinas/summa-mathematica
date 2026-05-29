@@ -1,0 +1,26 @@
+{
+  "chapter": "derived-functors",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-derived-functors",
+      "term": "Derived Functors working object"
+    },
+    {
+      "id": "def:homological-algebra-derived-functors-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-derived-functors-test",
+      "term": "Derived Functors coverage test",
+      "deps": [
+        "def:homological-algebra-derived-functors"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-derived-functors",
+    "thm:homological-algebra-derived-functors-test"
+  ]
+}

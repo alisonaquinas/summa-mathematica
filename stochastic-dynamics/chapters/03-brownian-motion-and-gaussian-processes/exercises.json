@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:brownian-motion-and-gaussian-processes-concept",
+      "prompt": "State the Brownian Motion And Gaussian Processes object in this form: a continuous process with independent Gaussian increments. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "brownian-motion-and-gaussian-processes-concept-repo-authored",
+      "solution_anchor": "sol:brownian-motion-and-gaussian-processes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:brownian-motion-and-gaussian-processes-method",
+      "prompt": "Use this method in a small case: check increment variance, independence, and filtration adaptation. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "brownian-motion-and-gaussian-processes-method-repo-authored",
+      "solution_anchor": "sol:brownian-motion-and-gaussian-processes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:brownian-motion-and-gaussian-processes-boundary",
+      "prompt": "Explain why this case is outside the chapter: Continuous sample paths alone do not imply Brownian motion.",
+      "difficulty": "medium",
+      "originality_signature": "brownian-motion-and-gaussian-processes-boundary-repo-authored",
+      "solution_anchor": "sol:brownian-motion-and-gaussian-processes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:brownian-motion-and-gaussian-processes-concept",
+      "exercise_anchor": "exr:brownian-motion-and-gaussian-processes-concept",
+      "solution": "A complete Brownian Motion And Gaussian Processes solution starts with a continuous process with independent Gaussian increments. It then uses check increment variance, independence, and filtration adaptation. The check is the chapter boundary: Continuous sample paths alone do not imply Brownian motion."
+    },
+    {
+      "anchor": "sol:brownian-motion-and-gaussian-processes-method",
+      "exercise_anchor": "exr:brownian-motion-and-gaussian-processes-method",
+      "solution": "A complete Brownian Motion And Gaussian Processes solution starts with a continuous process with independent Gaussian increments. It then uses check increment variance, independence, and filtration adaptation. The check is the chapter boundary: Continuous sample paths alone do not imply Brownian motion."
+    },
+    {
+      "anchor": "sol:brownian-motion-and-gaussian-processes-boundary",
+      "exercise_anchor": "exr:brownian-motion-and-gaussian-processes-boundary",
+      "solution": "A complete Brownian Motion And Gaussian Processes solution starts with a continuous process with independent Gaussian increments. It then uses check increment variance, independence, and filtration adaptation. The check is the chapter boundary: Continuous sample paths alone do not imply Brownian motion."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "applications-to-algebra-and-geometry",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-applications-to-algebra-and-geometry",
+      "term": "Applications To Algebra And Geometry working object"
+    },
+    {
+      "id": "def:homological-algebra-applications-to-algebra-and-geometry-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-applications-to-algebra-and-geometry-test",
+      "term": "Applications To Algebra And Geometry coverage test",
+      "deps": [
+        "def:homological-algebra-applications-to-algebra-and-geometry"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-applications-to-algebra-and-geometry",
+    "thm:homological-algebra-applications-to-algebra-and-geometry-test"
+  ]
+}

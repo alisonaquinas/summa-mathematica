@@ -1,0 +1,26 @@
+{
+  "chapter": "mathematical-logic-synthesis",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-mathematical-logic-synthesis",
+      "term": "Mathematical Logic Synthesis working object"
+    },
+    {
+      "id": "def:mathematical-logic-mathematical-logic-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-mathematical-logic-synthesis-test",
+      "term": "Mathematical Logic Synthesis coverage test",
+      "deps": [
+        "def:mathematical-logic-mathematical-logic-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-mathematical-logic-synthesis",
+    "thm:mathematical-logic-mathematical-logic-synthesis-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "parallel-cost-models",
+  "definitions": [
+    {
+      "id": "def:numerical-pde-hpc-parallel-cost-models",
+      "term": "Parallel Cost Models working object"
+    },
+    {
+      "id": "def:numerical-pde-hpc-parallel-cost-models-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-pde-hpc-parallel-cost-models-test",
+      "term": "Parallel Cost Models coverage test",
+      "deps": [
+        "def:numerical-pde-hpc-parallel-cost-models"
+      ]
+    }
+  ],
+  "exports": [
+    "def:numerical-pde-hpc-parallel-cost-models",
+    "thm:numerical-pde-hpc-parallel-cost-models-test"
+  ]
+}

@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-noetherian-and-artinian-rings",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-07-noetherian-and-artinian-rings-qa-2",
+      "term": "Noetherian And Artinian Rings QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-noetherian-and-artinian-rings",
-    "thm:commutative-algebra-noetherian-and-artinian-rings"
+    "thm:commutative-algebra-noetherian-and-artinian-rings",
+    "def:commutative-algebra-07-noetherian-and-artinian-rings-qa-2"
   ]
 }

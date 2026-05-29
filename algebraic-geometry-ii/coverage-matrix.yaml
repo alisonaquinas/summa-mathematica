@@ -1,0 +1,91 @@
+sources:
+- key: algebraic-geometry-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-intersection-theory
+  source: algebraic-geometry-ii-repo-derived
+  source_note: Intersection Theory closes part of the algebraic-geometry source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-intersection-theory#def:algebraic-geometry-ii-intersection-theory
+  - 01-intersection-theory#thm:algebraic-geometry-ii-intersection-theory-test
+- id: topic-chow-rings
+  source: algebraic-geometry-ii-repo-derived
+  source_note: Chow Rings closes part of the algebraic-geometry source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-chow-rings#def:algebraic-geometry-ii-chow-rings
+  - 02-chow-rings#thm:algebraic-geometry-ii-chow-rings-test
+- id: topic-moduli-spaces
+  source: algebraic-geometry-ii-repo-derived
+  source_note: Moduli Spaces closes part of the algebraic-geometry source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-moduli-spaces#def:algebraic-geometry-ii-moduli-spaces
+  - 03-moduli-spaces#thm:algebraic-geometry-ii-moduli-spaces-test
+- id: topic-hilbert-and-quot-schemes
+  source: algebraic-geometry-ii-repo-derived
+  source_note: Hilbert And Quot Schemes closes part of the algebraic-geometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-hilbert-and-quot-schemes#def:algebraic-geometry-ii-hilbert-and-quot-schemes
+  - 04-hilbert-and-quot-schemes#thm:algebraic-geometry-ii-hilbert-and-quot-schemes-test
+- id: topic-etale-cohomology
+  source: algebraic-geometry-ii-repo-derived
+  source_note: Etale Cohomology closes part of the algebraic-geometry source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-etale-cohomology#def:algebraic-geometry-ii-etale-cohomology
+  - 05-etale-cohomology#thm:algebraic-geometry-ii-etale-cohomology-test
+- id: topic-weil-conjectures-orientation
+  source: algebraic-geometry-ii-repo-derived
+  source_note: Weil Conjectures Orientation closes part of the algebraic-geometry
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-weil-conjectures-orientation#def:algebraic-geometry-ii-weil-conjectures-orientation
+  - 06-weil-conjectures-orientation#thm:algebraic-geometry-ii-weil-conjectures-orientation-test
+- id: topic-derived-categories-in-ag
+  source: algebraic-geometry-ii-repo-derived
+  source_note: Derived Categories In Ag closes part of the algebraic-geometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-derived-categories-in-ag#def:algebraic-geometry-ii-derived-categories-in-ag
+  - 07-derived-categories-in-ag#thm:algebraic-geometry-ii-derived-categories-in-ag-test
+- id: topic-hodge-theory-and-gaga
+  source: algebraic-geometry-ii-repo-derived
+  source_note: Hodge Theory And Gaga closes part of the algebraic-geometry source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-hodge-theory-and-gaga#def:algebraic-geometry-ii-hodge-theory-and-gaga
+  - 08-hodge-theory-and-gaga#thm:algebraic-geometry-ii-hodge-theory-and-gaga-test
+- id: topic-algebraic-geometry-ii-synthesis
+  source: algebraic-geometry-ii-repo-derived
+  source_note: Algebraic Geometry Ii Synthesis closes part of the algebraic-geometry
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-algebraic-geometry-ii-synthesis#def:algebraic-geometry-ii-algebraic-geometry-ii-synthesis
+  - 09-algebraic-geometry-ii-synthesis#thm:algebraic-geometry-ii-algebraic-geometry-ii-synthesis-test

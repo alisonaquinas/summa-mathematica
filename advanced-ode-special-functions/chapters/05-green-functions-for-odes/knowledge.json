@@ -1,0 +1,26 @@
+{
+  "chapter": "green-functions-for-odes",
+  "definitions": [
+    {
+      "id": "def:advanced-ode-special-functions-green-functions-for-odes",
+      "term": "Green Functions For Odes working object"
+    },
+    {
+      "id": "def:advanced-ode-special-functions-green-functions-for-odes-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-ode-special-functions-green-functions-for-odes-test",
+      "term": "Green Functions For Odes coverage test",
+      "deps": [
+        "def:advanced-ode-special-functions-green-functions-for-odes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-ode-special-functions-green-functions-for-odes",
+    "thm:advanced-ode-special-functions-green-functions-for-odes-test"
+  ]
+}

@@ -1,0 +1,97 @@
+sources:
+- key: tensor-math-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-multilinear-maps
+  source: tensor-math-repo-derived
+  source_note: Multilinear Maps closes part of the tensor-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-multilinear-maps#def:tensor-math-multilinear-maps
+  - 01-multilinear-maps#thm:tensor-math-multilinear-maps-test
+- id: topic-tensor-products
+  source: tensor-math-repo-derived
+  source_note: Tensor Products closes part of the tensor-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-tensor-products#def:tensor-math-tensor-products
+  - 02-tensor-products#thm:tensor-math-tensor-products-test
+- id: topic-bases-and-index-notation
+  source: tensor-math-repo-derived
+  source_note: Bases And Index Notation closes part of the tensor-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-bases-and-index-notation#def:tensor-math-bases-and-index-notation
+  - 03-bases-and-index-notation#thm:tensor-math-bases-and-index-notation-test
+- id: topic-covariance-and-contravariance
+  source: tensor-math-repo-derived
+  source_note: Covariance And Contravariance closes part of the tensor-math source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-covariance-and-contravariance#def:tensor-math-covariance-and-contravariance
+  - 04-covariance-and-contravariance#thm:tensor-math-covariance-and-contravariance-test
+- id: topic-metric-tensors
+  source: tensor-math-repo-derived
+  source_note: Metric Tensors closes part of the tensor-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-metric-tensors#def:tensor-math-metric-tensors
+  - 05-metric-tensors#thm:tensor-math-metric-tensors-test
+- id: topic-tensor-operations
+  source: tensor-math-repo-derived
+  source_note: Tensor Operations closes part of the tensor-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-tensor-operations#def:tensor-math-tensor-operations
+  - 06-tensor-operations#thm:tensor-math-tensor-operations-test
+- id: topic-tensor-rank-and-flattenings
+  source: tensor-math-repo-derived
+  source_note: Tensor Rank And Flattenings closes part of the tensor-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-tensor-rank-and-flattenings#def:tensor-math-tensor-rank-and-flattenings
+  - 07-tensor-rank-and-flattenings#thm:tensor-math-tensor-rank-and-flattenings-test
+- id: topic-cp-and-tucker-decompositions
+  source: tensor-math-repo-derived
+  source_note: Cp And Tucker Decompositions closes part of the tensor-math source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-cp-and-tucker-decompositions#def:tensor-math-cp-and-tucker-decompositions
+  - 08-cp-and-tucker-decompositions#thm:tensor-math-cp-and-tucker-decompositions-test
+- id: topic-secant-varieties-preview
+  source: tensor-math-repo-derived
+  source_note: Secant Varieties Preview closes part of the tensor-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-secant-varieties-preview#def:tensor-math-secant-varieties-preview
+  - 09-secant-varieties-preview#thm:tensor-math-secant-varieties-preview-test
+- id: topic-tensor-math-synthesis
+  source: tensor-math-repo-derived
+  source_note: Tensor Math Synthesis closes part of the tensor-math source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-tensor-math-synthesis#def:tensor-math-tensor-math-synthesis
+  - 10-tensor-math-synthesis#thm:tensor-math-tensor-math-synthesis-test

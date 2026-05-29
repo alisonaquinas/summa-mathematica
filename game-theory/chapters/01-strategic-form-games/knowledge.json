@@ -1,0 +1,26 @@
+{
+  "chapter": "strategic-form-games",
+  "definitions": [
+    {
+      "id": "def:game-theory-strategic-form-games",
+      "term": "Strategic Form Games working object"
+    },
+    {
+      "id": "def:game-theory-strategic-form-games-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-strategic-form-games-test",
+      "term": "Strategic Form Games coverage test",
+      "deps": [
+        "def:game-theory-strategic-form-games"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-strategic-form-games",
+    "thm:game-theory-strategic-form-games-test"
+  ]
+}

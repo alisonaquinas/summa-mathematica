@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:logic-for-ml-boundaries-routing",
+      "problem": "Route a Logic For Ml Boundaries task by naming the object and certificate.",
+      "setup": "Object: a Mathematical Logic model involving logic for ml boundaries with stated objects, maps, and invariants. Method: name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in mathematical logic.",
+      "steps": [
+        "Write the chapter object explicitly: a Mathematical Logic model involving logic for ml boundaries with stated objects, maps, and invariants.",
+        "Carry out the chapter method: name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in mathematical logic.",
+        "Compare against the boundary case: A task that lacks the stated logic for ml boundaries object, map, or invariant should be routed to a prerequisite chapter."
+      ],
+      "answer": "Build a small Mathematical Logic model for logic for ml boundaries, compute the named invariant or certificate, and compare the result with the source-map claim for this chapter.",
+      "check": "A task that lacks the stated logic for ml boundaries object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "id": "ex:logic-for-ml-boundaries-calculation",
+      "problem": "Compute or prove the core Logic For Ml Boundaries certificate on a small case.",
+      "setup": "Build a small Mathematical Logic model for logic for ml boundaries, compute the named invariant or certificate, and compare the result with the source-map claim for this chapter.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses name the governing object, execute a concrete calculation or proof, and test the result against a boundary case in mathematical logic.",
+      "check": "The boundary check is: A task that lacks the stated logic for ml boundaries object, map, or invariant should be routed to a prerequisite chapter."
+    }
+  ]
+}

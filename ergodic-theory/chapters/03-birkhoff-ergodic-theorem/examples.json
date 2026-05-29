@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:birkhoff-ergodic-theorem-routing",
+      "problem": "Route a Birkhoff Ergodic Theorem task by naming the object and certificate.",
+      "setup": "Object: time averages n^{-1} sum_{k<n} f(T^k x). Method: identify the invariant sigma-algebra and compare time averages with conditional expectation.",
+      "steps": [
+        "Write the chapter object explicitly: time averages n^{-1} sum_{k<n} f(T^k x).",
+        "Carry out the chapter method: identify the invariant sigma-algebra and compare time averages with conditional expectation.",
+        "Compare against the boundary case: A non-integrable observable cannot be inserted into the theorem without changing the conclusion."
+      ],
+      "answer": "For an irrational circle rotation and f(x)=1_[0,1/2), Birkhoff predicts a time average of 1/2 for almost every starting point.",
+      "check": "A non-integrable observable cannot be inserted into the theorem without changing the conclusion."
+    },
+    {
+      "id": "ex:birkhoff-ergodic-theorem-calculation",
+      "problem": "Compute or prove the core Birkhoff Ergodic Theorem certificate on a small case.",
+      "setup": "For an irrational circle rotation and f(x)=1_[0,1/2), Birkhoff predicts a time average of 1/2 for almost every starting point.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses identify the invariant sigma-algebra and compare time averages with conditional expectation.",
+      "check": "The boundary check is: A non-integrable observable cannot be inserted into the theorem without changing the conclusion."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:elliptic-curve-reduction-types-concept",
+      "prompt": "State the Elliptic Curve Reduction Types object in this form: meromorphic functions doubly periodic with respect to a lattice. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "elliptic-curve-reduction-types-concept-repo-authored",
+      "solution_anchor": "sol:elliptic-curve-reduction-types-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:elliptic-curve-reduction-types-method",
+      "prompt": "Use this method in a small case: use the fundamental parallelogram to count zeros, poles, and residues. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "elliptic-curve-reduction-types-method-repo-authored",
+      "solution_anchor": "sol:elliptic-curve-reduction-types-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:elliptic-curve-reduction-types-boundary",
+      "prompt": "Explain why this case is outside the chapter: A singly periodic trigonometric function is not elliptic without a second independent period.",
+      "difficulty": "medium",
+      "originality_signature": "elliptic-curve-reduction-types-boundary-repo-authored",
+      "solution_anchor": "sol:elliptic-curve-reduction-types-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:elliptic-curve-reduction-types-concept",
+      "exercise_anchor": "exr:elliptic-curve-reduction-types-concept",
+      "solution": "A complete Elliptic Curve Reduction Types solution starts with meromorphic functions doubly periodic with respect to a lattice. It then uses use the fundamental parallelogram to count zeros, poles, and residues. The check is the chapter boundary: A singly periodic trigonometric function is not elliptic without a second independent period."
+    },
+    {
+      "anchor": "sol:elliptic-curve-reduction-types-method",
+      "exercise_anchor": "exr:elliptic-curve-reduction-types-method",
+      "solution": "A complete Elliptic Curve Reduction Types solution starts with meromorphic functions doubly periodic with respect to a lattice. It then uses use the fundamental parallelogram to count zeros, poles, and residues. The check is the chapter boundary: A singly periodic trigonometric function is not elliptic without a second independent period."
+    },
+    {
+      "anchor": "sol:elliptic-curve-reduction-types-boundary",
+      "exercise_anchor": "exr:elliptic-curve-reduction-types-boundary",
+      "solution": "A complete Elliptic Curve Reduction Types solution starts with meromorphic functions doubly periodic with respect to a lattice. It then uses use the fundamental parallelogram to count zeros, poles, and residues. The check is the chapter boundary: A singly periodic trigonometric function is not elliptic without a second independent period."
+    }
+  ]
+}

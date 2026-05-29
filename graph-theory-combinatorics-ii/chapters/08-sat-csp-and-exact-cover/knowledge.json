@@ -1,0 +1,26 @@
+{
+  "chapter": "sat-csp-and-exact-cover",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-sat-csp-and-exact-cover",
+      "term": "Sat Csp And Exact Cover working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-sat-csp-and-exact-cover-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-sat-csp-and-exact-cover-test",
+      "term": "Sat Csp And Exact Cover coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-sat-csp-and-exact-cover"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-sat-csp-and-exact-cover",
+    "thm:graph-theory-combinatorics-ii-sat-csp-and-exact-cover-test"
+  ]
+}

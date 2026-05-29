@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:conditional-expectation-concept",
+      "prompt": "State the Conditional Expectation object in this form: the best F-measurable prediction of an integrable random variable. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "conditional-expectation-concept-repo-authored",
+      "solution_anchor": "sol:conditional-expectation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:conditional-expectation-method",
+      "prompt": "Use this method in a small case: test against every event in the conditioning sigma-algebra. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "conditional-expectation-method-repo-authored",
+      "solution_anchor": "sol:conditional-expectation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:conditional-expectation-boundary",
+      "prompt": "Explain why this case is outside the chapter: Conditioning on a value of a continuous variable requires a regular conditional distribution, not a zero-probability event shortcut.",
+      "difficulty": "medium",
+      "originality_signature": "conditional-expectation-boundary-repo-authored",
+      "solution_anchor": "sol:conditional-expectation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:conditional-expectation-concept",
+      "exercise_anchor": "exr:conditional-expectation-concept",
+      "solution": "A complete Conditional Expectation solution starts with the best F-measurable prediction of an integrable random variable. It then uses test against every event in the conditioning sigma-algebra. The check is the chapter boundary: Conditioning on a value of a continuous variable requires a regular conditional distribution, not a zero-probability event shortcut."
+    },
+    {
+      "anchor": "sol:conditional-expectation-method",
+      "exercise_anchor": "exr:conditional-expectation-method",
+      "solution": "A complete Conditional Expectation solution starts with the best F-measurable prediction of an integrable random variable. It then uses test against every event in the conditioning sigma-algebra. The check is the chapter boundary: Conditioning on a value of a continuous variable requires a regular conditional distribution, not a zero-probability event shortcut."
+    },
+    {
+      "anchor": "sol:conditional-expectation-boundary",
+      "exercise_anchor": "exr:conditional-expectation-boundary",
+      "solution": "A complete Conditional Expectation solution starts with the best F-measurable prediction of an integrable random variable. It then uses test against every event in the conditioning sigma-algebra. The check is the chapter boundary: Conditioning on a value of a continuous variable requires a regular conditional distribution, not a zero-probability event shortcut."
+    }
+  ]
+}

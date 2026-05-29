@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-tensor-products-and-flatness",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-04-tensor-products-and-flatness-qa-2",
+      "term": "Tensor Products And Flatness QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-tensor-products-and-flatness",
-    "thm:commutative-algebra-tensor-products-and-flatness"
+    "thm:commutative-algebra-tensor-products-and-flatness",
+    "def:commutative-algebra-04-tensor-products-and-flatness-qa-2"
   ]
 }

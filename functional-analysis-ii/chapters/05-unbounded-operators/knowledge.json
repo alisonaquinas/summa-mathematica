@@ -1,0 +1,26 @@
+{
+  "chapter": "unbounded-operators",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-ii-unbounded-operators",
+      "term": "Unbounded Operators working object"
+    },
+    {
+      "id": "def:functional-analysis-ii-unbounded-operators-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-ii-unbounded-operators-test",
+      "term": "Unbounded Operators coverage test",
+      "deps": [
+        "def:functional-analysis-ii-unbounded-operators"
+      ]
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-ii-unbounded-operators",
+    "thm:functional-analysis-ii-unbounded-operators-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "offline-policy-evaluation",
+  "definitions": [
+    {
+      "id": "def:machine-learning-ii-offline-policy-evaluation",
+      "term": "Offline Policy Evaluation working object"
+    },
+    {
+      "id": "def:machine-learning-ii-offline-policy-evaluation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-ii-offline-policy-evaluation-test",
+      "term": "Offline Policy Evaluation coverage test",
+      "deps": [
+        "def:machine-learning-ii-offline-policy-evaluation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-ii-offline-policy-evaluation",
+    "thm:machine-learning-ii-offline-policy-evaluation-test"
+  ]
+}

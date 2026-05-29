@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:chow-rings-concept",
+      "prompt": "State the Chow Rings object in this form: cycles modulo rational equivalence and their intersection products. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "chow-rings-concept-repo-authored",
+      "solution_anchor": "sol:chow-rings-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:chow-rings-method",
+      "prompt": "Use this method in a small case: represent cycles, move them when needed, and compute product classes. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "chow-rings-method-repo-authored",
+      "solution_anchor": "sol:chow-rings-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:chow-rings-boundary",
+      "prompt": "Explain why this case is outside the chapter: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product.",
+      "difficulty": "medium",
+      "originality_signature": "chow-rings-boundary-repo-authored",
+      "solution_anchor": "sol:chow-rings-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:chow-rings-concept",
+      "exercise_anchor": "exr:chow-rings-concept",
+      "solution": "A complete Chow Rings solution starts with cycles modulo rational equivalence and their intersection products. It then uses represent cycles, move them when needed, and compute product classes. The check is the chapter boundary: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product."
+    },
+    {
+      "anchor": "sol:chow-rings-method",
+      "exercise_anchor": "exr:chow-rings-method",
+      "solution": "A complete Chow Rings solution starts with cycles modulo rational equivalence and their intersection products. It then uses represent cycles, move them when needed, and compute product classes. The check is the chapter boundary: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product."
+    },
+    {
+      "anchor": "sol:chow-rings-boundary",
+      "exercise_anchor": "exr:chow-rings-boundary",
+      "solution": "A complete Chow Rings solution starts with cycles modulo rational equivalence and their intersection products. It then uses represent cycles, move them when needed, and compute product classes. The check is the chapter boundary: Counting set-theoretic intersection points without multiplicity gives the wrong intersection product."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:symplectic-manifolds-concept",
+      "prompt": "State the Symplectic Manifolds object in this form: a closed nondegenerate 2-form omega on an even-dimensional manifold. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "symplectic-manifolds-concept-repo-authored",
+      "solution_anchor": "sol:symplectic-manifolds-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:symplectic-manifolds-method",
+      "prompt": "Use this method in a small case: check d omega=0 and nondegeneracy, then use Darboux or Hamiltonian coordinates. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "symplectic-manifolds-method-repo-authored",
+      "solution_anchor": "sol:symplectic-manifolds-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:symplectic-manifolds-boundary",
+      "prompt": "Explain why this case is outside the chapter: A closed 2-form with a kernel is presymplectic, not symplectic.",
+      "difficulty": "medium",
+      "originality_signature": "symplectic-manifolds-boundary-repo-authored",
+      "solution_anchor": "sol:symplectic-manifolds-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:symplectic-manifolds-concept",
+      "exercise_anchor": "exr:symplectic-manifolds-concept",
+      "solution": "A complete Symplectic Manifolds solution starts with a closed nondegenerate 2-form omega on an even-dimensional manifold. It then uses check d omega=0 and nondegeneracy, then use Darboux or Hamiltonian coordinates. The check is the chapter boundary: A closed 2-form with a kernel is presymplectic, not symplectic."
+    },
+    {
+      "anchor": "sol:symplectic-manifolds-method",
+      "exercise_anchor": "exr:symplectic-manifolds-method",
+      "solution": "A complete Symplectic Manifolds solution starts with a closed nondegenerate 2-form omega on an even-dimensional manifold. It then uses check d omega=0 and nondegeneracy, then use Darboux or Hamiltonian coordinates. The check is the chapter boundary: A closed 2-form with a kernel is presymplectic, not symplectic."
+    },
+    {
+      "anchor": "sol:symplectic-manifolds-boundary",
+      "exercise_anchor": "exr:symplectic-manifolds-boundary",
+      "solution": "A complete Symplectic Manifolds solution starts with a closed nondegenerate 2-form omega on an even-dimensional manifold. It then uses check d omega=0 and nondegeneracy, then use Darboux or Hamiltonian coordinates. The check is the chapter boundary: A closed 2-form with a kernel is presymplectic, not symplectic."
+    }
+  ]
+}

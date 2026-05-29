@@ -1,0 +1,26 @@
+{
+  "chapter": "wavelets-and-multiresolution",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-wavelets-and-multiresolution",
+      "term": "Wavelets And Multiresolution working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-wavelets-and-multiresolution-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-wavelets-and-multiresolution-test",
+      "term": "Wavelets And Multiresolution coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-wavelets-and-multiresolution"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-wavelets-and-multiresolution",
+    "thm:harmonic-analysis-ii-wavelets-and-multiresolution-test"
+  ]
+}

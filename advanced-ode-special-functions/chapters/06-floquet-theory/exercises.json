@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:floquet-theory-concept",
+      "prompt": "State the Floquet Theory object in this form: a periodic-coefficient linear system x'=A(t)x. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "floquet-theory-concept-repo-authored",
+      "solution_anchor": "sol:floquet-theory-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:floquet-theory-method",
+      "prompt": "Use this method in a small case: compute the monodromy matrix over one period and inspect its multipliers. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "floquet-theory-method-repo-authored",
+      "solution_anchor": "sol:floquet-theory-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:floquet-theory-boundary",
+      "prompt": "Explain why this case is outside the chapter: Instantaneous eigenvalues of A(t) do not by themselves determine period-to-period growth.",
+      "difficulty": "medium",
+      "originality_signature": "floquet-theory-boundary-repo-authored",
+      "solution_anchor": "sol:floquet-theory-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:floquet-theory-concept",
+      "exercise_anchor": "exr:floquet-theory-concept",
+      "solution": "A complete Floquet Theory solution starts with a periodic-coefficient linear system x'=A(t)x. It then uses compute the monodromy matrix over one period and inspect its multipliers. The check is the chapter boundary: Instantaneous eigenvalues of A(t) do not by themselves determine period-to-period growth."
+    },
+    {
+      "anchor": "sol:floquet-theory-method",
+      "exercise_anchor": "exr:floquet-theory-method",
+      "solution": "A complete Floquet Theory solution starts with a periodic-coefficient linear system x'=A(t)x. It then uses compute the monodromy matrix over one period and inspect its multipliers. The check is the chapter boundary: Instantaneous eigenvalues of A(t) do not by themselves determine period-to-period growth."
+    },
+    {
+      "anchor": "sol:floquet-theory-boundary",
+      "exercise_anchor": "exr:floquet-theory-boundary",
+      "solution": "A complete Floquet Theory solution starts with a periodic-coefficient linear system x'=A(t)x. It then uses compute the monodromy matrix over one period and inspect its multipliers. The check is the chapter boundary: Instantaneous eigenvalues of A(t) do not by themselves determine period-to-period growth."
+    }
+  ]
+}

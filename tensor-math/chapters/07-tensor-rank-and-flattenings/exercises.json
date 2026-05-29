@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:tensor-rank-and-flattenings-concept",
+      "prompt": "State the Tensor Rank And Flattenings object in this form: multilinear maps, tensor products, index positions, and decompositions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "tensor-rank-and-flattenings-concept-repo-authored",
+      "solution_anchor": "sol:tensor-rank-and-flattenings-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tensor-rank-and-flattenings-method",
+      "prompt": "Use this method in a small case: state the variance of each slot, transform bases correctly, and compute contractions or ranks. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "tensor-rank-and-flattenings-method-repo-authored",
+      "solution_anchor": "sol:tensor-rank-and-flattenings-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tensor-rank-and-flattenings-boundary",
+      "prompt": "Explain why this case is outside the chapter: Treating every indexed array as a tensor ignores transformation laws.",
+      "difficulty": "medium",
+      "originality_signature": "tensor-rank-and-flattenings-boundary-repo-authored",
+      "solution_anchor": "sol:tensor-rank-and-flattenings-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:tensor-rank-and-flattenings-concept",
+      "exercise_anchor": "exr:tensor-rank-and-flattenings-concept",
+      "solution": "A complete Tensor Rank And Flattenings solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:tensor-rank-and-flattenings-method",
+      "exercise_anchor": "exr:tensor-rank-and-flattenings-method",
+      "solution": "A complete Tensor Rank And Flattenings solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    },
+    {
+      "anchor": "sol:tensor-rank-and-flattenings-boundary",
+      "exercise_anchor": "exr:tensor-rank-and-flattenings-boundary",
+      "solution": "A complete Tensor Rank And Flattenings solution starts with multilinear maps, tensor products, index positions, and decompositions. It then uses state the variance of each slot, transform bases correctly, and compute contractions or ranks. The check is the chapter boundary: Treating every indexed array as a tensor ignores transformation laws."
+    }
+  ]
+}

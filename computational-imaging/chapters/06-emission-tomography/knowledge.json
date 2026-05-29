@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-emission-tomography",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-06-emission-tomography-qa-2",
+      "term": "Emission Tomography QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-emission-tomography",
-    "thm:computational-imaging-emission-tomography"
+    "thm:computational-imaging-emission-tomography",
+    "def:computational-imaging-06-emission-tomography-qa-2"
   ]
 }

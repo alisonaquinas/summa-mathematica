@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:global-ec-arithmetic-concept",
+      "prompt": "State the Global Ec Arithmetic object in this form: curves or arithmetic objects studied locally and globally. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "global-ec-arithmetic-concept-repo-authored",
+      "solution_anchor": "sol:global-ec-arithmetic-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:global-ec-arithmetic-method",
+      "prompt": "Use this method in a small case: reduce modulo primes, compute valuations, and compare local data with global invariants. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "global-ec-arithmetic-method-repo-authored",
+      "solution_anchor": "sol:global-ec-arithmetic-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:global-ec-arithmetic-boundary",
+      "prompt": "Explain why this case is outside the chapter: Checking nonsingularity over Q does not decide reduction type at every prime.",
+      "difficulty": "medium",
+      "originality_signature": "global-ec-arithmetic-boundary-repo-authored",
+      "solution_anchor": "sol:global-ec-arithmetic-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:global-ec-arithmetic-concept",
+      "exercise_anchor": "exr:global-ec-arithmetic-concept",
+      "solution": "A complete Global Ec Arithmetic solution starts with curves or arithmetic objects studied locally and globally. It then uses reduce modulo primes, compute valuations, and compare local data with global invariants. The check is the chapter boundary: Checking nonsingularity over Q does not decide reduction type at every prime."
+    },
+    {
+      "anchor": "sol:global-ec-arithmetic-method",
+      "exercise_anchor": "exr:global-ec-arithmetic-method",
+      "solution": "A complete Global Ec Arithmetic solution starts with curves or arithmetic objects studied locally and globally. It then uses reduce modulo primes, compute valuations, and compare local data with global invariants. The check is the chapter boundary: Checking nonsingularity over Q does not decide reduction type at every prime."
+    },
+    {
+      "anchor": "sol:global-ec-arithmetic-boundary",
+      "exercise_anchor": "exr:global-ec-arithmetic-boundary",
+      "solution": "A complete Global Ec Arithmetic solution starts with curves or arithmetic objects studied locally and globally. It then uses reduce modulo primes, compute valuations, and compare local data with global invariants. The check is the chapter boundary: Checking nonsingularity over Q does not decide reduction type at every prime."
+    }
+  ]
+}

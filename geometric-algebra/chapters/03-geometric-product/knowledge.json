@@ -1,0 +1,26 @@
+{
+  "chapter": "geometric-product",
+  "definitions": [
+    {
+      "id": "def:geometric-algebra-geometric-product",
+      "term": "Geometric Product working object"
+    },
+    {
+      "id": "def:geometric-algebra-geometric-product-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometric-algebra-geometric-product-test",
+      "term": "Geometric Product coverage test",
+      "deps": [
+        "def:geometric-algebra-geometric-product"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometric-algebra-geometric-product",
+    "thm:geometric-algebra-geometric-product-test"
+  ]
+}

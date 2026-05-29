@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:first-passage-and-renewal-routing",
+      "problem": "Route a First Passage And Renewal task by naming the object and certificate.",
+      "setup": "Object: hitting times and interarrival times. Method: write survival, hazard, or renewal equations before taking expectations.",
+      "steps": [
+        "Write the chapter object explicitly: hitting times and interarrival times.",
+        "Carry out the chapter method: write survival, hazard, or renewal equations before taking expectations.",
+        "Compare against the boundary case: A heavy-tailed renewal process may not have the same linear mean behavior."
+      ],
+      "answer": "For exponential interarrival times, the renewal count is Poisson and E N(t)=lambda t.",
+      "check": "A heavy-tailed renewal process may not have the same linear mean behavior."
+    },
+    {
+      "id": "ex:first-passage-and-renewal-calculation",
+      "problem": "Compute or prove the core First Passage And Renewal certificate on a small case.",
+      "setup": "For exponential interarrival times, the renewal count is Poisson and E N(t)=lambda t.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write survival, hazard, or renewal equations before taking expectations.",
+      "check": "The boundary check is: A heavy-tailed renewal process may not have the same linear mean behavior."
+    }
+  ]
+}

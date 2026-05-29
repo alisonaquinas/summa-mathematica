@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:ito-calculus-concept",
+      "prompt": "State the Ito Calculus object in this form: stochastic differentials driven by Brownian motion. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "ito-calculus-concept-repo-authored",
+      "solution_anchor": "sol:ito-calculus-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ito-calculus-method",
+      "prompt": "Use this method in a small case: apply Ito's formula including the one-half second-derivative term. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "ito-calculus-method-repo-authored",
+      "solution_anchor": "sol:ito-calculus-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ito-calculus-boundary",
+      "prompt": "Explain why this case is outside the chapter: Ordinary chain rule misses the quadratic-variation correction.",
+      "difficulty": "medium",
+      "originality_signature": "ito-calculus-boundary-repo-authored",
+      "solution_anchor": "sol:ito-calculus-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ito-calculus-concept",
+      "exercise_anchor": "exr:ito-calculus-concept",
+      "solution": "A complete Ito Calculus solution starts with stochastic differentials driven by Brownian motion. It then uses apply Ito's formula including the one-half second-derivative term. The check is the chapter boundary: Ordinary chain rule misses the quadratic-variation correction."
+    },
+    {
+      "anchor": "sol:ito-calculus-method",
+      "exercise_anchor": "exr:ito-calculus-method",
+      "solution": "A complete Ito Calculus solution starts with stochastic differentials driven by Brownian motion. It then uses apply Ito's formula including the one-half second-derivative term. The check is the chapter boundary: Ordinary chain rule misses the quadratic-variation correction."
+    },
+    {
+      "anchor": "sol:ito-calculus-boundary",
+      "exercise_anchor": "exr:ito-calculus-boundary",
+      "solution": "A complete Ito Calculus solution starts with stochastic differentials driven by Brownian motion. It then uses apply Ito's formula including the one-half second-derivative term. The check is the chapter boundary: Ordinary chain rule misses the quadratic-variation correction."
+    }
+  ]
+}

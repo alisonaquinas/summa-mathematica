@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-q-learning-and-sarsa",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-06-q-learning-and-sarsa-qa-2",
+      "term": "Q Learning And SARSA QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-q-learning-and-sarsa",
-    "thm:reinforcement-learning-q-learning-and-sarsa"
+    "thm:reinforcement-learning-q-learning-and-sarsa",
+    "def:reinforcement-learning-06-q-learning-and-sarsa-qa-2"
   ]
 }

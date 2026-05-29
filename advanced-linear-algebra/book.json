@@ -1,0 +1,73 @@
+{
+  "slug": "advanced-linear-algebra",
+  "title": "Advanced Linear Algebra",
+  "version": "1.0.0",
+  "scope_statement": "P1 partial family beyond first linear algebra.",
+  "prerequisites": [
+    "linear-algebra"
+  ],
+  "sources": [
+    "advanced-linear-algebra-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-canonical-forms",
+      "title": "Canonical Forms",
+      "status": "tested"
+    },
+    {
+      "id": "02-minimal-and-characteristic-polynomials",
+      "title": "Minimal And Characteristic Polynomials",
+      "status": "tested"
+    },
+    {
+      "id": "03-jordan-and-rational-forms",
+      "title": "Jordan And Rational Forms",
+      "status": "tested"
+    },
+    {
+      "id": "04-bilinear-and-quadratic-forms",
+      "title": "Bilinear And Quadratic Forms",
+      "status": "tested"
+    },
+    {
+      "id": "05-inner-product-operators",
+      "title": "Inner Product Operators",
+      "status": "tested"
+    },
+    {
+      "id": "06-spectral-theorems",
+      "title": "Spectral Theorems",
+      "status": "tested"
+    },
+    {
+      "id": "07-singular-value-decomposition",
+      "title": "Singular Value Decomposition",
+      "status": "tested"
+    },
+    {
+      "id": "08-matrix-decompositions",
+      "title": "Matrix Decompositions",
+      "status": "tested"
+    },
+    {
+      "id": "09-operator-norms-and-perturbation",
+      "title": "Operator Norms And Perturbation",
+      "status": "tested"
+    },
+    {
+      "id": "10-advanced-linear-algebra-synthesis",
+      "title": "Advanced Linear Algebra Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Advanced Linear Algebra closes the source coverage gap recorded for advanced-linear-algebra."
+}

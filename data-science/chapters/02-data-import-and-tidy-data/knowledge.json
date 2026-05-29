@@ -1,0 +1,26 @@
+{
+  "chapter": "data-import-and-tidy-data",
+  "definitions": [
+    {
+      "id": "def:data-science-data-import-and-tidy-data",
+      "term": "Data Import And Tidy Data working object"
+    },
+    {
+      "id": "def:data-science-data-import-and-tidy-data-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-data-import-and-tidy-data-test",
+      "term": "Data Import And Tidy Data coverage test",
+      "deps": [
+        "def:data-science-data-import-and-tidy-data"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-data-import-and-tidy-data",
+    "thm:data-science-data-import-and-tidy-data-test"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:moduli-spaces-concept",
+      "prompt": "State the Moduli Spaces object in this form: families of geometric objects classified up to isomorphism with a functor of points. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "moduli-spaces-concept-repo-authored",
+      "solution_anchor": "sol:moduli-spaces-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:moduli-spaces-method",
+      "prompt": "Use this method in a small case: state what a test scheme maps to and identify automorphisms or stability constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "moduli-spaces-method-repo-authored",
+      "solution_anchor": "sol:moduli-spaces-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:moduli-spaces-boundary",
+      "prompt": "Explain why this case is outside the chapter: A list of equations is not a moduli space until families and equivalence are specified.",
+      "difficulty": "medium",
+      "originality_signature": "moduli-spaces-boundary-repo-authored",
+      "solution_anchor": "sol:moduli-spaces-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:moduli-spaces-concept",
+      "exercise_anchor": "exr:moduli-spaces-concept",
+      "solution": "A complete Moduli Spaces solution starts with families of geometric objects classified up to isomorphism with a functor of points. It then uses state what a test scheme maps to and identify automorphisms or stability constraints. The check is the chapter boundary: A list of equations is not a moduli space until families and equivalence are specified."
+    },
+    {
+      "anchor": "sol:moduli-spaces-method",
+      "exercise_anchor": "exr:moduli-spaces-method",
+      "solution": "A complete Moduli Spaces solution starts with families of geometric objects classified up to isomorphism with a functor of points. It then uses state what a test scheme maps to and identify automorphisms or stability constraints. The check is the chapter boundary: A list of equations is not a moduli space until families and equivalence are specified."
+    },
+    {
+      "anchor": "sol:moduli-spaces-boundary",
+      "exercise_anchor": "exr:moduli-spaces-boundary",
+      "solution": "A complete Moduli Spaces solution starts with families of geometric objects classified up to isomorphism with a functor of points. It then uses state what a test scheme maps to and identify automorphisms or stability constraints. The check is the chapter boundary: A list of equations is not a moduli space until families and equivalence are specified."
+    }
+  ]
+}

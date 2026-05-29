@@ -1,0 +1,101 @@
+sources:
+- key: reinforcement-learning-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-multi-armed-bandits
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Multi Armed Bandits closes part of the reinforcement-learning source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-multi-armed-bandits#def:reinforcement-learning-ii-multi-armed-bandits
+  - 01-multi-armed-bandits#thm:reinforcement-learning-ii-multi-armed-bandits-test
+- id: topic-contextual-bandits
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Contextual Bandits closes part of the reinforcement-learning source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-contextual-bandits#def:reinforcement-learning-ii-contextual-bandits
+  - 02-contextual-bandits#thm:reinforcement-learning-ii-contextual-bandits-test
+- id: topic-pomdps
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Pomdps closes part of the reinforcement-learning source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-pomdps#def:reinforcement-learning-ii-pomdps
+  - 03-pomdps#thm:reinforcement-learning-ii-pomdps-test
+- id: topic-belief-state-planning
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Belief State Planning closes part of the reinforcement-learning source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-belief-state-planning#def:reinforcement-learning-ii-belief-state-planning
+  - 04-belief-state-planning#thm:reinforcement-learning-ii-belief-state-planning-test
+- id: topic-hierarchical-rl
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Hierarchical Rl closes part of the reinforcement-learning source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-hierarchical-rl#def:reinforcement-learning-ii-hierarchical-rl
+  - 05-hierarchical-rl#thm:reinforcement-learning-ii-hierarchical-rl-test
+- id: topic-multi-agent-rl
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Multi Agent Rl closes part of the reinforcement-learning source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-multi-agent-rl#def:reinforcement-learning-ii-multi-agent-rl
+  - 06-multi-agent-rl#thm:reinforcement-learning-ii-multi-agent-rl-test
+- id: topic-deep-q-networks
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Deep Q Networks closes part of the reinforcement-learning source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-deep-q-networks#def:reinforcement-learning-ii-deep-q-networks
+  - 07-deep-q-networks#thm:reinforcement-learning-ii-deep-q-networks-test
+- id: topic-policy-optimization-at-depth
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Policy Optimization At Depth closes part of the reinforcement-learning
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-policy-optimization-at-depth#def:reinforcement-learning-ii-policy-optimization-at-depth
+  - 08-policy-optimization-at-depth#thm:reinforcement-learning-ii-policy-optimization-at-depth-test
+- id: topic-model-based-and-offline-rl
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Model Based And Offline Rl closes part of the reinforcement-learning
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-model-based-and-offline-rl#def:reinforcement-learning-ii-model-based-and-offline-rl
+  - 09-model-based-and-offline-rl#thm:reinforcement-learning-ii-model-based-and-offline-rl-test
+- id: topic-reinforcement-learning-ii-synthesis
+  source: reinforcement-learning-ii-repo-derived
+  source_note: Reinforcement Learning Ii Synthesis closes part of the reinforcement-learning
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-reinforcement-learning-ii-synthesis#def:reinforcement-learning-ii-reinforcement-learning-ii-synthesis
+  - 10-reinforcement-learning-ii-synthesis#thm:reinforcement-learning-ii-reinforcement-learning-ii-synthesis-test

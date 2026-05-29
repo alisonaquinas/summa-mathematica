@@ -1,0 +1,26 @@
+{
+  "chapter": "exact-sequences-and-diagram-lemmas",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-exact-sequences-and-diagram-lemmas",
+      "term": "Exact Sequences And Diagram Lemmas working object"
+    },
+    {
+      "id": "def:homological-algebra-exact-sequences-and-diagram-lemmas-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-exact-sequences-and-diagram-lemmas-test",
+      "term": "Exact Sequences And Diagram Lemmas coverage test",
+      "deps": [
+        "def:homological-algebra-exact-sequences-and-diagram-lemmas"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-exact-sequences-and-diagram-lemmas",
+    "thm:homological-algebra-exact-sequences-and-diagram-lemmas-test"
+  ]
+}

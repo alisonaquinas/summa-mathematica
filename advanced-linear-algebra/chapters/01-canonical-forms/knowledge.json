@@ -1,0 +1,26 @@
+{
+  "chapter": "canonical-forms",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-canonical-forms",
+      "term": "Canonical Forms working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-canonical-forms-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-canonical-forms-test",
+      "term": "Canonical Forms coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-canonical-forms"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-canonical-forms",
+    "thm:advanced-linear-algebra-canonical-forms-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "admm-and-operator-splitting",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-ii-admm-and-operator-splitting",
+      "term": "Admm And Operator Splitting working object"
+    },
+    {
+      "id": "def:convex-optimization-ii-admm-and-operator-splitting-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-ii-admm-and-operator-splitting-test",
+      "term": "Admm And Operator Splitting coverage test",
+      "deps": [
+        "def:convex-optimization-ii-admm-and-operator-splitting"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-ii-admm-and-operator-splitting",
+    "thm:convex-optimization-ii-admm-and-operator-splitting-test"
+  ]
+}

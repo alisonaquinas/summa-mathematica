@@ -15,18 +15,31 @@
       "originality_signature": "Uses character multiplication to see chi_1^2=chi_2+chi_0.",
       "solution_anchor": "sol:lie-theory-characters-and-weyl-formulas-product",
       "prompt": "Verify chi_1(theta)^2=chi_2(theta)+chi_0(theta)."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lie-theory-10-characters-and-weyl-formulas-qa-3",
+      "difficulty": "medium",
+      "prompt": "Use Characters And Weyl Formulas to build a small example, name the hypotheses, and explain which boundary case would make the method fail.",
+      "originality_signature": "lie-theory-10-characters-and-weyl-formulas-qa-promotion-3",
+      "solution_anchor": "sol:lie-theory-10-characters-and-weyl-formulas-qa-3"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:lie-theory-characters-and-weyl-formulas-su2-small",
       "exercise_anchor": "exr:lie-theory-characters-and-weyl-formulas-su2-small",
-      "solution": "chi_0=1, chi_1=e^(i theta)+e^(-i theta), and chi_2=e^(2i theta)+1+e^(-2i theta)."
+      "solution": "chi_0=1, chi_1=e^(i theta)+e^(-i theta), and chi_2=e^(2i theta)+1+e^(-2i theta). The teaching check is to name the Characters And Weyl Formulas object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:lie-theory-characters-and-weyl-formulas-product",
       "exercise_anchor": "exr:lie-theory-characters-and-weyl-formulas-product",
-      "solution": "(e^(i theta)+e^(-i theta))^2=e^(2i theta)+2+e^(-2i theta)=chi_2+chi_0."
+      "solution": "(e^(i theta)+e^(-i theta))^2=e^(2i theta)+2+e^(-2i theta)=chi_2+chi_0. The teaching check is to name the Characters And Weyl Formulas object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:lie-theory-10-characters-and-weyl-formulas-qa-3",
+      "exercise_anchor": "exr:lie-theory-10-characters-and-weyl-formulas-qa-3",
+      "solution": "A complete Characters And Weyl Formulas solution names the algebraic or analytic object, states the hypotheses that allow the chapter method, carries out a concrete calculation or proof step, and checks a boundary case where the method no longer applies."
     }
   ]
 }

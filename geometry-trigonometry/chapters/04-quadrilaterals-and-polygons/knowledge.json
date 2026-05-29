@@ -1,0 +1,26 @@
+{
+  "chapter": "quadrilaterals-and-polygons",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-quadrilaterals-and-polygons",
+      "term": "Quadrilaterals And Polygons working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-quadrilaterals-and-polygons-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-quadrilaterals-and-polygons-test",
+      "term": "Quadrilaterals And Polygons coverage test",
+      "deps": [
+        "def:geometry-trigonometry-quadrilaterals-and-polygons"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-quadrilaterals-and-polygons",
+    "thm:geometry-trigonometry-quadrilaterals-and-polygons-test"
+  ]
+}

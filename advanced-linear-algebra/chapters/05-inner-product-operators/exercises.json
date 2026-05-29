@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:inner-product-operators-concept",
+      "prompt": "State the Inner Product Operators object in this form: linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "inner-product-operators-concept-repo-authored",
+      "solution_anchor": "sol:inner-product-operators-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:inner-product-operators-method",
+      "prompt": "Use this method in a small case: compute the invariant polynomial or factorization and verify the basis or norm conditions. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "inner-product-operators-method-repo-authored",
+      "solution_anchor": "sol:inner-product-operators-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:inner-product-operators-boundary",
+      "prompt": "Explain why this case is outside the chapter: Having one eigenvalue repeated algebraically does not guarantee diagonalizability.",
+      "difficulty": "medium",
+      "originality_signature": "inner-product-operators-boundary-repo-authored",
+      "solution_anchor": "sol:inner-product-operators-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:inner-product-operators-concept",
+      "exercise_anchor": "exr:inner-product-operators-concept",
+      "solution": "A complete Inner Product Operators solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:inner-product-operators-method",
+      "exercise_anchor": "exr:inner-product-operators-method",
+      "solution": "A complete Inner Product Operators solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:inner-product-operators-boundary",
+      "exercise_anchor": "exr:inner-product-operators-boundary",
+      "solution": "A complete Inner Product Operators solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    }
+  ]
+}

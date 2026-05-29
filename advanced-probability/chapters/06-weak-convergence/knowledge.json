@@ -1,0 +1,26 @@
+{
+  "chapter": "weak-convergence",
+  "definitions": [
+    {
+      "id": "def:advanced-probability-weak-convergence",
+      "term": "Weak Convergence working object"
+    },
+    {
+      "id": "def:advanced-probability-weak-convergence-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-probability-weak-convergence-test",
+      "term": "Weak Convergence coverage test",
+      "deps": [
+        "def:advanced-probability-weak-convergence"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-probability-weak-convergence",
+    "thm:advanced-probability-weak-convergence-test"
+  ]
+}

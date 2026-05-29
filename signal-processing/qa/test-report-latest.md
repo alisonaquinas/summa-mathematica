@@ -1,6 +1,6 @@
 # Book test report — `signal-processing`
 
-**Generated:** 2026-05-29T17:25:15+00:00
+**Generated:** 2026-05-29T21:49:43+00:00
 
 ## Gate A (build/render)
 
@@ -53,13 +53,7 @@ LaTeX balance: OK
 
 **Book:** `signal-processing`
 
-## Warnings
-
-- WARNING: source-signal-processing-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\signal-processing-source-notes.txt, skipping
-
 **Result: PASS** — no n-gram matches found.
-
-WARNING: source-signal-processing-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\signal-processing-source-notes.txt, skipping
 ```
 
 ## Gate E (coverage)
@@ -77,11 +71,11 @@ WARNING: source-signal-processing-source-notes has no normalized text companion 
 | signal-processing-source-notes | yes | yes | n/a |
 
 ## Warnings
-- WARNING: could not resolve family for source 'signal-processing-source-notes'; skipping load-bearing check
+- WARNING: no source-notes file found for family 'summa-signal-processing' (expected summa-signal-processing-source-notes.md); skipping load-bearing check
 
 All checks passed.
 
-WARNING: could not resolve family for source 'signal-processing-source-notes'; skipping load-bearing check
+WARNING: no source-notes file found for family 'summa-signal-processing' (expected summa-signal-processing-source-notes.md); skipping load-bearing check
 ```
 
 ## Summary

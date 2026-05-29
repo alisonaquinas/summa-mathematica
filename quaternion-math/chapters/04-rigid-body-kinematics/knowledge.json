@@ -1,0 +1,26 @@
+{
+  "chapter": "rigid-body-kinematics",
+  "definitions": [
+    {
+      "id": "def:quaternion-math-rigid-body-kinematics",
+      "term": "Rigid Body Kinematics working object"
+    },
+    {
+      "id": "def:quaternion-math-rigid-body-kinematics-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:quaternion-math-rigid-body-kinematics-test",
+      "term": "Rigid Body Kinematics coverage test",
+      "deps": [
+        "def:quaternion-math-rigid-body-kinematics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:quaternion-math-rigid-body-kinematics",
+    "thm:quaternion-math-rigid-body-kinematics-test"
+  ]
+}

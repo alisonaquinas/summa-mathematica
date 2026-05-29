@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:monotone-operators-concept",
+      "prompt": "State the Monotone Operators object in this form: operators or convex functions split into pieces with resolvents or proximal maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "monotone-operators-concept-repo-authored",
+      "solution_anchor": "sol:monotone-operators-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:monotone-operators-method",
+      "prompt": "Use this method in a small case: derive the proximal updates and monitor primal and dual residuals. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "monotone-operators-method-repo-authored",
+      "solution_anchor": "sol:monotone-operators-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:monotone-operators-boundary",
+      "prompt": "Explain why this case is outside the chapter: Alternating minimization without an augmented Lagrangian is not automatically ADMM.",
+      "difficulty": "medium",
+      "originality_signature": "monotone-operators-boundary-repo-authored",
+      "solution_anchor": "sol:monotone-operators-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:monotone-operators-concept",
+      "exercise_anchor": "exr:monotone-operators-concept",
+      "solution": "A complete Monotone Operators solution starts with operators or convex functions split into pieces with resolvents or proximal maps. It then uses derive the proximal updates and monitor primal and dual residuals. The check is the chapter boundary: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    },
+    {
+      "anchor": "sol:monotone-operators-method",
+      "exercise_anchor": "exr:monotone-operators-method",
+      "solution": "A complete Monotone Operators solution starts with operators or convex functions split into pieces with resolvents or proximal maps. It then uses derive the proximal updates and monitor primal and dual residuals. The check is the chapter boundary: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    },
+    {
+      "anchor": "sol:monotone-operators-boundary",
+      "exercise_anchor": "exr:monotone-operators-boundary",
+      "solution": "A complete Monotone Operators solution starts with operators or convex functions split into pieces with resolvents or proximal maps. It then uses derive the proximal updates and monitor primal and dual residuals. The check is the chapter boundary: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    }
+  ]
+}

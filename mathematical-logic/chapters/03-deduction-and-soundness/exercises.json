@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:deduction-and-soundness-concept",
+      "prompt": "State the Deduction And Soundness object in this form: formal languages, structures, proof systems, and satisfaction relations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "deduction-and-soundness-concept-repo-authored",
+      "solution_anchor": "sol:deduction-and-soundness-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deduction-and-soundness-method",
+      "prompt": "Use this method in a small case: separate syntax from semantics, then prove derivability or model existence with the relevant theorem. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "deduction-and-soundness-method-repo-authored",
+      "solution_anchor": "sol:deduction-and-soundness-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deduction-and-soundness-boundary",
+      "prompt": "Explain why this case is outside the chapter: A true statement in one intended model is not automatically derivable from the axioms.",
+      "difficulty": "medium",
+      "originality_signature": "deduction-and-soundness-boundary-repo-authored",
+      "solution_anchor": "sol:deduction-and-soundness-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:deduction-and-soundness-concept",
+      "exercise_anchor": "exr:deduction-and-soundness-concept",
+      "solution": "A complete Deduction And Soundness solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:deduction-and-soundness-method",
+      "exercise_anchor": "exr:deduction-and-soundness-method",
+      "solution": "A complete Deduction And Soundness solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:deduction-and-soundness-boundary",
+      "exercise_anchor": "exr:deduction-and-soundness-boundary",
+      "solution": "A complete Deduction And Soundness solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    }
+  ]
+}

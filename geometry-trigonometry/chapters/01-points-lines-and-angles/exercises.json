@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:points-lines-and-angles-concept",
+      "prompt": "State the Points Lines And Angles object in this form: a geometric figure, measurement relation, or trigonometric model with stated givens. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "points-lines-and-angles-concept-repo-authored",
+      "solution_anchor": "sol:points-lines-and-angles-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:points-lines-and-angles-method",
+      "prompt": "Use this method in a small case: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "points-lines-and-angles-method-repo-authored",
+      "solution_anchor": "sol:points-lines-and-angles-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:points-lines-and-angles-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem.",
+      "difficulty": "medium",
+      "originality_signature": "points-lines-and-angles-boundary-repo-authored",
+      "solution_anchor": "sol:points-lines-and-angles-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:points-lines-and-angles-concept",
+      "exercise_anchor": "exr:points-lines-and-angles-concept",
+      "solution": "A complete Points Lines And Angles solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:points-lines-and-angles-method",
+      "exercise_anchor": "exr:points-lines-and-angles-method",
+      "solution": "A complete Points Lines And Angles solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:points-lines-and-angles-boundary",
+      "exercise_anchor": "exr:points-lines-and-angles-boundary",
+      "solution": "A complete Points Lines And Angles solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    }
+  ]
+}

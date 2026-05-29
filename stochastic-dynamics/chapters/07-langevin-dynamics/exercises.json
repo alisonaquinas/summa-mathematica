@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:langevin-dynamics-concept",
+      "prompt": "State the Langevin Dynamics object in this form: a noisy differential equation with damping and fluctuation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "langevin-dynamics-concept-repo-authored",
+      "solution_anchor": "sol:langevin-dynamics-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:langevin-dynamics-method",
+      "prompt": "Use this method in a small case: identify drift, noise scale, invariant measure, and discretization bias. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "langevin-dynamics-method-repo-authored",
+      "solution_anchor": "sol:langevin-dynamics-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:langevin-dynamics-boundary",
+      "prompt": "Explain why this case is outside the chapter: Euler steps with too-large time step can destroy the intended invariant distribution.",
+      "difficulty": "medium",
+      "originality_signature": "langevin-dynamics-boundary-repo-authored",
+      "solution_anchor": "sol:langevin-dynamics-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:langevin-dynamics-concept",
+      "exercise_anchor": "exr:langevin-dynamics-concept",
+      "solution": "A complete Langevin Dynamics solution starts with a noisy differential equation with damping and fluctuation. It then uses identify drift, noise scale, invariant measure, and discretization bias. The check is the chapter boundary: Euler steps with too-large time step can destroy the intended invariant distribution."
+    },
+    {
+      "anchor": "sol:langevin-dynamics-method",
+      "exercise_anchor": "exr:langevin-dynamics-method",
+      "solution": "A complete Langevin Dynamics solution starts with a noisy differential equation with damping and fluctuation. It then uses identify drift, noise scale, invariant measure, and discretization bias. The check is the chapter boundary: Euler steps with too-large time step can destroy the intended invariant distribution."
+    },
+    {
+      "anchor": "sol:langevin-dynamics-boundary",
+      "exercise_anchor": "exr:langevin-dynamics-boundary",
+      "solution": "A complete Langevin Dynamics solution starts with a noisy differential equation with damping and fluctuation. It then uses identify drift, noise scale, invariant measure, and discretization bias. The check is the chapter boundary: Euler steps with too-large time step can destroy the intended invariant distribution."
+    }
+  ]
+}

@@ -4,6 +4,11 @@
     {
       "id": "def:cryptography-digital-signatures",
       "deps": []
+    },
+    {
+      "id": "def:cryptography-08-digital-signatures-qa-2",
+      "term": "Digital Signatures QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:cryptography-digital-signatures",
-    "thm:cryptography-digital-signatures"
+    "thm:cryptography-digital-signatures",
+    "def:cryptography-08-digital-signatures-qa-2"
   ]
 }

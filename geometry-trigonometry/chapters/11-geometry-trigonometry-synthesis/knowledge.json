@@ -1,0 +1,26 @@
+{
+  "chapter": "geometry-trigonometry-synthesis",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-geometry-trigonometry-synthesis",
+      "term": "Geometry Trigonometry Synthesis working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-geometry-trigonometry-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-geometry-trigonometry-synthesis-test",
+      "term": "Geometry Trigonometry Synthesis coverage test",
+      "deps": [
+        "def:geometry-trigonometry-geometry-trigonometry-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-geometry-trigonometry-synthesis",
+    "thm:geometry-trigonometry-geometry-trigonometry-synthesis-test"
+  ]
+}

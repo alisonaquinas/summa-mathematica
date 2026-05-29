@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:radiance-fields-concept",
+      "prompt": "State the Radiance Fields object in this form: rays, scene radiance, visibility, and image formation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "radiance-fields-concept-repo-authored",
+      "solution_anchor": "sol:radiance-fields-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:radiance-fields-method",
+      "prompt": "Use this method in a small case: integrate color and density along camera rays and validate synthesized views. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "radiance-fields-method-repo-authored",
+      "solution_anchor": "sol:radiance-fields-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:radiance-fields-boundary",
+      "prompt": "Explain why this case is outside the chapter: A 2D texture warp is not a volumetric rendering model.",
+      "difficulty": "medium",
+      "originality_signature": "radiance-fields-boundary-repo-authored",
+      "solution_anchor": "sol:radiance-fields-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:radiance-fields-concept",
+      "exercise_anchor": "exr:radiance-fields-concept",
+      "solution": "A complete Radiance Fields solution starts with rays, scene radiance, visibility, and image formation. It then uses integrate color and density along camera rays and validate synthesized views. The check is the chapter boundary: A 2D texture warp is not a volumetric rendering model."
+    },
+    {
+      "anchor": "sol:radiance-fields-method",
+      "exercise_anchor": "exr:radiance-fields-method",
+      "solution": "A complete Radiance Fields solution starts with rays, scene radiance, visibility, and image formation. It then uses integrate color and density along camera rays and validate synthesized views. The check is the chapter boundary: A 2D texture warp is not a volumetric rendering model."
+    },
+    {
+      "anchor": "sol:radiance-fields-boundary",
+      "exercise_anchor": "exr:radiance-fields-boundary",
+      "solution": "A complete Radiance Fields solution starts with rays, scene radiance, visibility, and image formation. It then uses integrate color and density along camera rays and validate synthesized views. The check is the chapter boundary: A 2D texture warp is not a volumetric rendering model."
+    }
+  ]
+}

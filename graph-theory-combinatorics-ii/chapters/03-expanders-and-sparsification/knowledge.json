@@ -1,0 +1,26 @@
+{
+  "chapter": "expanders-and-sparsification",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-expanders-and-sparsification",
+      "term": "Expanders And Sparsification working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-expanders-and-sparsification-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-expanders-and-sparsification-test",
+      "term": "Expanders And Sparsification coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-expanders-and-sparsification"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-expanders-and-sparsification",
+    "thm:graph-theory-combinatorics-ii-expanders-and-sparsification-test"
+  ]
+}

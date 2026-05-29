@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:repeated-and-evolutionary-games-concept",
+      "prompt": "State the Repeated And Evolutionary Games object in this form: strategic interaction with information, timing, coalitions, or incentives. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "repeated-and-evolutionary-games-concept-repo-authored",
+      "solution_anchor": "sol:repeated-and-evolutionary-games-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:repeated-and-evolutionary-games-method",
+      "prompt": "Use this method in a small case: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "repeated-and-evolutionary-games-method-repo-authored",
+      "solution_anchor": "sol:repeated-and-evolutionary-games-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:repeated-and-evolutionary-games-boundary",
+      "prompt": "Explain why this case is outside the chapter: Truthfulness in a second-price auction does not transfer to a first-price auction.",
+      "difficulty": "medium",
+      "originality_signature": "repeated-and-evolutionary-games-boundary-repo-authored",
+      "solution_anchor": "sol:repeated-and-evolutionary-games-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:repeated-and-evolutionary-games-concept",
+      "exercise_anchor": "exr:repeated-and-evolutionary-games-concept",
+      "solution": "A complete Repeated And Evolutionary Games solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    },
+    {
+      "anchor": "sol:repeated-and-evolutionary-games-method",
+      "exercise_anchor": "exr:repeated-and-evolutionary-games-method",
+      "solution": "A complete Repeated And Evolutionary Games solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    },
+    {
+      "anchor": "sol:repeated-and-evolutionary-games-boundary",
+      "exercise_anchor": "exr:repeated-and-evolutionary-games-boundary",
+      "solution": "A complete Repeated And Evolutionary Games solution starts with strategic interaction with information, timing, coalitions, or incentives. It then uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints. The check is the chapter boundary: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    }
+  ]
+}

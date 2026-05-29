@@ -1,0 +1,26 @@
+{
+  "chapter": "cyclotomic-extensions",
+  "definitions": [
+    {
+      "id": "def:galois-theory-cyclotomic-extensions",
+      "term": "Cyclotomic Extensions working object"
+    },
+    {
+      "id": "def:galois-theory-cyclotomic-extensions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-cyclotomic-extensions-test",
+      "term": "Cyclotomic Extensions coverage test",
+      "deps": [
+        "def:galois-theory-cyclotomic-extensions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-cyclotomic-extensions",
+    "thm:galois-theory-cyclotomic-extensions-test"
+  ]
+}

@@ -1,0 +1,3 @@
+policy:
+  min_exercises_per_chapter: 3
+approved_exceptions: []

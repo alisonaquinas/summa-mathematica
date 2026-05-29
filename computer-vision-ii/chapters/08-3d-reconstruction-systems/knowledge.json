@@ -1,0 +1,26 @@
+{
+  "chapter": "3d-reconstruction-systems",
+  "definitions": [
+    {
+      "id": "def:computer-vision-ii-3d-reconstruction-systems",
+      "term": "3d Reconstruction Systems working object"
+    },
+    {
+      "id": "def:computer-vision-ii-3d-reconstruction-systems-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computer-vision-ii-3d-reconstruction-systems-test",
+      "term": "3d Reconstruction Systems coverage test",
+      "deps": [
+        "def:computer-vision-ii-3d-reconstruction-systems"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computer-vision-ii-3d-reconstruction-systems",
+    "thm:computer-vision-ii-3d-reconstruction-systems-test"
+  ]
+}

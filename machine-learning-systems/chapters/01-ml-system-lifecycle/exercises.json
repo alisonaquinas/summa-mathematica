@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:ml-system-lifecycle-concept",
+      "prompt": "State the Ml System Lifecycle object in this form: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "ml-system-lifecycle-concept-repo-authored",
+      "solution_anchor": "sol:ml-system-lifecycle-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ml-system-lifecycle-method",
+      "prompt": "Use this method in a small case: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "ml-system-lifecycle-method-repo-authored",
+      "solution_anchor": "sol:ml-system-lifecycle-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ml-system-lifecycle-boundary",
+      "prompt": "Explain why this case is outside the chapter: A notebook accuracy score is not a deployable ML system.",
+      "difficulty": "medium",
+      "originality_signature": "ml-system-lifecycle-boundary-repo-authored",
+      "solution_anchor": "sol:ml-system-lifecycle-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ml-system-lifecycle-concept",
+      "exercise_anchor": "exr:ml-system-lifecycle-concept",
+      "solution": "A complete Ml System Lifecycle solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    },
+    {
+      "anchor": "sol:ml-system-lifecycle-method",
+      "exercise_anchor": "exr:ml-system-lifecycle-method",
+      "solution": "A complete Ml System Lifecycle solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    },
+    {
+      "anchor": "sol:ml-system-lifecycle-boundary",
+      "exercise_anchor": "exr:ml-system-lifecycle-boundary",
+      "solution": "A complete Ml System Lifecycle solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    }
+  ]
+}

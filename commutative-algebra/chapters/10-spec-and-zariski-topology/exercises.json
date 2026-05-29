@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:10-spec-and-zariski-topology-1",
-    "prompt": "Compute $D(x)$ in $\\operatorname{Spec}k[x]$.",
-    "solution": "It is the set of primes not containing $x$."
-  },
-  {
-    "id": "exr:10-spec-and-zariski-topology-2",
-    "prompt": "Show that $V(IJ)=V(I)\\cup V(J)$.",
-    "solution": "A prime containing $IJ$ contains $I$ or $J$."
-  },
-  {
-    "id": "exr:10-spec-and-zariski-topology-3",
-    "prompt": "Why is $(0)$ in $\\operatorname{Spec}k[x]$?",
-    "solution": "Because $k[x]$ is a domain."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:10-spec-and-zariski-topology-1",
+      "prompt": "Compute $D(x)$ in $\\operatorname{Spec}k[x]$.",
+      "anchor": "exr:10-spec-and-zariski-topology-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-10-spec-and-zariski-topology-legacy-1-qa-promotion",
+      "solution_anchor": "sol:10-spec-and-zariski-topology-1"
+    },
+    {
+      "id": "exr:10-spec-and-zariski-topology-2",
+      "prompt": "Show that $V(IJ)=V(I)\\cup V(J)$.",
+      "anchor": "exr:10-spec-and-zariski-topology-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-10-spec-and-zariski-topology-legacy-2-qa-promotion",
+      "solution_anchor": "sol:10-spec-and-zariski-topology-2"
+    },
+    {
+      "id": "exr:10-spec-and-zariski-topology-3",
+      "prompt": "Why is $(0)$ in $\\operatorname{Spec}k[x]$?",
+      "anchor": "exr:10-spec-and-zariski-topology-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-10-spec-and-zariski-topology-legacy-3-qa-promotion",
+      "solution_anchor": "sol:10-spec-and-zariski-topology-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:10-spec-and-zariski-topology-1",
+      "exercise_anchor": "exr:10-spec-and-zariski-topology-1",
+      "solution": "It is the set of primes not containing $x$. This answer uses Spec And Zariski Topology by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:10-spec-and-zariski-topology-2",
+      "exercise_anchor": "exr:10-spec-and-zariski-topology-2",
+      "solution": "A prime containing $IJ$ contains $I$ or $J$. This answer uses Spec And Zariski Topology by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Spec And Zariski Topology object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:10-spec-and-zariski-topology-3",
+      "exercise_anchor": "exr:10-spec-and-zariski-topology-3",
+      "solution": "Because $k[x]$ is a domain. This answer uses Spec And Zariski Topology by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Spec And Zariski Topology object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

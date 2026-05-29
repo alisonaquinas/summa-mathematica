@@ -1,0 +1,26 @@
+{
+  "chapter": "mean-ergodic-theorem",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-mean-ergodic-theorem",
+      "term": "Mean Ergodic Theorem working object"
+    },
+    {
+      "id": "def:ergodic-theory-mean-ergodic-theorem-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-mean-ergodic-theorem-test",
+      "term": "Mean Ergodic Theorem coverage test",
+      "deps": [
+        "def:ergodic-theory-mean-ergodic-theorem"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-mean-ergodic-theorem",
+    "thm:ergodic-theory-mean-ergodic-theorem-test"
+  ]
+}

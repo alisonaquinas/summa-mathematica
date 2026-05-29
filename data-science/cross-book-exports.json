@@ -1,0 +1,105 @@
+{
+  "book": "data-science",
+  "exports": [
+    {
+      "anchor": "def:data-science-data-science-lifecycle",
+      "chapter": "01-data-science-lifecycle",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-data-science-lifecycle-test",
+      "chapter": "01-data-science-lifecycle",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-science-data-import-and-tidy-data",
+      "chapter": "02-data-import-and-tidy-data",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-data-import-and-tidy-data-test",
+      "chapter": "02-data-import-and-tidy-data",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-science-data-cleaning-and-missingness",
+      "chapter": "03-data-cleaning-and-missingness",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-data-cleaning-and-missingness-test",
+      "chapter": "03-data-cleaning-and-missingness",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-science-exploratory-data-analysis",
+      "chapter": "04-exploratory-data-analysis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-exploratory-data-analysis-test",
+      "chapter": "04-exploratory-data-analysis",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-science-visualization-workflows",
+      "chapter": "05-visualization-workflows",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-visualization-workflows-test",
+      "chapter": "05-visualization-workflows",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-science-resampling-and-experiments",
+      "chapter": "06-resampling-and-experiments",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-resampling-and-experiments-test",
+      "chapter": "06-resampling-and-experiments",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-science-regression-workflow",
+      "chapter": "07-regression-workflow",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-regression-workflow-test",
+      "chapter": "07-regression-workflow",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-science-classification-clustering-and-recommendation",
+      "chapter": "08-classification-clustering-and-recommendation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-classification-clustering-and-recommendation-test",
+      "chapter": "08-classification-clustering-and-recommendation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-science-time-series-workflow",
+      "chapter": "09-time-series-workflow",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-time-series-workflow-test",
+      "chapter": "09-time-series-workflow",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:data-science-reporting-ethics-and-synthesis",
+      "chapter": "10-reporting-ethics-and-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:data-science-reporting-ethics-and-synthesis-test",
+      "chapter": "10-reporting-ethics-and-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

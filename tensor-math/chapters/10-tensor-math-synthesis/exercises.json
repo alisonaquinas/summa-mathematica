@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:tensor-math-synthesis-concept",
+      "prompt": "State the Tensor Math Synthesis object in this form: a capstone problem combining at least two named tools from Tensor Math. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "tensor-math-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:tensor-math-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tensor-math-synthesis-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "tensor-math-synthesis-method-repo-authored",
+      "solution_anchor": "sol:tensor-math-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:tensor-math-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "tensor-math-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:tensor-math-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:tensor-math-synthesis-concept",
+      "exercise_anchor": "exr:tensor-math-synthesis-concept",
+      "solution": "A complete Tensor Math Synthesis solution starts with a capstone problem combining at least two named tools from Tensor Math. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:tensor-math-synthesis-method",
+      "exercise_anchor": "exr:tensor-math-synthesis-method",
+      "solution": "A complete Tensor Math Synthesis solution starts with a capstone problem combining at least two named tools from Tensor Math. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:tensor-math-synthesis-boundary",
+      "exercise_anchor": "exr:tensor-math-synthesis-boundary",
+      "solution": "A complete Tensor Math Synthesis solution starts with a capstone problem combining at least two named tools from Tensor Math. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

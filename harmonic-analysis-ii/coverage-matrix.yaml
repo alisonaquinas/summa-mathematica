@@ -1,0 +1,101 @@
+sources:
+- key: harmonic-analysis-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-wavelets-and-multiresolution
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Wavelets And Multiresolution closes part of the harmonic-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-wavelets-and-multiresolution#def:harmonic-analysis-ii-wavelets-and-multiresolution
+  - 01-wavelets-and-multiresolution#thm:harmonic-analysis-ii-wavelets-and-multiresolution-test
+- id: topic-frames
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Frames closes part of the harmonic-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-frames#def:harmonic-analysis-ii-frames
+  - 02-frames#thm:harmonic-analysis-ii-frames-test
+- id: topic-gabor-analysis
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Gabor Analysis closes part of the harmonic-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-gabor-analysis#def:harmonic-analysis-ii-gabor-analysis
+  - 03-gabor-analysis#thm:harmonic-analysis-ii-gabor-analysis-test
+- id: topic-time-frequency-localization
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Time Frequency Localization closes part of the harmonic-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-time-frequency-localization#def:harmonic-analysis-ii-time-frequency-localization
+  - 04-time-frequency-localization#thm:harmonic-analysis-ii-time-frequency-localization-test
+- id: topic-modulation-spaces
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Modulation Spaces closes part of the harmonic-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-modulation-spaces#def:harmonic-analysis-ii-modulation-spaces
+  - 05-modulation-spaces#thm:harmonic-analysis-ii-modulation-spaces-test
+- id: topic-phase-plane-methods
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Phase Plane Methods closes part of the harmonic-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-phase-plane-methods#def:harmonic-analysis-ii-phase-plane-methods
+  - 06-phase-plane-methods#thm:harmonic-analysis-ii-phase-plane-methods-test
+- id: topic-restriction-and-strichartz
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Restriction And Strichartz closes part of the harmonic-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-restriction-and-strichartz#def:harmonic-analysis-ii-restriction-and-strichartz
+  - 07-restriction-and-strichartz#thm:harmonic-analysis-ii-restriction-and-strichartz-test
+- id: topic-microlocal-analysis-preview
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Microlocal Analysis Preview closes part of the harmonic-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-microlocal-analysis-preview#def:harmonic-analysis-ii-microlocal-analysis-preview
+  - 08-microlocal-analysis-preview#thm:harmonic-analysis-ii-microlocal-analysis-preview-test
+- id: topic-scattering-and-probabilistic-fourier-methods
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Scattering And Probabilistic Fourier Methods closes part of the harmonic-analysis
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-scattering-and-probabilistic-fourier-methods#def:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods
+  - 09-scattering-and-probabilistic-fourier-methods#thm:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods-test
+- id: topic-harmonic-analysis-ii-synthesis
+  source: harmonic-analysis-ii-repo-derived
+  source_note: Harmonic Analysis Ii Synthesis closes part of the harmonic-analysis
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-harmonic-analysis-ii-synthesis#def:harmonic-analysis-ii-harmonic-analysis-ii-synthesis
+  - 10-harmonic-analysis-ii-synthesis#thm:harmonic-analysis-ii-harmonic-analysis-ii-synthesis-test

@@ -1,0 +1,26 @@
+{
+  "chapter": "ordinals",
+  "definitions": [
+    {
+      "id": "def:set-theory-foundations-ordinals",
+      "term": "Ordinals working object"
+    },
+    {
+      "id": "def:set-theory-foundations-ordinals-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-theory-foundations-ordinals-test",
+      "term": "Ordinals coverage test",
+      "deps": [
+        "def:set-theory-foundations-ordinals"
+      ]
+    }
+  ],
+  "exports": [
+    "def:set-theory-foundations-ordinals",
+    "thm:set-theory-foundations-ordinals-test"
+  ]
+}

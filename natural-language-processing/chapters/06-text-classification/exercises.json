@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:text-classification-concept",
+      "prompt": "State the Text Classification object in this form: linguistic labels, features, parse states, or semantic roles. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "text-classification-concept-repo-authored",
+      "solution_anchor": "sol:text-classification-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:text-classification-method",
+      "prompt": "Use this method in a small case: construct features or grammar rules, decode the best label structure, and evaluate against annotated data. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "text-classification-method-repo-authored",
+      "solution_anchor": "sol:text-classification-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:text-classification-boundary",
+      "prompt": "Explain why this case is outside the chapter: High document accuracy does not prove named-entity spans are correct.",
+      "difficulty": "medium",
+      "originality_signature": "text-classification-boundary-repo-authored",
+      "solution_anchor": "sol:text-classification-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:text-classification-concept",
+      "exercise_anchor": "exr:text-classification-concept",
+      "solution": "A complete Text Classification solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+    },
+    {
+      "anchor": "sol:text-classification-method",
+      "exercise_anchor": "exr:text-classification-method",
+      "solution": "A complete Text Classification solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+    },
+    {
+      "anchor": "sol:text-classification-boundary",
+      "exercise_anchor": "exr:text-classification-boundary",
+      "solution": "A complete Text Classification solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+    }
+  ]
+}

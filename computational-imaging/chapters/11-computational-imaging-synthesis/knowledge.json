@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-computational-imaging-synthesis",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-11-computational-imaging-synthesis-qa-2",
+      "term": "Computational Imaging Synthesis QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-computational-imaging-synthesis",
-    "thm:computational-imaging-computational-imaging-synthesis"
+    "thm:computational-imaging-computational-imaging-synthesis",
+    "def:computational-imaging-11-computational-imaging-synthesis-qa-2"
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:symbolic-dynamics-routing",
+      "problem": "Route a Symbolic Dynamics task by naming the object and certificate.",
+      "setup": "Object: subshifts defined by allowed finite words. Method: encode orbits by itineraries and test admissibility with transition rules.",
+      "steps": [
+        "Write the chapter object explicitly: subshifts defined by allowed finite words.",
+        "Carry out the chapter method: encode orbits by itineraries and test admissibility with transition rules.",
+        "Compare against the boundary case: An arbitrary sequence over the alphabet is not in the subshift unless every forbidden block is absent."
+      ],
+      "answer": "The golden-mean shift forbids 11; its length-n word counts follow a Fibonacci recursion.",
+      "check": "An arbitrary sequence over the alphabet is not in the subshift unless every forbidden block is absent."
+    },
+    {
+      "id": "ex:symbolic-dynamics-calculation",
+      "problem": "Compute or prove the core Symbolic Dynamics certificate on a small case.",
+      "setup": "The golden-mean shift forbids 11; its length-n word counts follow a Fibonacci recursion.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses encode orbits by itineraries and test admissibility with transition rules.",
+      "check": "The boundary check is: An arbitrary sequence over the alphabet is not in the subshift unless every forbidden block is absent."
+    }
+  ]
+}

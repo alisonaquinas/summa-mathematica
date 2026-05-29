@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:filtering-and-smoothing-concept",
+      "prompt": "State the Filtering And Smoothing object in this form: a hidden Markov or state-space model with latent X_t, observations Y_t, transition law, and likelihood. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "filtering-and-smoothing-concept-repo-authored",
+      "solution_anchor": "sol:filtering-and-smoothing-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:filtering-and-smoothing-method",
+      "prompt": "Use this method in a small case: alternate prediction p(x_t|y_{1:t-1}) and update p(x_t|y_{1:t}); smoothing then conditions on later observations too. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "filtering-and-smoothing-method-repo-authored",
+      "solution_anchor": "sol:filtering-and-smoothing-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:filtering-and-smoothing-boundary",
+      "prompt": "Explain why this case is outside the chapter: Using y_{t+1} in the update is smoothing, not filtering.",
+      "difficulty": "medium",
+      "originality_signature": "filtering-and-smoothing-boundary-repo-authored",
+      "solution_anchor": "sol:filtering-and-smoothing-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:filtering-and-smoothing-concept",
+      "exercise_anchor": "exr:filtering-and-smoothing-concept",
+      "solution": "A complete Filtering And Smoothing solution starts with a hidden Markov or state-space model with latent X_t, observations Y_t, transition law, and likelihood. It then uses alternate prediction p(x_t|y_{1:t-1}) and update p(x_t|y_{1:t}); smoothing then conditions on later observations too. The check is the chapter boundary: Using y_{t+1} in the update is smoothing, not filtering."
+    },
+    {
+      "anchor": "sol:filtering-and-smoothing-method",
+      "exercise_anchor": "exr:filtering-and-smoothing-method",
+      "solution": "A complete Filtering And Smoothing solution starts with a hidden Markov or state-space model with latent X_t, observations Y_t, transition law, and likelihood. It then uses alternate prediction p(x_t|y_{1:t-1}) and update p(x_t|y_{1:t}); smoothing then conditions on later observations too. The check is the chapter boundary: Using y_{t+1} in the update is smoothing, not filtering."
+    },
+    {
+      "anchor": "sol:filtering-and-smoothing-boundary",
+      "exercise_anchor": "exr:filtering-and-smoothing-boundary",
+      "solution": "A complete Filtering And Smoothing solution starts with a hidden Markov or state-space model with latent X_t, observations Y_t, transition law, and likelihood. It then uses alternate prediction p(x_t|y_{1:t-1}) and update p(x_t|y_{1:t}); smoothing then conditions on later observations too. The check is the chapter boundary: Using y_{t+1} in the update is smoothing, not filtering."
+    }
+  ]
+}

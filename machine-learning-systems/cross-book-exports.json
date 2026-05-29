@@ -1,0 +1,115 @@
+{
+  "book": "machine-learning-systems",
+  "exports": [
+    {
+      "anchor": "def:machine-learning-systems-ml-system-lifecycle",
+      "chapter": "01-ml-system-lifecycle",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-ml-system-lifecycle-test",
+      "chapter": "01-ml-system-lifecycle",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-data-pipelines-and-feature-stores",
+      "chapter": "02-data-pipelines-and-feature-stores",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-data-pipelines-and-feature-stores-test",
+      "chapter": "02-data-pipelines-and-feature-stores",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-frameworks-and-computation-graphs",
+      "chapter": "03-frameworks-and-computation-graphs",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-frameworks-and-computation-graphs-test",
+      "chapter": "03-frameworks-and-computation-graphs",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-distributed-training",
+      "chapter": "04-distributed-training",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-distributed-training-test",
+      "chapter": "04-distributed-training",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-model-compression-and-acceleration",
+      "chapter": "05-model-compression-and-acceleration",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-model-compression-and-acceleration-test",
+      "chapter": "05-model-compression-and-acceleration",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-benchmarking-and-evaluation-ops",
+      "chapter": "06-benchmarking-and-evaluation-ops",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-benchmarking-and-evaluation-ops-test",
+      "chapter": "06-benchmarking-and-evaluation-ops",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-deployment-and-serving",
+      "chapter": "07-deployment-and-serving",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-deployment-and-serving-test",
+      "chapter": "07-deployment-and-serving",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-monitoring-drift-and-rollbacks",
+      "chapter": "08-monitoring-drift-and-rollbacks",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-monitoring-drift-and-rollbacks-test",
+      "chapter": "08-monitoring-drift-and-rollbacks",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-privacy-security-and-robustness",
+      "chapter": "09-privacy-security-and-robustness",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-privacy-security-and-robustness-test",
+      "chapter": "09-privacy-security-and-robustness",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-sustainable-and-governed-ml-systems",
+      "chapter": "10-sustainable-and-governed-ml-systems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-sustainable-and-governed-ml-systems-test",
+      "chapter": "10-sustainable-and-governed-ml-systems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:machine-learning-systems-ml-systems-synthesis",
+      "chapter": "11-ml-systems-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:machine-learning-systems-ml-systems-synthesis-test",
+      "chapter": "11-ml-systems-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "functional-analysis-ii",
+  "title": "Functional Analysis II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing Sobolev, distributions, and unbounded-operator gaps.",
+  "prerequisites": [
+    "functional-analysis",
+    "partial-differential-equations"
+  ],
+  "sources": [
+    "functional-analysis-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-test-functions-and-distributions",
+      "title": "Test Functions And Distributions",
+      "status": "tested"
+    },
+    {
+      "id": "02-sobolev-spaces",
+      "title": "Sobolev Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "03-weak-derivatives-and-traces",
+      "title": "Weak Derivatives And Traces",
+      "status": "tested"
+    },
+    {
+      "id": "04-lax-milgram-and-variational-methods",
+      "title": "Lax Milgram And Variational Methods",
+      "status": "tested"
+    },
+    {
+      "id": "05-unbounded-operators",
+      "title": "Unbounded Operators",
+      "status": "tested"
+    },
+    {
+      "id": "06-self-adjoint-extensions",
+      "title": "Self Adjoint Extensions",
+      "status": "tested"
+    },
+    {
+      "id": "07-semigroups",
+      "title": "Semigroups",
+      "status": "tested"
+    },
+    {
+      "id": "08-spectral-theorem-for-unbounded-operators",
+      "title": "Spectral Theorem For Unbounded Operators",
+      "status": "tested"
+    },
+    {
+      "id": "09-functional-analysis-ii-synthesis",
+      "title": "Functional Analysis Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Functional Analysis II closes the source coverage gap recorded for functional-analysis."
+}

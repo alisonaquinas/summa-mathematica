@@ -1,0 +1,105 @@
+{
+  "book": "reinforcement-learning-ii",
+  "exports": [
+    {
+      "anchor": "def:reinforcement-learning-ii-multi-armed-bandits",
+      "chapter": "01-multi-armed-bandits",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-multi-armed-bandits-test",
+      "chapter": "01-multi-armed-bandits",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:reinforcement-learning-ii-contextual-bandits",
+      "chapter": "02-contextual-bandits",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-contextual-bandits-test",
+      "chapter": "02-contextual-bandits",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:reinforcement-learning-ii-pomdps",
+      "chapter": "03-pomdps",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-pomdps-test",
+      "chapter": "03-pomdps",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:reinforcement-learning-ii-belief-state-planning",
+      "chapter": "04-belief-state-planning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-belief-state-planning-test",
+      "chapter": "04-belief-state-planning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:reinforcement-learning-ii-hierarchical-rl",
+      "chapter": "05-hierarchical-rl",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-hierarchical-rl-test",
+      "chapter": "05-hierarchical-rl",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:reinforcement-learning-ii-multi-agent-rl",
+      "chapter": "06-multi-agent-rl",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-multi-agent-rl-test",
+      "chapter": "06-multi-agent-rl",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:reinforcement-learning-ii-deep-q-networks",
+      "chapter": "07-deep-q-networks",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-deep-q-networks-test",
+      "chapter": "07-deep-q-networks",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:reinforcement-learning-ii-policy-optimization-at-depth",
+      "chapter": "08-policy-optimization-at-depth",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-policy-optimization-at-depth-test",
+      "chapter": "08-policy-optimization-at-depth",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:reinforcement-learning-ii-model-based-and-offline-rl",
+      "chapter": "09-model-based-and-offline-rl",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-model-based-and-offline-rl-test",
+      "chapter": "09-model-based-and-offline-rl",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:reinforcement-learning-ii-reinforcement-learning-ii-synthesis",
+      "chapter": "10-reinforcement-learning-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:reinforcement-learning-ii-reinforcement-learning-ii-synthesis-test",
+      "chapter": "10-reinforcement-learning-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

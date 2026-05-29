@@ -1,0 +1,26 @@
+{
+  "chapter": "numerical-pde-hpc-synthesis",
+  "definitions": [
+    {
+      "id": "def:numerical-pde-hpc-numerical-pde-hpc-synthesis",
+      "term": "Numerical Pde Hpc Synthesis working object"
+    },
+    {
+      "id": "def:numerical-pde-hpc-numerical-pde-hpc-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-pde-hpc-numerical-pde-hpc-synthesis-test",
+      "term": "Numerical Pde Hpc Synthesis coverage test",
+      "deps": [
+        "def:numerical-pde-hpc-numerical-pde-hpc-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:numerical-pde-hpc-numerical-pde-hpc-synthesis",
+    "thm:numerical-pde-hpc-numerical-pde-hpc-synthesis-test"
+  ]
+}

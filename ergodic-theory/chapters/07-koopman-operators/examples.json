@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:koopman-operators-routing",
+      "problem": "Route a Koopman Operators task by naming the object and certificate.",
+      "setup": "Object: the operator Uf=f o T acting on an L2 space. Method: translate dynamics into spectral data of U.",
+      "steps": [
+        "Write the chapter object explicitly: the operator Uf=f o T acting on an L2 space.",
+        "Carry out the chapter method: translate dynamics into spectral data of U.",
+        "Compare against the boundary case: The Perron-Frobenius transfer operator acts on densities, not on observables in the same direction."
+      ],
+      "answer": "For a circle rotation, exponentials e^{2 pi i kx} are Koopman eigenfunctions with eigenvalues e^{2 pi i k alpha}.",
+      "check": "The Perron-Frobenius transfer operator acts on densities, not on observables in the same direction."
+    },
+    {
+      "id": "ex:koopman-operators-calculation",
+      "problem": "Compute or prove the core Koopman Operators certificate on a small case.",
+      "setup": "For a circle rotation, exponentials e^{2 pi i kx} are Koopman eigenfunctions with eigenvalues e^{2 pi i k alpha}.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses translate dynamics into spectral data of U.",
+      "check": "The boundary check is: The Perron-Frobenius transfer operator acts on densities, not on observables in the same direction."
+    }
+  ]
+}

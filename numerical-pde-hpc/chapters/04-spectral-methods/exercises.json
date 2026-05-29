@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:spectral-methods-concept",
+      "prompt": "State the Spectral Methods object in this form: correlations int f(T^n x)g(x)dmu and spectral measures. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "spectral-methods-concept-repo-authored",
+      "solution_anchor": "sol:spectral-methods-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:spectral-methods-method",
+      "prompt": "Use this method in a small case: show correlations factor or identify an obstruction from eigenfunctions. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "spectral-methods-method-repo-authored",
+      "solution_anchor": "sol:spectral-methods-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:spectral-methods-boundary",
+      "prompt": "Explain why this case is outside the chapter: Ergodicity alone does not force correlation decay.",
+      "difficulty": "medium",
+      "originality_signature": "spectral-methods-boundary-repo-authored",
+      "solution_anchor": "sol:spectral-methods-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:spectral-methods-concept",
+      "exercise_anchor": "exr:spectral-methods-concept",
+      "solution": "A complete Spectral Methods solution starts with correlations int f(T^n x)g(x)dmu and spectral measures. It then uses show correlations factor or identify an obstruction from eigenfunctions. The check is the chapter boundary: Ergodicity alone does not force correlation decay."
+    },
+    {
+      "anchor": "sol:spectral-methods-method",
+      "exercise_anchor": "exr:spectral-methods-method",
+      "solution": "A complete Spectral Methods solution starts with correlations int f(T^n x)g(x)dmu and spectral measures. It then uses show correlations factor or identify an obstruction from eigenfunctions. The check is the chapter boundary: Ergodicity alone does not force correlation decay."
+    },
+    {
+      "anchor": "sol:spectral-methods-boundary",
+      "exercise_anchor": "exr:spectral-methods-boundary",
+      "solution": "A complete Spectral Methods solution starts with correlations int f(T^n x)g(x)dmu and spectral measures. It then uses show correlations factor or identify an obstruction from eigenfunctions. The check is the chapter boundary: Ergodicity alone does not force correlation decay."
+    }
+  ]
+}

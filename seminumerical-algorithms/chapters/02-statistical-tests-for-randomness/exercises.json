@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:statistical-tests-for-randomness-concept",
+      "prompt": "State the Statistical Tests For Randomness object in this form: a numerical representation, recurrence, arithmetic algorithm, or statistical test. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "statistical-tests-for-randomness-concept-repo-authored",
+      "solution_anchor": "sol:statistical-tests-for-randomness-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:statistical-tests-for-randomness-method",
+      "prompt": "Use this method in a small case: state the recurrence or operation count, then test period, error, or residue behavior. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "statistical-tests-for-randomness-method-repo-authored",
+      "solution_anchor": "sol:statistical-tests-for-randomness-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:statistical-tests-for-randomness-boundary",
+      "prompt": "Explain why this case is outside the chapter: A sequence that looks irregular in ten samples may still have a short period.",
+      "difficulty": "medium",
+      "originality_signature": "statistical-tests-for-randomness-boundary-repo-authored",
+      "solution_anchor": "sol:statistical-tests-for-randomness-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:statistical-tests-for-randomness-concept",
+      "exercise_anchor": "exr:statistical-tests-for-randomness-concept",
+      "solution": "A complete Statistical Tests For Randomness solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    },
+    {
+      "anchor": "sol:statistical-tests-for-randomness-method",
+      "exercise_anchor": "exr:statistical-tests-for-randomness-method",
+      "solution": "A complete Statistical Tests For Randomness solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    },
+    {
+      "anchor": "sol:statistical-tests-for-randomness-boundary",
+      "exercise_anchor": "exr:statistical-tests-for-randomness-boundary",
+      "solution": "A complete Statistical Tests For Randomness solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    }
+  ]
+}

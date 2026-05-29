@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:color-science-and-icc-routing",
+      "problem": "Route a Color Science And Icc task by naming the object and certificate.",
+      "setup": "Object: an update rule or color-management transform with a measured error signal. Method: derive coefficient updates or convert through a profile connection space.",
+      "steps": [
+        "Write the chapter object explicitly: an update rule or color-management transform with a measured error signal.",
+        "Carry out the chapter method: derive coefficient updates or convert through a profile connection space.",
+        "Compare against the boundary case: Changing RGB numbers without a color profile does not define device-independent color."
+      ],
+      "answer": "LMS updates w_{n+1}=w_n+mu e_n x_n, using the instantaneous error to descend mean-square error.",
+      "check": "Changing RGB numbers without a color profile does not define device-independent color."
+    },
+    {
+      "id": "ex:color-science-and-icc-calculation",
+      "problem": "Compute or prove the core Color Science And Icc certificate on a small case.",
+      "setup": "LMS updates w_{n+1}=w_n+mu e_n x_n, using the instantaneous error to descend mean-square error.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses derive coefficient updates or convert through a profile connection space.",
+      "check": "The boundary check is: Changing RGB numbers without a color profile does not define device-independent color."
+    }
+  ]
+}

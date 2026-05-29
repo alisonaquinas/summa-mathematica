@@ -1,0 +1,26 @@
+{
+  "chapter": "exact-sequences-in-homology",
+  "definitions": [
+    {
+      "id": "def:topology-ii-exact-sequences-in-homology",
+      "term": "Exact Sequences In Homology working object"
+    },
+    {
+      "id": "def:topology-ii-exact-sequences-in-homology-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-ii-exact-sequences-in-homology-test",
+      "term": "Exact Sequences In Homology coverage test",
+      "deps": [
+        "def:topology-ii-exact-sequences-in-homology"
+      ]
+    }
+  ],
+  "exports": [
+    "def:topology-ii-exact-sequences-in-homology",
+    "thm:topology-ii-exact-sequences-in-homology-test"
+  ]
+}

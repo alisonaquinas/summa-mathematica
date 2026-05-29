@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:filtering-and-smoothing-concept",
+      "prompt": "State the Filtering And Smoothing object in this form: conditional distributions of hidden states given observations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "filtering-and-smoothing-concept-repo-authored",
+      "solution_anchor": "sol:filtering-and-smoothing-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:filtering-and-smoothing-method",
+      "prompt": "Use this method in a small case: perform prediction, likelihood update, and backward smoothing when future observations are included. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "filtering-and-smoothing-method-repo-authored",
+      "solution_anchor": "sol:filtering-and-smoothing-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:filtering-and-smoothing-boundary",
+      "prompt": "Explain why this case is outside the chapter: Conditioning on future observations changes filtering into smoothing.",
+      "difficulty": "medium",
+      "originality_signature": "filtering-and-smoothing-boundary-repo-authored",
+      "solution_anchor": "sol:filtering-and-smoothing-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:filtering-and-smoothing-concept",
+      "exercise_anchor": "exr:filtering-and-smoothing-concept",
+      "solution": "A complete Filtering And Smoothing solution starts with conditional distributions of hidden states given observations. It then uses perform prediction, likelihood update, and backward smoothing when future observations are included. The check is the chapter boundary: Conditioning on future observations changes filtering into smoothing."
+    },
+    {
+      "anchor": "sol:filtering-and-smoothing-method",
+      "exercise_anchor": "exr:filtering-and-smoothing-method",
+      "solution": "A complete Filtering And Smoothing solution starts with conditional distributions of hidden states given observations. It then uses perform prediction, likelihood update, and backward smoothing when future observations are included. The check is the chapter boundary: Conditioning on future observations changes filtering into smoothing."
+    },
+    {
+      "anchor": "sol:filtering-and-smoothing-boundary",
+      "exercise_anchor": "exr:filtering-and-smoothing-boundary",
+      "solution": "A complete Filtering And Smoothing solution starts with conditional distributions of hidden states given observations. It then uses perform prediction, likelihood update, and backward smoothing when future observations are included. The check is the chapter boundary: Conditioning on future observations changes filtering into smoothing."
+    }
+  ]
+}

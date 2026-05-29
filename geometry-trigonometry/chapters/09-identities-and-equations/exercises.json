@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:identities-and-equations-concept",
+      "prompt": "State the Identities And Equations object in this form: a Geometry And Trigonometry model involving identities and equations with stated objects, maps, and invariants. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "identities-and-equations-concept-repo-authored",
+      "solution_anchor": "sol:identities-and-equations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:identities-and-equations-method",
+      "prompt": "Use this method in a small case: track the objects, maps, invariants, and examples that make geometry and trigonometry geometric. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "identities-and-equations-method-repo-authored",
+      "solution_anchor": "sol:identities-and-equations-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:identities-and-equations-boundary",
+      "prompt": "Explain why this case is outside the chapter: A task that lacks the stated identities and equations object, map, or invariant should be routed to a prerequisite chapter.",
+      "difficulty": "medium",
+      "originality_signature": "identities-and-equations-boundary-repo-authored",
+      "solution_anchor": "sol:identities-and-equations-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:identities-and-equations-concept",
+      "exercise_anchor": "exr:identities-and-equations-concept",
+      "solution": "A complete Identities And Equations solution starts with a Geometry And Trigonometry model involving identities and equations with stated objects, maps, and invariants. It then uses track the objects, maps, invariants, and examples that make geometry and trigonometry geometric. The check is the chapter boundary: A task that lacks the stated identities and equations object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "anchor": "sol:identities-and-equations-method",
+      "exercise_anchor": "exr:identities-and-equations-method",
+      "solution": "A complete Identities And Equations solution starts with a Geometry And Trigonometry model involving identities and equations with stated objects, maps, and invariants. It then uses track the objects, maps, invariants, and examples that make geometry and trigonometry geometric. The check is the chapter boundary: A task that lacks the stated identities and equations object, map, or invariant should be routed to a prerequisite chapter."
+    },
+    {
+      "anchor": "sol:identities-and-equations-boundary",
+      "exercise_anchor": "exr:identities-and-equations-boundary",
+      "solution": "A complete Identities And Equations solution starts with a Geometry And Trigonometry model involving identities and equations with stated objects, maps, and invariants. It then uses track the objects, maps, invariants, and examples that make geometry and trigonometry geometric. The check is the chapter boundary: A task that lacks the stated identities and equations object, map, or invariant should be routed to a prerequisite chapter."
+    }
+  ]
+}

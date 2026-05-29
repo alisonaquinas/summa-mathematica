@@ -1,0 +1,26 @@
+{
+  "chapter": "covariance-and-contravariance",
+  "definitions": [
+    {
+      "id": "def:tensor-math-covariance-and-contravariance",
+      "term": "Covariance And Contravariance working object"
+    },
+    {
+      "id": "def:tensor-math-covariance-and-contravariance-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-covariance-and-contravariance-test",
+      "term": "Covariance And Contravariance coverage test",
+      "deps": [
+        "def:tensor-math-covariance-and-contravariance"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-covariance-and-contravariance",
+    "thm:tensor-math-covariance-and-contravariance-test"
+  ]
+}

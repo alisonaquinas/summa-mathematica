@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:multi-agent-rl-concept",
+      "prompt": "State the Multi Agent Rl object in this form: states or beliefs, actions, rewards, policies, and uncertainty about value. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "multi-agent-rl-concept-repo-authored",
+      "solution_anchor": "sol:multi-agent-rl-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:multi-agent-rl-method",
+      "prompt": "Use this method in a small case: write the update or planning equation and compare regret, value, or off-policy error. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "multi-agent-rl-method-repo-authored",
+      "solution_anchor": "sol:multi-agent-rl-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:multi-agent-rl-boundary",
+      "prompt": "Explain why this case is outside the chapter: Greedy selection can stop exploring and lock onto a bad arm after early noise.",
+      "difficulty": "medium",
+      "originality_signature": "multi-agent-rl-boundary-repo-authored",
+      "solution_anchor": "sol:multi-agent-rl-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:multi-agent-rl-concept",
+      "exercise_anchor": "exr:multi-agent-rl-concept",
+      "solution": "A complete Multi Agent Rl solution starts with states or beliefs, actions, rewards, policies, and uncertainty about value. It then uses write the update or planning equation and compare regret, value, or off-policy error. The check is the chapter boundary: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    },
+    {
+      "anchor": "sol:multi-agent-rl-method",
+      "exercise_anchor": "exr:multi-agent-rl-method",
+      "solution": "A complete Multi Agent Rl solution starts with states or beliefs, actions, rewards, policies, and uncertainty about value. It then uses write the update or planning equation and compare regret, value, or off-policy error. The check is the chapter boundary: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    },
+    {
+      "anchor": "sol:multi-agent-rl-boundary",
+      "exercise_anchor": "exr:multi-agent-rl-boundary",
+      "solution": "A complete Multi Agent Rl solution starts with states or beliefs, actions, rewards, policies, and uncertainty about value. It then uses write the update or planning equation and compare regret, value, or off-policy error. The check is the chapter boundary: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    }
+  ]
+}

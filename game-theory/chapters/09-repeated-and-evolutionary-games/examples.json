@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:repeated-and-evolutionary-games-routing",
+      "problem": "Route a Repeated And Evolutionary Games task by naming the object and certificate.",
+      "setup": "Object: strategic interaction with information, timing, coalitions, or incentives. Method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
+      "steps": [
+        "Write the chapter object explicitly: strategic interaction with information, timing, coalitions, or incentives.",
+        "Carry out the chapter method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
+        "Compare against the boundary case: Truthfulness in a second-price auction does not transfer to a first-price auction."
+      ],
+      "answer": "A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.",
+      "check": "Truthfulness in a second-price auction does not transfer to a first-price auction."
+    },
+    {
+      "id": "ex:repeated-and-evolutionary-games-calculation",
+      "problem": "Compute or prove the core Repeated And Evolutionary Games certificate on a small case.",
+      "setup": "A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
+      "check": "The boundary check is: Truthfulness in a second-price auction does not transfer to a first-price auction."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "frames",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-frames",
+      "term": "Frames working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-frames-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-frames-test",
+      "term": "Frames coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-frames"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-frames",
+    "thm:harmonic-analysis-ii-frames-test"
+  ]
+}

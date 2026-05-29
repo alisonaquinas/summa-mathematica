@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:finite-difference-pdes-routing",
+      "problem": "Route a Finite Difference Pdes task by naming the object and certificate.",
+      "setup": "Object: grid values approximating a PDE solution. Method: replace derivatives by difference quotients and check consistency, stability, and convergence.",
+      "steps": [
+        "Write the chapter object explicitly: grid values approximating a PDE solution.",
+        "Carry out the chapter method: replace derivatives by difference quotients and check consistency, stability, and convergence.",
+        "Compare against the boundary case: A consistent stencil can still diverge if the CFL condition fails."
+      ],
+      "answer": "For u_t=k u_xx, the explicit update U_i^{n+1}=U_i^n+r(U_{i+1}^n-2U_i^n+U_{i-1}^n) requires r<=1/2 for stability.",
+      "check": "A consistent stencil can still diverge if the CFL condition fails."
+    },
+    {
+      "id": "ex:finite-difference-pdes-calculation",
+      "problem": "Compute or prove the core Finite Difference Pdes certificate on a small case.",
+      "setup": "For u_t=k u_xx, the explicit update U_i^{n+1}=U_i^n+r(U_{i+1}^n-2U_i^n+U_{i-1}^n) requires r<=1/2 for stability.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses replace derivatives by difference quotients and check consistency, stability, and convergence.",
+      "check": "The boundary check is: A consistent stencil can still diverge if the CFL condition fails."
+    }
+  ]
+}

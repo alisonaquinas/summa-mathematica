@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:distributed-training-routing",
+      "problem": "Route a Distributed Training task by naming the object and certificate.",
+      "setup": "Object: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. Method: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift.",
+      "steps": [
+        "Write the chapter object explicitly: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria.",
+        "Carry out the chapter method: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift.",
+        "Compare against the boundary case: A notebook accuracy score is not a deployable ML system."
+      ],
+      "answer": "A serving rollout compares latency, error rate, and prediction distribution against the previous model before increasing traffic.",
+      "check": "A notebook accuracy score is not a deployable ML system."
+    },
+    {
+      "id": "ex:distributed-training-calculation",
+      "problem": "Compute or prove the core Distributed Training certificate on a small case.",
+      "setup": "A serving rollout compares latency, error rate, and prediction distribution against the previous model before increasing traffic.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift.",
+      "check": "The boundary check is: A notebook accuracy score is not a deployable ML system."
+    }
+  ]
+}

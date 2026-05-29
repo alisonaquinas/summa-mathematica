@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:ml-systems-synthesis-concept",
+      "prompt": "State the Ml Systems Synthesis object in this form: a capstone problem combining at least two named tools from Machine Learning Systems. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "ml-systems-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:ml-systems-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ml-systems-synthesis-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "ml-systems-synthesis-method-repo-authored",
+      "solution_anchor": "sol:ml-systems-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:ml-systems-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "ml-systems-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:ml-systems-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:ml-systems-synthesis-concept",
+      "exercise_anchor": "exr:ml-systems-synthesis-concept",
+      "solution": "A complete Ml Systems Synthesis solution starts with a capstone problem combining at least two named tools from Machine Learning Systems. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:ml-systems-synthesis-method",
+      "exercise_anchor": "exr:ml-systems-synthesis-method",
+      "solution": "A complete Ml Systems Synthesis solution starts with a capstone problem combining at least two named tools from Machine Learning Systems. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:ml-systems-synthesis-boundary",
+      "exercise_anchor": "exr:ml-systems-synthesis-boundary",
+      "solution": "A complete Ml Systems Synthesis solution starts with a capstone problem combining at least two named tools from Machine Learning Systems. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

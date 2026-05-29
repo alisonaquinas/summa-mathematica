@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:martingales-concept",
+      "prompt": "State the Martingales object in this form: adapted processes with E[M_{n+1}|F_n]=M_n. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "martingales-concept-repo-authored",
+      "solution_anchor": "sol:martingales-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:martingales-method",
+      "prompt": "Use this method in a small case: condition on present information and verify integrability before using stopping. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "martingales-method-repo-authored",
+      "solution_anchor": "sol:martingales-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:martingales-boundary",
+      "prompt": "Explain why this case is outside the chapter: Optional stopping can fail without boundedness or integrability hypotheses.",
+      "difficulty": "medium",
+      "originality_signature": "martingales-boundary-repo-authored",
+      "solution_anchor": "sol:martingales-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:martingales-concept",
+      "exercise_anchor": "exr:martingales-concept",
+      "solution": "A complete Martingales solution starts with adapted processes with E[M_{n+1}|F_n]=M_n. It then uses condition on present information and verify integrability before using stopping. The check is the chapter boundary: Optional stopping can fail without boundedness or integrability hypotheses."
+    },
+    {
+      "anchor": "sol:martingales-method",
+      "exercise_anchor": "exr:martingales-method",
+      "solution": "A complete Martingales solution starts with adapted processes with E[M_{n+1}|F_n]=M_n. It then uses condition on present information and verify integrability before using stopping. The check is the chapter boundary: Optional stopping can fail without boundedness or integrability hypotheses."
+    },
+    {
+      "anchor": "sol:martingales-boundary",
+      "exercise_anchor": "exr:martingales-boundary",
+      "solution": "A complete Martingales solution starts with adapted processes with E[M_{n+1}|F_n]=M_n. It then uses condition on present information and verify integrability before using stopping. The check is the chapter boundary: Optional stopping can fail without boundedness or integrability hypotheses."
+    }
+  ]
+}

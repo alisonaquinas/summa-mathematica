@@ -1,0 +1,26 @@
+{
+  "chapter": "self-adjoint-extensions",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-ii-self-adjoint-extensions",
+      "term": "Self Adjoint Extensions working object"
+    },
+    {
+      "id": "def:functional-analysis-ii-self-adjoint-extensions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-ii-self-adjoint-extensions-test",
+      "term": "Self Adjoint Extensions coverage test",
+      "deps": [
+        "def:functional-analysis-ii-self-adjoint-extensions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-ii-self-adjoint-extensions",
+    "thm:functional-analysis-ii-self-adjoint-extensions-test"
+  ]
+}

@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-actor-critic-and-policy-gradient",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-08-actor-critic-and-policy-gradient-qa-2",
+      "term": "Actor Critic And Policy Gradient QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-actor-critic-and-policy-gradient",
-    "thm:reinforcement-learning-actor-critic-and-policy-gradient"
+    "thm:reinforcement-learning-actor-critic-and-policy-gradient",
+    "def:reinforcement-learning-08-actor-critic-and-policy-gradient-qa-2"
   ]
 }

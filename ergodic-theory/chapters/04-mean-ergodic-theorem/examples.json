@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:mean-ergodic-theorem-routing",
+      "problem": "Route a Mean Ergodic Theorem task by naming the object and certificate.",
+      "setup": "Object: Cesaro averages of a unitary or contraction operator on a Hilbert space. Method: project onto the fixed-point subspace and show the orthogonal complement averages to zero.",
+      "steps": [
+        "Write the chapter object explicitly: Cesaro averages of a unitary or contraction operator on a Hilbert space.",
+        "Carry out the chapter method: project onto the fixed-point subspace and show the orthogonal complement averages to zero.",
+        "Compare against the boundary case: Pointwise convergence is not supplied by the Hilbert-space mean theorem alone."
+      ],
+      "answer": "For a rotation operator with no fixed vector except constants, the average of U^k f converges in L2 to the constant projection of f.",
+      "check": "Pointwise convergence is not supplied by the Hilbert-space mean theorem alone."
+    },
+    {
+      "id": "ex:mean-ergodic-theorem-calculation",
+      "problem": "Compute or prove the core Mean Ergodic Theorem certificate on a small case.",
+      "setup": "For a rotation operator with no fixed vector except constants, the average of U^k f converges in L2 to the constant projection of f.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses project onto the fixed-point subspace and show the orthogonal complement averages to zero.",
+      "check": "The boundary check is: Pointwise convergence is not supplied by the Hilbert-space mean theorem alone."
+    }
+  ]
+}

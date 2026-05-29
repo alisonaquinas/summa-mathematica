@@ -1,0 +1,26 @@
+{
+  "chapter": "structured-prediction",
+  "definitions": [
+    {
+      "id": "def:machine-learning-ii-structured-prediction",
+      "term": "Structured Prediction working object"
+    },
+    {
+      "id": "def:machine-learning-ii-structured-prediction-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-ii-structured-prediction-test",
+      "term": "Structured Prediction coverage test",
+      "deps": [
+        "def:machine-learning-ii-structured-prediction"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-ii-structured-prediction",
+    "thm:machine-learning-ii-structured-prediction-test"
+  ]
+}

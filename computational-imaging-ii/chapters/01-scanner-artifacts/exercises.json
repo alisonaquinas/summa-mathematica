@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:scanner-artifacts-concept",
+      "prompt": "State the Scanner Artifacts object in this form: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "scanner-artifacts-concept-repo-authored",
+      "solution_anchor": "sol:scanner-artifacts-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:scanner-artifacts-method",
+      "prompt": "Use this method in a small case: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "scanner-artifacts-method-repo-authored",
+      "solution_anchor": "sol:scanner-artifacts-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:scanner-artifacts-boundary",
+      "prompt": "Explain why this case is outside the chapter: A high PSNR image can still fail a lesion-detection task.",
+      "difficulty": "medium",
+      "originality_signature": "scanner-artifacts-boundary-repo-authored",
+      "solution_anchor": "sol:scanner-artifacts-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:scanner-artifacts-concept",
+      "exercise_anchor": "exr:scanner-artifacts-concept",
+      "solution": "A complete Scanner Artifacts solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+    },
+    {
+      "anchor": "sol:scanner-artifacts-method",
+      "exercise_anchor": "exr:scanner-artifacts-method",
+      "solution": "A complete Scanner Artifacts solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+    },
+    {
+      "anchor": "sol:scanner-artifacts-boundary",
+      "exercise_anchor": "exr:scanner-artifacts-boundary",
+      "solution": "A complete Scanner Artifacts solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+    }
+  ]
+}

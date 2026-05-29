@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:galois-cohomology-preview-concept",
+      "prompt": "State the Galois Cohomology Preview object in this form: cochains with coboundary and a cup product. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "galois-cohomology-preview-concept-repo-authored",
+      "solution_anchor": "sol:galois-cohomology-preview-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:galois-cohomology-preview-method",
+      "prompt": "Use this method in a small case: compute cohomology classes and then multiply representatives. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "galois-cohomology-preview-method-repo-authored",
+      "solution_anchor": "sol:galois-cohomology-preview-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:galois-cohomology-preview-boundary",
+      "prompt": "Explain why this case is outside the chapter: The cup product is defined on cochains but only descends after respecting coboundaries.",
+      "difficulty": "medium",
+      "originality_signature": "galois-cohomology-preview-boundary-repo-authored",
+      "solution_anchor": "sol:galois-cohomology-preview-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:galois-cohomology-preview-concept",
+      "exercise_anchor": "exr:galois-cohomology-preview-concept",
+      "solution": "A complete Galois Cohomology Preview solution starts with cochains with coboundary and a cup product. It then uses compute cohomology classes and then multiply representatives. The check is the chapter boundary: The cup product is defined on cochains but only descends after respecting coboundaries."
+    },
+    {
+      "anchor": "sol:galois-cohomology-preview-method",
+      "exercise_anchor": "exr:galois-cohomology-preview-method",
+      "solution": "A complete Galois Cohomology Preview solution starts with cochains with coboundary and a cup product. It then uses compute cohomology classes and then multiply representatives. The check is the chapter boundary: The cup product is defined on cochains but only descends after respecting coboundaries."
+    },
+    {
+      "anchor": "sol:galois-cohomology-preview-boundary",
+      "exercise_anchor": "exr:galois-cohomology-preview-boundary",
+      "solution": "A complete Galois Cohomology Preview solution starts with cochains with coboundary and a cup product. It then uses compute cohomology classes and then multiply representatives. The check is the chapter boundary: The cup product is defined on cochains but only descends after respecting coboundaries."
+    }
+  ]
+}

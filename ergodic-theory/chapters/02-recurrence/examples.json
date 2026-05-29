@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:recurrence-routing",
+      "problem": "Route a Recurrence task by naming the object and certificate.",
+      "setup": "Object: a positive-measure set A in a finite measure-preserving system. Method: apply Poincare recurrence by summing the disjoint first-return pieces.",
+      "steps": [
+        "Write the chapter object explicitly: a positive-measure set A in a finite measure-preserving system.",
+        "Carry out the chapter method: apply Poincare recurrence by summing the disjoint first-return pieces.",
+        "Compare against the boundary case: On an infinite counting-measure shift, finite-measure recurrence can fail without the finite-measure hypothesis."
+      ],
+      "answer": "For an irrational rotation of the circle, almost every point of an interval A returns to A infinitely often because the system preserves total length.",
+      "check": "On an infinite counting-measure shift, finite-measure recurrence can fail without the finite-measure hypothesis."
+    },
+    {
+      "id": "ex:recurrence-calculation",
+      "problem": "Compute or prove the core Recurrence certificate on a small case.",
+      "setup": "For an irrational rotation of the circle, almost every point of an interval A returns to A infinitely often because the system preserves total length.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses apply Poincare recurrence by summing the disjoint first-return pieces.",
+      "check": "The boundary check is: On an infinite counting-measure shift, finite-measure recurrence can fail without the finite-measure hypothesis."
+    }
+  ]
+}

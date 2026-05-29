@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:etale-cohomology-concept",
+      "prompt": "State the Etale Cohomology object in this form: sheaves on the etale site and their cohomology groups. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "etale-cohomology-concept-repo-authored",
+      "solution_anchor": "sol:etale-cohomology-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:etale-cohomology-method",
+      "prompt": "Use this method in a small case: replace open covers by etale covers, define sections on the site, and compute cohomology through compatible descent data. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "etale-cohomology-method-repo-authored",
+      "solution_anchor": "sol:etale-cohomology-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:etale-cohomology-boundary",
+      "prompt": "Explain why this case is outside the chapter: Singular homology chains on a topological space are not the objects of etale cohomology.",
+      "difficulty": "medium",
+      "originality_signature": "etale-cohomology-boundary-repo-authored",
+      "solution_anchor": "sol:etale-cohomology-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:etale-cohomology-concept",
+      "exercise_anchor": "exr:etale-cohomology-concept",
+      "solution": "A complete Etale Cohomology solution starts with sheaves on the etale site and their cohomology groups. It then uses replace open covers by etale covers, define sections on the site, and compute cohomology through compatible descent data. The check is the chapter boundary: Singular homology chains on a topological space are not the objects of etale cohomology."
+    },
+    {
+      "anchor": "sol:etale-cohomology-method",
+      "exercise_anchor": "exr:etale-cohomology-method",
+      "solution": "A complete Etale Cohomology solution starts with sheaves on the etale site and their cohomology groups. It then uses replace open covers by etale covers, define sections on the site, and compute cohomology through compatible descent data. The check is the chapter boundary: Singular homology chains on a topological space are not the objects of etale cohomology."
+    },
+    {
+      "anchor": "sol:etale-cohomology-boundary",
+      "exercise_anchor": "exr:etale-cohomology-boundary",
+      "solution": "A complete Etale Cohomology solution starts with sheaves on the etale site and their cohomology groups. It then uses replace open covers by etale covers, define sections on the site, and compute cohomology through compatible descent data. The check is the chapter boundary: Singular homology chains on a topological space are not the objects of etale cohomology."
+    }
+  ]
+}

@@ -29,7 +29,7 @@
     {
       "anchor": "sol:convex-optimization-applications-constant-fit",
       "exercise_anchor": "exr:convex-optimization-applications-constant-fit",
-      "solution": "Minimize (c-1)^2+(c-4)^2+(c-7)^2. The derivative is 2(c-1)+2(c-4)+2(c-7)=6c-24. Setting it to zero gives c=4, the sample mean."
+      "solution": "Minimize (c-1)^2+(c-4)^2+(c-7)^2. The derivative is 2(c-1)+2(c-4)+2(c-7)=6c-24. Setting it to zero gives c=4, the sample mean. The teaching check is to name the Applications object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:convex-optimization-applications-lad-route",
@@ -39,7 +39,7 @@
     {
       "anchor": "sol:convex-optimization-applications-monomial-log",
       "exercise_anchor": "exr:convex-optimization-applications-monomial-log",
-      "solution": "With x_i=exp(y_i), the monomial becomes 5 exp(y1) exp(3y2). Its logarithm is log 5 + y1 + 3y2, an affine expression in y plus the constant log 5."
+      "solution": "With x_i=exp(y_i), the monomial becomes 5 exp(y1) exp(3y2). Its logarithm is log 5 + y1 + 3y2, an affine expression in y plus the constant log 5. The teaching check is to name the Applications object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

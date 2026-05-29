@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-matrix-lie-groups",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-01-matrix-lie-groups-qa-2",
+      "term": "Matrix Lie Groups QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-matrix-lie-groups",
-    "thm:lie-theory-matrix-lie-groups"
+    "thm:lie-theory-matrix-lie-groups",
+    "def:lie-theory-01-matrix-lie-groups-qa-2"
   ]
 }

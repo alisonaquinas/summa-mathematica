@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-dynamic-programming",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-04-dynamic-programming-qa-2",
+      "term": "Dynamic Programming QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-dynamic-programming",
-    "thm:reinforcement-learning-dynamic-programming"
+    "thm:reinforcement-learning-dynamic-programming",
+    "def:reinforcement-learning-04-dynamic-programming-qa-2"
   ]
 }

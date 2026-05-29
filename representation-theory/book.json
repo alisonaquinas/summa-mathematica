@@ -1,0 +1,69 @@
+{
+  "slug": "representation-theory",
+  "title": "Representation Theory",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing finite-group representation and character theory gaps.",
+  "prerequisites": [
+    "abstract-algebra",
+    "linear-algebra"
+  ],
+  "sources": [
+    "representation-theory-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-group-representations",
+      "title": "Group Representations",
+      "status": "tested"
+    },
+    {
+      "id": "02-characters",
+      "title": "Characters",
+      "status": "tested"
+    },
+    {
+      "id": "03-orthogonality-relations",
+      "title": "Orthogonality Relations",
+      "status": "tested"
+    },
+    {
+      "id": "04-maschke-and-semisimplicity",
+      "title": "Maschke And Semisimplicity",
+      "status": "tested"
+    },
+    {
+      "id": "05-induced-representations",
+      "title": "Induced Representations",
+      "status": "tested"
+    },
+    {
+      "id": "06-representation-rings",
+      "title": "Representation Rings",
+      "status": "tested"
+    },
+    {
+      "id": "07-semisimple-algebras",
+      "title": "Semisimple Algebras",
+      "status": "tested"
+    },
+    {
+      "id": "08-character-tables",
+      "title": "Character Tables",
+      "status": "tested"
+    },
+    {
+      "id": "09-representation-theory-synthesis",
+      "title": "Representation Theory Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Representation Theory closes the source coverage gap recorded for abstract-algebra."
+}

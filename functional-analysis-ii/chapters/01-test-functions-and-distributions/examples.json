@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:test-functions-and-distributions-routing",
+      "problem": "Route a Test Functions And Distributions task by naming the object and certificate.",
+      "setup": "Object: continuous linear functionals on compactly supported smooth test functions. Method: move derivatives onto test functions with the sign convention.",
+      "steps": [
+        "Write the chapter object explicitly: continuous linear functionals on compactly supported smooth test functions.",
+        "Carry out the chapter method: move derivatives onto test functions with the sign convention.",
+        "Compare against the boundary case: Evaluating a distribution at a point is not generally defined unless the distribution is a function with enough regularity."
+      ],
+      "answer": "The distributional derivative of the Heaviside step is delta_0 because -int H phi' = phi(0).",
+      "check": "Evaluating a distribution at a point is not generally defined unless the distribution is a function with enough regularity."
+    },
+    {
+      "id": "ex:test-functions-and-distributions-calculation",
+      "problem": "Compute or prove the core Test Functions And Distributions certificate on a small case.",
+      "setup": "The distributional derivative of the Heaviside step is delta_0 because -int H phi' = phi(0).",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses move derivatives onto test functions with the sign convention.",
+      "check": "The boundary check is: Evaluating a distribution at a point is not generally defined unless the distribution is a function with enough regularity."
+    }
+  ]
+}

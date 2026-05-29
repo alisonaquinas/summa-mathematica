@@ -4,6 +4,11 @@
     {
       "id": "def:lie-theory-compact-lie-groups",
       "deps": []
+    },
+    {
+      "id": "def:lie-theory-09-compact-lie-groups-qa-2",
+      "term": "Compact Lie Groups QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:lie-theory-compact-lie-groups",
-    "thm:lie-theory-compact-lie-groups"
+    "thm:lie-theory-compact-lie-groups",
+    "def:lie-theory-09-compact-lie-groups-qa-2"
   ]
 }

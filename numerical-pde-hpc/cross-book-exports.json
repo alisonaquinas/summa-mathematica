@@ -1,0 +1,105 @@
+{
+  "book": "numerical-pde-hpc",
+  "exports": [
+    {
+      "anchor": "def:numerical-pde-hpc-finite-difference-pdes",
+      "chapter": "01-finite-difference-pdes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-finite-difference-pdes-test",
+      "chapter": "01-finite-difference-pdes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-pde-hpc-finite-volume-methods",
+      "chapter": "02-finite-volume-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-finite-volume-methods-test",
+      "chapter": "02-finite-volume-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-pde-hpc-finite-element-methods",
+      "chapter": "03-finite-element-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-finite-element-methods-test",
+      "chapter": "03-finite-element-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-pde-hpc-spectral-methods",
+      "chapter": "04-spectral-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-spectral-methods-test",
+      "chapter": "04-spectral-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-pde-hpc-stability-and-cfl",
+      "chapter": "05-stability-and-cfl",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-stability-and-cfl-test",
+      "chapter": "05-stability-and-cfl",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-pde-hpc-sparse-solvers-and-preconditioning",
+      "chapter": "06-sparse-solvers-and-preconditioning",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-sparse-solvers-and-preconditioning-test",
+      "chapter": "06-sparse-solvers-and-preconditioning",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-pde-hpc-multigrid",
+      "chapter": "07-multigrid",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-multigrid-test",
+      "chapter": "07-multigrid",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-pde-hpc-parallel-cost-models",
+      "chapter": "08-parallel-cost-models",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-parallel-cost-models-test",
+      "chapter": "08-parallel-cost-models",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-pde-hpc-moving-meshes",
+      "chapter": "09-moving-meshes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-moving-meshes-test",
+      "chapter": "09-moving-meshes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:numerical-pde-hpc-numerical-pde-hpc-synthesis",
+      "chapter": "10-numerical-pde-hpc-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:numerical-pde-hpc-numerical-pde-hpc-synthesis-test",
+      "chapter": "10-numerical-pde-hpc-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

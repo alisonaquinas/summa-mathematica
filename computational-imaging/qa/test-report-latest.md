@@ -1,6 +1,6 @@
 # Book test report — `computational-imaging`
 
-**Generated:** 2026-05-29T17:22:10+00:00
+**Generated:** 2026-05-29T21:49:36+00:00
 
 ## Gate A (build/render)
 
@@ -53,13 +53,7 @@ LaTeX balance: OK
 
 **Book:** `computational-imaging`
 
-## Warnings
-
-- WARNING: source-computational-imaging-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\computational-imaging-source-notes.txt, skipping
-
 **Result: PASS** — no n-gram matches found.
-
-WARNING: source-computational-imaging-source-notes has no normalized text companion at C:\Users\aaqui\math-student-skills\sources\text\computational-imaging-source-notes.txt, skipping
 ```
 
 ## Gate E (coverage)
@@ -77,11 +71,11 @@ WARNING: source-computational-imaging-source-notes has no normalized text compan
 | computational-imaging-source-notes | yes | yes | n/a |
 
 ## Warnings
-- WARNING: could not resolve family for source 'computational-imaging-source-notes'; skipping load-bearing check
+- WARNING: no source-notes file found for family 'summa-computational-imaging' (expected summa-computational-imaging-source-notes.md); skipping load-bearing check
 
 All checks passed.
 
-WARNING: could not resolve family for source 'computational-imaging-source-notes'; skipping load-bearing check
+WARNING: no source-notes file found for family 'summa-computational-imaging' (expected summa-computational-imaging-source-notes.md); skipping load-bearing check
 ```
 
 ## Summary

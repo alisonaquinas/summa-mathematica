@@ -1,0 +1,26 @@
+{
+  "chapter": "completeness-and-compactness",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-completeness-and-compactness",
+      "term": "Completeness And Compactness working object"
+    },
+    {
+      "id": "def:mathematical-logic-completeness-and-compactness-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-completeness-and-compactness-test",
+      "term": "Completeness And Compactness coverage test",
+      "deps": [
+        "def:mathematical-logic-completeness-and-compactness"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-completeness-and-compactness",
+    "thm:mathematical-logic-completeness-and-compactness-test"
+  ]
+}

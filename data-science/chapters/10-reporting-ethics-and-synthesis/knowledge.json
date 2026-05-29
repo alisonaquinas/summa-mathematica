@@ -1,0 +1,26 @@
+{
+  "chapter": "reporting-ethics-and-synthesis",
+  "definitions": [
+    {
+      "id": "def:data-science-reporting-ethics-and-synthesis",
+      "term": "Reporting Ethics And Synthesis working object"
+    },
+    {
+      "id": "def:data-science-reporting-ethics-and-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-reporting-ethics-and-synthesis-test",
+      "term": "Reporting Ethics And Synthesis coverage test",
+      "deps": [
+        "def:data-science-reporting-ethics-and-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-reporting-ethics-and-synthesis",
+    "thm:data-science-reporting-ethics-and-synthesis-test"
+  ]
+}

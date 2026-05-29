@@ -1,0 +1,95 @@
+{
+  "book": "representation-theory",
+  "exports": [
+    {
+      "anchor": "def:representation-theory-group-representations",
+      "chapter": "01-group-representations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:representation-theory-group-representations-test",
+      "chapter": "01-group-representations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:representation-theory-characters",
+      "chapter": "02-characters",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:representation-theory-characters-test",
+      "chapter": "02-characters",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:representation-theory-orthogonality-relations",
+      "chapter": "03-orthogonality-relations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:representation-theory-orthogonality-relations-test",
+      "chapter": "03-orthogonality-relations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:representation-theory-maschke-and-semisimplicity",
+      "chapter": "04-maschke-and-semisimplicity",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:representation-theory-maschke-and-semisimplicity-test",
+      "chapter": "04-maschke-and-semisimplicity",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:representation-theory-induced-representations",
+      "chapter": "05-induced-representations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:representation-theory-induced-representations-test",
+      "chapter": "05-induced-representations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:representation-theory-representation-rings",
+      "chapter": "06-representation-rings",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:representation-theory-representation-rings-test",
+      "chapter": "06-representation-rings",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:representation-theory-semisimple-algebras",
+      "chapter": "07-semisimple-algebras",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:representation-theory-semisimple-algebras-test",
+      "chapter": "07-semisimple-algebras",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:representation-theory-character-tables",
+      "chapter": "08-character-tables",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:representation-theory-character-tables-test",
+      "chapter": "08-character-tables",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:representation-theory-representation-theory-synthesis",
+      "chapter": "09-representation-theory-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:representation-theory-representation-theory-synthesis-test",
+      "chapter": "09-representation-theory-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

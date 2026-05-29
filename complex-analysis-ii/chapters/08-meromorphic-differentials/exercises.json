@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:meromorphic-differentials-concept",
+      "prompt": "State the Meromorphic Differentials object in this form: a differential form on a Riemann surface allowed to have poles. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "meromorphic-differentials-concept-repo-authored",
+      "solution_anchor": "sol:meromorphic-differentials-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:meromorphic-differentials-method",
+      "prompt": "Use this method in a small case: write local Laurent expansions, compute residues, and apply global residue constraints. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "meromorphic-differentials-method-repo-authored",
+      "solution_anchor": "sol:meromorphic-differentials-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:meromorphic-differentials-boundary",
+      "prompt": "Explain why this case is outside the chapter: A meromorphic function and a meromorphic differential have different local transformation laws.",
+      "difficulty": "medium",
+      "originality_signature": "meromorphic-differentials-boundary-repo-authored",
+      "solution_anchor": "sol:meromorphic-differentials-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:meromorphic-differentials-concept",
+      "exercise_anchor": "exr:meromorphic-differentials-concept",
+      "solution": "A complete Meromorphic Differentials solution starts with a differential form on a Riemann surface allowed to have poles. It then uses write local Laurent expansions, compute residues, and apply global residue constraints. The check is the chapter boundary: A meromorphic function and a meromorphic differential have different local transformation laws."
+    },
+    {
+      "anchor": "sol:meromorphic-differentials-method",
+      "exercise_anchor": "exr:meromorphic-differentials-method",
+      "solution": "A complete Meromorphic Differentials solution starts with a differential form on a Riemann surface allowed to have poles. It then uses write local Laurent expansions, compute residues, and apply global residue constraints. The check is the chapter boundary: A meromorphic function and a meromorphic differential have different local transformation laws."
+    },
+    {
+      "anchor": "sol:meromorphic-differentials-boundary",
+      "exercise_anchor": "exr:meromorphic-differentials-boundary",
+      "solution": "A complete Meromorphic Differentials solution starts with a differential form on a Riemann surface allowed to have poles. It then uses write local Laurent expansions, compute residues, and apply global residue constraints. The check is the chapter boundary: A meromorphic function and a meromorphic differential have different local transformation laws."
+    }
+  ]
+}

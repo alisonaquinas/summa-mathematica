@@ -1,0 +1,26 @@
+{
+  "chapter": "reinforcement-learning-ii-synthesis",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-ii-reinforcement-learning-ii-synthesis",
+      "term": "Reinforcement Learning Ii Synthesis working object"
+    },
+    {
+      "id": "def:reinforcement-learning-ii-reinforcement-learning-ii-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-ii-reinforcement-learning-ii-synthesis-test",
+      "term": "Reinforcement Learning Ii Synthesis coverage test",
+      "deps": [
+        "def:reinforcement-learning-ii-reinforcement-learning-ii-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-ii-reinforcement-learning-ii-synthesis",
+    "thm:reinforcement-learning-ii-reinforcement-learning-ii-synthesis-test"
+  ]
+}

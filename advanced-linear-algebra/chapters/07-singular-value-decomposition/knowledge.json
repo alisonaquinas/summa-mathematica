@@ -1,0 +1,26 @@
+{
+  "chapter": "singular-value-decomposition",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-singular-value-decomposition",
+      "term": "Singular Value Decomposition working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-singular-value-decomposition-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-singular-value-decomposition-test",
+      "term": "Singular Value Decomposition coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-singular-value-decomposition"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-singular-value-decomposition",
+    "thm:advanced-linear-algebra-singular-value-decomposition-test"
+  ]
+}

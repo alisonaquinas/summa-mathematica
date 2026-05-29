@@ -1,0 +1,26 @@
+{
+  "chapter": "rotations-and-su2-so3",
+  "definitions": [
+    {
+      "id": "def:quaternion-math-rotations-and-su2-so3",
+      "term": "Rotations And Su2 So3 working object"
+    },
+    {
+      "id": "def:quaternion-math-rotations-and-su2-so3-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:quaternion-math-rotations-and-su2-so3-test",
+      "term": "Rotations And Su2 So3 coverage test",
+      "deps": [
+        "def:quaternion-math-rotations-and-su2-so3"
+      ]
+    }
+  ],
+  "exports": [
+    "def:quaternion-math-rotations-and-su2-so3",
+    "thm:quaternion-math-rotations-and-su2-so3-test"
+  ]
+}

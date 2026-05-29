@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-optimization-transfer",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-08-optimization-transfer-qa-2",
+      "term": "Optimization Transfer QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-optimization-transfer",
-    "thm:computational-imaging-optimization-transfer"
+    "thm:computational-imaging-optimization-transfer",
+    "def:computational-imaging-08-optimization-transfer-qa-2"
   ]
 }

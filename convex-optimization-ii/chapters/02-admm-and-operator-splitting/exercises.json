@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:admm-and-operator-splitting-concept",
+      "prompt": "State the Admm And Operator Splitting object in this form: operators or convex functions split into pieces with resolvents or proximal maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "admm-and-operator-splitting-concept-repo-authored",
+      "solution_anchor": "sol:admm-and-operator-splitting-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:admm-and-operator-splitting-method",
+      "prompt": "Use this method in a small case: derive the proximal updates and monitor primal and dual residuals. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "admm-and-operator-splitting-method-repo-authored",
+      "solution_anchor": "sol:admm-and-operator-splitting-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:admm-and-operator-splitting-boundary",
+      "prompt": "Explain why this case is outside the chapter: Alternating minimization without an augmented Lagrangian is not automatically ADMM.",
+      "difficulty": "medium",
+      "originality_signature": "admm-and-operator-splitting-boundary-repo-authored",
+      "solution_anchor": "sol:admm-and-operator-splitting-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:admm-and-operator-splitting-concept",
+      "exercise_anchor": "exr:admm-and-operator-splitting-concept",
+      "solution": "A complete Admm And Operator Splitting solution starts with operators or convex functions split into pieces with resolvents or proximal maps. It then uses derive the proximal updates and monitor primal and dual residuals. The check is the chapter boundary: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    },
+    {
+      "anchor": "sol:admm-and-operator-splitting-method",
+      "exercise_anchor": "exr:admm-and-operator-splitting-method",
+      "solution": "A complete Admm And Operator Splitting solution starts with operators or convex functions split into pieces with resolvents or proximal maps. It then uses derive the proximal updates and monitor primal and dual residuals. The check is the chapter boundary: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    },
+    {
+      "anchor": "sol:admm-and-operator-splitting-boundary",
+      "exercise_anchor": "exr:admm-and-operator-splitting-boundary",
+      "solution": "A complete Admm And Operator Splitting solution starts with operators or convex functions split into pieces with resolvents or proximal maps. It then uses derive the proximal updates and monitor primal and dual residuals. The check is the chapter boundary: Alternating minimization without an augmented Lagrangian is not automatically ADMM."
+    }
+  ]
+}

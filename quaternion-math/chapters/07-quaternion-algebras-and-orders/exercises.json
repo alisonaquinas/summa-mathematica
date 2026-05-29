@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:quaternion-algebras-and-orders-concept",
+      "prompt": "State the Quaternion Algebras And Orders object in this form: quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "quaternion-algebras-and-orders-concept-repo-authored",
+      "solution_anchor": "sol:quaternion-algebras-and-orders-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quaternion-algebras-and-orders-method",
+      "prompt": "Use this method in a small case: compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "quaternion-algebras-and-orders-method-repo-authored",
+      "solution_anchor": "sol:quaternion-algebras-and-orders-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quaternion-algebras-and-orders-boundary",
+      "prompt": "Explain why this case is outside the chapter: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction.",
+      "difficulty": "medium",
+      "originality_signature": "quaternion-algebras-and-orders-boundary-repo-authored",
+      "solution_anchor": "sol:quaternion-algebras-and-orders-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:quaternion-algebras-and-orders-concept",
+      "exercise_anchor": "exr:quaternion-algebras-and-orders-concept",
+      "solution": "A complete Quaternion Algebras And Orders solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:quaternion-algebras-and-orders-method",
+      "exercise_anchor": "exr:quaternion-algebras-and-orders-method",
+      "solution": "A complete Quaternion Algebras And Orders solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "anchor": "sol:quaternion-algebras-and-orders-boundary",
+      "exercise_anchor": "exr:quaternion-algebras-and-orders-boundary",
+      "solution": "A complete Quaternion Algebras And Orders solution starts with quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. It then uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication. The check is the chapter boundary: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    }
+  ]
+}

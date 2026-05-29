@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:self-adjoint-extensions-concept",
+      "prompt": "State the Self Adjoint Extensions object in this form: operators with dense domains and graph norms. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "self-adjoint-extensions-concept-repo-authored",
+      "solution_anchor": "sol:self-adjoint-extensions-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:self-adjoint-extensions-method",
+      "prompt": "Use this method in a small case: track the domain, adjoint domain, and resolvent or generator condition. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "self-adjoint-extensions-method-repo-authored",
+      "solution_anchor": "sol:self-adjoint-extensions-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:self-adjoint-extensions-boundary",
+      "prompt": "Explain why this case is outside the chapter: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue.",
+      "difficulty": "medium",
+      "originality_signature": "self-adjoint-extensions-boundary-repo-authored",
+      "solution_anchor": "sol:self-adjoint-extensions-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:self-adjoint-extensions-concept",
+      "exercise_anchor": "exr:self-adjoint-extensions-concept",
+      "solution": "A complete Self Adjoint Extensions solution starts with operators with dense domains and graph norms. It then uses track the domain, adjoint domain, and resolvent or generator condition. The check is the chapter boundary: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue."
+    },
+    {
+      "anchor": "sol:self-adjoint-extensions-method",
+      "exercise_anchor": "exr:self-adjoint-extensions-method",
+      "solution": "A complete Self Adjoint Extensions solution starts with operators with dense domains and graph norms. It then uses track the domain, adjoint domain, and resolvent or generator condition. The check is the chapter boundary: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue."
+    },
+    {
+      "anchor": "sol:self-adjoint-extensions-boundary",
+      "exercise_anchor": "exr:self-adjoint-extensions-boundary",
+      "solution": "A complete Self Adjoint Extensions solution starts with operators with dense domains and graph norms. It then uses track the domain, adjoint domain, and resolvent or generator condition. The check is the chapter boundary: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue."
+    }
+  ]
+}

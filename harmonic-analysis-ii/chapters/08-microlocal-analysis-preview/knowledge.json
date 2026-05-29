@@ -1,0 +1,26 @@
+{
+  "chapter": "microlocal-analysis-preview",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-microlocal-analysis-preview",
+      "term": "Microlocal Analysis Preview working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-microlocal-analysis-preview-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-microlocal-analysis-preview-test",
+      "term": "Microlocal Analysis Preview coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-microlocal-analysis-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-microlocal-analysis-preview",
+    "thm:harmonic-analysis-ii-microlocal-analysis-preview-test"
+  ]
+}

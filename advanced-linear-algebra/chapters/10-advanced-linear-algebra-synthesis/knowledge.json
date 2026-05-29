@@ -1,0 +1,26 @@
+{
+  "chapter": "advanced-linear-algebra-synthesis",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-advanced-linear-algebra-synthesis",
+      "term": "Advanced Linear Algebra Synthesis working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-advanced-linear-algebra-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-advanced-linear-algebra-synthesis-test",
+      "term": "Advanced Linear Algebra Synthesis coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-advanced-linear-algebra-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-advanced-linear-algebra-synthesis",
+    "thm:advanced-linear-algebra-advanced-linear-algebra-synthesis-test"
+  ]
+}

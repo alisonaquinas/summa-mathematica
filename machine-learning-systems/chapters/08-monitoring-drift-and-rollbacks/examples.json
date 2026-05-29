@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:monitoring-drift-and-rollbacks-routing",
+      "problem": "Route a Monitoring Drift And Rollbacks task by naming the object and certificate.",
+      "setup": "Object: live prediction telemetry, baseline distributions, service metrics, and alert thresholds. Method: compare live feature and prediction distributions to training baselines and tie alerts to rollback or retraining decisions.",
+      "steps": [
+        "Write the chapter object explicitly: live prediction telemetry, baseline distributions, service metrics, and alert thresholds.",
+        "Carry out the chapter method: compare live feature and prediction distributions to training baselines and tie alerts to rollback or retraining decisions.",
+        "Compare against the boundary case: A passing health check for the API does not show the model distribution is stable."
+      ],
+      "answer": "A population-stability index or KL scan can flag that an income feature shifted before accuracy labels arrive.",
+      "check": "A passing health check for the API does not show the model distribution is stable."
+    },
+    {
+      "id": "ex:monitoring-drift-and-rollbacks-calculation",
+      "problem": "Compute or prove the core Monitoring Drift And Rollbacks certificate on a small case.",
+      "setup": "A population-stability index or KL scan can flag that an income feature shifted before accuracy labels arrive.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compare live feature and prediction distributions to training baselines and tie alerts to rollback or retraining decisions.",
+      "check": "The boundary check is: A passing health check for the API does not show the model distribution is stable."
+    }
+  ]
+}

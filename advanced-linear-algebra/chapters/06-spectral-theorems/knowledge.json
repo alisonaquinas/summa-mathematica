@@ -1,0 +1,26 @@
+{
+  "chapter": "spectral-theorems",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-spectral-theorems",
+      "term": "Spectral Theorems working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-spectral-theorems-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-spectral-theorems-test",
+      "term": "Spectral Theorems coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-spectral-theorems"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-spectral-theorems",
+    "thm:advanced-linear-algebra-spectral-theorems-test"
+  ]
+}

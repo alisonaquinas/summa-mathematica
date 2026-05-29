@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:data-import-and-tidy-data-concept",
+      "prompt": "State the Data Import And Tidy Data object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "data-import-and-tidy-data-concept-repo-authored",
+      "solution_anchor": "sol:data-import-and-tidy-data-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:data-import-and-tidy-data-method",
+      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "data-import-and-tidy-data-method-repo-authored",
+      "solution_anchor": "sol:data-import-and-tidy-data-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:data-import-and-tidy-data-boundary",
+      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "difficulty": "medium",
+      "originality_signature": "data-import-and-tidy-data-boundary-repo-authored",
+      "solution_anchor": "sol:data-import-and-tidy-data-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:data-import-and-tidy-data-concept",
+      "exercise_anchor": "exr:data-import-and-tidy-data-concept",
+      "solution": "A complete Data Import And Tidy Data solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:data-import-and-tidy-data-method",
+      "exercise_anchor": "exr:data-import-and-tidy-data-method",
+      "solution": "A complete Data Import And Tidy Data solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:data-import-and-tidy-data-boundary",
+      "exercise_anchor": "exr:data-import-and-tidy-data-boundary",
+      "solution": "A complete Data Import And Tidy Data solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    }
+  ]
+}

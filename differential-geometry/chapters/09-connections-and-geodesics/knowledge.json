@@ -9,6 +9,11 @@
         "parallel transport"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-09-connections-and-geodesics-qa-2",
+      "term": "Connections And Geodesics QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-connections-and-geodesics",
-    "thm:differential-geometry-connections-and-geodesics"
+    "thm:differential-geometry-connections-and-geodesics",
+    "def:differential-geometry-09-connections-and-geodesics-qa-2"
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:axioms-and-classes-concept",
+      "prompt": "State the Axioms And Classes object in this form: sets, classes, ordinals, cardinals, and axiom schemes. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "axioms-and-classes-concept-repo-authored",
+      "solution_anchor": "sol:axioms-and-classes-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:axioms-and-classes-method",
+      "prompt": "Use this method in a small case: state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "axioms-and-classes-method-repo-authored",
+      "solution_anchor": "sol:axioms-and-classes-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:axioms-and-classes-boundary",
+      "prompt": "Explain why this case is outside the chapter: Ordinary induction on natural numbers does not prove a statement for every ordinal.",
+      "difficulty": "medium",
+      "originality_signature": "axioms-and-classes-boundary-repo-authored",
+      "solution_anchor": "sol:axioms-and-classes-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:axioms-and-classes-concept",
+      "exercise_anchor": "exr:axioms-and-classes-concept",
+      "solution": "A complete Axioms And Classes solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    },
+    {
+      "anchor": "sol:axioms-and-classes-method",
+      "exercise_anchor": "exr:axioms-and-classes-method",
+      "solution": "A complete Axioms And Classes solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    },
+    {
+      "anchor": "sol:axioms-and-classes-boundary",
+      "exercise_anchor": "exr:axioms-and-classes-boundary",
+      "solution": "A complete Axioms And Classes solution starts with sets, classes, ordinals, cardinals, and axiom schemes. It then uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim. The check is the chapter boundary: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    }
+  ]
+}

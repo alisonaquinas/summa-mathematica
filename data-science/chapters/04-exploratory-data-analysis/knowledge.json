@@ -1,0 +1,26 @@
+{
+  "chapter": "exploratory-data-analysis",
+  "definitions": [
+    {
+      "id": "def:data-science-exploratory-data-analysis",
+      "term": "Exploratory Data Analysis working object"
+    },
+    {
+      "id": "def:data-science-exploratory-data-analysis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-exploratory-data-analysis-test",
+      "term": "Exploratory Data Analysis coverage test",
+      "deps": [
+        "def:data-science-exploratory-data-analysis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-exploratory-data-analysis",
+    "thm:data-science-exploratory-data-analysis-test"
+  ]
+}

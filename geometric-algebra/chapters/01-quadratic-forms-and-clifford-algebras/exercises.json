@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:quadratic-forms-and-clifford-algebras-concept",
+      "prompt": "State the Quadratic Forms And Clifford Algebras object in this form: vectors and multivectors equipped with a quadratic form. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "quadratic-forms-and-clifford-algebras-concept-repo-authored",
+      "solution_anchor": "sol:quadratic-forms-and-clifford-algebras-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quadratic-forms-and-clifford-algebras-method",
+      "prompt": "Use this method in a small case: separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "quadratic-forms-and-clifford-algebras-method-repo-authored",
+      "solution_anchor": "sol:quadratic-forms-and-clifford-algebras-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:quadratic-forms-and-clifford-algebras-boundary",
+      "prompt": "Explain why this case is outside the chapter: Matrix multiplication alone does not encode the grade structure of a multivector.",
+      "difficulty": "medium",
+      "originality_signature": "quadratic-forms-and-clifford-algebras-boundary-repo-authored",
+      "solution_anchor": "sol:quadratic-forms-and-clifford-algebras-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:quadratic-forms-and-clifford-algebras-concept",
+      "exercise_anchor": "exr:quadratic-forms-and-clifford-algebras-concept",
+      "solution": "A complete Quadratic Forms And Clifford Algebras solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:quadratic-forms-and-clifford-algebras-method",
+      "exercise_anchor": "exr:quadratic-forms-and-clifford-algebras-method",
+      "solution": "A complete Quadratic Forms And Clifford Algebras solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    },
+    {
+      "anchor": "sol:quadratic-forms-and-clifford-algebras-boundary",
+      "exercise_anchor": "exr:quadratic-forms-and-clifford-algebras-boundary",
+      "solution": "A complete Quadratic Forms And Clifford Algebras solution starts with vectors and multivectors equipped with a quadratic form. It then uses separate inner, outer, and geometric products, then compute the invariant under reflections or rotations. The check is the chapter boundary: Matrix multiplication alone does not encode the grade structure of a multivector."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sdes-and-fokker-planck-concept",
+      "prompt": "State the Sdes And Fokker Planck object in this form: the density evolution associated with an SDE. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "sdes-and-fokker-planck-concept-repo-authored",
+      "solution_anchor": "sol:sdes-and-fokker-planck-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sdes-and-fokker-planck-method",
+      "prompt": "Use this method in a small case: convert drift and diffusion into the forward Kolmogorov equation. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sdes-and-fokker-planck-method-repo-authored",
+      "solution_anchor": "sol:sdes-and-fokker-planck-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sdes-and-fokker-planck-boundary",
+      "prompt": "Explain why this case is outside the chapter: The backward equation acts on test functions, not the density.",
+      "difficulty": "medium",
+      "originality_signature": "sdes-and-fokker-planck-boundary-repo-authored",
+      "solution_anchor": "sol:sdes-and-fokker-planck-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sdes-and-fokker-planck-concept",
+      "exercise_anchor": "exr:sdes-and-fokker-planck-concept",
+      "solution": "A complete Sdes And Fokker Planck solution starts with the density evolution associated with an SDE. It then uses convert drift and diffusion into the forward Kolmogorov equation. The check is the chapter boundary: The backward equation acts on test functions, not the density."
+    },
+    {
+      "anchor": "sol:sdes-and-fokker-planck-method",
+      "exercise_anchor": "exr:sdes-and-fokker-planck-method",
+      "solution": "A complete Sdes And Fokker Planck solution starts with the density evolution associated with an SDE. It then uses convert drift and diffusion into the forward Kolmogorov equation. The check is the chapter boundary: The backward equation acts on test functions, not the density."
+    },
+    {
+      "anchor": "sol:sdes-and-fokker-planck-boundary",
+      "exercise_anchor": "exr:sdes-and-fokker-planck-boundary",
+      "solution": "A complete Sdes And Fokker Planck solution starts with the density evolution associated with an SDE. It then uses convert drift and diffusion into the forward Kolmogorov equation. The check is the chapter boundary: The backward equation acts on test functions, not the density."
+    }
+  ]
+}

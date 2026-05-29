@@ -2,57 +2,57 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:07-fir-and-iir-filter-design:1",
+      "anchor": "exr:07-fir-and-iir-filter-design-1",
       "difficulty": "routine",
       "prompt": "Show `h=[1/4,1/2,1/4]` has linear phase.",
       "originality_signature": "07-fir-and-iir-filter-design-routine-clean-room-signal-processing",
-      "solution_anchor": "sol:07-fir-and-iir-filter-design:1"
+      "solution_anchor": "sol:07-fir-and-iir-filter-design-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:07-fir-and-iir-filter-design:2",
+      "anchor": "exr:07-fir-and-iir-filter-design-2",
       "difficulty": "medium",
       "prompt": "Name one reason to prefer IIR.",
       "originality_signature": "07-fir-and-iir-filter-design-conceptual-clean-room-signal-processing",
-      "solution_anchor": "sol:07-fir-and-iir-filter-design:2"
+      "solution_anchor": "sol:07-fir-and-iir-filter-design-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:07-fir-and-iir-filter-design:3",
+      "anchor": "exr:07-fir-and-iir-filter-design-3",
       "difficulty": "medium",
       "prompt": "Find response of `[1/2,1/2]`.",
       "originality_signature": "07-fir-and-iir-filter-design-derivation-clean-room-signal-processing",
-      "solution_anchor": "sol:07-fir-and-iir-filter-design:3"
+      "solution_anchor": "sol:07-fir-and-iir-filter-design-3"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:07-fir-and-iir-filter-design:4",
+      "anchor": "exr:07-fir-and-iir-filter-design-4",
       "difficulty": "challenge",
       "prompt": "Diagnose: FIR filters are always better because stable.",
       "originality_signature": "07-fir-and-iir-filter-design-error-diagnosis-clean-room-signal-processing",
-      "solution_anchor": "sol:07-fir-and-iir-filter-design:4"
+      "solution_anchor": "sol:07-fir-and-iir-filter-design-4"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:07-fir-and-iir-filter-design:1",
-      "exercise_anchor": "exr:07-fir-and-iir-filter-design:1",
-      "solution": "It is real and symmetric, so delay is one sample."
+      "anchor": "sol:07-fir-and-iir-filter-design-1",
+      "exercise_anchor": "exr:07-fir-and-iir-filter-design-1",
+      "solution": "It is real and symmetric, so delay is one sample. The teaching check is to name the FIR And IIR Filter Design object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:07-fir-and-iir-filter-design:2",
-      "exercise_anchor": "exr:07-fir-and-iir-filter-design:2",
-      "solution": "A sharp magnitude transition may need much lower order."
+      "anchor": "sol:07-fir-and-iir-filter-design-2",
+      "exercise_anchor": "exr:07-fir-and-iir-filter-design-2",
+      "solution": "A sharp magnitude transition may need much lower order. The teaching check is to name the FIR And IIR Filter Design object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:07-fir-and-iir-filter-design:3",
-      "exercise_anchor": "exr:07-fir-and-iir-filter-design:3",
-      "solution": "`H=(1/2)(1+e^{-jomega})=e^{-jomega/2}cos(omega/2)`."
+      "anchor": "sol:07-fir-and-iir-filter-design-3",
+      "exercise_anchor": "exr:07-fir-and-iir-filter-design-3",
+      "solution": "`H=(1/2)(1+e^{-jomega})=e^{-jomega/2}cos(omega/2)`. The teaching check is to name the FIR And IIR Filter Design object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:07-fir-and-iir-filter-design:4",
-      "exercise_anchor": "exr:07-fir-and-iir-filter-design:4",
-      "solution": "False. Delay, order, transition width, and cost can favor IIR."
+      "anchor": "sol:07-fir-and-iir-filter-design-4",
+      "exercise_anchor": "exr:07-fir-and-iir-filter-design-4",
+      "solution": "False. Delay, order, transition width, and cost can favor IIR. The teaching check is to name the FIR And IIR Filter Design object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:synthetic-aperture-processing-concept",
+      "prompt": "State the Synthetic Aperture Processing object in this form: sensor positions, steering vectors, delays, and aperture geometry. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "synthetic-aperture-processing-concept-repo-authored",
+      "solution_anchor": "sol:synthetic-aperture-processing-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:synthetic-aperture-processing-method",
+      "prompt": "Use this method in a small case: form the array manifold and choose weights that pass a look direction while suppressing interference. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "synthetic-aperture-processing-method-repo-authored",
+      "solution_anchor": "sol:synthetic-aperture-processing-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:synthetic-aperture-processing-boundary",
+      "prompt": "Explain why this case is outside the chapter: Averaging sensors without phase alignment can cancel the desired signal.",
+      "difficulty": "medium",
+      "originality_signature": "synthetic-aperture-processing-boundary-repo-authored",
+      "solution_anchor": "sol:synthetic-aperture-processing-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:synthetic-aperture-processing-concept",
+      "exercise_anchor": "exr:synthetic-aperture-processing-concept",
+      "solution": "A complete Synthetic Aperture Processing solution starts with sensor positions, steering vectors, delays, and aperture geometry. It then uses form the array manifold and choose weights that pass a look direction while suppressing interference. The check is the chapter boundary: Averaging sensors without phase alignment can cancel the desired signal."
+    },
+    {
+      "anchor": "sol:synthetic-aperture-processing-method",
+      "exercise_anchor": "exr:synthetic-aperture-processing-method",
+      "solution": "A complete Synthetic Aperture Processing solution starts with sensor positions, steering vectors, delays, and aperture geometry. It then uses form the array manifold and choose weights that pass a look direction while suppressing interference. The check is the chapter boundary: Averaging sensors without phase alignment can cancel the desired signal."
+    },
+    {
+      "anchor": "sol:synthetic-aperture-processing-boundary",
+      "exercise_anchor": "exr:synthetic-aperture-processing-boundary",
+      "solution": "A complete Synthetic Aperture Processing solution starts with sensor positions, steering vectors, delays, and aperture geometry. It then uses form the array manifold and choose weights that pass a look direction while suppressing interference. The check is the chapter boundary: Averaging sensors without phase alignment can cancel the desired signal."
+    }
+  ]
+}

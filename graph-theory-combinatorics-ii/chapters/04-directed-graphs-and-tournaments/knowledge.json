@@ -1,0 +1,26 @@
+{
+  "chapter": "directed-graphs-and-tournaments",
+  "definitions": [
+    {
+      "id": "def:graph-theory-combinatorics-ii-directed-graphs-and-tournaments",
+      "term": "Directed Graphs And Tournaments working object"
+    },
+    {
+      "id": "def:graph-theory-combinatorics-ii-directed-graphs-and-tournaments-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:graph-theory-combinatorics-ii-directed-graphs-and-tournaments-test",
+      "term": "Directed Graphs And Tournaments coverage test",
+      "deps": [
+        "def:graph-theory-combinatorics-ii-directed-graphs-and-tournaments"
+      ]
+    }
+  ],
+  "exports": [
+    "def:graph-theory-combinatorics-ii-directed-graphs-and-tournaments",
+    "thm:graph-theory-combinatorics-ii-directed-graphs-and-tournaments-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "scattering-and-probabilistic-fourier-methods",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods",
+      "term": "Scattering And Probabilistic Fourier Methods working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods-test",
+      "term": "Scattering And Probabilistic Fourier Methods coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods",
+    "thm:harmonic-analysis-ii-scattering-and-probabilistic-fourier-methods-test"
+  ]
+}

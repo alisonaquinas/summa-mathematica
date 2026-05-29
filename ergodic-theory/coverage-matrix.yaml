@@ -1,0 +1,126 @@
+sources:
+- key: ergodic-theory-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-measure-preserving-systems
+  source: ergodic-theory-repo-derived
+  source_note: Measure Preserving Systems closes part of the ergodic-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-measure-preserving-systems#def:ergodic-theory-measure-preserving-systems
+  - 01-measure-preserving-systems#thm:ergodic-theory-measure-preserving-systems-test
+- id: topic-recurrence
+  source: ergodic-theory-repo-derived
+  source_note: Recurrence closes part of the ergodic-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-recurrence#def:ergodic-theory-recurrence
+  - 02-recurrence#thm:ergodic-theory-recurrence-test
+- id: topic-birkhoff-ergodic-theorem
+  source: ergodic-theory-repo-derived
+  source_note: Birkhoff Ergodic Theorem closes part of the ergodic-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-birkhoff-ergodic-theorem#def:ergodic-theory-birkhoff-ergodic-theorem
+  - 03-birkhoff-ergodic-theorem#thm:ergodic-theory-birkhoff-ergodic-theorem-test
+- id: topic-mean-ergodic-theorem
+  source: ergodic-theory-repo-derived
+  source_note: Mean Ergodic Theorem closes part of the ergodic-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-mean-ergodic-theorem#def:ergodic-theory-mean-ergodic-theorem
+  - 04-mean-ergodic-theorem#thm:ergodic-theory-mean-ergodic-theorem-test
+- id: topic-entropy-and-generators
+  source: ergodic-theory-repo-derived
+  source_note: Entropy And Generators closes part of the ergodic-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-entropy-and-generators#def:ergodic-theory-entropy-and-generators
+  - 05-entropy-and-generators#thm:ergodic-theory-entropy-and-generators-test
+- id: topic-symbolic-dynamics
+  source: ergodic-theory-repo-derived
+  source_note: Symbolic Dynamics closes part of the ergodic-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-symbolic-dynamics#def:ergodic-theory-symbolic-dynamics
+  - 06-symbolic-dynamics#thm:ergodic-theory-symbolic-dynamics-test
+- id: topic-koopman-operators
+  source: ergodic-theory-repo-derived
+  source_note: Koopman Operators closes part of the ergodic-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-koopman-operators#def:ergodic-theory-koopman-operators
+  - 07-koopman-operators#thm:ergodic-theory-koopman-operators-test
+- id: topic-mixing-and-spectral-methods
+  source: ergodic-theory-repo-derived
+  source_note: Mixing And Spectral Methods closes part of the ergodic-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-mixing-and-spectral-methods#def:ergodic-theory-mixing-and-spectral-methods
+  - 08-mixing-and-spectral-methods#thm:ergodic-theory-mixing-and-spectral-methods-test
+- id: topic-homogeneous-dynamics-preview
+  source: ergodic-theory-repo-derived
+  source_note: Homogeneous Dynamics Preview closes part of the ergodic-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-homogeneous-dynamics-preview#def:ergodic-theory-homogeneous-dynamics-preview
+  - 09-homogeneous-dynamics-preview#thm:ergodic-theory-homogeneous-dynamics-preview-test
+- id: topic-smooth-ergodic-theory
+  source: ergodic-theory-repo-derived
+  source_note: Smooth Ergodic Theory closes part of the ergodic-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-smooth-ergodic-theory#def:ergodic-theory-smooth-ergodic-theory
+  - 10-smooth-ergodic-theory#thm:ergodic-theory-smooth-ergodic-theory-test
+- id: topic-amenable-group-actions
+  source: ergodic-theory-repo-derived
+  source_note: Amenable Group Actions closes part of the ergodic-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-amenable-group-actions#def:ergodic-theory-amenable-group-actions
+  - 11-amenable-group-actions#thm:ergodic-theory-amenable-group-actions-test
+- id: topic-infinite-measure-ergodic-theory
+  source: ergodic-theory-repo-derived
+  source_note: Infinite Measure Ergodic Theory closes part of the ergodic-theory source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 12-infinite-measure-ergodic-theory#def:ergodic-theory-infinite-measure-ergodic-theory
+  - 12-infinite-measure-ergodic-theory#thm:ergodic-theory-infinite-measure-ergodic-theory-test
+- id: topic-ergodic-theory-synthesis
+  source: ergodic-theory-repo-derived
+  source_note: Ergodic Theory Synthesis closes part of the ergodic-theory source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 13-ergodic-theory-synthesis#def:ergodic-theory-ergodic-theory-synthesis
+  - 13-ergodic-theory-synthesis#thm:ergodic-theory-ergodic-theory-synthesis-test

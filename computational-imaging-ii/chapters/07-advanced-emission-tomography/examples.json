@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:advanced-emission-tomography-routing",
+      "problem": "Route a Advanced Emission Tomography task by naming the object and certificate.",
+      "setup": "Object: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
+      "steps": [
+        "Write the chapter object explicitly: an imaging forward operator, acquisition hardware, noise, and reconstruction target.",
+        "Carry out the chapter method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
+        "Compare against the boundary case: A high PSNR image can still fail a lesion-detection task."
+      ],
+      "answer": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
+      "check": "A high PSNR image can still fail a lesion-detection task."
+    },
+    {
+      "id": "ex:advanced-emission-tomography-calculation",
+      "problem": "Compute or prove the core Advanced Emission Tomography certificate on a small case.",
+      "setup": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
+      "check": "The boundary check is: A high PSNR image can still fail a lesion-detection task."
+    }
+  ]
+}

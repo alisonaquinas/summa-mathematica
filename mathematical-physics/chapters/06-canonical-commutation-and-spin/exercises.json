@@ -29,17 +29,17 @@
     {
       "anchor": "sol:mathematical-physics-canonical-commutation-and-spin-model-data",
       "exercise_anchor": "exr:mathematical-physics-canonical-commutation-and-spin-model-data",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat. The teaching check is to name the Canonical Commutation And Spin object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:mathematical-physics-canonical-commutation-and-spin-derivation",
       "exercise_anchor": "exr:mathematical-physics-canonical-commutation-and-spin-derivation",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat. The teaching check is to name the Canonical Commutation And Spin object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:mathematical-physics-canonical-commutation-and-spin-routing",
       "exercise_anchor": "exr:mathematical-physics-canonical-commutation-and-spin-routing",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat. The teaching check is to name the Canonical Commutation And Spin object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

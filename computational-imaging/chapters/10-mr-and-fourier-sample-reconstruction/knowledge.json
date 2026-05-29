@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-mr-and-fourier-sample-reconstruction",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-10-mr-and-fourier-sample-reconstruction-qa-2",
+      "term": "MR And Fourier Sample Reconstruction QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-mr-and-fourier-sample-reconstruction",
-    "thm:computational-imaging-mr-and-fourier-sample-reconstruction"
+    "thm:computational-imaging-mr-and-fourier-sample-reconstruction",
+    "def:computational-imaging-10-mr-and-fourier-sample-reconstruction-qa-2"
   ]
 }

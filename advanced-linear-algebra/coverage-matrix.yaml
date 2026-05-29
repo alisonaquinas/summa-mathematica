@@ -1,0 +1,104 @@
+sources:
+- key: advanced-linear-algebra-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-canonical-forms
+  source: advanced-linear-algebra-repo-derived
+  source_note: Canonical Forms closes part of the advanced-linear-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-canonical-forms#def:advanced-linear-algebra-canonical-forms
+  - 01-canonical-forms#thm:advanced-linear-algebra-canonical-forms-test
+- id: topic-minimal-and-characteristic-polynomials
+  source: advanced-linear-algebra-repo-derived
+  source_note: Minimal And Characteristic Polynomials closes part of the advanced-linear-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-minimal-and-characteristic-polynomials#def:advanced-linear-algebra-minimal-and-characteristic-polynomials
+  - 02-minimal-and-characteristic-polynomials#thm:advanced-linear-algebra-minimal-and-characteristic-polynomials-test
+- id: topic-jordan-and-rational-forms
+  source: advanced-linear-algebra-repo-derived
+  source_note: Jordan And Rational Forms closes part of the advanced-linear-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-jordan-and-rational-forms#def:advanced-linear-algebra-jordan-and-rational-forms
+  - 03-jordan-and-rational-forms#thm:advanced-linear-algebra-jordan-and-rational-forms-test
+- id: topic-bilinear-and-quadratic-forms
+  source: advanced-linear-algebra-repo-derived
+  source_note: Bilinear And Quadratic Forms closes part of the advanced-linear-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-bilinear-and-quadratic-forms#def:advanced-linear-algebra-bilinear-and-quadratic-forms
+  - 04-bilinear-and-quadratic-forms#thm:advanced-linear-algebra-bilinear-and-quadratic-forms-test
+- id: topic-inner-product-operators
+  source: advanced-linear-algebra-repo-derived
+  source_note: Inner Product Operators closes part of the advanced-linear-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-inner-product-operators#def:advanced-linear-algebra-inner-product-operators
+  - 05-inner-product-operators#thm:advanced-linear-algebra-inner-product-operators-test
+- id: topic-spectral-theorems
+  source: advanced-linear-algebra-repo-derived
+  source_note: Spectral Theorems closes part of the advanced-linear-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-spectral-theorems#def:advanced-linear-algebra-spectral-theorems
+  - 06-spectral-theorems#thm:advanced-linear-algebra-spectral-theorems-test
+- id: topic-singular-value-decomposition
+  source: advanced-linear-algebra-repo-derived
+  source_note: Singular Value Decomposition closes part of the advanced-linear-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-singular-value-decomposition#def:advanced-linear-algebra-singular-value-decomposition
+  - 07-singular-value-decomposition#thm:advanced-linear-algebra-singular-value-decomposition-test
+- id: topic-matrix-decompositions
+  source: advanced-linear-algebra-repo-derived
+  source_note: Matrix Decompositions closes part of the advanced-linear-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-matrix-decompositions#def:advanced-linear-algebra-matrix-decompositions
+  - 08-matrix-decompositions#thm:advanced-linear-algebra-matrix-decompositions-test
+- id: topic-operator-norms-and-perturbation
+  source: advanced-linear-algebra-repo-derived
+  source_note: Operator Norms And Perturbation closes part of the advanced-linear-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-operator-norms-and-perturbation#def:advanced-linear-algebra-operator-norms-and-perturbation
+  - 09-operator-norms-and-perturbation#thm:advanced-linear-algebra-operator-norms-and-perturbation-test
+- id: topic-advanced-linear-algebra-synthesis
+  source: advanced-linear-algebra-repo-derived
+  source_note: Advanced Linear Algebra Synthesis closes part of the advanced-linear-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-advanced-linear-algebra-synthesis#def:advanced-linear-algebra-advanced-linear-algebra-synthesis
+  - 10-advanced-linear-algebra-synthesis#thm:advanced-linear-algebra-advanced-linear-algebra-synthesis-test

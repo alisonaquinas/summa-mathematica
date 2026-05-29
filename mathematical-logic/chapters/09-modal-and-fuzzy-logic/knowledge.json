@@ -1,0 +1,26 @@
+{
+  "chapter": "modal-and-fuzzy-logic",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-modal-and-fuzzy-logic",
+      "term": "Modal And Fuzzy Logic working object"
+    },
+    {
+      "id": "def:mathematical-logic-modal-and-fuzzy-logic-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-modal-and-fuzzy-logic-test",
+      "term": "Modal And Fuzzy Logic coverage test",
+      "deps": [
+        "def:mathematical-logic-modal-and-fuzzy-logic"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-modal-and-fuzzy-logic",
+    "thm:mathematical-logic-modal-and-fuzzy-logic-test"
+  ]
+}

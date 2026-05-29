@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:complex-and-kahler-manifolds-routing",
+      "problem": "Route a Complex And Kahler Manifolds task by naming the object and certificate.",
+      "setup": "Object: a complex manifold with compatible metric and closed fundamental form. Method: check integrability, Hermitian compatibility, and d omega=0.",
+      "steps": [
+        "Write the chapter object explicitly: a complex manifold with compatible metric and closed fundamental form.",
+        "Carry out the chapter method: check integrability, Hermitian compatibility, and d omega=0.",
+        "Compare against the boundary case: A Hermitian metric alone is not Kahler if the associated 2-form is not closed."
+      ],
+      "answer": "Complex projective space with the Fubini-Study form is Kahler because the form is closed and compatible with the complex structure.",
+      "check": "A Hermitian metric alone is not Kahler if the associated 2-form is not closed."
+    },
+    {
+      "id": "ex:complex-and-kahler-manifolds-calculation",
+      "problem": "Compute or prove the core Complex And Kahler Manifolds certificate on a small case.",
+      "setup": "Complex projective space with the Fubini-Study form is Kahler because the form is closed and compatible with the complex structure.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses check integrability, Hermitian compatibility, and d omega=0.",
+      "check": "The boundary check is: A Hermitian metric alone is not Kahler if the associated 2-form is not closed."
+    }
+  ]
+}

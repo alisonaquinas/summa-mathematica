@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:sturm-liouville-theory-concept",
+      "prompt": "State the Sturm Liouville Theory object in this form: a second-order linear ODE with separated boundary conditions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "sturm-liouville-theory-concept-repo-authored",
+      "solution_anchor": "sol:sturm-liouville-theory-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sturm-liouville-theory-method",
+      "prompt": "Use this method in a small case: compare zeros or solve the eigenvalue boundary problem. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "sturm-liouville-theory-method-repo-authored",
+      "solution_anchor": "sol:sturm-liouville-theory-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:sturm-liouville-theory-boundary",
+      "prompt": "Explain why this case is outside the chapter: Changing to Neumann boundary conditions changes the spectrum and cannot reuse the same answer.",
+      "difficulty": "medium",
+      "originality_signature": "sturm-liouville-theory-boundary-repo-authored",
+      "solution_anchor": "sol:sturm-liouville-theory-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:sturm-liouville-theory-concept",
+      "exercise_anchor": "exr:sturm-liouville-theory-concept",
+      "solution": "A complete Sturm Liouville Theory solution starts with a second-order linear ODE with separated boundary conditions. It then uses compare zeros or solve the eigenvalue boundary problem. The check is the chapter boundary: Changing to Neumann boundary conditions changes the spectrum and cannot reuse the same answer."
+    },
+    {
+      "anchor": "sol:sturm-liouville-theory-method",
+      "exercise_anchor": "exr:sturm-liouville-theory-method",
+      "solution": "A complete Sturm Liouville Theory solution starts with a second-order linear ODE with separated boundary conditions. It then uses compare zeros or solve the eigenvalue boundary problem. The check is the chapter boundary: Changing to Neumann boundary conditions changes the spectrum and cannot reuse the same answer."
+    },
+    {
+      "anchor": "sol:sturm-liouville-theory-boundary",
+      "exercise_anchor": "exr:sturm-liouville-theory-boundary",
+      "solution": "A complete Sturm Liouville Theory solution starts with a second-order linear ODE with separated boundary conditions. It then uses compare zeros or solve the eigenvalue boundary problem. The check is the chapter boundary: Changing to Neumann boundary conditions changes the spectrum and cannot reuse the same answer."
+    }
+  ]
+}

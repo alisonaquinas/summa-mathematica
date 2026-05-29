@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:text-classification-routing",
+      "problem": "Route a Text Classification task by naming the object and certificate.",
+      "setup": "Object: linguistic labels, features, parse states, or semantic roles. Method: construct features or grammar rules, decode the best label structure, and evaluate against annotated data.",
+      "steps": [
+        "Write the chapter object explicitly: linguistic labels, features, parse states, or semantic roles.",
+        "Carry out the chapter method: construct features or grammar rules, decode the best label structure, and evaluate against annotated data.",
+        "Compare against the boundary case: High document accuracy does not prove named-entity spans are correct."
+      ],
+      "answer": "A Viterbi tagger stores the best score for each tag at each token and backtracks the highest-scoring tag sequence.",
+      "check": "High document accuracy does not prove named-entity spans are correct."
+    },
+    {
+      "id": "ex:text-classification-calculation",
+      "problem": "Compute or prove the core Text Classification certificate on a small case.",
+      "setup": "A Viterbi tagger stores the best score for each tag at each token and backtracks the highest-scoring tag sequence.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data.",
+      "check": "The boundary check is: High document accuracy does not prove named-entity spans are correct."
+    }
+  ]
+}

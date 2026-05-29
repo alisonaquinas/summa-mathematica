@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:variational-inequalities-concept",
+      "prompt": "State the Variational Inequalities object in this form: a feasible set K and operator F with condition <F(x*), y-x*> >= 0 for all y in K. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "variational-inequalities-concept-repo-authored",
+      "solution_anchor": "sol:variational-inequalities-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:variational-inequalities-method",
+      "prompt": "Use this method in a small case: form the gap function or projected residual and prove monotonicity or existence conditions. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "variational-inequalities-method-repo-authored",
+      "solution_anchor": "sol:variational-inequalities-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:variational-inequalities-boundary",
+      "prompt": "Explain why this case is outside the chapter: Solving F(x)=0 can fail when the unconstrained root lies outside K.",
+      "difficulty": "medium",
+      "originality_signature": "variational-inequalities-boundary-repo-authored",
+      "solution_anchor": "sol:variational-inequalities-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:variational-inequalities-concept",
+      "exercise_anchor": "exr:variational-inequalities-concept",
+      "solution": "A complete Variational Inequalities solution starts with a feasible set K and operator F with condition <F(x*), y-x*> >= 0 for all y in K. It then uses form the gap function or projected residual and prove monotonicity or existence conditions. The check is the chapter boundary: Solving F(x)=0 can fail when the unconstrained root lies outside K."
+    },
+    {
+      "anchor": "sol:variational-inequalities-method",
+      "exercise_anchor": "exr:variational-inequalities-method",
+      "solution": "A complete Variational Inequalities solution starts with a feasible set K and operator F with condition <F(x*), y-x*> >= 0 for all y in K. It then uses form the gap function or projected residual and prove monotonicity or existence conditions. The check is the chapter boundary: Solving F(x)=0 can fail when the unconstrained root lies outside K."
+    },
+    {
+      "anchor": "sol:variational-inequalities-boundary",
+      "exercise_anchor": "exr:variational-inequalities-boundary",
+      "solution": "A complete Variational Inequalities solution starts with a feasible set K and operator F with condition <F(x*), y-x*> >= 0 for all y in K. It then uses form the gap function or projected residual and prove monotonicity or existence conditions. The check is the chapter boundary: Solving F(x)=0 can fail when the unconstrained root lies outside K."
+    }
+  ]
+}

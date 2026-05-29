@@ -1,0 +1,26 @@
+{
+  "chapter": "color-science-and-icc",
+  "definitions": [
+    {
+      "id": "def:signal-processing-ii-color-science-and-icc",
+      "term": "Color Science And Icc working object"
+    },
+    {
+      "id": "def:signal-processing-ii-color-science-and-icc-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-ii-color-science-and-icc-test",
+      "term": "Color Science And Icc coverage test",
+      "deps": [
+        "def:signal-processing-ii-color-science-and-icc"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-ii-color-science-and-icc",
+    "thm:signal-processing-ii-color-science-and-icc-test"
+  ]
+}

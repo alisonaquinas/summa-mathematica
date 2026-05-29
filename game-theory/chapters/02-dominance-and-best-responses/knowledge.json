@@ -1,0 +1,26 @@
+{
+  "chapter": "dominance-and-best-responses",
+  "definitions": [
+    {
+      "id": "def:game-theory-dominance-and-best-responses",
+      "term": "Dominance And Best Responses working object"
+    },
+    {
+      "id": "def:game-theory-dominance-and-best-responses-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-dominance-and-best-responses-test",
+      "term": "Dominance And Best Responses coverage test",
+      "deps": [
+        "def:game-theory-dominance-and-best-responses"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-dominance-and-best-responses",
+    "thm:game-theory-dominance-and-best-responses-test"
+  ]
+}

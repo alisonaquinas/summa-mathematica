@@ -9,6 +9,11 @@
         "regular value theorem"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-02-submanifolds-and-regular-values-qa-2",
+      "term": "Submanifolds And Regular Values QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-submanifolds-and-regular-values",
-    "thm:differential-geometry-submanifolds-and-regular-values"
+    "thm:differential-geometry-submanifolds-and-regular-values",
+    "def:differential-geometry-02-submanifolds-and-regular-values-qa-2"
   ]
 }

@@ -1,0 +1,83 @@
+---
+title: Weierstrass Products
+status: tested
+sources:
+  - complex-analysis-ii-repo-derived ch.1
+kg_deps: []
+exports:
+  - def:complex-analysis-ii-weierstrass-products
+  - thm:complex-analysis-ii-weierstrass-products-test
+---
+
+<!-- markdownlint-disable MD028 -->
+
+## Question
+
+How does weierstrass products close a documented source-coverage gap in Complex Analysis II?
+
+## Learning Targets
+
+- Identify the source-indexed concept that made this chapter necessary.
+- State the mathematical objects and the tests used in this chapter.
+- Work one concrete example from setup through verification.
+- Explain how this chapter connects to prerequisite Summa books.
+
+## Context
+
+This chapter exists because the source coverage audit found material indexed in
+`docs/` or `sources/` that was not yet taught in `summa-mathematica`. The local
+remediation target is: Continuation closing elliptic functions and global complex analysis gaps.
+
+The chapter uses the clean-room source spine `complex-analysis-ii-repo-derived`. It is a repo-derived
+teaching note that summarizes scope and examples without copying restricted
+source prose.
+
+## Core Definition
+
+> [!def] Weierstrass Products Working Object {#def:complex-analysis-ii-weierstrass-products}
+> The working object for this chapter is entire functions represented by controlled infinite products. The chapter method is to
+> choose primary factors so the product converges with prescribed zeros. This pins the topic to a concrete object, a legal operation, and a
+> verification certificate rather than to a label alone.
+
+## Main Test
+
+> [!thm] Weierstrass Products Coverage Test {#thm:complex-analysis-ii-weierstrass-products-test}
+> A valid weierstrass products solution states the object, performs the stated
+> method, records the preserved condition, and checks the result on the
+> worked model or a boundary case.
+> [!proof]
+> The object fixes the type of statement. The method lists the legitimate
+> transformations. The preserved condition prevents a hidden change of problem.
+> The final check compares the result with a small model, so a purely verbal
+> answer is rejected.
+
+## Worked Example
+
+The sine product has zeros at the integers after scaling and illustrates how zero data can determine an entire function up to a nonvanishing factor.
+
+Use the example in three visible passes:
+
+1. Name the object: entire functions represented by controlled infinite products.
+2. Execute the method: choose primary factors so the product converges with prescribed zeros.
+3. Compare with the near-miss: Multiplying arbitrary linear factors can diverge without convergence factors.
+
+## Failure Modes
+
+- Treating `weierstrass-products` as vocabulary rather than as the object above.
+- Running the method without the preserved condition that makes it valid.
+- Omitting the near-miss: Multiplying arbitrary linear factors can diverge without convergence factors.
+- Claiming source coverage without a chapter-level example, exercise, and
+  source-map entry.
+
+## Practice
+
+1. Rework the model example with one numerical or structural detail changed.
+2. Build a nonexample by violating exactly one condition from the definition.
+3. Write a short proof or calculation that uses the chapter method explicitly.
+4. Add a source-map sentence explaining why this chapter closes the audit gap.
+
+## Source Boundary
+
+This chapter is clean-room remediation. The source index determines scope, but
+the teaching prose, examples, and exercises are repo-authored. Restricted or
+unavailable sources remain boundary references only.

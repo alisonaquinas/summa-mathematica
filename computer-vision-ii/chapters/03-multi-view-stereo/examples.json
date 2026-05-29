@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:multi-view-stereo-routing",
+      "problem": "Route a Multi View Stereo task by naming the object and certificate.",
+      "setup": "Object: cameras, image observations, 3D points, and reprojection residuals. Method: calibrate cameras, triangulate points, then minimize summed reprojection error.",
+      "steps": [
+        "Write the chapter object explicitly: cameras, image observations, 3D points, and reprojection residuals.",
+        "Carry out the chapter method: calibrate cameras, triangulate points, then minimize summed reprojection error.",
+        "Compare against the boundary case: A visually aligned image pair is not a calibrated reconstruction without camera geometry."
+      ],
+      "answer": "Bundle adjustment minimizes sum ||x_ij - pi(P_i X_j)||^2 over camera parameters P_i and points X_j.",
+      "check": "A visually aligned image pair is not a calibrated reconstruction without camera geometry."
+    },
+    {
+      "id": "ex:multi-view-stereo-calculation",
+      "problem": "Compute or prove the core Multi View Stereo certificate on a small case.",
+      "setup": "Bundle adjustment minimizes sum ||x_ij - pi(P_i X_j)||^2 over camera parameters P_i and points X_j.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses calibrate cameras, triangulate points, then minimize summed reprojection error.",
+      "check": "The boundary check is: A visually aligned image pair is not a calibrated reconstruction without camera geometry."
+    }
+  ]
+}

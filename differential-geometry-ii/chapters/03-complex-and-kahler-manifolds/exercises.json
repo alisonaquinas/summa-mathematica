@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:complex-and-kahler-manifolds-concept",
+      "prompt": "State the Complex And Kahler Manifolds object in this form: a complex manifold with compatible metric and closed fundamental form. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "complex-and-kahler-manifolds-concept-repo-authored",
+      "solution_anchor": "sol:complex-and-kahler-manifolds-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:complex-and-kahler-manifolds-method",
+      "prompt": "Use this method in a small case: check integrability, Hermitian compatibility, and d omega=0. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "complex-and-kahler-manifolds-method-repo-authored",
+      "solution_anchor": "sol:complex-and-kahler-manifolds-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:complex-and-kahler-manifolds-boundary",
+      "prompt": "Explain why this case is outside the chapter: A Hermitian metric alone is not Kahler if the associated 2-form is not closed.",
+      "difficulty": "medium",
+      "originality_signature": "complex-and-kahler-manifolds-boundary-repo-authored",
+      "solution_anchor": "sol:complex-and-kahler-manifolds-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:complex-and-kahler-manifolds-concept",
+      "exercise_anchor": "exr:complex-and-kahler-manifolds-concept",
+      "solution": "A complete Complex And Kahler Manifolds solution starts with a complex manifold with compatible metric and closed fundamental form. It then uses check integrability, Hermitian compatibility, and d omega=0. The check is the chapter boundary: A Hermitian metric alone is not Kahler if the associated 2-form is not closed."
+    },
+    {
+      "anchor": "sol:complex-and-kahler-manifolds-method",
+      "exercise_anchor": "exr:complex-and-kahler-manifolds-method",
+      "solution": "A complete Complex And Kahler Manifolds solution starts with a complex manifold with compatible metric and closed fundamental form. It then uses check integrability, Hermitian compatibility, and d omega=0. The check is the chapter boundary: A Hermitian metric alone is not Kahler if the associated 2-form is not closed."
+    },
+    {
+      "anchor": "sol:complex-and-kahler-manifolds-boundary",
+      "exercise_anchor": "exr:complex-and-kahler-manifolds-boundary",
+      "solution": "A complete Complex And Kahler Manifolds solution starts with a complex manifold with compatible metric and closed fundamental form. It then uses check integrability, Hermitian compatibility, and d omega=0. The check is the chapter boundary: A Hermitian metric alone is not Kahler if the associated 2-form is not closed."
+    }
+  ]
+}

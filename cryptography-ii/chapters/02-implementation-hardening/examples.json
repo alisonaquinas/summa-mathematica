@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:implementation-hardening-routing",
+      "problem": "Route a Implementation Hardening task by naming the object and certificate.",
+      "setup": "Object: secret-dependent timing, power, cache, or fault leakage. Method: state the leakage model and remove secret-dependent branches or memory access.",
+      "steps": [
+        "Write the chapter object explicitly: secret-dependent timing, power, cache, or fault leakage.",
+        "Carry out the chapter method: state the leakage model and remove secret-dependent branches or memory access.",
+        "Compare against the boundary case: Passing functional tests says nothing about side-channel leakage."
+      ],
+      "answer": "A table lookup indexed by a secret key byte can leak through cache timing; a constant-time implementation avoids secret-indexed loads.",
+      "check": "Passing functional tests says nothing about side-channel leakage."
+    },
+    {
+      "id": "ex:implementation-hardening-calculation",
+      "problem": "Compute or prove the core Implementation Hardening certificate on a small case.",
+      "setup": "A table lookup indexed by a secret key byte can leak through cache timing; a constant-time implementation avoids secret-indexed loads.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses state the leakage model and remove secret-dependent branches or memory access.",
+      "check": "The boundary check is: Passing functional tests says nothing about side-channel leakage."
+    }
+  ]
+}

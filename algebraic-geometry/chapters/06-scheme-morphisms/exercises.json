@@ -45,12 +45,12 @@
     {
       "anchor": "sol:ag-scheme-morphisms-1",
       "exercise_anchor": "exr:ag-scheme-morphisms-1",
-      "solution": "It is `Spec(B tensor_A C)`."
+      "solution": "The fiber product is `Spec(B tensor_A C)` because affine schemes reverse arrows: compatible maps into `Spec B` and `Spec C` over `Spec A` are the same as one ring map out of `B tensor_A C`. The base ring `A` is essential; replacing it changes the tensor product."
     },
     {
       "anchor": "sol:ag-scheme-morphisms-2",
       "exercise_anchor": "exr:ag-scheme-morphisms-2",
-      "solution": "It is `Spec k[x]/(x^2-a)`."
+      "solution": "The fiber over `t=a` is `Spec(k[x] tensor_{k[t]} k)`, where `k[t] -> k` sends `t` to `a`. Since the structure map sends `t` to `x^2`, the tensor product is `k[x]/(x^2-a)`. The geometry then depends on whether `a` is zero, a nonzero square, or nonsquare over `k`."
     },
     {
       "anchor": "sol:ag-scheme-morphisms-3",

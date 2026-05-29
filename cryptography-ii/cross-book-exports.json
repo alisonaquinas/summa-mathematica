@@ -1,0 +1,95 @@
+{
+  "book": "cryptography-ii",
+  "exports": [
+    {
+      "anchor": "def:cryptography-ii-side-channels-and-leakage",
+      "chapter": "01-side-channels-and-leakage",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:cryptography-ii-side-channels-and-leakage-test",
+      "chapter": "01-side-channels-and-leakage",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:cryptography-ii-implementation-hardening",
+      "chapter": "02-implementation-hardening",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:cryptography-ii-implementation-hardening-test",
+      "chapter": "02-implementation-hardening",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:cryptography-ii-interactive-proofs",
+      "chapter": "03-interactive-proofs",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:cryptography-ii-interactive-proofs-test",
+      "chapter": "03-interactive-proofs",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:cryptography-ii-zero-knowledge-proofs",
+      "chapter": "04-zero-knowledge-proofs",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:cryptography-ii-zero-knowledge-proofs-test",
+      "chapter": "04-zero-knowledge-proofs",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:cryptography-ii-commitments-and-sigma-protocols",
+      "chapter": "05-commitments-and-sigma-protocols",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:cryptography-ii-commitments-and-sigma-protocols-test",
+      "chapter": "05-commitments-and-sigma-protocols",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:cryptography-ii-lattice-cryptography",
+      "chapter": "06-lattice-cryptography",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:cryptography-ii-lattice-cryptography-test",
+      "chapter": "06-lattice-cryptography",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:cryptography-ii-code-and-hash-based-cryptography",
+      "chapter": "07-code-and-hash-based-cryptography",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:cryptography-ii-code-and-hash-based-cryptography-test",
+      "chapter": "07-code-and-hash-based-cryptography",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:cryptography-ii-post-quantum-protocols",
+      "chapter": "08-post-quantum-protocols",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:cryptography-ii-post-quantum-protocols-test",
+      "chapter": "08-post-quantum-protocols",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:cryptography-ii-cryptography-ii-synthesis",
+      "chapter": "09-cryptography-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:cryptography-ii-cryptography-ii-synthesis-test",
+      "chapter": "09-cryptography-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

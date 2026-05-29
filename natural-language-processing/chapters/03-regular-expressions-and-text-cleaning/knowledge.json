@@ -1,0 +1,26 @@
+{
+  "chapter": "regular-expressions-and-text-cleaning",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-regular-expressions-and-text-cleaning",
+      "term": "Regular Expressions And Text Cleaning working object"
+    },
+    {
+      "id": "def:natural-language-processing-regular-expressions-and-text-cleaning-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-regular-expressions-and-text-cleaning-test",
+      "term": "Regular Expressions And Text Cleaning coverage test",
+      "deps": [
+        "def:natural-language-processing-regular-expressions-and-text-cleaning"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-regular-expressions-and-text-cleaning",
+    "thm:natural-language-processing-regular-expressions-and-text-cleaning-test"
+  ]
+}

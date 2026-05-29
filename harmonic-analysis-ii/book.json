@@ -1,0 +1,73 @@
+{
+  "slug": "harmonic-analysis-ii",
+  "title": "Harmonic Analysis II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing wavelet, time-frequency, and advanced PDE-facing gaps.",
+  "prerequisites": [
+    "harmonic-analysis"
+  ],
+  "sources": [
+    "harmonic-analysis-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-wavelets-and-multiresolution",
+      "title": "Wavelets And Multiresolution",
+      "status": "tested"
+    },
+    {
+      "id": "02-frames",
+      "title": "Frames",
+      "status": "tested"
+    },
+    {
+      "id": "03-gabor-analysis",
+      "title": "Gabor Analysis",
+      "status": "tested"
+    },
+    {
+      "id": "04-time-frequency-localization",
+      "title": "Time Frequency Localization",
+      "status": "tested"
+    },
+    {
+      "id": "05-modulation-spaces",
+      "title": "Modulation Spaces",
+      "status": "tested"
+    },
+    {
+      "id": "06-phase-plane-methods",
+      "title": "Phase Plane Methods",
+      "status": "tested"
+    },
+    {
+      "id": "07-restriction-and-strichartz",
+      "title": "Restriction And Strichartz",
+      "status": "tested"
+    },
+    {
+      "id": "08-microlocal-analysis-preview",
+      "title": "Microlocal Analysis Preview",
+      "status": "tested"
+    },
+    {
+      "id": "09-scattering-and-probabilistic-fourier-methods",
+      "title": "Scattering And Probabilistic Fourier Methods",
+      "status": "tested"
+    },
+    {
+      "id": "10-harmonic-analysis-ii-synthesis",
+      "title": "Harmonic Analysis Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Harmonic Analysis II closes the source coverage gap recorded for harmonic-analysis."
+}

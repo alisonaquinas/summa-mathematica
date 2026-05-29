@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:induced-representations-concept",
+      "prompt": "State the Induced Representations object in this form: group actions by linear maps and their characters. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "induced-representations-concept-repo-authored",
+      "solution_anchor": "sol:induced-representations-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:induced-representations-method",
+      "prompt": "Use this method in a small case: compute traces, decompose by irreducibles, and use orthogonality or induction formulas. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "induced-representations-method-repo-authored",
+      "solution_anchor": "sol:induced-representations-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:induced-representations-boundary",
+      "prompt": "Explain why this case is outside the chapter: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity.",
+      "difficulty": "medium",
+      "originality_signature": "induced-representations-boundary-repo-authored",
+      "solution_anchor": "sol:induced-representations-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:induced-representations-concept",
+      "exercise_anchor": "exr:induced-representations-concept",
+      "solution": "A complete Induced Representations solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:induced-representations-method",
+      "exercise_anchor": "exr:induced-representations-method",
+      "solution": "A complete Induced Representations solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    },
+    {
+      "anchor": "sol:induced-representations-boundary",
+      "exercise_anchor": "exr:induced-representations-boundary",
+      "solution": "A complete Induced Representations solution starts with group actions by linear maps and their characters. It then uses compute traces, decompose by irreducibles, and use orthogonality or induction formulas. The check is the chapter boundary: A representation over a field whose characteristic divides the group order may fail Maschke semisimplicity."
+    }
+  ]
+}

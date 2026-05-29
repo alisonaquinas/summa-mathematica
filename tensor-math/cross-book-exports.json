@@ -1,0 +1,105 @@
+{
+  "book": "tensor-math",
+  "exports": [
+    {
+      "anchor": "def:tensor-math-multilinear-maps",
+      "chapter": "01-multilinear-maps",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-multilinear-maps-test",
+      "chapter": "01-multilinear-maps",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:tensor-math-tensor-products",
+      "chapter": "02-tensor-products",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-tensor-products-test",
+      "chapter": "02-tensor-products",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:tensor-math-bases-and-index-notation",
+      "chapter": "03-bases-and-index-notation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-bases-and-index-notation-test",
+      "chapter": "03-bases-and-index-notation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:tensor-math-covariance-and-contravariance",
+      "chapter": "04-covariance-and-contravariance",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-covariance-and-contravariance-test",
+      "chapter": "04-covariance-and-contravariance",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:tensor-math-metric-tensors",
+      "chapter": "05-metric-tensors",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-metric-tensors-test",
+      "chapter": "05-metric-tensors",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:tensor-math-tensor-operations",
+      "chapter": "06-tensor-operations",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-tensor-operations-test",
+      "chapter": "06-tensor-operations",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:tensor-math-tensor-rank-and-flattenings",
+      "chapter": "07-tensor-rank-and-flattenings",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-tensor-rank-and-flattenings-test",
+      "chapter": "07-tensor-rank-and-flattenings",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:tensor-math-cp-and-tucker-decompositions",
+      "chapter": "08-cp-and-tucker-decompositions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-cp-and-tucker-decompositions-test",
+      "chapter": "08-cp-and-tucker-decompositions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:tensor-math-secant-varieties-preview",
+      "chapter": "09-secant-varieties-preview",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-secant-varieties-preview-test",
+      "chapter": "09-secant-varieties-preview",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:tensor-math-tensor-math-synthesis",
+      "chapter": "10-tensor-math-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:tensor-math-tensor-math-synthesis-test",
+      "chapter": "10-tensor-math-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

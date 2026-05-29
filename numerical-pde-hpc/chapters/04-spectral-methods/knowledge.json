@@ -1,0 +1,26 @@
+{
+  "chapter": "spectral-methods",
+  "definitions": [
+    {
+      "id": "def:numerical-pde-hpc-spectral-methods",
+      "term": "Spectral Methods working object"
+    },
+    {
+      "id": "def:numerical-pde-hpc-spectral-methods-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:numerical-pde-hpc-spectral-methods-test",
+      "term": "Spectral Methods coverage test",
+      "deps": [
+        "def:numerical-pde-hpc-spectral-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:numerical-pde-hpc-spectral-methods",
+    "thm:numerical-pde-hpc-spectral-methods-test"
+  ]
+}

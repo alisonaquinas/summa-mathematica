@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:unbounded-operators-concept",
+      "prompt": "State the Unbounded Operators object in this form: operators with dense domains and graph norms. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "unbounded-operators-concept-repo-authored",
+      "solution_anchor": "sol:unbounded-operators-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:unbounded-operators-method",
+      "prompt": "Use this method in a small case: track the domain, adjoint domain, and resolvent or generator condition. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "unbounded-operators-method-repo-authored",
+      "solution_anchor": "sol:unbounded-operators-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:unbounded-operators-boundary",
+      "prompt": "Explain why this case is outside the chapter: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue.",
+      "difficulty": "medium",
+      "originality_signature": "unbounded-operators-boundary-repo-authored",
+      "solution_anchor": "sol:unbounded-operators-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:unbounded-operators-concept",
+      "exercise_anchor": "exr:unbounded-operators-concept",
+      "solution": "A complete Unbounded Operators solution starts with operators with dense domains and graph norms. It then uses track the domain, adjoint domain, and resolvent or generator condition. The check is the chapter boundary: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue."
+    },
+    {
+      "anchor": "sol:unbounded-operators-method",
+      "exercise_anchor": "exr:unbounded-operators-method",
+      "solution": "A complete Unbounded Operators solution starts with operators with dense domains and graph norms. It then uses track the domain, adjoint domain, and resolvent or generator condition. The check is the chapter boundary: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue."
+    },
+    {
+      "anchor": "sol:unbounded-operators-boundary",
+      "exercise_anchor": "exr:unbounded-operators-boundary",
+      "solution": "A complete Unbounded Operators solution starts with operators with dense domains and graph norms. It then uses track the domain, adjoint domain, and resolvent or generator condition. The check is the chapter boundary: Treating an unbounded operator like a matrix on the whole Hilbert space loses the main issue."
+    }
+  ]
+}

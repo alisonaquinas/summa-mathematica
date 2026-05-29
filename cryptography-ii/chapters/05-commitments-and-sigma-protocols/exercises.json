@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:commitments-and-sigma-protocols-concept",
+      "prompt": "State the Commitments And Sigma Protocols object in this form: prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "commitments-and-sigma-protocols-concept-repo-authored",
+      "solution_anchor": "sol:commitments-and-sigma-protocols-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:commitments-and-sigma-protocols-method",
+      "prompt": "Use this method in a small case: write the message flow and prove simulation or extraction. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "commitments-and-sigma-protocols-method-repo-authored",
+      "solution_anchor": "sol:commitments-and-sigma-protocols-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:commitments-and-sigma-protocols-boundary",
+      "prompt": "Explain why this case is outside the chapter: Hiding the witness informally is not a zero-knowledge proof without a simulator argument.",
+      "difficulty": "medium",
+      "originality_signature": "commitments-and-sigma-protocols-boundary-repo-authored",
+      "solution_anchor": "sol:commitments-and-sigma-protocols-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:commitments-and-sigma-protocols-concept",
+      "exercise_anchor": "exr:commitments-and-sigma-protocols-concept",
+      "solution": "A complete Commitments And Sigma Protocols solution starts with prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. It then uses write the message flow and prove simulation or extraction. The check is the chapter boundary: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    },
+    {
+      "anchor": "sol:commitments-and-sigma-protocols-method",
+      "exercise_anchor": "exr:commitments-and-sigma-protocols-method",
+      "solution": "A complete Commitments And Sigma Protocols solution starts with prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. It then uses write the message flow and prove simulation or extraction. The check is the chapter boundary: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    },
+    {
+      "anchor": "sol:commitments-and-sigma-protocols-boundary",
+      "exercise_anchor": "exr:commitments-and-sigma-protocols-boundary",
+      "solution": "A complete Commitments And Sigma Protocols solution starts with prover, verifier, transcript, and completeness/soundness/zero-knowledge claims. It then uses write the message flow and prove simulation or extraction. The check is the chapter boundary: Hiding the witness informally is not a zero-knowledge proof without a simulator argument."
+    }
+  ]
+}

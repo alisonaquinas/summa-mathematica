@@ -1,0 +1,26 @@
+{
+  "chapter": "context-free-parsing",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-context-free-parsing",
+      "term": "Context Free Parsing working object"
+    },
+    {
+      "id": "def:natural-language-processing-context-free-parsing-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-context-free-parsing-test",
+      "term": "Context Free Parsing coverage test",
+      "deps": [
+        "def:natural-language-processing-context-free-parsing"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-context-free-parsing",
+    "thm:natural-language-processing-context-free-parsing-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "simplicial-and-singular-homology",
+  "definitions": [
+    {
+      "id": "def:topology-ii-simplicial-and-singular-homology",
+      "term": "Simplicial And Singular Homology working object"
+    },
+    {
+      "id": "def:topology-ii-simplicial-and-singular-homology-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-ii-simplicial-and-singular-homology-test",
+      "term": "Simplicial And Singular Homology coverage test",
+      "deps": [
+        "def:topology-ii-simplicial-and-singular-homology"
+      ]
+    }
+  ],
+  "exports": [
+    "def:topology-ii-simplicial-and-singular-homology",
+    "thm:topology-ii-simplicial-and-singular-homology-test"
+  ]
+}

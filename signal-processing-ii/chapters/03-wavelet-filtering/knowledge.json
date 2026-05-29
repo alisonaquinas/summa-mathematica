@@ -1,0 +1,26 @@
+{
+  "chapter": "wavelet-filtering",
+  "definitions": [
+    {
+      "id": "def:signal-processing-ii-wavelet-filtering",
+      "term": "Wavelet Filtering working object"
+    },
+    {
+      "id": "def:signal-processing-ii-wavelet-filtering-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-ii-wavelet-filtering-test",
+      "term": "Wavelet Filtering coverage test",
+      "deps": [
+        "def:signal-processing-ii-wavelet-filtering"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-ii-wavelet-filtering",
+    "thm:signal-processing-ii-wavelet-filtering-test"
+  ]
+}

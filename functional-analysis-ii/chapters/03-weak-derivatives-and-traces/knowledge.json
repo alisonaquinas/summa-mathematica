@@ -1,0 +1,26 @@
+{
+  "chapter": "weak-derivatives-and-traces",
+  "definitions": [
+    {
+      "id": "def:functional-analysis-ii-weak-derivatives-and-traces",
+      "term": "Weak Derivatives And Traces working object"
+    },
+    {
+      "id": "def:functional-analysis-ii-weak-derivatives-and-traces-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:functional-analysis-ii-weak-derivatives-and-traces-test",
+      "term": "Weak Derivatives And Traces coverage test",
+      "deps": [
+        "def:functional-analysis-ii-weak-derivatives-and-traces"
+      ]
+    }
+  ],
+  "exports": [
+    "def:functional-analysis-ii-weak-derivatives-and-traces",
+    "thm:functional-analysis-ii-weak-derivatives-and-traces-test"
+  ]
+}

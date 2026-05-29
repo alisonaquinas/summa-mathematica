@@ -1,0 +1,26 @@
+{
+  "chapter": "commitments-and-sigma-protocols",
+  "definitions": [
+    {
+      "id": "def:cryptography-ii-commitments-and-sigma-protocols",
+      "term": "Commitments And Sigma Protocols working object"
+    },
+    {
+      "id": "def:cryptography-ii-commitments-and-sigma-protocols-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-ii-commitments-and-sigma-protocols-test",
+      "term": "Commitments And Sigma Protocols coverage test",
+      "deps": [
+        "def:cryptography-ii-commitments-and-sigma-protocols"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-ii-commitments-and-sigma-protocols",
+    "thm:cryptography-ii-commitments-and-sigma-protocols-test"
+  ]
+}

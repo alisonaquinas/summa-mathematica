@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:dominance-and-best-responses-concept",
+      "prompt": "State the Dominance And Best Responses object in this form: players, actions, payoff functions, and best-response correspondences. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "dominance-and-best-responses-concept-repo-authored",
+      "solution_anchor": "sol:dominance-and-best-responses-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:dominance-and-best-responses-method",
+      "prompt": "Use this method in a small case: write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "dominance-and-best-responses-method-repo-authored",
+      "solution_anchor": "sol:dominance-and-best-responses-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:dominance-and-best-responses-boundary",
+      "prompt": "Explain why this case is outside the chapter: Choosing the action with highest payoff in one cell is not an equilibrium calculation.",
+      "difficulty": "medium",
+      "originality_signature": "dominance-and-best-responses-boundary-repo-authored",
+      "solution_anchor": "sol:dominance-and-best-responses-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:dominance-and-best-responses-concept",
+      "exercise_anchor": "exr:dominance-and-best-responses-concept",
+      "solution": "A complete Dominance And Best Responses solution starts with players, actions, payoff functions, and best-response correspondences. It then uses write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses. The check is the chapter boundary: Choosing the action with highest payoff in one cell is not an equilibrium calculation."
+    },
+    {
+      "anchor": "sol:dominance-and-best-responses-method",
+      "exercise_anchor": "exr:dominance-and-best-responses-method",
+      "solution": "A complete Dominance And Best Responses solution starts with players, actions, payoff functions, and best-response correspondences. It then uses write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses. The check is the chapter boundary: Choosing the action with highest payoff in one cell is not an equilibrium calculation."
+    },
+    {
+      "anchor": "sol:dominance-and-best-responses-boundary",
+      "exercise_anchor": "exr:dominance-and-best-responses-boundary",
+      "solution": "A complete Dominance And Best Responses solution starts with players, actions, payoff functions, and best-response correspondences. It then uses write the payoff matrix, eliminate dominated actions when justified, and solve intersecting best responses. The check is the chapter boundary: Choosing the action with highest payoff in one cell is not an equilibrium calculation."
+    }
+  ]
+}

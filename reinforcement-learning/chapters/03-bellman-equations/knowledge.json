@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-bellman-equations",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-03-bellman-equations-qa-2",
+      "term": "Bellman Equations QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-bellman-equations",
-    "thm:reinforcement-learning-bellman-equations"
+    "thm:reinforcement-learning-bellman-equations",
+    "def:reinforcement-learning-03-bellman-equations-qa-2"
   ]
 }

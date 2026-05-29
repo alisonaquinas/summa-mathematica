@@ -1,0 +1,26 @@
+{
+  "chapter": "visualization-workflows",
+  "definitions": [
+    {
+      "id": "def:data-science-visualization-workflows",
+      "term": "Visualization Workflows working object"
+    },
+    {
+      "id": "def:data-science-visualization-workflows-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:data-science-visualization-workflows-test",
+      "term": "Visualization Workflows coverage test",
+      "deps": [
+        "def:data-science-visualization-workflows"
+      ]
+    }
+  ],
+  "exports": [
+    "def:data-science-visualization-workflows",
+    "thm:data-science-visualization-workflows-test"
+  ]
+}

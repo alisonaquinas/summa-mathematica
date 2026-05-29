@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:exploratory-data-analysis-concept",
+      "prompt": "State the Exploratory Data Analysis object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "exploratory-data-analysis-concept-repo-authored",
+      "solution_anchor": "sol:exploratory-data-analysis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:exploratory-data-analysis-method",
+      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "exploratory-data-analysis-method-repo-authored",
+      "solution_anchor": "sol:exploratory-data-analysis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:exploratory-data-analysis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "difficulty": "medium",
+      "originality_signature": "exploratory-data-analysis-boundary-repo-authored",
+      "solution_anchor": "sol:exploratory-data-analysis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:exploratory-data-analysis-concept",
+      "exercise_anchor": "exr:exploratory-data-analysis-concept",
+      "solution": "A complete Exploratory Data Analysis solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:exploratory-data-analysis-method",
+      "exercise_anchor": "exr:exploratory-data-analysis-method",
+      "solution": "A complete Exploratory Data Analysis solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    },
+    {
+      "anchor": "sol:exploratory-data-analysis-boundary",
+      "exercise_anchor": "exr:exploratory-data-analysis-boundary",
+      "solution": "A complete Exploratory Data Analysis solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+    }
+  ]
+}

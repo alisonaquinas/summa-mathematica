@@ -1,0 +1,26 @@
+{
+  "chapter": "transfinite-recursion",
+  "definitions": [
+    {
+      "id": "def:set-theory-foundations-transfinite-recursion",
+      "term": "Transfinite Recursion working object"
+    },
+    {
+      "id": "def:set-theory-foundations-transfinite-recursion-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:set-theory-foundations-transfinite-recursion-test",
+      "term": "Transfinite Recursion coverage test",
+      "deps": [
+        "def:set-theory-foundations-transfinite-recursion"
+      ]
+    }
+  ],
+  "exports": [
+    "def:set-theory-foundations-transfinite-recursion",
+    "thm:set-theory-foundations-transfinite-recursion-test"
+  ]
+}

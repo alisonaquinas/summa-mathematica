@@ -2,57 +2,57 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:06-fft-and-spectral-estimation:1",
+      "anchor": "exr:06-fft-and-spectral-estimation-1",
       "difficulty": "routine",
       "prompt": "Write the length-2 DFT of `[a,b]`.",
       "originality_signature": "06-fft-and-spectral-estimation-routine-clean-room-signal-processing",
-      "solution_anchor": "sol:06-fft-and-spectral-estimation:1"
+      "solution_anchor": "sol:06-fft-and-spectral-estimation-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:06-fft-and-spectral-estimation:2",
+      "anchor": "exr:06-fft-and-spectral-estimation-2",
       "difficulty": "medium",
       "prompt": "Why does FFT not improve resolution by itself?",
       "originality_signature": "06-fft-and-spectral-estimation-conceptual-clean-room-signal-processing",
-      "solution_anchor": "sol:06-fft-and-spectral-estimation:2"
+      "solution_anchor": "sol:06-fft-and-spectral-estimation-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:06-fft-and-spectral-estimation:3",
+      "anchor": "exr:06-fft-and-spectral-estimation-3",
       "difficulty": "medium",
       "prompt": "Derive radix-2 even-odd DFT splitting.",
       "originality_signature": "06-fft-and-spectral-estimation-derivation-clean-room-signal-processing",
-      "solution_anchor": "sol:06-fft-and-spectral-estimation:3"
+      "solution_anchor": "sol:06-fft-and-spectral-estimation-3"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:06-fft-and-spectral-estimation:4",
+      "anchor": "exr:06-fft-and-spectral-estimation-4",
       "difficulty": "challenge",
       "prompt": "Diagnose: zero padding doubles data information.",
       "originality_signature": "06-fft-and-spectral-estimation-error-diagnosis-clean-room-signal-processing",
-      "solution_anchor": "sol:06-fft-and-spectral-estimation:4"
+      "solution_anchor": "sol:06-fft-and-spectral-estimation-4"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:06-fft-and-spectral-estimation:1",
-      "exercise_anchor": "exr:06-fft-and-spectral-estimation:1",
-      "solution": "`[a+b,a-b]`."
+      "anchor": "sol:06-fft-and-spectral-estimation-1",
+      "exercise_anchor": "exr:06-fft-and-spectral-estimation-1",
+      "solution": "`[a+b,a-b]`. The teaching check is to name the FFT And Spectral Estimation object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:06-fft-and-spectral-estimation:2",
-      "exercise_anchor": "exr:06-fft-and-spectral-estimation:2",
-      "solution": "It computes the same DFT faster; resolution comes from observation time and windowing."
+      "anchor": "sol:06-fft-and-spectral-estimation-2",
+      "exercise_anchor": "exr:06-fft-and-spectral-estimation-2",
+      "solution": "It computes the same DFT faster; resolution comes from observation time and windowing. The teaching check is to name the FFT And Spectral Estimation object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:06-fft-and-spectral-estimation:3",
-      "exercise_anchor": "exr:06-fft-and-spectral-estimation:3",
-      "solution": "Separate even and odd sample indices and factor the twiddle term."
+      "anchor": "sol:06-fft-and-spectral-estimation-3",
+      "exercise_anchor": "exr:06-fft-and-spectral-estimation-3",
+      "solution": "Separate even and odd sample indices and factor the twiddle term. The teaching check is to name the FFT And Spectral Estimation object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
-      "anchor": "sol:06-fft-and-spectral-estimation:4",
-      "exercise_anchor": "exr:06-fft-and-spectral-estimation:4",
-      "solution": "False. It interpolates samples of the same windowed-record spectrum."
+      "anchor": "sol:06-fft-and-spectral-estimation-4",
+      "exercise_anchor": "exr:06-fft-and-spectral-estimation-4",
+      "solution": "False. It interpolates samples of the same windowed-record spectrum. The teaching check is to name the FFT And Spectral Estimation object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

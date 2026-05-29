@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:entropy-and-generators-concept",
+      "prompt": "State the Entropy And Generators object in this form: finite measurable partitions and their refinements under a transformation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "entropy-and-generators-concept-repo-authored",
+      "solution_anchor": "sol:entropy-and-generators-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:entropy-and-generators-method",
+      "prompt": "Use this method in a small case: compute normalized information growth H(P vee ... vee T^{-n}P)/n. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "entropy-and-generators-method-repo-authored",
+      "solution_anchor": "sol:entropy-and-generators-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:entropy-and-generators-boundary",
+      "prompt": "Explain why this case is outside the chapter: Counting symbols without probabilities misses entropy for biased shifts.",
+      "difficulty": "medium",
+      "originality_signature": "entropy-and-generators-boundary-repo-authored",
+      "solution_anchor": "sol:entropy-and-generators-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:entropy-and-generators-concept",
+      "exercise_anchor": "exr:entropy-and-generators-concept",
+      "solution": "A complete Entropy And Generators solution starts with finite measurable partitions and their refinements under a transformation. It then uses compute normalized information growth H(P vee ... vee T^{-n}P)/n. The check is the chapter boundary: Counting symbols without probabilities misses entropy for biased shifts."
+    },
+    {
+      "anchor": "sol:entropy-and-generators-method",
+      "exercise_anchor": "exr:entropy-and-generators-method",
+      "solution": "A complete Entropy And Generators solution starts with finite measurable partitions and their refinements under a transformation. It then uses compute normalized information growth H(P vee ... vee T^{-n}P)/n. The check is the chapter boundary: Counting symbols without probabilities misses entropy for biased shifts."
+    },
+    {
+      "anchor": "sol:entropy-and-generators-boundary",
+      "exercise_anchor": "exr:entropy-and-generators-boundary",
+      "solution": "A complete Entropy And Generators solution starts with finite measurable partitions and their refinements under a transformation. It then uses compute normalized information growth H(P vee ... vee T^{-n}P)/n. The check is the chapter boundary: Counting symbols without probabilities misses entropy for biased shifts."
+    }
+  ]
+}

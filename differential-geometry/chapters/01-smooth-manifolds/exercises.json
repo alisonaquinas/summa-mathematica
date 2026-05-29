@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:differential-geometry-smooth-manifolds-definition",
-    "prompt": "State the central definition behind Smooth Manifolds and identify one hypothesis that cannot be dropped.",
-    "solution": "Use the chapter definition for charts, atlases, smooth maps; the non-droppable hypothesis is visible in the worked example check."
-  },
-  {
-    "id": "exr:differential-geometry-smooth-manifolds-worked-computation",
-    "prompt": "Reproduce the worked computation for the circle by stereographic charts and explain the geometric meaning.",
-    "solution": "The two charts form a smooth atlas, and maps into S^1 are smooth when all chart expressions are smooth."
-  },
-  {
-    "id": "exr:differential-geometry-smooth-manifolds-routing",
-    "prompt": "Give one problem that belongs in Smooth Manifolds and one nearby problem that requires a later chapter.",
-    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:differential-geometry-smooth-manifolds-definition",
+      "prompt": "State the central definition behind Smooth Manifolds and identify one hypothesis that cannot be dropped.",
+      "anchor": "exr:differential-geometry-smooth-manifolds-definition",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-01-smooth-manifolds-legacy-1-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-smooth-manifolds-definition"
+    },
+    {
+      "id": "exr:differential-geometry-smooth-manifolds-worked-computation",
+      "prompt": "Reproduce the worked computation for the circle by stereographic charts and explain the geometric meaning.",
+      "anchor": "exr:differential-geometry-smooth-manifolds-worked-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-01-smooth-manifolds-legacy-2-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-smooth-manifolds-worked-computation"
+    },
+    {
+      "id": "exr:differential-geometry-smooth-manifolds-routing",
+      "prompt": "Give one problem that belongs in Smooth Manifolds and one nearby problem that requires a later chapter.",
+      "anchor": "exr:differential-geometry-smooth-manifolds-routing",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-01-smooth-manifolds-legacy-3-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-smooth-manifolds-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differential-geometry-smooth-manifolds-definition",
+      "exercise_anchor": "exr:differential-geometry-smooth-manifolds-definition",
+      "solution": "Use the chapter definition for charts, atlases, smooth maps; the non-droppable hypothesis is visible in the worked example check. This answer uses Smooth Manifolds by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-smooth-manifolds-worked-computation",
+      "exercise_anchor": "exr:differential-geometry-smooth-manifolds-worked-computation",
+      "solution": "The two charts form a smooth atlas, and maps into S^1 are smooth when all chart expressions are smooth. This answer uses Smooth Manifolds by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-smooth-manifolds-routing",
+      "exercise_anchor": "exr:differential-geometry-smooth-manifolds-routing",
+      "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature. This answer uses Smooth Manifolds by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

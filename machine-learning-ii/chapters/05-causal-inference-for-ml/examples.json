@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:causal-inference-for-ml-routing",
+      "problem": "Route a Causal Inference For Ml task by naming the object and certificate.",
+      "setup": "Object: outputs with structure, interventions, rankings, or decision losses. Method: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.",
+      "steps": [
+        "Write the chapter object explicitly: outputs with structure, interventions, rankings, or decision losses.",
+        "Carry out the chapter method: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.",
+        "Compare against the boundary case: Independent token classification ignores transition constraints in sequence labeling."
+      ],
+      "answer": "A linear-chain CRF scores label sequences with transition and emission features, then uses Viterbi decoding for the best sequence.",
+      "check": "Independent token classification ignores transition constraints in sequence labeling."
+    },
+    {
+      "id": "ex:causal-inference-for-ml-calculation",
+      "problem": "Compute or prove the core Causal Inference For Ml certificate on a small case.",
+      "setup": "A linear-chain CRF scores label sequences with transition and emission features, then uses Viterbi decoding for the best sequence.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.",
+      "check": "The boundary check is: Independent token classification ignores transition constraints in sequence labeling."
+    }
+  ]
+}

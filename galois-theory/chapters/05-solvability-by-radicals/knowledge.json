@@ -1,0 +1,26 @@
+{
+  "chapter": "solvability-by-radicals",
+  "definitions": [
+    {
+      "id": "def:galois-theory-solvability-by-radicals",
+      "term": "Solvability By Radicals working object"
+    },
+    {
+      "id": "def:galois-theory-solvability-by-radicals-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-solvability-by-radicals-test",
+      "term": "Solvability By Radicals coverage test",
+      "deps": [
+        "def:galois-theory-solvability-by-radicals"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-solvability-by-radicals",
+    "thm:galois-theory-solvability-by-radicals-test"
+  ]
+}

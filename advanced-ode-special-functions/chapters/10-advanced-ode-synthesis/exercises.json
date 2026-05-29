@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:advanced-ode-synthesis-concept",
+      "prompt": "State the Advanced Ode Synthesis object in this form: a capstone problem combining at least two named tools from Advanced ODE And Special Functions. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "advanced-ode-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:advanced-ode-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:advanced-ode-synthesis-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "advanced-ode-synthesis-method-repo-authored",
+      "solution_anchor": "sol:advanced-ode-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:advanced-ode-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "advanced-ode-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:advanced-ode-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:advanced-ode-synthesis-concept",
+      "exercise_anchor": "exr:advanced-ode-synthesis-concept",
+      "solution": "A complete Advanced Ode Synthesis solution starts with a capstone problem combining at least two named tools from Advanced ODE And Special Functions. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:advanced-ode-synthesis-method",
+      "exercise_anchor": "exr:advanced-ode-synthesis-method",
+      "solution": "A complete Advanced Ode Synthesis solution starts with a capstone problem combining at least two named tools from Advanced ODE And Special Functions. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:advanced-ode-synthesis-boundary",
+      "exercise_anchor": "exr:advanced-ode-synthesis-boundary",
+      "solution": "A complete Advanced Ode Synthesis solution starts with a capstone problem combining at least two named tools from Advanced ODE And Special Functions. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

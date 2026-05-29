@@ -1,0 +1,26 @@
+{
+  "chapter": "bargaining-and-cooperative-games",
+  "definitions": [
+    {
+      "id": "def:game-theory-bargaining-and-cooperative-games",
+      "term": "Bargaining And Cooperative Games working object"
+    },
+    {
+      "id": "def:game-theory-bargaining-and-cooperative-games-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:game-theory-bargaining-and-cooperative-games-test",
+      "term": "Bargaining And Cooperative Games coverage test",
+      "deps": [
+        "def:game-theory-bargaining-and-cooperative-games"
+      ]
+    }
+  ],
+  "exports": [
+    "def:game-theory-bargaining-and-cooperative-games",
+    "thm:game-theory-bargaining-and-cooperative-games-test"
+  ]
+}

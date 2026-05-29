@@ -1,0 +1,26 @@
+{
+  "chapter": "smooth-ergodic-theory",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-smooth-ergodic-theory",
+      "term": "Smooth Ergodic Theory working object"
+    },
+    {
+      "id": "def:ergodic-theory-smooth-ergodic-theory-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-smooth-ergodic-theory-test",
+      "term": "Smooth Ergodic Theory coverage test",
+      "deps": [
+        "def:ergodic-theory-smooth-ergodic-theory"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-smooth-ergodic-theory",
+    "thm:ergodic-theory-smooth-ergodic-theory-test"
+  ]
+}

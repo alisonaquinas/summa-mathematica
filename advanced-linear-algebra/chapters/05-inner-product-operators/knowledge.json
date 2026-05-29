@@ -1,0 +1,26 @@
+{
+  "chapter": "inner-product-operators",
+  "definitions": [
+    {
+      "id": "def:advanced-linear-algebra-inner-product-operators",
+      "term": "Inner Product Operators working object"
+    },
+    {
+      "id": "def:advanced-linear-algebra-inner-product-operators-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:advanced-linear-algebra-inner-product-operators-test",
+      "term": "Inner Product Operators coverage test",
+      "deps": [
+        "def:advanced-linear-algebra-inner-product-operators"
+      ]
+    }
+  ],
+  "exports": [
+    "def:advanced-linear-algebra-inner-product-operators",
+    "thm:advanced-linear-algebra-inner-product-operators-test"
+  ]
+}

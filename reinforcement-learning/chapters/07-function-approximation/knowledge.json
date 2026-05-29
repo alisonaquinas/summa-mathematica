@@ -4,6 +4,11 @@
     {
       "id": "def:reinforcement-learning-function-approximation",
       "deps": []
+    },
+    {
+      "id": "def:reinforcement-learning-07-function-approximation-qa-2",
+      "term": "Function Approximation QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:reinforcement-learning-function-approximation",
-    "thm:reinforcement-learning-function-approximation"
+    "thm:reinforcement-learning-function-approximation",
+    "def:reinforcement-learning-07-function-approximation-qa-2"
   ]
 }

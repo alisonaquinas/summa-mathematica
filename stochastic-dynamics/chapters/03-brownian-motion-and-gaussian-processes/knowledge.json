@@ -1,0 +1,26 @@
+{
+  "chapter": "brownian-motion-and-gaussian-processes",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-brownian-motion-and-gaussian-processes",
+      "term": "Brownian Motion And Gaussian Processes working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-brownian-motion-and-gaussian-processes-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-brownian-motion-and-gaussian-processes-test",
+      "term": "Brownian Motion And Gaussian Processes coverage test",
+      "deps": [
+        "def:stochastic-dynamics-brownian-motion-and-gaussian-processes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-brownian-motion-and-gaussian-processes",
+    "thm:stochastic-dynamics-brownian-motion-and-gaussian-processes-test"
+  ]
+}

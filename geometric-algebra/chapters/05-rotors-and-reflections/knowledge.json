@@ -1,0 +1,26 @@
+{
+  "chapter": "rotors-and-reflections",
+  "definitions": [
+    {
+      "id": "def:geometric-algebra-rotors-and-reflections",
+      "term": "Rotors And Reflections working object"
+    },
+    {
+      "id": "def:geometric-algebra-rotors-and-reflections-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometric-algebra-rotors-and-reflections-test",
+      "term": "Rotors And Reflections coverage test",
+      "deps": [
+        "def:geometric-algebra-rotors-and-reflections"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometric-algebra-rotors-and-reflections",
+    "thm:geometric-algebra-rotors-and-reflections-test"
+  ]
+}

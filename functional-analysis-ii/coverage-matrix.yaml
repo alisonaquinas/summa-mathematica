@@ -1,0 +1,92 @@
+sources:
+- key: functional-analysis-ii-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-test-functions-and-distributions
+  source: functional-analysis-ii-repo-derived
+  source_note: Test Functions And Distributions closes part of the functional-analysis
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-test-functions-and-distributions#def:functional-analysis-ii-test-functions-and-distributions
+  - 01-test-functions-and-distributions#thm:functional-analysis-ii-test-functions-and-distributions-test
+- id: topic-sobolev-spaces
+  source: functional-analysis-ii-repo-derived
+  source_note: Sobolev Spaces closes part of the functional-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-sobolev-spaces#def:functional-analysis-ii-sobolev-spaces
+  - 02-sobolev-spaces#thm:functional-analysis-ii-sobolev-spaces-test
+- id: topic-weak-derivatives-and-traces
+  source: functional-analysis-ii-repo-derived
+  source_note: Weak Derivatives And Traces closes part of the functional-analysis
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-weak-derivatives-and-traces#def:functional-analysis-ii-weak-derivatives-and-traces
+  - 03-weak-derivatives-and-traces#thm:functional-analysis-ii-weak-derivatives-and-traces-test
+- id: topic-lax-milgram-and-variational-methods
+  source: functional-analysis-ii-repo-derived
+  source_note: Lax Milgram And Variational Methods closes part of the functional-analysis
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-lax-milgram-and-variational-methods#def:functional-analysis-ii-lax-milgram-and-variational-methods
+  - 04-lax-milgram-and-variational-methods#thm:functional-analysis-ii-lax-milgram-and-variational-methods-test
+- id: topic-unbounded-operators
+  source: functional-analysis-ii-repo-derived
+  source_note: Unbounded Operators closes part of the functional-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-unbounded-operators#def:functional-analysis-ii-unbounded-operators
+  - 05-unbounded-operators#thm:functional-analysis-ii-unbounded-operators-test
+- id: topic-self-adjoint-extensions
+  source: functional-analysis-ii-repo-derived
+  source_note: Self Adjoint Extensions closes part of the functional-analysis source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-self-adjoint-extensions#def:functional-analysis-ii-self-adjoint-extensions
+  - 06-self-adjoint-extensions#thm:functional-analysis-ii-self-adjoint-extensions-test
+- id: topic-semigroups
+  source: functional-analysis-ii-repo-derived
+  source_note: Semigroups closes part of the functional-analysis source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-semigroups#def:functional-analysis-ii-semigroups
+  - 07-semigroups#thm:functional-analysis-ii-semigroups-test
+- id: topic-spectral-theorem-for-unbounded-operators
+  source: functional-analysis-ii-repo-derived
+  source_note: Spectral Theorem For Unbounded Operators closes part of the functional-analysis
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-spectral-theorem-for-unbounded-operators#def:functional-analysis-ii-spectral-theorem-for-unbounded-operators
+  - 08-spectral-theorem-for-unbounded-operators#thm:functional-analysis-ii-spectral-theorem-for-unbounded-operators-test
+- id: topic-functional-analysis-ii-synthesis
+  source: functional-analysis-ii-repo-derived
+  source_note: Functional Analysis Ii Synthesis closes part of the functional-analysis
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-functional-analysis-ii-synthesis#def:functional-analysis-ii-functional-analysis-ii-synthesis
+  - 09-functional-analysis-ii-synthesis#thm:functional-analysis-ii-functional-analysis-ii-synthesis-test

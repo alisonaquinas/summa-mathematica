@@ -1,0 +1,26 @@
+{
+  "chapter": "weighted-tree-and-omega-automata",
+  "definitions": [
+    {
+      "id": "def:algebraic-automata-theory-weighted-tree-and-omega-automata",
+      "term": "Weighted Tree And Omega Automata working object"
+    },
+    {
+      "id": "def:algebraic-automata-theory-weighted-tree-and-omega-automata-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-automata-theory-weighted-tree-and-omega-automata-test",
+      "term": "Weighted Tree And Omega Automata coverage test",
+      "deps": [
+        "def:algebraic-automata-theory-weighted-tree-and-omega-automata"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-automata-theory-weighted-tree-and-omega-automata",
+    "thm:algebraic-automata-theory-weighted-tree-and-omega-automata-test"
+  ]
+}

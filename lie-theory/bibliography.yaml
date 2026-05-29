@@ -1,6 +1,12 @@
-# bibliography.yaml
-# First-pass source index. The load-bearing source spine is currently
-# `docs/lie-theory-source-notes.md` plus `sources/lie-theory/`.
-#
-# Full bibliography entries should be added when this draft is promoted to a
-# replacement-quality book with verified source rights.
+lie-theory-source-notes:
+  title: Lie Theory Repository Source Notes
+  author: math-student-skills maintainers
+  year: 2026
+  url: https://example.test/math-student-skills/lie-theory-source-notes
+  manifest: source-pdf-manifest
+  key: lie-theory-source-notes
+  source_role: conceptual-spine
+  rights_class: repo-derived
+  license: repository-owned
+  access_date: '2026-05-29'
+  note: Clean-room repository source notes for the Lie Theory Summa book.

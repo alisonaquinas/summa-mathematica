@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:deployment-boundary-routing-concept",
+      "prompt": "State the Deployment Boundary Routing object in this form: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "deployment-boundary-routing-concept-repo-authored",
+      "solution_anchor": "sol:deployment-boundary-routing-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deployment-boundary-routing-method",
+      "prompt": "Use this method in a small case: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "deployment-boundary-routing-method-repo-authored",
+      "solution_anchor": "sol:deployment-boundary-routing-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:deployment-boundary-routing-boundary",
+      "prompt": "Explain why this case is outside the chapter: A notebook accuracy score is not a deployable ML system.",
+      "difficulty": "medium",
+      "originality_signature": "deployment-boundary-routing-boundary-repo-authored",
+      "solution_anchor": "sol:deployment-boundary-routing-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:deployment-boundary-routing-concept",
+      "exercise_anchor": "exr:deployment-boundary-routing-concept",
+      "solution": "A complete Deployment Boundary Routing solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    },
+    {
+      "anchor": "sol:deployment-boundary-routing-method",
+      "exercise_anchor": "exr:deployment-boundary-routing-method",
+      "solution": "A complete Deployment Boundary Routing solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    },
+    {
+      "anchor": "sol:deployment-boundary-routing-boundary",
+      "exercise_anchor": "exr:deployment-boundary-routing-boundary",
+      "solution": "A complete Deployment Boundary Routing solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+    }
+  ]
+}

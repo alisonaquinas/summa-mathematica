@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:geometric-pde-routing",
+      "problem": "Route a Geometric Pde task by naming the object and certificate.",
+      "setup": "Object: a PDE whose unknown is a geometric object such as a metric, immersion, or connection. Method: write the invariant equation and fix gauge or parametrization before estimating the flow.",
+      "steps": [
+        "Write the chapter object explicitly: a PDE whose unknown is a geometric object such as a metric, immersion, or connection.",
+        "Carry out the chapter method: write the invariant equation and fix gauge or parametrization before estimating the flow.",
+        "Compare against the boundary case: A coordinate parabolic PDE is not geometric until invariance under coordinate changes is controlled."
+      ],
+      "answer": "Mean curvature flow evolves an immersion by normal velocity equal to mean curvature, so reparametrizations are not the geometric motion.",
+      "check": "A coordinate parabolic PDE is not geometric until invariance under coordinate changes is controlled."
+    },
+    {
+      "id": "ex:geometric-pde-calculation",
+      "problem": "Compute or prove the core Geometric Pde certificate on a small case.",
+      "setup": "Mean curvature flow evolves an immersion by normal velocity equal to mean curvature, so reparametrizations are not the geometric motion.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write the invariant equation and fix gauge or parametrization before estimating the flow.",
+      "check": "The boundary check is: A coordinate parabolic PDE is not geometric until invariance under coordinate changes is controlled."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:microlocal-analysis-preview-routing",
+      "problem": "Route a Microlocal Analysis Preview task by naming the object and certificate.",
+      "setup": "Object: Fourier support, wave packets, or oscillatory integrals. Method: localize in frequency/space and estimate how packets propagate.",
+      "steps": [
+        "Write the chapter object explicitly: Fourier support, wave packets, or oscillatory integrals.",
+        "Carry out the chapter method: localize in frequency/space and estimate how packets propagate.",
+        "Compare against the boundary case: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+      ],
+      "answer": "A Strichartz estimate for the free Schrodinger equation converts L2 initial data into spacetime integrability.",
+      "check": "A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    },
+    {
+      "id": "ex:microlocal-analysis-preview-calculation",
+      "problem": "Compute or prove the core Microlocal Analysis Preview certificate on a small case.",
+      "setup": "A Strichartz estimate for the free Schrodinger equation converts L2 initial data into spacetime integrability.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses localize in frequency/space and estimate how packets propagate.",
+      "check": "The boundary check is: A pointwise Fourier bound is not the same as a spacetime dispersive estimate."
+    }
+  ]
+}

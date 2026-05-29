@@ -1,0 +1,26 @@
+{
+  "chapter": "monotone-operators",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-ii-monotone-operators",
+      "term": "Monotone Operators working object"
+    },
+    {
+      "id": "def:convex-optimization-ii-monotone-operators-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-ii-monotone-operators-test",
+      "term": "Monotone Operators coverage test",
+      "deps": [
+        "def:convex-optimization-ii-monotone-operators"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-ii-monotone-operators",
+    "thm:convex-optimization-ii-monotone-operators-test"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:computability-and-decidability-concept",
+      "prompt": "State the Computability And Decidability object in this form: formal languages, structures, proof systems, and satisfaction relations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "computability-and-decidability-concept-repo-authored",
+      "solution_anchor": "sol:computability-and-decidability-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:computability-and-decidability-method",
+      "prompt": "Use this method in a small case: separate syntax from semantics, then prove derivability or model existence with the relevant theorem. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "computability-and-decidability-method-repo-authored",
+      "solution_anchor": "sol:computability-and-decidability-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:computability-and-decidability-boundary",
+      "prompt": "Explain why this case is outside the chapter: A true statement in one intended model is not automatically derivable from the axioms.",
+      "difficulty": "medium",
+      "originality_signature": "computability-and-decidability-boundary-repo-authored",
+      "solution_anchor": "sol:computability-and-decidability-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:computability-and-decidability-concept",
+      "exercise_anchor": "exr:computability-and-decidability-concept",
+      "solution": "A complete Computability And Decidability solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:computability-and-decidability-method",
+      "exercise_anchor": "exr:computability-and-decidability-method",
+      "solution": "A complete Computability And Decidability solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:computability-and-decidability-boundary",
+      "exercise_anchor": "exr:computability-and-decidability-boundary",
+      "solution": "A complete Computability And Decidability solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:rotations-and-su2-so3-routing",
+      "problem": "Route a Rotations And Su2 So3 task by naming the object and certificate.",
+      "setup": "Object: quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product. Method: compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication.",
+      "steps": [
+        "Write the chapter object explicitly: quaternions a+bi+cj+dk with norm, conjugation, and noncommutative product.",
+        "Carry out the chapter method: compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication.",
+        "Compare against the boundary case: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+      ],
+      "answer": "A unit quaternion q rotates a vector v by q v q^{-1}, embedding v as a pure imaginary quaternion.",
+      "check": "Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    },
+    {
+      "id": "ex:rotations-and-su2-so3-calculation",
+      "problem": "Compute or prove the core Rotations And Su2 So3 certificate on a small case.",
+      "setup": "A unit quaternion q rotates a vector v by q v q^{-1}, embedding v as a pure imaginary quaternion.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute products in the i,j,k table, normalize when representing rotations, and track order of multiplication.",
+      "check": "The boundary check is: Swapping q v q^{-1} to q^{-1} v q reverses the rotation direction."
+    }
+  ]
+}

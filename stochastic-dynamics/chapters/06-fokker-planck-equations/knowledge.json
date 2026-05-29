@@ -1,0 +1,26 @@
+{
+  "chapter": "fokker-planck-equations",
+  "definitions": [
+    {
+      "id": "def:stochastic-dynamics-fokker-planck-equations",
+      "term": "Fokker Planck Equations working object"
+    },
+    {
+      "id": "def:stochastic-dynamics-fokker-planck-equations-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:stochastic-dynamics-fokker-planck-equations-test",
+      "term": "Fokker Planck Equations coverage test",
+      "deps": [
+        "def:stochastic-dynamics-fokker-planck-equations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:stochastic-dynamics-fokker-planck-equations",
+    "thm:stochastic-dynamics-fokker-planck-equations-test"
+  ]
+}

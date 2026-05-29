@@ -50,7 +50,7 @@
     {
       "anchor": "sol:ag-sheaf-cohomology-2",
       "exercise_anchor": "exr:ag-sheaf-cohomology-2",
-      "solution": "It is `0`."
+      "solution": "For an affine scheme `Spec A` and a quasi-coherent sheaf `F`, the higher cohomology groups satisfy `H^i(Spec A,F)=0` for every `i>0`. This is the affine-acyclicity test: it lets a computation route back to modules over `A` instead of requiring a nontrivial Cech obstruction."
     },
     {
       "anchor": "sol:ag-sheaf-cohomology-3",

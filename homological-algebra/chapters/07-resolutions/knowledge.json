@@ -1,0 +1,26 @@
+{
+  "chapter": "resolutions",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-resolutions",
+      "term": "Resolutions working object"
+    },
+    {
+      "id": "def:homological-algebra-resolutions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-resolutions-test",
+      "term": "Resolutions coverage test",
+      "deps": [
+        "def:homological-algebra-resolutions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-resolutions",
+    "thm:homological-algebra-resolutions-test"
+  ]
+}

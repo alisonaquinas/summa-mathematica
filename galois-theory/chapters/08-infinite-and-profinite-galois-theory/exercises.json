@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:infinite-and-profinite-galois-theory-concept",
+      "prompt": "State the Infinite And Profinite Galois Theory object in this form: a language, automaton, transition monoid, or profinite approximation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "infinite-and-profinite-galois-theory-concept-repo-authored",
+      "solution_anchor": "sol:infinite-and-profinite-galois-theory-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:infinite-and-profinite-galois-theory-method",
+      "prompt": "Use this method in a small case: build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "infinite-and-profinite-galois-theory-method-repo-authored",
+      "solution_anchor": "sol:infinite-and-profinite-galois-theory-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:infinite-and-profinite-galois-theory-boundary",
+      "prompt": "Explain why this case is outside the chapter: A finite sample of accepted strings does not determine the regular language.",
+      "difficulty": "medium",
+      "originality_signature": "infinite-and-profinite-galois-theory-boundary-repo-authored",
+      "solution_anchor": "sol:infinite-and-profinite-galois-theory-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:infinite-and-profinite-galois-theory-concept",
+      "exercise_anchor": "exr:infinite-and-profinite-galois-theory-concept",
+      "solution": "A complete Infinite And Profinite Galois Theory solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:infinite-and-profinite-galois-theory-method",
+      "exercise_anchor": "exr:infinite-and-profinite-galois-theory-method",
+      "solution": "A complete Infinite And Profinite Galois Theory solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:infinite-and-profinite-galois-theory-boundary",
+      "exercise_anchor": "exr:infinite-and-profinite-galois-theory-boundary",
+      "solution": "A complete Infinite And Profinite Galois Theory solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    }
+  ]
+}

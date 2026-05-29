@@ -9,6 +9,11 @@
         "smooth maps"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-01-smooth-manifolds-qa-2",
+      "term": "Smooth Manifolds QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-smooth-manifolds",
-    "thm:differential-geometry-smooth-manifolds"
+    "thm:differential-geometry-smooth-manifolds",
+    "def:differential-geometry-01-smooth-manifolds-qa-2"
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:ordinals-routing",
+      "problem": "Route a Ordinals task by naming the object and certificate.",
+      "setup": "Object: sets, classes, ordinals, cardinals, and axiom schemes. Method: state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim.",
+      "steps": [
+        "Write the chapter object explicitly: sets, classes, ordinals, cardinals, and axiom schemes.",
+        "Carry out the chapter method: state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim.",
+        "Compare against the boundary case: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+      ],
+      "answer": "Transfinite induction proves P(alpha) for all ordinals by showing P(beta) follows from all earlier P(gamma).",
+      "check": "Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    },
+    {
+      "id": "ex:ordinals-calculation",
+      "problem": "Compute or prove the core Ordinals certificate on a small case.",
+      "setup": "Transfinite induction proves P(alpha) for all ordinals by showing P(beta) follows from all earlier P(gamma).",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses state the axiom being used, run induction or recursion on ordinals, and separate theorem from independence claim.",
+      "check": "The boundary check is: Ordinary induction on natural numbers does not prove a statement for every ordinal."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "orthogonality-relations",
+  "definitions": [
+    {
+      "id": "def:representation-theory-orthogonality-relations",
+      "term": "Orthogonality Relations working object"
+    },
+    {
+      "id": "def:representation-theory-orthogonality-relations-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:representation-theory-orthogonality-relations-test",
+      "term": "Orthogonality Relations coverage test",
+      "deps": [
+        "def:representation-theory-orthogonality-relations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:representation-theory-orthogonality-relations",
+    "thm:representation-theory-orthogonality-relations-test"
+  ]
+}

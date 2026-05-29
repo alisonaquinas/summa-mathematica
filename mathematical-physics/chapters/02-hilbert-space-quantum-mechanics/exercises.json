@@ -29,17 +29,17 @@
     {
       "anchor": "sol:mathematical-physics-hilbert-space-quantum-mechanics-model-data",
       "exercise_anchor": "exr:mathematical-physics-hilbert-space-quantum-mechanics-model-data",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat. The teaching check is to name the Hilbert Space Quantum Mechanics object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:mathematical-physics-hilbert-space-quantum-mechanics-derivation",
       "exercise_anchor": "exr:mathematical-physics-hilbert-space-quantum-mechanics-derivation",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat. The teaching check is to name the Hilbert Space Quantum Mechanics object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:mathematical-physics-hilbert-space-quantum-mechanics-routing",
       "exercise_anchor": "exr:mathematical-physics-hilbert-space-quantum-mechanics-routing",
-      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat."
+      "solution": "A correct solution states the model data first, uses the chapter target as the decisive step, and records the boundary or continuation caveat. The teaching check is to name the Hilbert Space Quantum Mechanics object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     }
   ]
 }

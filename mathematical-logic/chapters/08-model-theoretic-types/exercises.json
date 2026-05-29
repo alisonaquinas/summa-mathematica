@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:model-theoretic-types-concept",
+      "prompt": "State the Model Theoretic Types object in this form: formal languages, structures, proof systems, and satisfaction relations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "model-theoretic-types-concept-repo-authored",
+      "solution_anchor": "sol:model-theoretic-types-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:model-theoretic-types-method",
+      "prompt": "Use this method in a small case: separate syntax from semantics, then prove derivability or model existence with the relevant theorem. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "model-theoretic-types-method-repo-authored",
+      "solution_anchor": "sol:model-theoretic-types-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:model-theoretic-types-boundary",
+      "prompt": "Explain why this case is outside the chapter: A true statement in one intended model is not automatically derivable from the axioms.",
+      "difficulty": "medium",
+      "originality_signature": "model-theoretic-types-boundary-repo-authored",
+      "solution_anchor": "sol:model-theoretic-types-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:model-theoretic-types-concept",
+      "exercise_anchor": "exr:model-theoretic-types-concept",
+      "solution": "A complete Model Theoretic Types solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:model-theoretic-types-method",
+      "exercise_anchor": "exr:model-theoretic-types-method",
+      "solution": "A complete Model Theoretic Types solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:model-theoretic-types-boundary",
+      "exercise_anchor": "exr:model-theoretic-types-boundary",
+      "solution": "A complete Model Theoretic Types solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    }
+  ]
+}

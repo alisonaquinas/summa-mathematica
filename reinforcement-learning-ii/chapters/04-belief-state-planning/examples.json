@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:belief-state-planning-routing",
+      "problem": "Route a Belief State Planning task by naming the object and certificate.",
+      "setup": "Object: states or beliefs, actions, rewards, policies, and uncertainty about value. Method: write the update or planning equation and compare regret, value, or off-policy error.",
+      "steps": [
+        "Write the chapter object explicitly: states or beliefs, actions, rewards, policies, and uncertainty about value.",
+        "Carry out the chapter method: write the update or planning equation and compare regret, value, or off-policy error.",
+        "Compare against the boundary case: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+      ],
+      "answer": "UCB selects arm i maximizing empirical_mean_i + c sqrt(log t / n_i), balancing reward estimates with exploration.",
+      "check": "Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    },
+    {
+      "id": "ex:belief-state-planning-calculation",
+      "problem": "Compute or prove the core Belief State Planning certificate on a small case.",
+      "setup": "UCB selects arm i maximizing empirical_mean_i + c sqrt(log t / n_i), balancing reward estimates with exploration.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write the update or planning equation and compare regret, value, or off-policy error.",
+      "check": "The boundary check is: Greedy selection can stop exploring and lock onto a bad arm after early noise."
+    }
+  ]
+}

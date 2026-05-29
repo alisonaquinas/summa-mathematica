@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:beamforming-concept",
+      "prompt": "State the Beamforming object in this form: sensor positions, steering vectors, delays, and aperture geometry. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "beamforming-concept-repo-authored",
+      "solution_anchor": "sol:beamforming-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:beamforming-method",
+      "prompt": "Use this method in a small case: form the array manifold and choose weights that pass a look direction while suppressing interference. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "beamforming-method-repo-authored",
+      "solution_anchor": "sol:beamforming-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:beamforming-boundary",
+      "prompt": "Explain why this case is outside the chapter: Averaging sensors without phase alignment can cancel the desired signal.",
+      "difficulty": "medium",
+      "originality_signature": "beamforming-boundary-repo-authored",
+      "solution_anchor": "sol:beamforming-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:beamforming-concept",
+      "exercise_anchor": "exr:beamforming-concept",
+      "solution": "A complete Beamforming solution starts with sensor positions, steering vectors, delays, and aperture geometry. It then uses form the array manifold and choose weights that pass a look direction while suppressing interference. The check is the chapter boundary: Averaging sensors without phase alignment can cancel the desired signal."
+    },
+    {
+      "anchor": "sol:beamforming-method",
+      "exercise_anchor": "exr:beamforming-method",
+      "solution": "A complete Beamforming solution starts with sensor positions, steering vectors, delays, and aperture geometry. It then uses form the array manifold and choose weights that pass a look direction while suppressing interference. The check is the chapter boundary: Averaging sensors without phase alignment can cancel the desired signal."
+    },
+    {
+      "anchor": "sol:beamforming-boundary",
+      "exercise_anchor": "exr:beamforming-boundary",
+      "solution": "A complete Beamforming solution starts with sensor positions, steering vectors, delays, and aperture geometry. It then uses form the array manifold and choose weights that pass a look direction while suppressing interference. The check is the chapter boundary: Averaging sensors without phase alignment can cancel the desired signal."
+    }
+  ]
+}

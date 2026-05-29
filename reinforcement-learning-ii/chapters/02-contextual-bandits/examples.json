@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:contextual-bandits-routing",
+      "problem": "Route a Contextual Bandits task by naming the object and certificate.",
+      "setup": "Object: contexts x_t, actions a_t, rewards r_t, and a policy class mapping contexts to actions. Method: estimate reward for each action conditional on context and choose exploration through confidence or posterior uncertainty.",
+      "steps": [
+        "Write the chapter object explicitly: contexts x_t, actions a_t, rewards r_t, and a policy class mapping contexts to actions.",
+        "Carry out the chapter method: estimate reward for each action conditional on context and choose exploration through confidence or posterior uncertainty.",
+        "Compare against the boundary case: Plain UCB without context ignores which user or state produced the reward."
+      ],
+      "answer": "LinUCB builds a confidence interval for each action's linear reward model and selects the action with the largest upper confidence bound.",
+      "check": "Plain UCB without context ignores which user or state produced the reward."
+    },
+    {
+      "id": "ex:contextual-bandits-calculation",
+      "problem": "Compute or prove the core Contextual Bandits certificate on a small case.",
+      "setup": "LinUCB builds a confidence interval for each action's linear reward model and selects the action with the largest upper confidence bound.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses estimate reward for each action conditional on context and choose exploration through confidence or posterior uncertainty.",
+      "check": "The boundary check is: Plain UCB without context ignores which user or state produced the reward."
+    }
+  ]
+}

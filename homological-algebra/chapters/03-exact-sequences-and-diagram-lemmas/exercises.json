@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:exact-sequences-and-diagram-lemmas-concept",
+      "prompt": "State the Exact Sequences And Diagram Lemmas object in this form: complexes, exact sequences, resolutions, and derived functors. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "exact-sequences-and-diagram-lemmas-concept-repo-authored",
+      "solution_anchor": "sol:exact-sequences-and-diagram-lemmas-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:exact-sequences-and-diagram-lemmas-method",
+      "prompt": "Use this method in a small case: write kernels and images, choose a resolution, and compute homology after applying a functor. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "exact-sequences-and-diagram-lemmas-method-repo-authored",
+      "solution_anchor": "sol:exact-sequences-and-diagram-lemmas-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:exact-sequences-and-diagram-lemmas-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms.",
+      "difficulty": "medium",
+      "originality_signature": "exact-sequences-and-diagram-lemmas-boundary-repo-authored",
+      "solution_anchor": "sol:exact-sequences-and-diagram-lemmas-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:exact-sequences-and-diagram-lemmas-concept",
+      "exercise_anchor": "exr:exact-sequences-and-diagram-lemmas-concept",
+      "solution": "A complete Exact Sequences And Diagram Lemmas solution starts with complexes, exact sequences, resolutions, and derived functors. It then uses write kernels and images, choose a resolution, and compute homology after applying a functor. The check is the chapter boundary: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    },
+    {
+      "anchor": "sol:exact-sequences-and-diagram-lemmas-method",
+      "exercise_anchor": "exr:exact-sequences-and-diagram-lemmas-method",
+      "solution": "A complete Exact Sequences And Diagram Lemmas solution starts with complexes, exact sequences, resolutions, and derived functors. It then uses write kernels and images, choose a resolution, and compute homology after applying a functor. The check is the chapter boundary: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    },
+    {
+      "anchor": "sol:exact-sequences-and-diagram-lemmas-boundary",
+      "exercise_anchor": "exr:exact-sequences-and-diagram-lemmas-boundary",
+      "solution": "A complete Exact Sequences And Diagram Lemmas solution starts with complexes, exact sequences, resolutions, and derived functors. It then uses write kernels and images, choose a resolution, and compute homology after applying a functor. The check is the chapter boundary: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    }
+  ]
+}

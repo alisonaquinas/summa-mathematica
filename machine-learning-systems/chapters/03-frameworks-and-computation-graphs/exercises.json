@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:frameworks-and-computation-graphs-concept",
+      "prompt": "State the Frameworks And Computation Graphs object in this form: a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "frameworks-and-computation-graphs-concept-repo-authored",
+      "solution_anchor": "sol:frameworks-and-computation-graphs-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:frameworks-and-computation-graphs-method",
+      "prompt": "Use this method in a small case: define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "frameworks-and-computation-graphs-method-repo-authored",
+      "solution_anchor": "sol:frameworks-and-computation-graphs-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:frameworks-and-computation-graphs-boundary",
+      "prompt": "Explain why this case is outside the chapter: Notebook accuracy alone is not a serving, monitoring, or governance plan.",
+      "difficulty": "medium",
+      "originality_signature": "frameworks-and-computation-graphs-boundary-repo-authored",
+      "solution_anchor": "sol:frameworks-and-computation-graphs-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:frameworks-and-computation-graphs-concept",
+      "exercise_anchor": "exr:frameworks-and-computation-graphs-concept",
+      "solution": "A complete Frameworks And Computation Graphs solution starts with a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry. It then uses define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk. The check is the chapter boundary: Notebook accuracy alone is not a serving, monitoring, or governance plan."
+    },
+    {
+      "anchor": "sol:frameworks-and-computation-graphs-method",
+      "exercise_anchor": "exr:frameworks-and-computation-graphs-method",
+      "solution": "A complete Frameworks And Computation Graphs solution starts with a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry. It then uses define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk. The check is the chapter boundary: Notebook accuracy alone is not a serving, monitoring, or governance plan."
+    },
+    {
+      "anchor": "sol:frameworks-and-computation-graphs-boundary",
+      "exercise_anchor": "exr:frameworks-and-computation-graphs-boundary",
+      "solution": "A complete Frameworks And Computation Graphs solution starts with a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry. It then uses define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk. The check is the chapter boundary: Notebook accuracy alone is not a serving, monitoring, or governance plan."
+    }
+  ]
+}

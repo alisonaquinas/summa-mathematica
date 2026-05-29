@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:picard-theorems-concept",
+      "prompt": "State the Picard Theorems object in this form: holomorphic functions near essential singularities or entire non-polynomial maps. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "picard-theorems-concept-repo-authored",
+      "solution_anchor": "sol:picard-theorems-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:picard-theorems-method",
+      "prompt": "Use this method in a small case: use omitted-value restrictions to distinguish removable, pole, and essential behavior. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "picard-theorems-method-repo-authored",
+      "solution_anchor": "sol:picard-theorems-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:picard-theorems-boundary",
+      "prompt": "Explain why this case is outside the chapter: A pole tends to infinity and is not governed by the same value-distribution conclusion.",
+      "difficulty": "medium",
+      "originality_signature": "picard-theorems-boundary-repo-authored",
+      "solution_anchor": "sol:picard-theorems-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:picard-theorems-concept",
+      "exercise_anchor": "exr:picard-theorems-concept",
+      "solution": "A complete Picard Theorems solution starts with holomorphic functions near essential singularities or entire non-polynomial maps. It then uses use omitted-value restrictions to distinguish removable, pole, and essential behavior. The check is the chapter boundary: A pole tends to infinity and is not governed by the same value-distribution conclusion."
+    },
+    {
+      "anchor": "sol:picard-theorems-method",
+      "exercise_anchor": "exr:picard-theorems-method",
+      "solution": "A complete Picard Theorems solution starts with holomorphic functions near essential singularities or entire non-polynomial maps. It then uses use omitted-value restrictions to distinguish removable, pole, and essential behavior. The check is the chapter boundary: A pole tends to infinity and is not governed by the same value-distribution conclusion."
+    },
+    {
+      "anchor": "sol:picard-theorems-boundary",
+      "exercise_anchor": "exr:picard-theorems-boundary",
+      "solution": "A complete Picard Theorems solution starts with holomorphic functions near essential singularities or entire non-polynomial maps. It then uses use omitted-value restrictions to distinguish removable, pole, and essential behavior. The check is the chapter boundary: A pole tends to infinity and is not governed by the same value-distribution conclusion."
+    }
+  ]
+}

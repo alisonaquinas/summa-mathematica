@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:weighted-tree-and-omega-automata-concept",
+      "prompt": "State the Weighted Tree And Omega Automata object in this form: a language, automaton, transition monoid, or profinite approximation. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "weighted-tree-and-omega-automata-concept-repo-authored",
+      "solution_anchor": "sol:weighted-tree-and-omega-automata-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weighted-tree-and-omega-automata-method",
+      "prompt": "Use this method in a small case: build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "weighted-tree-and-omega-automata-method-repo-authored",
+      "solution_anchor": "sol:weighted-tree-and-omega-automata-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:weighted-tree-and-omega-automata-boundary",
+      "prompt": "Explain why this case is outside the chapter: A finite sample of accepted strings does not determine the regular language.",
+      "difficulty": "medium",
+      "originality_signature": "weighted-tree-and-omega-automata-boundary-repo-authored",
+      "solution_anchor": "sol:weighted-tree-and-omega-automata-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:weighted-tree-and-omega-automata-concept",
+      "exercise_anchor": "exr:weighted-tree-and-omega-automata-concept",
+      "solution": "A complete Weighted Tree And Omega Automata solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:weighted-tree-and-omega-automata-method",
+      "exercise_anchor": "exr:weighted-tree-and-omega-automata-method",
+      "solution": "A complete Weighted Tree And Omega Automata solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    },
+    {
+      "anchor": "sol:weighted-tree-and-omega-automata-boundary",
+      "exercise_anchor": "exr:weighted-tree-and-omega-automata-boundary",
+      "solution": "A complete Weighted Tree And Omega Automata solution starts with a language, automaton, transition monoid, or profinite approximation. It then uses build the recognizer, compute equivalence classes or syntactic multiplication, and compare algebraic invariants. The check is the chapter boundary: A finite sample of accepted strings does not determine the regular language."
+    }
+  ]
+}

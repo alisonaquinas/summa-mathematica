@@ -1,0 +1,26 @@
+{
+  "chapter": "unit-circle-trigonometry",
+  "definitions": [
+    {
+      "id": "def:geometry-trigonometry-unit-circle-trigonometry",
+      "term": "Unit Circle Trigonometry working object"
+    },
+    {
+      "id": "def:geometry-trigonometry-unit-circle-trigonometry-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:geometry-trigonometry-unit-circle-trigonometry-test",
+      "term": "Unit Circle Trigonometry coverage test",
+      "deps": [
+        "def:geometry-trigonometry-unit-circle-trigonometry"
+      ]
+    }
+  ],
+  "exports": [
+    "def:geometry-trigonometry-unit-circle-trigonometry",
+    "thm:geometry-trigonometry-unit-circle-trigonometry-test"
+  ]
+}

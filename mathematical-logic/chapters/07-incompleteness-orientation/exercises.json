@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:incompleteness-orientation-concept",
+      "prompt": "State the Incompleteness Orientation object in this form: formal languages, structures, proof systems, and satisfaction relations. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "incompleteness-orientation-concept-repo-authored",
+      "solution_anchor": "sol:incompleteness-orientation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:incompleteness-orientation-method",
+      "prompt": "Use this method in a small case: separate syntax from semantics, then prove derivability or model existence with the relevant theorem. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "incompleteness-orientation-method-repo-authored",
+      "solution_anchor": "sol:incompleteness-orientation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:incompleteness-orientation-boundary",
+      "prompt": "Explain why this case is outside the chapter: A true statement in one intended model is not automatically derivable from the axioms.",
+      "difficulty": "medium",
+      "originality_signature": "incompleteness-orientation-boundary-repo-authored",
+      "solution_anchor": "sol:incompleteness-orientation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:incompleteness-orientation-concept",
+      "exercise_anchor": "exr:incompleteness-orientation-concept",
+      "solution": "A complete Incompleteness Orientation solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:incompleteness-orientation-method",
+      "exercise_anchor": "exr:incompleteness-orientation-method",
+      "solution": "A complete Incompleteness Orientation solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    },
+    {
+      "anchor": "sol:incompleteness-orientation-boundary",
+      "exercise_anchor": "exr:incompleteness-orientation-boundary",
+      "solution": "A complete Incompleteness Orientation solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+    }
+  ]
+}

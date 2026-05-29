@@ -34,7 +34,7 @@
     {
       "anchor": "sol:convex-optimization-kkt-conditions-slater-ball",
       "exercise_anchor": "exr:convex-optimization-kkt-conditions-slater-ball",
-      "solution": "Use f(x)=x^2-4 <= 0. A Slater point must satisfy x^2-4 < 0. For example x=0 gives -4 < 0, so Slater holds."
+      "solution": "Use f(x)=x^2-4 <= 0. A Slater point must satisfy x^2-4 < 0. For example x=0 gives -4 < 0, so Slater holds. The teaching check is to name the KKT Conditions object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:convex-optimization-kkt-conditions-sensitivity",

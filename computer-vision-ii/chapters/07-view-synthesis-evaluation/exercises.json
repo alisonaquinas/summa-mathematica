@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:view-synthesis-evaluation-concept",
+      "prompt": "State the View Synthesis Evaluation object in this form: a capstone problem combining at least two named tools from Computer Vision II. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "view-synthesis-evaluation-concept-repo-authored",
+      "solution_anchor": "sol:view-synthesis-evaluation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:view-synthesis-evaluation-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "view-synthesis-evaluation-method-repo-authored",
+      "solution_anchor": "sol:view-synthesis-evaluation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:view-synthesis-evaluation-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "view-synthesis-evaluation-boundary-repo-authored",
+      "solution_anchor": "sol:view-synthesis-evaluation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:view-synthesis-evaluation-concept",
+      "exercise_anchor": "exr:view-synthesis-evaluation-concept",
+      "solution": "A complete View Synthesis Evaluation solution starts with a capstone problem combining at least two named tools from Computer Vision II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:view-synthesis-evaluation-method",
+      "exercise_anchor": "exr:view-synthesis-evaluation-method",
+      "solution": "A complete View Synthesis Evaluation solution starts with a capstone problem combining at least two named tools from Computer Vision II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:view-synthesis-evaluation-boundary",
+      "exercise_anchor": "exr:view-synthesis-evaluation-boundary",
+      "solution": "A complete View Synthesis Evaluation solution starts with a capstone problem combining at least two named tools from Computer Vision II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

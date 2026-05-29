@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:integer-arithmetic-algorithms-concept",
+      "prompt": "State the Integer Arithmetic Algorithms object in this form: a numerical representation, recurrence, arithmetic algorithm, or statistical test. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "integer-arithmetic-algorithms-concept-repo-authored",
+      "solution_anchor": "sol:integer-arithmetic-algorithms-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:integer-arithmetic-algorithms-method",
+      "prompt": "Use this method in a small case: state the recurrence or operation count, then test period, error, or residue behavior. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "integer-arithmetic-algorithms-method-repo-authored",
+      "solution_anchor": "sol:integer-arithmetic-algorithms-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:integer-arithmetic-algorithms-boundary",
+      "prompt": "Explain why this case is outside the chapter: A sequence that looks irregular in ten samples may still have a short period.",
+      "difficulty": "medium",
+      "originality_signature": "integer-arithmetic-algorithms-boundary-repo-authored",
+      "solution_anchor": "sol:integer-arithmetic-algorithms-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:integer-arithmetic-algorithms-concept",
+      "exercise_anchor": "exr:integer-arithmetic-algorithms-concept",
+      "solution": "A complete Integer Arithmetic Algorithms solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    },
+    {
+      "anchor": "sol:integer-arithmetic-algorithms-method",
+      "exercise_anchor": "exr:integer-arithmetic-algorithms-method",
+      "solution": "A complete Integer Arithmetic Algorithms solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    },
+    {
+      "anchor": "sol:integer-arithmetic-algorithms-boundary",
+      "exercise_anchor": "exr:integer-arithmetic-algorithms-boundary",
+      "solution": "A complete Integer Arithmetic Algorithms solution starts with a numerical representation, recurrence, arithmetic algorithm, or statistical test. It then uses state the recurrence or operation count, then test period, error, or residue behavior. The check is the chapter boundary: A sequence that looks irregular in ten samples may still have a short period."
+    }
+  ]
+}

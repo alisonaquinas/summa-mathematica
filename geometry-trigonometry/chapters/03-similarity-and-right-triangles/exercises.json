@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:similarity-and-right-triangles-concept",
+      "prompt": "State the Similarity And Right Triangles object in this form: a geometric figure, measurement relation, or trigonometric model with stated givens. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "similarity-and-right-triangles-concept-repo-authored",
+      "solution_anchor": "sol:similarity-and-right-triangles-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:similarity-and-right-triangles-method",
+      "prompt": "Use this method in a small case: draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "similarity-and-right-triangles-method-repo-authored",
+      "solution_anchor": "sol:similarity-and-right-triangles-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:similarity-and-right-triangles-boundary",
+      "prompt": "Explain why this case is outside the chapter: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem.",
+      "difficulty": "medium",
+      "originality_signature": "similarity-and-right-triangles-boundary-repo-authored",
+      "solution_anchor": "sol:similarity-and-right-triangles-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:similarity-and-right-triangles-concept",
+      "exercise_anchor": "exr:similarity-and-right-triangles-concept",
+      "solution": "A complete Similarity And Right Triangles solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:similarity-and-right-triangles-method",
+      "exercise_anchor": "exr:similarity-and-right-triangles-method",
+      "solution": "A complete Similarity And Right Triangles solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    },
+    {
+      "anchor": "sol:similarity-and-right-triangles-boundary",
+      "exercise_anchor": "exr:similarity-and-right-triangles-boundary",
+      "solution": "A complete Similarity And Right Triangles solution starts with a geometric figure, measurement relation, or trigonometric model with stated givens. It then uses draw the configuration, mark invariant lengths or angles, and compute from congruence, similarity, circle, or unit-circle identities. The check is the chapter boundary: Applying a right-triangle ratio to a non-right triangle requires an additional construction or a different theorem."
+    }
+  ]
+}

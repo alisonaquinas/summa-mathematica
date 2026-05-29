@@ -1,0 +1,105 @@
+{
+  "book": "convex-optimization-ii",
+  "exports": [
+    {
+      "anchor": "def:convex-optimization-ii-monotone-operators",
+      "chapter": "01-monotone-operators",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-monotone-operators-test",
+      "chapter": "01-monotone-operators",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:convex-optimization-ii-admm-and-operator-splitting",
+      "chapter": "02-admm-and-operator-splitting",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-admm-and-operator-splitting-test",
+      "chapter": "02-admm-and-operator-splitting",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:convex-optimization-ii-conic-optimization",
+      "chapter": "03-conic-optimization",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-conic-optimization-test",
+      "chapter": "03-conic-optimization",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:convex-optimization-ii-semidefinite-programming",
+      "chapter": "04-semidefinite-programming",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-semidefinite-programming-test",
+      "chapter": "04-semidefinite-programming",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:convex-optimization-ii-variational-inequalities",
+      "chapter": "05-variational-inequalities",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-variational-inequalities-test",
+      "chapter": "05-variational-inequalities",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:convex-optimization-ii-complementarity-problems",
+      "chapter": "06-complementarity-problems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-complementarity-problems-test",
+      "chapter": "06-complementarity-problems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:convex-optimization-ii-fixed-point-methods",
+      "chapter": "07-fixed-point-methods",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-fixed-point-methods-test",
+      "chapter": "07-fixed-point-methods",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:convex-optimization-ii-robust-optimization",
+      "chapter": "08-robust-optimization",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-robust-optimization-test",
+      "chapter": "08-robust-optimization",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:convex-optimization-ii-chance-constrained-optimization",
+      "chapter": "09-chance-constrained-optimization",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-chance-constrained-optimization-test",
+      "chapter": "09-chance-constrained-optimization",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:convex-optimization-ii-convex-optimization-ii-synthesis",
+      "chapter": "10-convex-optimization-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:convex-optimization-ii-convex-optimization-ii-synthesis-test",
+      "chapter": "10-convex-optimization-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

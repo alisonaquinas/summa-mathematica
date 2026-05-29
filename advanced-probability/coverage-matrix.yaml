@@ -1,0 +1,100 @@
+sources:
+- key: advanced-probability-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-conditional-expectation
+  source: advanced-probability-repo-derived
+  source_note: Conditional Expectation closes part of the probability-statistics source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-conditional-expectation#def:advanced-probability-conditional-expectation
+  - 01-conditional-expectation#thm:advanced-probability-conditional-expectation-test
+- id: topic-martingales
+  source: advanced-probability-repo-derived
+  source_note: Martingales closes part of the probability-statistics source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-martingales#def:advanced-probability-martingales
+  - 02-martingales#thm:advanced-probability-martingales-test
+- id: topic-stopping-times
+  source: advanced-probability-repo-derived
+  source_note: Stopping Times closes part of the probability-statistics source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-stopping-times#def:advanced-probability-stopping-times
+  - 03-stopping-times#thm:advanced-probability-stopping-times-test
+- id: topic-brownian-motion
+  source: advanced-probability-repo-derived
+  source_note: Brownian Motion closes part of the probability-statistics source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-brownian-motion#def:advanced-probability-brownian-motion
+  - 04-brownian-motion#thm:advanced-probability-brownian-motion-test
+- id: topic-levy-processes
+  source: advanced-probability-repo-derived
+  source_note: Levy Processes closes part of the probability-statistics source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-levy-processes#def:advanced-probability-levy-processes
+  - 05-levy-processes#thm:advanced-probability-levy-processes-test
+- id: topic-weak-convergence
+  source: advanced-probability-repo-derived
+  source_note: Weak Convergence closes part of the probability-statistics source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-weak-convergence#def:advanced-probability-weak-convergence
+  - 06-weak-convergence#thm:advanced-probability-weak-convergence-test
+- id: topic-ito-calculus-introduction
+  source: advanced-probability-repo-derived
+  source_note: Ito Calculus Introduction closes part of the probability-statistics
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-ito-calculus-introduction#def:advanced-probability-ito-calculus-introduction
+  - 07-ito-calculus-introduction#thm:advanced-probability-ito-calculus-introduction-test
+- id: topic-sdes-and-fokker-planck
+  source: advanced-probability-repo-derived
+  source_note: Sdes And Fokker Planck closes part of the probability-statistics source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-sdes-and-fokker-planck#def:advanced-probability-sdes-and-fokker-planck
+  - 08-sdes-and-fokker-planck#thm:advanced-probability-sdes-and-fokker-planck-test
+- id: topic-filtering-and-smoothing
+  source: advanced-probability-repo-derived
+  source_note: Filtering And Smoothing closes part of the probability-statistics source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-filtering-and-smoothing#def:advanced-probability-filtering-and-smoothing
+  - 09-filtering-and-smoothing#thm:advanced-probability-filtering-and-smoothing-test
+- id: topic-advanced-probability-synthesis
+  source: advanced-probability-repo-derived
+  source_note: Advanced Probability Synthesis closes part of the probability-statistics
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-advanced-probability-synthesis#def:advanced-probability-advanced-probability-synthesis
+  - 10-advanced-probability-synthesis#thm:advanced-probability-advanced-probability-synthesis-test

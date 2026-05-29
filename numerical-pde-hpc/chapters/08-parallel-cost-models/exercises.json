@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:parallel-cost-models-concept",
+      "prompt": "State the Parallel Cost Models object in this form: a parallel PDE solver with work, communication, memory, and synchronization costs. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "parallel-cost-models-concept-repo-authored",
+      "solution_anchor": "sol:parallel-cost-models-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:parallel-cost-models-method",
+      "prompt": "Use this method in a small case: separate flop count from halo exchange, estimate strong or weak scaling, and identify the bottleneck. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "parallel-cost-models-method-repo-authored",
+      "solution_anchor": "sol:parallel-cost-models-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:parallel-cost-models-boundary",
+      "prompt": "Explain why this case is outside the chapter: Counting flops alone misses communication-dominated scaling failure.",
+      "difficulty": "medium",
+      "originality_signature": "parallel-cost-models-boundary-repo-authored",
+      "solution_anchor": "sol:parallel-cost-models-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:parallel-cost-models-concept",
+      "exercise_anchor": "exr:parallel-cost-models-concept",
+      "solution": "A complete Parallel Cost Models solution starts with a parallel PDE solver with work, communication, memory, and synchronization costs. It then uses separate flop count from halo exchange, estimate strong or weak scaling, and identify the bottleneck. The check is the chapter boundary: Counting flops alone misses communication-dominated scaling failure."
+    },
+    {
+      "anchor": "sol:parallel-cost-models-method",
+      "exercise_anchor": "exr:parallel-cost-models-method",
+      "solution": "A complete Parallel Cost Models solution starts with a parallel PDE solver with work, communication, memory, and synchronization costs. It then uses separate flop count from halo exchange, estimate strong or weak scaling, and identify the bottleneck. The check is the chapter boundary: Counting flops alone misses communication-dominated scaling failure."
+    },
+    {
+      "anchor": "sol:parallel-cost-models-boundary",
+      "exercise_anchor": "exr:parallel-cost-models-boundary",
+      "solution": "A complete Parallel Cost Models solution starts with a parallel PDE solver with work, communication, memory, and synchronization costs. It then uses separate flop count from halo exchange, estimate strong or weak scaling, and identify the bottleneck. The check is the chapter boundary: Counting flops alone misses communication-dominated scaling failure."
+    }
+  ]
+}

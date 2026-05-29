@@ -1,0 +1,26 @@
+{
+  "chapter": "homogeneous-dynamics-preview",
+  "definitions": [
+    {
+      "id": "def:ergodic-theory-homogeneous-dynamics-preview",
+      "term": "Homogeneous Dynamics Preview working object"
+    },
+    {
+      "id": "def:ergodic-theory-homogeneous-dynamics-preview-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:ergodic-theory-homogeneous-dynamics-preview-test",
+      "term": "Homogeneous Dynamics Preview coverage test",
+      "deps": [
+        "def:ergodic-theory-homogeneous-dynamics-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:ergodic-theory-homogeneous-dynamics-preview",
+    "thm:ergodic-theory-homogeneous-dynamics-preview-test"
+  ]
+}

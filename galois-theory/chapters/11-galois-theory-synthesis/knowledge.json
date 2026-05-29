@@ -1,0 +1,26 @@
+{
+  "chapter": "galois-theory-synthesis",
+  "definitions": [
+    {
+      "id": "def:galois-theory-galois-theory-synthesis",
+      "term": "Galois Theory Synthesis working object"
+    },
+    {
+      "id": "def:galois-theory-galois-theory-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-galois-theory-synthesis-test",
+      "term": "Galois Theory Synthesis coverage test",
+      "deps": [
+        "def:galois-theory-galois-theory-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-galois-theory-synthesis",
+    "thm:galois-theory-galois-theory-synthesis-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "derived-categories-preview",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-derived-categories-preview",
+      "term": "Derived Categories Preview working object"
+    },
+    {
+      "id": "def:homological-algebra-derived-categories-preview-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-derived-categories-preview-test",
+      "term": "Derived Categories Preview coverage test",
+      "deps": [
+        "def:homological-algebra-derived-categories-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-derived-categories-preview",
+    "thm:homological-algebra-derived-categories-preview-test"
+  ]
+}

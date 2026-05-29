@@ -1,0 +1,26 @@
+{
+  "chapter": "cp-and-tucker-decompositions",
+  "definitions": [
+    {
+      "id": "def:tensor-math-cp-and-tucker-decompositions",
+      "term": "Cp And Tucker Decompositions working object"
+    },
+    {
+      "id": "def:tensor-math-cp-and-tucker-decompositions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:tensor-math-cp-and-tucker-decompositions-test",
+      "term": "Cp And Tucker Decompositions coverage test",
+      "deps": [
+        "def:tensor-math-cp-and-tucker-decompositions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:tensor-math-cp-and-tucker-decompositions",
+    "thm:tensor-math-cp-and-tucker-decompositions-test"
+  ]
+}

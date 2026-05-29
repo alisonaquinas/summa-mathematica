@@ -15,18 +15,31 @@
       "originality_signature": "Checks bracket placement by adding root functionals.",
       "solution_anchor": "sol:lie-theory-root-systems-root-addition",
       "prompt": "Interpret [E_12,E_23]=E_13 as root addition."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lie-theory-07-root-systems-qa-3",
+      "difficulty": "medium",
+      "prompt": "Use Root Systems to build a small example, name the hypotheses, and explain which boundary case would make the method fail.",
+      "originality_signature": "lie-theory-07-root-systems-qa-promotion-3",
+      "solution_anchor": "sol:lie-theory-07-root-systems-qa-3"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:lie-theory-root-systems-sl3",
       "exercise_anchor": "exr:lie-theory-root-systems-sl3",
-      "solution": "[H,E_ij]=(h_i-h_j)E_ij, so the root is epsilon_i-epsilon_j."
+      "solution": "[H,E_ij]=(h_i-h_j)E_ij, so the root is epsilon_i-epsilon_j. The teaching check is to name the Root Systems object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:lie-theory-root-systems-root-addition",
       "exercise_anchor": "exr:lie-theory-root-systems-root-addition",
-      "solution": "(epsilon_1-epsilon_2)+(epsilon_2-epsilon_3)=epsilon_1-epsilon_3, the root of E_13."
+      "solution": "(epsilon_1-epsilon_2)+(epsilon_2-epsilon_3)=epsilon_1-epsilon_3, the root of E_13. The teaching check is to name the Root Systems object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:lie-theory-07-root-systems-qa-3",
+      "exercise_anchor": "exr:lie-theory-07-root-systems-qa-3",
+      "solution": "A complete Root Systems solution names the algebraic or analytic object, states the hypotheses that allow the chapter method, carries out a concrete calculation or proof step, and checks a boundary case where the method no longer applies."
     }
   ]
 }

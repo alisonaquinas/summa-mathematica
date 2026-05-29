@@ -1,0 +1,115 @@
+{
+  "book": "homological-algebra",
+  "exports": [
+    {
+      "anchor": "def:homological-algebra-chain-complexes",
+      "chapter": "01-chain-complexes",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-chain-complexes-test",
+      "chapter": "01-chain-complexes",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-homology-and-cohomology",
+      "chapter": "02-homology-and-cohomology",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-homology-and-cohomology-test",
+      "chapter": "02-homology-and-cohomology",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-exact-sequences-and-diagram-lemmas",
+      "chapter": "03-exact-sequences-and-diagram-lemmas",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-exact-sequences-and-diagram-lemmas-test",
+      "chapter": "03-exact-sequences-and-diagram-lemmas",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-projective-and-injective-objects",
+      "chapter": "04-projective-and-injective-objects",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-projective-and-injective-objects-test",
+      "chapter": "04-projective-and-injective-objects",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-derived-functors",
+      "chapter": "05-derived-functors",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-derived-functors-test",
+      "chapter": "05-derived-functors",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-tor-and-ext",
+      "chapter": "06-tor-and-ext",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-tor-and-ext-test",
+      "chapter": "06-tor-and-ext",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-resolutions",
+      "chapter": "07-resolutions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-resolutions-test",
+      "chapter": "07-resolutions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-spectral-sequence-orientation",
+      "chapter": "08-spectral-sequence-orientation",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-spectral-sequence-orientation-test",
+      "chapter": "08-spectral-sequence-orientation",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-derived-categories-preview",
+      "chapter": "09-derived-categories-preview",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-derived-categories-preview-test",
+      "chapter": "09-derived-categories-preview",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-applications-to-algebra-and-geometry",
+      "chapter": "10-applications-to-algebra-and-geometry",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-applications-to-algebra-and-geometry-test",
+      "chapter": "10-applications-to-algebra-and-geometry",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:homological-algebra-homological-algebra-synthesis",
+      "chapter": "11-homological-algebra-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:homological-algebra-homological-algebra-synthesis-test",
+      "chapter": "11-homological-algebra-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

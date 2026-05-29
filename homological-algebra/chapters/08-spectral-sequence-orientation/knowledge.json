@@ -1,0 +1,26 @@
+{
+  "chapter": "spectral-sequence-orientation",
+  "definitions": [
+    {
+      "id": "def:homological-algebra-spectral-sequence-orientation",
+      "term": "Spectral Sequence Orientation working object"
+    },
+    {
+      "id": "def:homological-algebra-spectral-sequence-orientation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:homological-algebra-spectral-sequence-orientation-test",
+      "term": "Spectral Sequence Orientation coverage test",
+      "deps": [
+        "def:homological-algebra-spectral-sequence-orientation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:homological-algebra-spectral-sequence-orientation",
+    "thm:homological-algebra-spectral-sequence-orientation-test"
+  ]
+}

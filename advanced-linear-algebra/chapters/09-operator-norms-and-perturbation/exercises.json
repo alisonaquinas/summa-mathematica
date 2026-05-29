@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:operator-norms-and-perturbation-concept",
+      "prompt": "State the Operator Norms And Perturbation object in this form: linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "operator-norms-and-perturbation-concept-repo-authored",
+      "solution_anchor": "sol:operator-norms-and-perturbation-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:operator-norms-and-perturbation-method",
+      "prompt": "Use this method in a small case: compute the invariant polynomial or factorization and verify the basis or norm conditions. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "operator-norms-and-perturbation-method-repo-authored",
+      "solution_anchor": "sol:operator-norms-and-perturbation-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:operator-norms-and-perturbation-boundary",
+      "prompt": "Explain why this case is outside the chapter: Having one eigenvalue repeated algebraically does not guarantee diagonalizability.",
+      "difficulty": "medium",
+      "originality_signature": "operator-norms-and-perturbation-boundary-repo-authored",
+      "solution_anchor": "sol:operator-norms-and-perturbation-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:operator-norms-and-perturbation-concept",
+      "exercise_anchor": "exr:operator-norms-and-perturbation-concept",
+      "solution": "A complete Operator Norms And Perturbation solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:operator-norms-and-perturbation-method",
+      "exercise_anchor": "exr:operator-norms-and-perturbation-method",
+      "solution": "A complete Operator Norms And Perturbation solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    },
+    {
+      "anchor": "sol:operator-norms-and-perturbation-boundary",
+      "exercise_anchor": "exr:operator-norms-and-perturbation-boundary",
+      "solution": "A complete Operator Norms And Perturbation solution starts with linear operators, polynomial invariants, forms, decompositions, and perturbation bounds. It then uses compute the invariant polynomial or factorization and verify the basis or norm conditions. The check is the chapter boundary: Having one eigenvalue repeated algebraically does not guarantee diagonalizability."
+    }
+  ]
+}

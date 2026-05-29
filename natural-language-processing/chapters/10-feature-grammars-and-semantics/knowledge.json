@@ -1,0 +1,26 @@
+{
+  "chapter": "feature-grammars-and-semantics",
+  "definitions": [
+    {
+      "id": "def:natural-language-processing-feature-grammars-and-semantics",
+      "term": "Feature Grammars And Semantics working object"
+    },
+    {
+      "id": "def:natural-language-processing-feature-grammars-and-semantics-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:natural-language-processing-feature-grammars-and-semantics-test",
+      "term": "Feature Grammars And Semantics coverage test",
+      "deps": [
+        "def:natural-language-processing-feature-grammars-and-semantics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:natural-language-processing-feature-grammars-and-semantics",
+    "thm:natural-language-processing-feature-grammars-and-semantics-test"
+  ]
+}

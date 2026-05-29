@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:sdes-and-fokker-planck-routing",
+      "problem": "Route a Sdes And Fokker Planck task by naming the object and certificate.",
+      "setup": "Object: the density evolution associated with an SDE. Method: convert drift and diffusion into the forward Kolmogorov equation.",
+      "steps": [
+        "Write the chapter object explicitly: the density evolution associated with an SDE.",
+        "Carry out the chapter method: convert drift and diffusion into the forward Kolmogorov equation.",
+        "Compare against the boundary case: The backward equation acts on test functions, not the density."
+      ],
+      "answer": "For dX=mu dt+sigma dB, the density solves p_t=-mu p_x+(sigma^2/2)p_xx.",
+      "check": "The backward equation acts on test functions, not the density."
+    },
+    {
+      "id": "ex:sdes-and-fokker-planck-calculation",
+      "problem": "Compute or prove the core Sdes And Fokker Planck certificate on a small case.",
+      "setup": "For dX=mu dt+sigma dB, the density solves p_t=-mu p_x+(sigma^2/2)p_xx.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses convert drift and diffusion into the forward Kolmogorov equation.",
+      "check": "The boundary check is: The backward equation acts on test functions, not the density."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "deployment-and-serving",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-deployment-and-serving",
+      "term": "Deployment And Serving working object"
+    },
+    {
+      "id": "def:machine-learning-systems-deployment-and-serving-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-deployment-and-serving-test",
+      "term": "Deployment And Serving coverage test",
+      "deps": [
+        "def:machine-learning-systems-deployment-and-serving"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-deployment-and-serving",
+    "thm:machine-learning-systems-deployment-and-serving-test"
+  ]
+}

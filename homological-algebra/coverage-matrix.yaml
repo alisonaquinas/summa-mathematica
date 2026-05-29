@@ -1,0 +1,111 @@
+sources:
+- key: homological-algebra-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-chain-complexes
+  source: homological-algebra-repo-derived
+  source_note: Chain Complexes closes part of the homological-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-chain-complexes#def:homological-algebra-chain-complexes
+  - 01-chain-complexes#thm:homological-algebra-chain-complexes-test
+- id: topic-homology-and-cohomology
+  source: homological-algebra-repo-derived
+  source_note: Homology And Cohomology closes part of the homological-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-homology-and-cohomology#def:homological-algebra-homology-and-cohomology
+  - 02-homology-and-cohomology#thm:homological-algebra-homology-and-cohomology-test
+- id: topic-exact-sequences-and-diagram-lemmas
+  source: homological-algebra-repo-derived
+  source_note: Exact Sequences And Diagram Lemmas closes part of the homological-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-exact-sequences-and-diagram-lemmas#def:homological-algebra-exact-sequences-and-diagram-lemmas
+  - 03-exact-sequences-and-diagram-lemmas#thm:homological-algebra-exact-sequences-and-diagram-lemmas-test
+- id: topic-projective-and-injective-objects
+  source: homological-algebra-repo-derived
+  source_note: Projective And Injective Objects closes part of the homological-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-projective-and-injective-objects#def:homological-algebra-projective-and-injective-objects
+  - 04-projective-and-injective-objects#thm:homological-algebra-projective-and-injective-objects-test
+- id: topic-derived-functors
+  source: homological-algebra-repo-derived
+  source_note: Derived Functors closes part of the homological-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-derived-functors#def:homological-algebra-derived-functors
+  - 05-derived-functors#thm:homological-algebra-derived-functors-test
+- id: topic-tor-and-ext
+  source: homological-algebra-repo-derived
+  source_note: Tor And Ext closes part of the homological-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-tor-and-ext#def:homological-algebra-tor-and-ext
+  - 06-tor-and-ext#thm:homological-algebra-tor-and-ext-test
+- id: topic-resolutions
+  source: homological-algebra-repo-derived
+  source_note: Resolutions closes part of the homological-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-resolutions#def:homological-algebra-resolutions
+  - 07-resolutions#thm:homological-algebra-resolutions-test
+- id: topic-spectral-sequence-orientation
+  source: homological-algebra-repo-derived
+  source_note: Spectral Sequence Orientation closes part of the homological-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-spectral-sequence-orientation#def:homological-algebra-spectral-sequence-orientation
+  - 08-spectral-sequence-orientation#thm:homological-algebra-spectral-sequence-orientation-test
+- id: topic-derived-categories-preview
+  source: homological-algebra-repo-derived
+  source_note: Derived Categories Preview closes part of the homological-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-derived-categories-preview#def:homological-algebra-derived-categories-preview
+  - 09-derived-categories-preview#thm:homological-algebra-derived-categories-preview-test
+- id: topic-applications-to-algebra-and-geometry
+  source: homological-algebra-repo-derived
+  source_note: Applications To Algebra And Geometry closes part of the homological-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 10-applications-to-algebra-and-geometry#def:homological-algebra-applications-to-algebra-and-geometry
+  - 10-applications-to-algebra-and-geometry#thm:homological-algebra-applications-to-algebra-and-geometry-test
+- id: topic-homological-algebra-synthesis
+  source: homological-algebra-repo-derived
+  source_note: Homological Algebra Synthesis closes part of the homological-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 11-homological-algebra-synthesis#def:homological-algebra-homological-algebra-synthesis
+  - 11-homological-algebra-synthesis#thm:homological-algebra-homological-algebra-synthesis-test

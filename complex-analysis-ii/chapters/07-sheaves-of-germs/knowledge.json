@@ -1,0 +1,26 @@
+{
+  "chapter": "sheaves-of-germs",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-ii-sheaves-of-germs",
+      "term": "Sheaves Of Germs working object"
+    },
+    {
+      "id": "def:complex-analysis-ii-sheaves-of-germs-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-ii-sheaves-of-germs-test",
+      "term": "Sheaves Of Germs coverage test",
+      "deps": [
+        "def:complex-analysis-ii-sheaves-of-germs"
+      ]
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-ii-sheaves-of-germs",
+    "thm:complex-analysis-ii-sheaves-of-germs-test"
+  ]
+}

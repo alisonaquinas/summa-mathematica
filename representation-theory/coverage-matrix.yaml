@@ -1,0 +1,90 @@
+sources:
+- key: representation-theory-repo-derived
+  role: conceptual-spine
+  rights_class: repo-derived
+topics:
+- id: topic-group-representations
+  source: representation-theory-repo-derived
+  source_note: Group Representations closes part of the abstract-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 01-group-representations#def:representation-theory-group-representations
+  - 01-group-representations#thm:representation-theory-group-representations-test
+- id: topic-characters
+  source: representation-theory-repo-derived
+  source_note: Characters closes part of the abstract-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 02-characters#def:representation-theory-characters
+  - 02-characters#thm:representation-theory-characters-test
+- id: topic-orthogonality-relations
+  source: representation-theory-repo-derived
+  source_note: Orthogonality Relations closes part of the abstract-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 03-orthogonality-relations#def:representation-theory-orthogonality-relations
+  - 03-orthogonality-relations#thm:representation-theory-orthogonality-relations-test
+- id: topic-maschke-and-semisimplicity
+  source: representation-theory-repo-derived
+  source_note: Maschke And Semisimplicity closes part of the abstract-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 04-maschke-and-semisimplicity#def:representation-theory-maschke-and-semisimplicity
+  - 04-maschke-and-semisimplicity#thm:representation-theory-maschke-and-semisimplicity-test
+- id: topic-induced-representations
+  source: representation-theory-repo-derived
+  source_note: Induced Representations closes part of the abstract-algebra source
+    gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 05-induced-representations#def:representation-theory-induced-representations
+  - 05-induced-representations#thm:representation-theory-induced-representations-test
+- id: topic-representation-rings
+  source: representation-theory-repo-derived
+  source_note: Representation Rings closes part of the abstract-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 06-representation-rings#def:representation-theory-representation-rings
+  - 06-representation-rings#thm:representation-theory-representation-rings-test
+- id: topic-semisimple-algebras
+  source: representation-theory-repo-derived
+  source_note: Semisimple Algebras closes part of the abstract-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 07-semisimple-algebras#def:representation-theory-semisimple-algebras
+  - 07-semisimple-algebras#thm:representation-theory-semisimple-algebras-test
+- id: topic-character-tables
+  source: representation-theory-repo-derived
+  source_note: Character Tables closes part of the abstract-algebra source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 08-character-tables#def:representation-theory-character-tables
+  - 08-character-tables#thm:representation-theory-character-tables-test
+- id: topic-representation-theory-synthesis
+  source: representation-theory-repo-derived
+  source_note: Representation Theory Synthesis closes part of the abstract-algebra
+    source gap.
+  status: covered
+  required: true
+  source_use: conceptual-spine
+  summa_targets:
+  - 09-representation-theory-synthesis#def:representation-theory-representation-theory-synthesis
+  - 09-representation-theory-synthesis#thm:representation-theory-representation-theory-synthesis-test

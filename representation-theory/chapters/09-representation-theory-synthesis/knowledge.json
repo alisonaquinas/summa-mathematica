@@ -1,0 +1,26 @@
+{
+  "chapter": "representation-theory-synthesis",
+  "definitions": [
+    {
+      "id": "def:representation-theory-representation-theory-synthesis",
+      "term": "Representation Theory Synthesis working object"
+    },
+    {
+      "id": "def:representation-theory-representation-theory-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:representation-theory-representation-theory-synthesis-test",
+      "term": "Representation Theory Synthesis coverage test",
+      "deps": [
+        "def:representation-theory-representation-theory-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:representation-theory-representation-theory-synthesis",
+    "thm:representation-theory-representation-theory-synthesis-test"
+  ]
+}

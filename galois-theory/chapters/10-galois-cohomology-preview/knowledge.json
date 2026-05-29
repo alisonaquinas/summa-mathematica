@@ -1,0 +1,26 @@
+{
+  "chapter": "galois-cohomology-preview",
+  "definitions": [
+    {
+      "id": "def:galois-theory-galois-cohomology-preview",
+      "term": "Galois Cohomology Preview working object"
+    },
+    {
+      "id": "def:galois-theory-galois-cohomology-preview-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:galois-theory-galois-cohomology-preview-test",
+      "term": "Galois Cohomology Preview coverage test",
+      "deps": [
+        "def:galois-theory-galois-cohomology-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:galois-theory-galois-cohomology-preview",
+    "thm:galois-theory-galois-cohomology-preview-test"
+  ]
+}

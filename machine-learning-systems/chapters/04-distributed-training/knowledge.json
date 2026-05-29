@@ -1,0 +1,26 @@
+{
+  "chapter": "distributed-training",
+  "definitions": [
+    {
+      "id": "def:machine-learning-systems-distributed-training",
+      "term": "Distributed Training working object"
+    },
+    {
+      "id": "def:machine-learning-systems-distributed-training-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-systems-distributed-training-test",
+      "term": "Distributed Training coverage test",
+      "deps": [
+        "def:machine-learning-systems-distributed-training"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-systems-distributed-training",
+    "thm:machine-learning-systems-distributed-training-test"
+  ]
+}

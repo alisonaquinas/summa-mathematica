@@ -1,0 +1,26 @@
+{
+  "chapter": "krohn-rhodes-orientation",
+  "definitions": [
+    {
+      "id": "def:algebraic-automata-theory-krohn-rhodes-orientation",
+      "term": "Krohn Rhodes Orientation working object"
+    },
+    {
+      "id": "def:algebraic-automata-theory-krohn-rhodes-orientation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-automata-theory-krohn-rhodes-orientation-test",
+      "term": "Krohn Rhodes Orientation coverage test",
+      "deps": [
+        "def:algebraic-automata-theory-krohn-rhodes-orientation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-automata-theory-krohn-rhodes-orientation",
+    "thm:algebraic-automata-theory-krohn-rhodes-orientation-test"
+  ]
+}

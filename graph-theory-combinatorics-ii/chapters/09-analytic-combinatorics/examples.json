@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:analytic-combinatorics-routing",
+      "problem": "Route a Analytic Combinatorics task by naming the object and certificate.",
+      "setup": "Object: a combinatorial class encoded by a generating function. Method: derive the functional equation, locate dominant singularities, and extract coefficient asymptotics.",
+      "steps": [
+        "Write the chapter object explicitly: a combinatorial class encoded by a generating function.",
+        "Carry out the chapter method: derive the functional equation, locate dominant singularities, and extract coefficient asymptotics.",
+        "Compare against the boundary case: A recurrence without singularity or coefficient analysis is not analytic combinatorics."
+      ],
+      "answer": "Catalan objects satisfy C(z)=1+zC(z)^2, and the square-root singularity controls the n^{-3/2} asymptotic factor.",
+      "check": "A recurrence without singularity or coefficient analysis is not analytic combinatorics."
+    },
+    {
+      "id": "ex:analytic-combinatorics-calculation",
+      "problem": "Compute or prove the core Analytic Combinatorics certificate on a small case.",
+      "setup": "Catalan objects satisfy C(z)=1+zC(z)^2, and the square-root singularity controls the n^{-3/2} asymptotic factor.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses derive the functional equation, locate dominant singularities, and extract coefficient asymptotics.",
+      "check": "The boundary check is: A recurrence without singularity or coefficient analysis is not analytic combinatorics."
+    }
+  ]
+}

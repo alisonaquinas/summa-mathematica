@@ -4,6 +4,11 @@
     {
       "id": "def:commutative-algebra-modules-and-exactness",
       "deps": []
+    },
+    {
+      "id": "def:commutative-algebra-02-modules-and-exactness-qa-2",
+      "term": "Modules And Exactness QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -16,6 +21,7 @@
   ],
   "exports": [
     "def:commutative-algebra-modules-and-exactness",
-    "thm:commutative-algebra-modules-and-exactness"
+    "thm:commutative-algebra-modules-and-exactness",
+    "def:commutative-algebra-02-modules-and-exactness-qa-2"
   ]
 }

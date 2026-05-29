@@ -1,0 +1,95 @@
+{
+  "book": "complex-analysis-ii",
+  "exports": [
+    {
+      "anchor": "def:complex-analysis-ii-weierstrass-products",
+      "chapter": "01-weierstrass-products",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-ii-weierstrass-products-test",
+      "chapter": "01-weierstrass-products",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-ii-mittag-leffler-theorem",
+      "chapter": "02-mittag-leffler-theorem",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-ii-mittag-leffler-theorem-test",
+      "chapter": "02-mittag-leffler-theorem",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-ii-picard-theorems",
+      "chapter": "03-picard-theorems",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-ii-picard-theorems-test",
+      "chapter": "03-picard-theorems",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-ii-elliptic-functions",
+      "chapter": "04-elliptic-functions",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-ii-elliptic-functions-test",
+      "chapter": "04-elliptic-functions",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-ii-weierstrass-p-function",
+      "chapter": "05-weierstrass-p-function",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-ii-weierstrass-p-function-test",
+      "chapter": "05-weierstrass-p-function",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-ii-riemann-surfaces",
+      "chapter": "06-riemann-surfaces",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-ii-riemann-surfaces-test",
+      "chapter": "06-riemann-surfaces",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-ii-sheaves-of-germs",
+      "chapter": "07-sheaves-of-germs",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-ii-sheaves-of-germs-test",
+      "chapter": "07-sheaves-of-germs",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-ii-meromorphic-differentials",
+      "chapter": "08-meromorphic-differentials",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-ii-meromorphic-differentials-test",
+      "chapter": "08-meromorphic-differentials",
+      "kind": "theorem"
+    },
+    {
+      "anchor": "def:complex-analysis-ii-complex-analysis-ii-synthesis",
+      "chapter": "09-complex-analysis-ii-synthesis",
+      "kind": "definition"
+    },
+    {
+      "anchor": "thm:complex-analysis-ii-complex-analysis-ii-synthesis-test",
+      "chapter": "09-complex-analysis-ii-synthesis",
+      "kind": "theorem"
+    }
+  ]
+}

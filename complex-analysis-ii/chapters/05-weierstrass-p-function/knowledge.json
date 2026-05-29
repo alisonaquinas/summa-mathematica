@@ -1,0 +1,26 @@
+{
+  "chapter": "weierstrass-p-function",
+  "definitions": [
+    {
+      "id": "def:complex-analysis-ii-weierstrass-p-function",
+      "term": "Weierstrass P Function working object"
+    },
+    {
+      "id": "def:complex-analysis-ii-weierstrass-p-function-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:complex-analysis-ii-weierstrass-p-function-test",
+      "term": "Weierstrass P Function coverage test",
+      "deps": [
+        "def:complex-analysis-ii-weierstrass-p-function"
+      ]
+    }
+  ],
+  "exports": [
+    "def:complex-analysis-ii-weierstrass-p-function",
+    "thm:complex-analysis-ii-weierstrass-p-function-test"
+  ]
+}

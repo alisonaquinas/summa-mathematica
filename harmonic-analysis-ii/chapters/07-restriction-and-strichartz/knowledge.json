@@ -1,0 +1,26 @@
+{
+  "chapter": "restriction-and-strichartz",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-restriction-and-strichartz",
+      "term": "Restriction And Strichartz working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-restriction-and-strichartz-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-restriction-and-strichartz-test",
+      "term": "Restriction And Strichartz coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-restriction-and-strichartz"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-restriction-and-strichartz",
+    "thm:harmonic-analysis-ii-restriction-and-strichartz-test"
+  ]
+}

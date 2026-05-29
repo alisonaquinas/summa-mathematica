@@ -1,0 +1,74 @@
+{
+  "slug": "data-science",
+  "title": "Data Science",
+  "version": "1.0.0",
+  "scope_statement": "P1 partial family needing a workflow book beyond probability and machine learning.",
+  "prerequisites": [
+    "probability-statistics",
+    "machine-learning"
+  ],
+  "sources": [
+    "data-science-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-data-science-lifecycle",
+      "title": "Data Science Lifecycle",
+      "status": "tested"
+    },
+    {
+      "id": "02-data-import-and-tidy-data",
+      "title": "Data Import And Tidy Data",
+      "status": "tested"
+    },
+    {
+      "id": "03-data-cleaning-and-missingness",
+      "title": "Data Cleaning And Missingness",
+      "status": "tested"
+    },
+    {
+      "id": "04-exploratory-data-analysis",
+      "title": "Exploratory Data Analysis",
+      "status": "tested"
+    },
+    {
+      "id": "05-visualization-workflows",
+      "title": "Visualization Workflows",
+      "status": "tested"
+    },
+    {
+      "id": "06-resampling-and-experiments",
+      "title": "Resampling And Experiments",
+      "status": "tested"
+    },
+    {
+      "id": "07-regression-workflow",
+      "title": "Regression Workflow",
+      "status": "tested"
+    },
+    {
+      "id": "08-classification-clustering-and-recommendation",
+      "title": "Classification Clustering And Recommendation",
+      "status": "tested"
+    },
+    {
+      "id": "09-time-series-workflow",
+      "title": "Time Series Workflow",
+      "status": "tested"
+    },
+    {
+      "id": "10-reporting-ethics-and-synthesis",
+      "title": "Reporting Ethics And Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Data Science closes the source coverage gap recorded for data-science."
+}

@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:differential-geometry-differential-geometry-synthesis-definition",
-    "prompt": "State the central definition behind Differential Geometry Synthesis and identify one hypothesis that cannot be dropped.",
-    "solution": "Use the chapter definition for coordinate-free routing, forms-curvature bridge, continuation map; the non-droppable hypothesis is visible in the worked example check."
-  },
-  {
-    "id": "exr:differential-geometry-differential-geometry-synthesis-worked-computation",
-    "prompt": "Reproduce the worked computation for one sphere, many structures and explain the geometric meaning.",
-    "solution": "The same object requires different structures depending on the question."
-  },
-  {
-    "id": "exr:differential-geometry-differential-geometry-synthesis-routing",
-    "prompt": "Give one problem that belongs in Differential Geometry Synthesis and one nearby problem that requires a later chapter.",
-    "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:differential-geometry-differential-geometry-synthesis-definition",
+      "prompt": "State the central definition behind Differential Geometry Synthesis and identify one hypothesis that cannot be dropped.",
+      "anchor": "exr:differential-geometry-differential-geometry-synthesis-definition",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-12-differential-geometry-synthesis-legacy-1-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-differential-geometry-synthesis-definition"
+    },
+    {
+      "id": "exr:differential-geometry-differential-geometry-synthesis-worked-computation",
+      "prompt": "Reproduce the worked computation for one sphere, many structures and explain the geometric meaning.",
+      "anchor": "exr:differential-geometry-differential-geometry-synthesis-worked-computation",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-12-differential-geometry-synthesis-legacy-2-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-differential-geometry-synthesis-worked-computation"
+    },
+    {
+      "id": "exr:differential-geometry-differential-geometry-synthesis-routing",
+      "prompt": "Give one problem that belongs in Differential Geometry Synthesis and one nearby problem that requires a later chapter.",
+      "anchor": "exr:differential-geometry-differential-geometry-synthesis-routing",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "differential-geometry-12-differential-geometry-synthesis-legacy-3-qa-promotion",
+      "solution_anchor": "sol:differential-geometry-differential-geometry-synthesis-routing"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:differential-geometry-differential-geometry-synthesis-definition",
+      "exercise_anchor": "exr:differential-geometry-differential-geometry-synthesis-definition",
+      "solution": "Use the chapter definition for coordinate-free routing, forms-curvature bridge, continuation map; the non-droppable hypothesis is visible in the worked example check. This answer uses Differential Geometry Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-differential-geometry-synthesis-worked-computation",
+      "exercise_anchor": "exr:differential-geometry-differential-geometry-synthesis-worked-computation",
+      "solution": "The same object requires different structures depending on the question. This answer uses Differential Geometry Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    },
+    {
+      "anchor": "sol:differential-geometry-differential-geometry-synthesis-routing",
+      "exercise_anchor": "exr:differential-geometry-differential-geometry-synthesis-routing",
+      "solution": "The in-scope problem must use this chapter's targets as load-bearing structure; the later problem must require extra structure such as forms, a metric, a connection, or curvature. This answer uses Differential Geometry Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+    }
+  ]
+}

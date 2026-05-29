@@ -1,0 +1,26 @@
+{
+  "chapter": "induced-representations",
+  "definitions": [
+    {
+      "id": "def:representation-theory-induced-representations",
+      "term": "Induced Representations working object"
+    },
+    {
+      "id": "def:representation-theory-induced-representations-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:representation-theory-induced-representations-test",
+      "term": "Induced Representations coverage test",
+      "deps": [
+        "def:representation-theory-induced-representations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:representation-theory-induced-representations",
+    "thm:representation-theory-induced-representations-test"
+  ]
+}

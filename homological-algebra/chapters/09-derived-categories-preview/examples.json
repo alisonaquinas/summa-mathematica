@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:derived-categories-preview-routing",
+      "problem": "Route a Derived Categories Preview task by naming the object and certificate.",
+      "setup": "Object: complexes, exact sequences, resolutions, and derived functors. Method: write kernels and images, choose a resolution, and compute homology after applying a functor.",
+      "steps": [
+        "Write the chapter object explicitly: complexes, exact sequences, resolutions, and derived functors.",
+        "Carry out the chapter method: write kernels and images, choose a resolution, and compute homology after applying a functor.",
+        "Compare against the boundary case: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+      ],
+      "answer": "Tor is computed by taking a projective resolution, tensoring, and reading the homology of the resulting complex.",
+      "check": "Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    },
+    {
+      "id": "ex:derived-categories-preview-calculation",
+      "problem": "Compute or prove the core Derived Categories Preview certificate on a small case.",
+      "setup": "Tor is computed by taking a projective resolution, tensoring, and reading the homology of the resulting complex.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses write kernels and images, choose a resolution, and compute homology after applying a functor.",
+      "check": "The boundary check is: Applying a non-exact functor to one short exact sequence does not preserve exactness without derived terms."
+    }
+  ]
+}

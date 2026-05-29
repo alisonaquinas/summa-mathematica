@@ -1,0 +1,26 @@
+{
+  "chapter": "zero-knowledge-proofs",
+  "definitions": [
+    {
+      "id": "def:cryptography-ii-zero-knowledge-proofs",
+      "term": "Zero Knowledge Proofs working object"
+    },
+    {
+      "id": "def:cryptography-ii-zero-knowledge-proofs-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-ii-zero-knowledge-proofs-test",
+      "term": "Zero Knowledge Proofs coverage test",
+      "deps": [
+        "def:cryptography-ii-zero-knowledge-proofs"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-ii-zero-knowledge-proofs",
+    "thm:cryptography-ii-zero-knowledge-proofs-test"
+  ]
+}

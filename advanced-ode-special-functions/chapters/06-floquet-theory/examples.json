@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:floquet-theory-routing",
+      "problem": "Route a Floquet Theory task by naming the object and certificate.",
+      "setup": "Object: a periodic-coefficient linear system x'=A(t)x. Method: compute the monodromy matrix over one period and inspect its multipliers.",
+      "steps": [
+        "Write the chapter object explicitly: a periodic-coefficient linear system x'=A(t)x.",
+        "Carry out the chapter method: compute the monodromy matrix over one period and inspect its multipliers.",
+        "Compare against the boundary case: Instantaneous eigenvalues of A(t) do not by themselves determine period-to-period growth."
+      ],
+      "answer": "A scalar equation x'=a(t)x has multiplier exp(int_0^T a(t)dt), so stability depends on the average coefficient.",
+      "check": "Instantaneous eigenvalues of A(t) do not by themselves determine period-to-period growth."
+    },
+    {
+      "id": "ex:floquet-theory-calculation",
+      "problem": "Compute or prove the core Floquet Theory certificate on a small case.",
+      "setup": "A scalar equation x'=a(t)x has multiplier exp(int_0^T a(t)dt), so stability depends on the average coefficient.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses compute the monodromy matrix over one period and inspect its multipliers.",
+      "check": "The boundary check is: Instantaneous eigenvalues of A(t) do not by themselves determine period-to-period growth."
+    }
+  ]
+}

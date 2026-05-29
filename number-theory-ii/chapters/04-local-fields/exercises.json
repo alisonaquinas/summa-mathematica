@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:local-fields-concept",
+      "prompt": "State the Local Fields object in this form: curves or arithmetic objects studied locally and globally. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "local-fields-concept-repo-authored",
+      "solution_anchor": "sol:local-fields-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:local-fields-method",
+      "prompt": "Use this method in a small case: reduce modulo primes, compute valuations, and compare local data with global invariants. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "local-fields-method-repo-authored",
+      "solution_anchor": "sol:local-fields-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:local-fields-boundary",
+      "prompt": "Explain why this case is outside the chapter: Checking nonsingularity over Q does not decide reduction type at every prime.",
+      "difficulty": "medium",
+      "originality_signature": "local-fields-boundary-repo-authored",
+      "solution_anchor": "sol:local-fields-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:local-fields-concept",
+      "exercise_anchor": "exr:local-fields-concept",
+      "solution": "A complete Local Fields solution starts with curves or arithmetic objects studied locally and globally. It then uses reduce modulo primes, compute valuations, and compare local data with global invariants. The check is the chapter boundary: Checking nonsingularity over Q does not decide reduction type at every prime."
+    },
+    {
+      "anchor": "sol:local-fields-method",
+      "exercise_anchor": "exr:local-fields-method",
+      "solution": "A complete Local Fields solution starts with curves or arithmetic objects studied locally and globally. It then uses reduce modulo primes, compute valuations, and compare local data with global invariants. The check is the chapter boundary: Checking nonsingularity over Q does not decide reduction type at every prime."
+    },
+    {
+      "anchor": "sol:local-fields-boundary",
+      "exercise_anchor": "exr:local-fields-boundary",
+      "solution": "A complete Local Fields solution starts with curves or arithmetic objects studied locally and globally. It then uses reduce modulo primes, compute valuations, and compare local data with global invariants. The check is the chapter boundary: Checking nonsingularity over Q does not decide reduction type at every prime."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "examples": [
+    {
+      "id": "ex:levy-processes-routing",
+      "problem": "Route a Levy Processes task by naming the object and certificate.",
+      "setup": "Object: a process with stationary independent increments and cadlag paths. Method: identify drift, Gaussian part, and jump measure through the Levy-Khintchine representation.",
+      "steps": [
+        "Write the chapter object explicitly: a process with stationary independent increments and cadlag paths.",
+        "Carry out the chapter method: identify drift, Gaussian part, and jump measure through the Levy-Khintchine representation.",
+        "Compare against the boundary case: A Markov process need not have independent increments."
+      ],
+      "answer": "A Poisson process is a Levy process because increments over disjoint intervals are independent and Poisson with mean proportional to interval length.",
+      "check": "A Markov process need not have independent increments."
+    },
+    {
+      "id": "ex:levy-processes-calculation",
+      "problem": "Compute or prove the core Levy Processes certificate on a small case.",
+      "setup": "A Poisson process is a Levy process because increments over disjoint intervals are independent and Poisson with mean proportional to interval length.",
+      "steps": [
+        "Extract the object from the setup.",
+        "Perform the method step with the condition written next to it.",
+        "State why the near-miss fails."
+      ],
+      "answer": "The certificate is valid because the solution uses identify drift, Gaussian part, and jump measure through the Levy-Khintchine representation.",
+      "check": "The boundary check is: A Markov process need not have independent increments."
+    }
+  ]
+}

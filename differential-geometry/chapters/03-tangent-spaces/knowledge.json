@@ -9,6 +9,11 @@
         "differentials"
       ],
       "deps": []
+    },
+    {
+      "id": "def:differential-geometry-03-tangent-spaces-qa-2",
+      "term": "Tangent Spaces QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -25,6 +30,7 @@
   ],
   "exports": [
     "def:differential-geometry-tangent-spaces",
-    "thm:differential-geometry-tangent-spaces"
+    "thm:differential-geometry-tangent-spaces",
+    "def:differential-geometry-03-tangent-spaces-qa-2"
   ]
 }

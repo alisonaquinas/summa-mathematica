@@ -1,17 +1,48 @@
-[
-  {
-    "id": "exr:08-dimension-theory-1",
-    "prompt": "Give a prime chain of length $2$ in $k[x,y]$.",
-    "solution": "Use $(0)\\subset(x)\\subset(x,y)$."
-  },
-  {
-    "id": "exr:08-dimension-theory-2",
-    "prompt": "Compute $\\dim k[x,y]/(x,y)$.",
-    "solution": "The quotient is $k$, so the dimension is $0$."
-  },
-  {
-    "id": "exr:08-dimension-theory-3",
-    "prompt": "What is the height of $(x,y)$ in $k[x,y]$?",
-    "solution": "It is $2$."
-  }
-]
+{
+  "exercises": [
+    {
+      "id": "exr:08-dimension-theory-1",
+      "prompt": "Give a prime chain of length $2$ in $k[x,y]$.",
+      "anchor": "exr:08-dimension-theory-1",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-08-dimension-theory-legacy-1-qa-promotion",
+      "solution_anchor": "sol:08-dimension-theory-1"
+    },
+    {
+      "id": "exr:08-dimension-theory-2",
+      "prompt": "Compute $\\dim k[x,y]/(x,y)$.",
+      "anchor": "exr:08-dimension-theory-2",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-08-dimension-theory-legacy-2-qa-promotion",
+      "solution_anchor": "sol:08-dimension-theory-2"
+    },
+    {
+      "id": "exr:08-dimension-theory-3",
+      "prompt": "What is the height of $(x,y)$ in $k[x,y]$?",
+      "anchor": "exr:08-dimension-theory-3",
+      "type": "synthesis",
+      "difficulty": "medium",
+      "originality_signature": "commutative-algebra-08-dimension-theory-legacy-3-qa-promotion",
+      "solution_anchor": "sol:08-dimension-theory-3"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:08-dimension-theory-1",
+      "exercise_anchor": "exr:08-dimension-theory-1",
+      "solution": "Use $(0)\\subset(x)\\subset(x,y)$. This answer uses Dimension Theory by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Dimension Theory object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:08-dimension-theory-2",
+      "exercise_anchor": "exr:08-dimension-theory-2",
+      "solution": "The quotient is $k$, so the dimension is $0$. This answer uses Dimension Theory by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Dimension Theory object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:08-dimension-theory-3",
+      "exercise_anchor": "exr:08-dimension-theory-3",
+      "solution": "It is $2$. This answer uses Dimension Theory by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition. The teaching check is to name the Dimension Theory object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:reporting-ethics-and-synthesis-concept",
+      "prompt": "State the Reporting Ethics And Synthesis object in this form: an analysis report with audience, uncertainty, limitations, and risk of misuse. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "reporting-ethics-and-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:reporting-ethics-and-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:reporting-ethics-and-synthesis-method",
+      "prompt": "Use this method in a small case: state data provenance, modeling assumptions, uncertainty intervals, subgroup risks, and reproducibility artifacts. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "reporting-ethics-and-synthesis-method-repo-authored",
+      "solution_anchor": "sol:reporting-ethics-and-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:reporting-ethics-and-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A polished chart without provenance or uncertainty can mislead decision-makers.",
+      "difficulty": "medium",
+      "originality_signature": "reporting-ethics-and-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:reporting-ethics-and-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:reporting-ethics-and-synthesis-concept",
+      "exercise_anchor": "exr:reporting-ethics-and-synthesis-concept",
+      "solution": "A complete Reporting Ethics And Synthesis solution starts with an analysis report with audience, uncertainty, limitations, and risk of misuse. It then uses state data provenance, modeling assumptions, uncertainty intervals, subgroup risks, and reproducibility artifacts. The check is the chapter boundary: A polished chart without provenance or uncertainty can mislead decision-makers."
+    },
+    {
+      "anchor": "sol:reporting-ethics-and-synthesis-method",
+      "exercise_anchor": "exr:reporting-ethics-and-synthesis-method",
+      "solution": "A complete Reporting Ethics And Synthesis solution starts with an analysis report with audience, uncertainty, limitations, and risk of misuse. It then uses state data provenance, modeling assumptions, uncertainty intervals, subgroup risks, and reproducibility artifacts. The check is the chapter boundary: A polished chart without provenance or uncertainty can mislead decision-makers."
+    },
+    {
+      "anchor": "sol:reporting-ethics-and-synthesis-boundary",
+      "exercise_anchor": "exr:reporting-ethics-and-synthesis-boundary",
+      "solution": "A complete Reporting Ethics And Synthesis solution starts with an analysis report with audience, uncertainty, limitations, and risk of misuse. It then uses state data provenance, modeling assumptions, uncertainty intervals, subgroup risks, and reproducibility artifacts. The check is the chapter boundary: A polished chart without provenance or uncertainty can mislead decision-makers."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "seminumerical-algorithms-synthesis",
+  "definitions": [
+    {
+      "id": "def:seminumerical-algorithms-seminumerical-algorithms-synthesis",
+      "term": "Seminumerical Algorithms Synthesis working object"
+    },
+    {
+      "id": "def:seminumerical-algorithms-seminumerical-algorithms-synthesis-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:seminumerical-algorithms-seminumerical-algorithms-synthesis-test",
+      "term": "Seminumerical Algorithms Synthesis coverage test",
+      "deps": [
+        "def:seminumerical-algorithms-seminumerical-algorithms-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:seminumerical-algorithms-seminumerical-algorithms-synthesis",
+    "thm:seminumerical-algorithms-seminumerical-algorithms-synthesis-test"
+  ]
+}

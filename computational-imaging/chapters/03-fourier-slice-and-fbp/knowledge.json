@@ -4,6 +4,11 @@
     {
       "id": "def:computational-imaging-fourier-slice-and-fbp",
       "deps": []
+    },
+    {
+      "id": "def:computational-imaging-03-fourier-slice-and-fbp-qa-2",
+      "term": "Fourier Slice And FBP QA concept",
+      "deps": []
     }
   ],
   "theorems": [
@@ -26,6 +31,7 @@
   ],
   "exports": [
     "def:computational-imaging-fourier-slice-and-fbp",
-    "thm:computational-imaging-fourier-slice-and-fbp"
+    "thm:computational-imaging-fourier-slice-and-fbp",
+    "def:computational-imaging-03-fourier-slice-and-fbp-qa-2"
   ]
 }

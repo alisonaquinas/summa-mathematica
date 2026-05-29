@@ -1,0 +1,45 @@
+{
+  "exercises": [
+    {
+      "type": "concept-check",
+      "anchor": "exr:reinforcement-learning-ii-synthesis-concept",
+      "prompt": "State the Reinforcement Learning Ii Synthesis object in this form: a capstone problem combining at least two named tools from Reinforcement Learning II. Then give a variant that changes one condition.",
+      "difficulty": "routine",
+      "originality_signature": "reinforcement-learning-ii-synthesis-concept-repo-authored",
+      "solution_anchor": "sol:reinforcement-learning-ii-synthesis-concept"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:reinforcement-learning-ii-synthesis-method",
+      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "difficulty": "medium",
+      "originality_signature": "reinforcement-learning-ii-synthesis-method-repo-authored",
+      "solution_anchor": "sol:reinforcement-learning-ii-synthesis-method"
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:reinforcement-learning-ii-synthesis-boundary",
+      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "difficulty": "medium",
+      "originality_signature": "reinforcement-learning-ii-synthesis-boundary-repo-authored",
+      "solution_anchor": "sol:reinforcement-learning-ii-synthesis-boundary"
+    }
+  ],
+  "solutions": [
+    {
+      "anchor": "sol:reinforcement-learning-ii-synthesis-concept",
+      "exercise_anchor": "exr:reinforcement-learning-ii-synthesis-concept",
+      "solution": "A complete Reinforcement Learning Ii Synthesis solution starts with a capstone problem combining at least two named tools from Reinforcement Learning II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:reinforcement-learning-ii-synthesis-method",
+      "exercise_anchor": "exr:reinforcement-learning-ii-synthesis-method",
+      "solution": "A complete Reinforcement Learning Ii Synthesis solution starts with a capstone problem combining at least two named tools from Reinforcement Learning II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    },
+    {
+      "anchor": "sol:reinforcement-learning-ii-synthesis-boundary",
+      "exercise_anchor": "exr:reinforcement-learning-ii-synthesis-boundary",
+      "solution": "A complete Reinforcement Learning Ii Synthesis solution starts with a capstone problem combining at least two named tools from Reinforcement Learning II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+    }
+  ]
+}

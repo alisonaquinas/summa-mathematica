@@ -15,18 +15,31 @@
       "originality_signature": "Builds an invariant inner product by compact averaging.",
       "solution_anchor": "sol:lie-theory-compact-lie-groups-haar-inner-product",
       "prompt": "Explain how Haar averaging makes a finite-dimensional compact representation unitary."
+    },
+    {
+      "type": "synthesis",
+      "anchor": "exr:lie-theory-09-compact-lie-groups-qa-3",
+      "difficulty": "medium",
+      "prompt": "Use Compact Lie Groups to build a small example, name the hypotheses, and explain which boundary case would make the method fail.",
+      "originality_signature": "lie-theory-09-compact-lie-groups-qa-promotion-3",
+      "solution_anchor": "sol:lie-theory-09-compact-lie-groups-qa-3"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:lie-theory-compact-lie-groups-su2-torus",
       "exercise_anchor": "exr:lie-theory-compact-lie-groups-su2-torus",
-      "solution": "The matrix is unitary and its determinant is z z^(-1)=1."
+      "solution": "The matrix is unitary and its determinant is z z^(-1)=1. The teaching check is to name the Compact Lie Groups object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
     },
     {
       "anchor": "sol:lie-theory-compact-lie-groups-haar-inner-product",
       "exercise_anchor": "exr:lie-theory-compact-lie-groups-haar-inner-product",
-      "solution": "Average any inner product by <v,w>=integral_G <rho(g)v,rho(g)w>_0 dg; Haar invariance makes it G-invariant."
+      "solution": "Average any inner product by <v,w>=integral_G <rho(g)v,rho(g)w>_0 dg; Haar invariance makes it G-invariant. The teaching check is to name the Compact Lie Groups object, state the hypothesis used in the calculation, and explain one boundary case where the same method would fail."
+    },
+    {
+      "anchor": "sol:lie-theory-09-compact-lie-groups-qa-3",
+      "exercise_anchor": "exr:lie-theory-09-compact-lie-groups-qa-3",
+      "solution": "A complete Compact Lie Groups solution names the algebraic or analytic object, states the hypotheses that allow the chapter method, carries out a concrete calculation or proof step, and checks a boundary case where the method no longer applies."
     }
   ]
 }

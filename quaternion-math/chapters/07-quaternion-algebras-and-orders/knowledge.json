@@ -1,0 +1,26 @@
+{
+  "chapter": "quaternion-algebras-and-orders",
+  "definitions": [
+    {
+      "id": "def:quaternion-math-quaternion-algebras-and-orders",
+      "term": "Quaternion Algebras And Orders working object"
+    },
+    {
+      "id": "def:quaternion-math-quaternion-algebras-and-orders-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:quaternion-math-quaternion-algebras-and-orders-test",
+      "term": "Quaternion Algebras And Orders coverage test",
+      "deps": [
+        "def:quaternion-math-quaternion-algebras-and-orders"
+      ]
+    }
+  ],
+  "exports": [
+    "def:quaternion-math-quaternion-algebras-and-orders",
+    "thm:quaternion-math-quaternion-algebras-and-orders-test"
+  ]
+}

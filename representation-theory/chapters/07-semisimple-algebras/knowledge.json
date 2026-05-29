@@ -1,0 +1,26 @@
+{
+  "chapter": "semisimple-algebras",
+  "definitions": [
+    {
+      "id": "def:representation-theory-semisimple-algebras",
+      "term": "Semisimple Algebras working object"
+    },
+    {
+      "id": "def:representation-theory-semisimple-algebras-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:representation-theory-semisimple-algebras-test",
+      "term": "Semisimple Algebras coverage test",
+      "deps": [
+        "def:representation-theory-semisimple-algebras"
+      ]
+    }
+  ],
+  "exports": [
+    "def:representation-theory-semisimple-algebras",
+    "thm:representation-theory-semisimple-algebras-test"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": "p-adic-l-functions",
+  "definitions": [
+    {
+      "id": "def:number-theory-ii-p-adic-l-functions",
+      "term": "P Adic L Functions working object"
+    },
+    {
+      "id": "def:number-theory-ii-p-adic-l-functions-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:number-theory-ii-p-adic-l-functions-test",
+      "term": "P Adic L Functions coverage test",
+      "deps": [
+        "def:number-theory-ii-p-adic-l-functions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:number-theory-ii-p-adic-l-functions",
+    "thm:number-theory-ii-p-adic-l-functions-test"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "machine-learning-ii",
+  "title": "Machine Learning II",
+  "version": "1.0.0",
+  "scope_statement": "Continuation closing structured, sequence, causal, and decision ML gaps.",
+  "prerequisites": [
+    "machine-learning",
+    "probability-statistics"
+  ],
+  "sources": [
+    "machine-learning-ii-repo-derived"
+  ],
+  "chapters": [
+    {
+      "id": "01-structured-prediction",
+      "title": "Structured Prediction",
+      "status": "tested"
+    },
+    {
+      "id": "02-sequence-labeling",
+      "title": "Sequence Labeling",
+      "status": "tested"
+    },
+    {
+      "id": "03-graphical-models-for-structure",
+      "title": "Graphical Models For Structure",
+      "status": "tested"
+    },
+    {
+      "id": "04-ranking-and-recommendation",
+      "title": "Ranking And Recommendation",
+      "status": "tested"
+    },
+    {
+      "id": "05-causal-inference-for-ml",
+      "title": "Causal Inference For Ml",
+      "status": "tested"
+    },
+    {
+      "id": "06-decision-focused-learning",
+      "title": "Decision Focused Learning",
+      "status": "tested"
+    },
+    {
+      "id": "07-offline-policy-evaluation",
+      "title": "Offline Policy Evaluation",
+      "status": "tested"
+    },
+    {
+      "id": "08-deployment-boundary-routing",
+      "title": "Deployment Boundary Routing",
+      "status": "tested"
+    },
+    {
+      "id": "09-machine-learning-ii-synthesis",
+      "title": "Machine Learning Ii Synthesis",
+      "status": "tested"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "pipeline": {
+    "phase6_required": true,
+    "aquinas_required": true
+  },
+  "replacement_value": "Machine Learning II closes the source coverage gap recorded for machine-learning."
+}

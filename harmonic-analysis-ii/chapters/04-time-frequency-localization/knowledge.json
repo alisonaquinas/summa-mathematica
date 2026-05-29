@@ -1,0 +1,26 @@
+{
+  "chapter": "time-frequency-localization",
+  "definitions": [
+    {
+      "id": "def:harmonic-analysis-ii-time-frequency-localization",
+      "term": "Time Frequency Localization working object"
+    },
+    {
+      "id": "def:harmonic-analysis-ii-time-frequency-localization-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:harmonic-analysis-ii-time-frequency-localization-test",
+      "term": "Time Frequency Localization coverage test",
+      "deps": [
+        "def:harmonic-analysis-ii-time-frequency-localization"
+      ]
+    }
+  ],
+  "exports": [
+    "def:harmonic-analysis-ii-time-frequency-localization",
+    "thm:harmonic-analysis-ii-time-frequency-localization-test"
+  ]
+}

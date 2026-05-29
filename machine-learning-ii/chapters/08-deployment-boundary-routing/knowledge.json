@@ -1,0 +1,26 @@
+{
+  "chapter": "deployment-boundary-routing",
+  "definitions": [
+    {
+      "id": "def:machine-learning-ii-deployment-boundary-routing",
+      "term": "Deployment Boundary Routing working object"
+    },
+    {
+      "id": "def:machine-learning-ii-deployment-boundary-routing-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:machine-learning-ii-deployment-boundary-routing-test",
+      "term": "Deployment Boundary Routing coverage test",
+      "deps": [
+        "def:machine-learning-ii-deployment-boundary-routing"
+      ]
+    }
+  ],
+  "exports": [
+    "def:machine-learning-ii-deployment-boundary-routing",
+    "thm:machine-learning-ii-deployment-boundary-routing-test"
+  ]
+}

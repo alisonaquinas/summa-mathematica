@@ -1,0 +1,26 @@
+{
+  "chapter": "knot-invariants",
+  "definitions": [
+    {
+      "id": "def:topology-ii-knot-invariants",
+      "term": "Knot Invariants working object"
+    },
+    {
+      "id": "def:topology-ii-knot-invariants-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:topology-ii-knot-invariants-test",
+      "term": "Knot Invariants coverage test",
+      "deps": [
+        "def:topology-ii-knot-invariants"
+      ]
+    }
+  ],
+  "exports": [
+    "def:topology-ii-knot-invariants",
+    "thm:topology-ii-knot-invariants-test"
+  ]
+}

@@ -1,0 +1,12 @@
+natural-language-processing-repo-derived:
+  title: Natural Language Processing Repo-Derived Source Coverage Notes
+  author: math-student-skills maintainers
+  year: 2026
+  url: https://example.test/math-student-skills/natural-language-processing-repo-derived
+  manifest: source-pdf-manifest
+  key: natural-language-processing-repo-derived
+  source_role: conceptual-spine
+  rights_class: repo-derived
+  license: repository-owned
+  access_date: '2026-05-29'
+  note: Repository-owned clean-room remediation notes derived from local audit findings.

@@ -1,0 +1,26 @@
+{
+  "chapter": "incompleteness-orientation",
+  "definitions": [
+    {
+      "id": "def:mathematical-logic-incompleteness-orientation",
+      "term": "Incompleteness Orientation working object"
+    },
+    {
+      "id": "def:mathematical-logic-incompleteness-orientation-boundary",
+      "term": "source boundary"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-logic-incompleteness-orientation-test",
+      "term": "Incompleteness Orientation coverage test",
+      "deps": [
+        "def:mathematical-logic-incompleteness-orientation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-logic-incompleteness-orientation",
+    "thm:mathematical-logic-incompleteness-orientation-test"
+  ]
+}

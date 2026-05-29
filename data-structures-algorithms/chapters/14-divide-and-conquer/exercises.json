@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:14-divide-and-conquer-routine",
+      "anchor": "exr:14-divide-and-conquer-1",
       "difficulty": "routine",
-      "prompt": "Trace binary search for 9 in `[1,3,5,7,9,11]`.",
-      "originality_signature": "14-divide-and-conquer-routine-remediated",
-      "solution_anchor": "sol:14-divide-and-conquer-routine"
+      "prompt": "Trace binary search for `9` in `[1,3,5,7,9,11]`.",
+      "originality_signature": "14-divide-and-conquer-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:14-divide-and-conquer-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:14-divide-and-conquer-conceptual",
+      "anchor": "exr:14-divide-and-conquer-2",
       "difficulty": "medium",
-      "prompt": "Why is naive Fibonacci not good divide and conquer?",
-      "originality_signature": "14-divide-and-conquer-conceptual-remediated",
-      "solution_anchor": "sol:14-divide-and-conquer-conceptual"
+      "prompt": "Explain why naive Fibonacci is not good divide and conquer.",
+      "originality_signature": "14-divide-and-conquer-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:14-divide-and-conquer-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:14-divide-and-conquer-derivation",
+      "anchor": "exr:14-divide-and-conquer-3",
       "difficulty": "medium",
-      "prompt": "Solve `T(n)=3T(n/3)+n`.",
-      "originality_signature": "14-divide-and-conquer-derivation-remediated",
-      "solution_anchor": "sol:14-divide-and-conquer-derivation"
+      "prompt": "Solve `T(n)=3T(n/3)+n` by level costs.",
+      "originality_signature": "14-divide-and-conquer-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:14-divide-and-conquer-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:14-divide-and-conquer-synthesis",
+      "anchor": "exr:14-divide-and-conquer-4",
       "difficulty": "medium",
-      "prompt": "Count items greater than x in sorted array.",
-      "originality_signature": "14-divide-and-conquer-synthesis-remediated",
-      "solution_anchor": "sol:14-divide-and-conquer-synthesis"
+      "prompt": "Count items greater than `x` in a sorted array.",
+      "originality_signature": "14-divide-and-conquer-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:14-divide-and-conquer-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:14-divide-and-conquer-error-diagnosis",
+      "anchor": "exr:14-divide-and-conquer-5",
       "difficulty": "challenge",
-      "prompt": "Recursive range uses `mid` in both halves and loops. Why?",
-      "originality_signature": "14-divide-and-conquer-error-diagnosis-remediated",
-      "solution_anchor": "sol:14-divide-and-conquer-error-diagnosis"
+      "prompt": "Recursive range uses `mid` in both halves and loops forever. Why?",
+      "originality_signature": "14-divide-and-conquer-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:14-divide-and-conquer-5"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:14-divide-and-conquer-6",
+      "difficulty": "medium",
+      "prompt": "Set up the recurrence for inversion counting by mergesort.",
+      "originality_signature": "14-divide-and-conquer-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:14-divide-and-conquer-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:14-divide-and-conquer-routine",
-      "exercise_anchor": "exr:14-divide-and-conquer-routine",
-      "solution": "Check a middle value, discard half, then find 9 at index 4."
+      "anchor": "sol:14-divide-and-conquer-1",
+      "exercise_anchor": "exr:14-divide-and-conquer-1",
+      "solution": "A safe midpoint first checks index 2 or 3 depending on convention, discards the wrong half, and eventually finds `9` at index 4."
     },
     {
-      "anchor": "sol:14-divide-and-conquer-conceptual",
-      "exercise_anchor": "exr:14-divide-and-conquer-conceptual",
-      "solution": "Its subproblems overlap and are recomputed many times."
+      "anchor": "sol:14-divide-and-conquer-2",
+      "exercise_anchor": "exr:14-divide-and-conquer-2",
+      "solution": "Its subproblems overlap heavily, so it recomputes the same values many times. Memoization or tabulation fits better."
     },
     {
-      "anchor": "sol:14-divide-and-conquer-derivation",
-      "exercise_anchor": "exr:14-divide-and-conquer-derivation",
-      "solution": "Each level costs `n`; there are `log_3 n` levels, so `Theta(n log n)`."
+      "anchor": "sol:14-divide-and-conquer-3",
+      "exercise_anchor": "exr:14-divide-and-conquer-3",
+      "solution": "Each level has total cost `n`, and there are `log_3 n` levels. The total is `Theta(n log n)`."
     },
     {
-      "anchor": "sol:14-divide-and-conquer-synthesis",
-      "exercise_anchor": "exr:14-divide-and-conquer-synthesis",
-      "solution": "Binary-search first index greater than x, then return `n-index`."
+      "anchor": "sol:14-divide-and-conquer-4",
+      "exercise_anchor": "exr:14-divide-and-conquer-4",
+      "solution": "Binary-search the first index with value greater than `x`, then return `n-index`. The search costs `O(log n)`."
     },
     {
-      "anchor": "sol:14-divide-and-conquer-error-diagnosis",
-      "exercise_anchor": "exr:14-divide-and-conquer-error-diagnosis",
-      "solution": "One subrange may not shrink, so the measure fails to decrease."
+      "anchor": "sol:14-divide-and-conquer-5",
+      "exercise_anchor": "exr:14-divide-and-conquer-5",
+      "solution": "At least one subrange fails to shrink, especially on size two. Use nonoverlapping ranges such as `[lo,mid-1]` and `[mid+1,hi]` where appropriate."
+    },
+    {
+      "anchor": "sol:14-divide-and-conquer-6",
+      "exercise_anchor": "exr:14-divide-and-conquer-6",
+      "solution": "The two recursive halves cost `2T(n/2)`, and the merge counts split inversions in linear time, so `T(n)=2T(n/2)+O(n)`."
     }
   ]
 }

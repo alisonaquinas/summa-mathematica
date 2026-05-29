@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:17-intractability-routine",
+      "anchor": "exr:17-intractability-1",
       "difficulty": "routine",
       "prompt": "Give a certificate for graph 3-colorability.",
-      "originality_signature": "17-intractability-routine-remediated",
-      "solution_anchor": "sol:17-intractability-routine"
+      "originality_signature": "17-intractability-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:17-intractability-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:17-intractability-conceptual",
+      "anchor": "exr:17-intractability-2",
       "difficulty": "medium",
       "prompt": "Distinguish NP-hard from NP-complete.",
-      "originality_signature": "17-intractability-conceptual-remediated",
-      "solution_anchor": "sol:17-intractability-conceptual"
+      "originality_signature": "17-intractability-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:17-intractability-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:17-intractability-derivation",
+      "anchor": "exr:17-intractability-3",
       "difficulty": "medium",
       "prompt": "Why is Hamiltonian Cycle in NP?",
-      "originality_signature": "17-intractability-derivation-remediated",
-      "solution_anchor": "sol:17-intractability-derivation"
+      "originality_signature": "17-intractability-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:17-intractability-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:17-intractability-synthesis",
+      "anchor": "exr:17-intractability-4",
       "difficulty": "medium",
-      "prompt": "Need exact route optimum for 30 stops. Strategy?",
-      "originality_signature": "17-intractability-synthesis-remediated",
-      "solution_anchor": "sol:17-intractability-synthesis"
+      "prompt": "Need exact route optimum for 30 stops. What strategy is honest?",
+      "originality_signature": "17-intractability-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:17-intractability-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:17-intractability-error-diagnosis",
+      "anchor": "exr:17-intractability-5",
       "difficulty": "challenge",
-      "prompt": "Fix: TSP is NP-complete.",
-      "originality_signature": "17-intractability-error-diagnosis-remediated",
-      "solution_anchor": "sol:17-intractability-error-diagnosis"
+      "prompt": "Fix this claim: TSP is NP-complete.",
+      "originality_signature": "17-intractability-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:17-intractability-5"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:17-intractability-6",
+      "difficulty": "medium",
+      "prompt": "Give the Independent Set to Vertex Cover complement transformation.",
+      "originality_signature": "17-intractability-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:17-intractability-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:17-intractability-routine",
-      "exercise_anchor": "exr:17-intractability-routine",
-      "solution": "A color assignment for every vertex using at most three colors."
+      "anchor": "sol:17-intractability-1",
+      "exercise_anchor": "exr:17-intractability-1",
+      "solution": "A certificate assigns one of three colors to every vertex. Verification checks every edge to ensure its endpoints have different colors."
     },
     {
-      "anchor": "sol:17-intractability-conceptual",
-      "exercise_anchor": "exr:17-intractability-conceptual",
-      "solution": "NP-complete is NP-hard plus membership in NP."
+      "anchor": "sol:17-intractability-2",
+      "exercise_anchor": "exr:17-intractability-2",
+      "solution": "NP-hard means every NP problem reduces to the problem. NP-complete means NP-hard and also in NP."
     },
     {
-      "anchor": "sol:17-intractability-derivation",
-      "exercise_anchor": "exr:17-intractability-derivation",
-      "solution": "A proposed cycle can be checked for uniqueness and edge existence in polynomial time."
+      "anchor": "sol:17-intractability-3",
+      "exercise_anchor": "exr:17-intractability-3",
+      "solution": "A proposed cycle lists vertices in order. Verification checks each vertex appears once and each consecutive edge exists, all in polynomial time."
     },
     {
-      "anchor": "sol:17-intractability-synthesis",
-      "exercise_anchor": "exr:17-intractability-synthesis",
-      "solution": "Use exact branch-and-bound or integer programming with pruning."
+      "anchor": "sol:17-intractability-4",
+      "exercise_anchor": "exr:17-intractability-4",
+      "solution": "Use exact exponential methods such as branch-and-bound or integer programming, and state that worst-case running time may still be exponential."
     },
     {
-      "anchor": "sol:17-intractability-error-diagnosis",
-      "exercise_anchor": "exr:17-intractability-error-diagnosis",
-      "solution": "The decision version `tour length <= K` is NP-complete; optimization TSP is NP-hard."
+      "anchor": "sol:17-intractability-5",
+      "exercise_anchor": "exr:17-intractability-5",
+      "solution": "The decision version asking whether a tour of length at most `K` exists is NP-complete. The optimization version is NP-hard."
+    },
+    {
+      "anchor": "sol:17-intractability-6",
+      "exercise_anchor": "exr:17-intractability-6",
+      "solution": "Map `(G,k)` to vertex cover instance `(G, |V|-k)`. Independent set `S` exists exactly when `V-S` is a vertex cover."
     }
   ]
 }

@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:09-graphs-worked-1",
-    "problem": "Represent triangle `A-B`, `B-C`, `C-A` by adjacency lists.",
-    "setup": "Topic: Graphs; focus: List representation.",
+    "problem": "Represent directed weighted edges `A->B:7`, `A->C:2`, `B->D:4` as adjacency lists.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the invariant or representation.",
-      "Trace state changes.",
-      "Check result and cost."
+      "Store each outgoing neighbor with its weight in the source vertex list.",
+      "Do not add reverse records unless the graph is explicitly undirected."
     ],
-    "answer": "`A:[B,C]`, `B:[A,C]`, `C:[B,A]`; six total neighbor entries.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "`Adj[A]=[(B,7),(C,2)]`, `Adj[B]=[(D,4)]`, `Adj[C]=[]`, `Adj[D]=[]`.",
+    "check": "The representation preserves direction and weight."
   },
   {
     "id": "ex:09-graphs-worked-2",
-    "problem": "Model subway stations and direct tracks.",
-    "setup": "Topic: Graphs; focus: Modeling.",
+    "problem": "Compare edge test and neighbor iteration for a graph with `V=10000` and `E=20000`.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the invariant or representation.",
-      "Trace state changes.",
-      "Check result and cost."
+      "Compute matrix storage from `V^2` before considering query speed.",
+      "Compute list neighbor iteration from degrees and total adjacency entries."
     ],
-    "answer": "Stations are vertices; track segments are edges; weights can be travel times.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "The matrix has `100,000,000` cells; lists store about `V+E` directed records. Lists fit sparse traversal, while matrices fit frequent edge-existence tests only if storage is acceptable.",
+    "check": "The answer separates storage from operation cost."
   }
 ]

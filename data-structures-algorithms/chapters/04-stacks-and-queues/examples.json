@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:04-stacks-and-queues-worked-1",
-    "problem": "Trace stack and queue outputs for `add 1, add 2, remove, add 3, remove`.",
-    "setup": "Topic: Stacks And Queues; focus: ADT trace.",
+    "problem": "Trace a circular queue with capacity 5, `head=3`, and logical contents `A,B,C` through enqueue `D` and one dequeue.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Compute the enqueue slot with `(head+n) mod capacity`, then update only the logical size.",
+      "Advance `head` by one modulo capacity and read logical order from wrapped slots."
     ],
-    "answer": "Stack outputs 2 then 3. Queue outputs 1 then 2.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Enqueue writes slot 1. Dequeue returns `A`, sets `head=4`, and leaves logical order `B,C,D`.",
+    "check": "No operation shifts the live queue elements."
   },
   {
     "id": "ex:04-stacks-and-queues-worked-2",
-    "problem": "Choose ADTs for browser back, printer jobs, and BFS frontier.",
-    "setup": "Topic: Stacks And Queues; focus: Application choice.",
+    "problem": "Choose ADTs for browser back, printer jobs, BFS frontier, and sliding-window maximum.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Match each workload to the removal order it requires.",
+      "Reject an ADT when it cannot remove from the needed end efficiently."
     ],
-    "answer": "Browser back uses a stack. Printer jobs and BFS frontier use queues.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Browser back uses a stack, printer jobs and BFS use queues, and sliding-window maximum uses a deque.",
+    "check": "The choices distinguish LIFO, FIFO, and two-ended behavior."
   }
 ]

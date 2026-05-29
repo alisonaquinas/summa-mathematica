@@ -21,60 +21,73 @@ exports:
 
 ### Teaching Target
 
-This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
+Question: what should be a vertex, what should be an edge, and which
+representation makes the required queries cheap?
 
-Load-bearing ideas:
-
-- vertices and edges
-- directed graphs
-- degree
-- paths and components
-- adjacency list
-- adjacency matrix
+Graph modeling comes before graph algorithms. Direction, weight, multiplicity,
+and representation all change the meaning and cost of later traversal.
 
 ### Definitions And Contracts
 
 > [!def] Graphs Core Idea {#def:data-structures-algorithms-graphs}
 > A graph is a set of vertices plus edges connecting pairs of vertices; edges may be directed, undirected, weighted, or unweighted.
 
-Modeling chooses what vertices and edges mean. Courses with prerequisites form a directed graph. Friendships form an undirected graph. Representation controls storage and query costs: matrices answer edge existence quickly but store `V^2`; lists store neighbor entries and fit sparse graphs.
+> [!def] Adjacency List {#def:09-adjacency-list}
+> An adjacency-list representation stores, for each vertex, the neighbors reachable by one outgoing edge.
 
-### Pseudocode
+> [!def] Adjacency Matrix {#def:09-adjacency-matrix}
+> An adjacency matrix stores edge existence or weight in a `V` by `V` table.
+
+### Representation Table
+
+| question | adjacency list | adjacency matrix |
+|---|---:|---:|
+| storage, directed | `Theta(V+E)` | `Theta(V^2)` |
+| storage, undirected | `Theta(V+2E)` entries plus headers | `Theta(V^2)` |
+| test edge `u->v` | `O(outdegree(u))` unless indexed | `O(1)` |
+| iterate neighbors of `u` | `Theta(outdegree(u))` | `Theta(V)` |
+| sparse graph fit | usually good | usually wasteful |
+| dense graph fit | acceptable | often good |
+
+### Weighted Edge Records
 
 ```text
-add_edge(u, v):
-    Adj[u].append(v)
-    if graph is undirected:
-        Adj[v].append(u)
+Adj[A] = [(B, 7), (C, 2)]
+Adj[B] = [(D, 4)]
+Adj[C] = []
+Adj[D] = []
 ```
+
+This directed weighted graph says `A->B` has weight 7. It does not imply
+`B->A`. If the graph is undirected, both directions must be stored or generated
+by convention.
 
 ### Worked Trace
 
-For directed edges `A->B`, `A->C`, `B->D`, adjacency lists are `A:[B,C]`, `B:[D]`, `C:[]`, `D:[]`. The matrix has true entries at `(A,B)`, `(A,C)`, and `(B,D)`.
+Directed edges `A->B`, `A->C`, `B->D` give lists `A:[B,C]`, `B:[D]`,
+`C:[]`, `D:[]`. Matrix true entries are `(A,B)`, `(A,C)`, and `(B,D)`. The
+outdegrees are `2,1,0,0`; indegrees are `0,1,1,1`.
+
+For an undirected triangle `A-B`, `B-C`, `C-A`, adjacency lists contain six
+neighbor entries: each edge appears once from each endpoint.
 
 ### Correctness And Cost
 
 > [!thm] Graphs Use Test {#thm:data-structures-algorithms-graphs-test}
-> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> A graph representation answer is complete only when it states vertex meaning, edge meaning, direction, weights, representation, storage cost, and query costs.
 > [!proof]
-> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
+> Vertices and edges define the model. Direction and weights determine legal paths and algorithm preconditions. The representation determines whether the work is proportional to vertices, edges, degree, or `V^2`.
 
-Adjacency-list storage is `Theta(V+E)` for directed graphs and `Theta(V+2E)` for undirected graphs. Matrix storage is `Theta(V^2)` regardless of edge count. Dense graphs may justify matrices; sparse graphs usually favor lists.
+> [!thm] Undirected List Entry Count {#thm:09-undirected-list-entry-count}
+> An undirected adjacency-list graph with `V` vertices and `E` edges stores `2E` neighbor entries plus `V` list headers.
+> [!proof]
+> Each undirected edge `{u,v}` must be discoverable from `u` and from `v`, so it contributes one entry to each endpoint's list. The `V` headers store even isolated vertices.
 
-### Failure Diagnostics
+### Modeling Diagnostics
 
-Do not use a huge matrix for a sparse graph. Do not forget both directions for undirected edges. Do not model irreversible transitions as undirected edges.
-
-### Worked Examples
-
-#### Worked Example 1: List representation
-
-**Problem.** Represent triangle `A-B`, `B-C`, `C-A` by adjacency lists.
-
-**Solution.** `A:[B,C]`, `B:[A,C]`, `C:[B,A]`; six total neighbor entries.
-
-#### Worked Example 2: Modeling
-
-**Problem.** Model subway stations and direct tracks.
-
-**Solution.** Stations are vertices; track segments are edges; weights can be travel times.
+- Prerequisite relationships are directed: `course -> dependent course` or the
+  reverse must be declared consistently.
+- A road network may be directed if one-way streets exist.
+- A compatibility relation is often undirected.
+- Travel time, cost, and capacity are weights; they are not all interchangeable
+  for shortest-path algorithms.

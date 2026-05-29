@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:06-trees-routine",
+      "anchor": "exr:06-trees-1",
       "difficulty": "routine",
       "prompt": "Give level order for root `A`, children `B,C`, and `C` children `D,E`.",
-      "originality_signature": "06-trees-routine-remediated",
-      "solution_anchor": "sol:06-trees-routine"
+      "originality_signature": "06-trees-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:06-trees-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:06-trees-conceptual",
+      "anchor": "exr:06-trees-2",
       "difficulty": "medium",
-      "prompt": "Why does traversal cost depend on size, not height alone?",
-      "originality_signature": "06-trees-conceptual-remediated",
-      "solution_anchor": "sol:06-trees-conceptual"
+      "prompt": "Explain why traversal cost depends on tree size, not height alone.",
+      "originality_signature": "06-trees-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:06-trees-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:06-trees-derivation",
+      "anchor": "exr:06-trees-3",
       "difficulty": "medium",
-      "prompt": "Prove preorder visits each node once.",
-      "originality_signature": "06-trees-derivation-remediated",
-      "solution_anchor": "sol:06-trees-derivation"
+      "prompt": "Prove preorder visits each node once in a rooted tree.",
+      "originality_signature": "06-trees-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:06-trees-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:06-trees-synthesis",
+      "anchor": "exr:06-trees-4",
       "difficulty": "medium",
-      "prompt": "Choose parent pointers or child lists for frequent upward navigation.",
-      "originality_signature": "06-trees-synthesis-remediated",
-      "solution_anchor": "sol:06-trees-synthesis"
+      "prompt": "Choose parent pointers or child lists for frequent upward navigation from arbitrary nodes.",
+      "originality_signature": "06-trees-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:06-trees-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:06-trees-error-diagnosis",
+      "anchor": "exr:06-trees-5",
       "difficulty": "challenge",
       "prompt": "Why is a root-child-back-to-root link not a tree?",
-      "originality_signature": "06-trees-error-diagnosis-remediated",
-      "solution_anchor": "sol:06-trees-error-diagnosis"
+      "originality_signature": "06-trees-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:06-trees-5"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:06-trees-6",
+      "difficulty": "routine",
+      "prompt": "For parent array `[-1,0,0,1]`, list the edges and root.",
+      "originality_signature": "06-trees-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:06-trees-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:06-trees-routine",
-      "exercise_anchor": "exr:06-trees-routine",
-      "solution": "`A,B,C,D,E`."
+      "anchor": "sol:06-trees-1",
+      "exercise_anchor": "exr:06-trees-1",
+      "solution": "The level order is `A,B,C,D,E`, because the queue processes depth 0, then depth 1, then depth 2."
     },
     {
-      "anchor": "sol:06-trees-conceptual",
-      "exercise_anchor": "exr:06-trees-conceptual",
-      "solution": "Traversal visits every node; height only bounds recursion depth."
+      "anchor": "sol:06-trees-2",
+      "exercise_anchor": "exr:06-trees-2",
+      "solution": "Traversal visits every node exactly once. Height controls recursion depth, but a shallow tree can still contain many nodes."
     },
     {
-      "anchor": "sol:06-trees-derivation",
-      "exercise_anchor": "exr:06-trees-derivation",
-      "solution": "Induct on tree size: visit root once, then disjoint subtrees once by induction."
+      "anchor": "sol:06-trees-3",
+      "exercise_anchor": "exr:06-trees-3",
+      "solution": "Induct on subtree size: visit the root once, then recursively visit disjoint child subtrees once by induction."
     },
     {
-      "anchor": "sol:06-trees-synthesis",
-      "exercise_anchor": "exr:06-trees-synthesis",
-      "solution": "Use parent pointers if moving from child to parent is common."
+      "anchor": "sol:06-trees-4",
+      "exercise_anchor": "exr:06-trees-4",
+      "solution": "Use parent pointers, possibly alongside child lists. A child-list-only representation may require searching from the root to find a parent."
     },
     {
-      "anchor": "sol:06-trees-error-diagnosis",
-      "exercise_anchor": "exr:06-trees-error-diagnosis",
-      "solution": "It creates a cycle, so traversal may not terminate and the tree definition fails."
+      "anchor": "sol:06-trees-5",
+      "exercise_anchor": "exr:06-trees-5",
+      "solution": "It creates a cycle. Recursive traversal may not terminate, and the rooted-tree invariant requiring acyclic parent-child links fails."
+    },
+    {
+      "anchor": "sol:06-trees-6",
+      "exercise_anchor": "exr:06-trees-6",
+      "solution": "The root is node 0. The edges are `0->1`, `0->2`, and `1->3`, so every nonroot has one parent."
     }
   ]
 }

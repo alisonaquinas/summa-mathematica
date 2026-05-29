@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:10-graph-search-worked-1",
-    "problem": "Trace BFS from 1 with edges `1-2`, `1-3`, `2-4`.",
-    "setup": "Topic: Graph Search; focus: BFS queue.",
+    "problem": "Trace BFS from `A` on edges `A-B`, `A-C`, `B-D`, `C-D`.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Mark neighbors when they are discovered, not when they are later dequeued.",
+      "Assign each new neighbor distance one larger than the vertex removed from the queue."
     ],
-    "answer": "Queue evolves `[1]`, `[2,3]`, `[3,4]`, `[4]`, `[]`; distances are 0,1,1,2.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Distances are `A=0`, `B=C=1`, `D=2`; `D` keeps the first parent that discovered it.",
+    "check": "The layer invariant is preserved."
   },
   {
     "id": "ex:10-graph-search-worked-2",
-    "problem": "DFS finishes `D,B,C,A`; what reverse-finish candidate appears?",
-    "setup": "Topic: Graph Search; focus: DFS finish.",
+    "problem": "Run DFS topological sorting on `A->B`, `A->C`, `B->D`, `C->D`.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Push a vertex only after every outgoing recursive search has finished.",
+      "Reverse the finish stack and verify each directed edge points forward."
     ],
-    "answer": "`A,C,B,D`, subject to checking all DAG edges.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "One valid reverse-finish order is `A,C,B,D`.",
+    "check": "Both `A` edges and both edges into `D` respect the order."
   }
 ]

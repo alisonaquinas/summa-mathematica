@@ -22,23 +22,46 @@ exports:
 
 ### Teaching Target
 
-This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web], [cite: knuth-taocp-vol1-fundamental-algorithms].
+Question: which links make a hierarchy a tree rather than merely a graph?
 
-Load-bearing ideas:
-
-- rooted trees
-- depth
-- height
-- recursive traversal
-- node representation
-- level order
+Trees support recursive algorithms because every nonroot node has one parent,
+and child subtrees are disjoint. Representation choices determine whether child
+iteration, parent navigation, insertion, and traversal are cheap.
 
 ### Definitions And Contracts
 
 > [!def] Trees Core Idea {#def:data-structures-algorithms-trees}
 > A rooted tree is a node set with one root and parent-child links such that every nonroot node has exactly one parent and there are no cycles.
 
-Depth counts edges from the root to a node. Height counts the longest downward path to a leaf. Size is the number of nodes. A binary tree limits each node to left and right children; a general tree may have any number of children.
+> [!def] Tree Representation {#def:06-tree-representation}
+> A tree representation is the stored link scheme, such as left/right child fields, a child list, a parent pointer, or an array of parent indices.
+
+> [!def] Traversal Order {#def:06-traversal-order}
+> A traversal order is a rule for visiting each node exactly once, commonly preorder, postorder, inorder for binary trees, or level order.
+
+### Structural Picture
+
+```text
+        A
+      / | \
+     B  C  D
+       / \
+      E   F
+```
+
+`A` has depth 0. `E` has depth 2. The height of `A` is 2. The parent of `E` is
+`C`. The subtree rooted at `C` contains `C,E,F`. A parent pointer from `E` to
+`C` is allowed; an extra child edge from `F` back to `A` creates a cycle and
+destroys the tree.
+
+### Representation Table
+
+| representation | best operation | cost warning |
+|---|---|---|
+| left/right fields | binary traversal | cannot store more than two children |
+| child list per node | iterate arbitrary children | parent lookup needs extra pointer or search |
+| parent pointer | upward navigation | child iteration still needs child links |
+| parent array | compact static tree | inserting nodes may require array maintenance |
 
 ### Pseudocode
 
@@ -46,43 +69,58 @@ Depth counts edges from the root to a node. Height counts the longest downward p
 preorder(u):
     if u is null: return
     visit(u)
-    preorder(u.left)
-    preorder(u.right)
+    for child in u.children:
+        preorder(child)
 
-inorder(u):
-    if u is null: return
-    inorder(u.left)
-    visit(u)
-    inorder(u.right)
+level_order(root):
+    Q.enqueue(root)
+    while Q not empty:
+        u = Q.dequeue()
+        visit(u)
+        for child in u.children: Q.enqueue(child)
 ```
 
 ### Worked Trace
 
-For root `A` with children `B,C`, and `B` with children `D,E`, preorder is `A,B,D,E,C`; postorder is `D,E,B,C,A`; level order is `A,B,C,D,E`. For the binary shape, inorder is `D,B,E,A,C`.
+For the picture above, preorder is `A,B,C,E,F,D`, postorder is
+`B,E,F,C,D,A`, and level order is `A,B,C,D,E,F`. Inorder is not defined for
+this general tree; it becomes meaningful only after a binary left/right
+convention is fixed.
 
 ### Correctness And Cost
 
 > [!thm] Trees Use Test {#thm:data-structures-algorithms-trees-test}
-> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> A tree algorithm is complete only when it states the root convention, representation, traversal order, structural invariant, and cost in terms of node count and height.
 > [!proof]
-> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
+> The root convention defines parent and depth. The representation says which links can be followed in constant time. The invariant excludes cycles and multiple parents. Recursive traversal is correct because subtrees are disjoint; each recursive call owns a smaller subtree.
 
-Recursive traversal is correct because a tree is root plus disjoint subtrees. Visiting every node once costs `Theta(n)`. Recursive stack space is `O(h)`, where `h` is height; a chain has height `n-1`, while balanced binary trees have logarithmic height.
+> [!thm] Traversal Visits Once {#thm:06-traversal-visits-once}
+> A traversal that recursively visits each child subtree of a rooted tree visits each reachable node exactly once.
+> [!proof]
+> Induct on subtree size. The root is visited once by the current call. Each child subtree is smaller, and distinct child subtrees share no nodes because every nonroot has one parent. The induction hypothesis gives one visit per child-subtree node.
 
 ### Failure Diagnostics
 
-Do not confuse root depth 0 with root height. Do not assume inorder is meaningful for arbitrary general trees. A node with two parents violates rooted-tree structure.
+- A node with two parents is not a rooted tree node under this contract.
+- A cycle can make recursive traversal nonterminating.
+- Height is not size: a chain of `n` nodes has height `n-1`, while a balanced
+  binary tree has logarithmic height.
+- Inorder examples require a binary representation; general trees need an
+  explicit child ordering.
 
 ### Worked Examples
 
-#### Worked Example 1: Traversal orders
+#### Worked Example 1: Parent-array check
 
-**Problem.** Find preorder and postorder for root `r` with children `a,b`, where `a` has child `c`.
+**Problem.** Parent array `[-1,0,0,2,2]` uses index 0 as root. Is it a tree?
 
-**Solution.** Preorder `r,a,c,b`; postorder `c,a,b,r`.
+**Solution.** Yes, if `-1` occurs once and every other parent index eventually
+reaches 0 without cycling. The edges are `0->1`, `0->2`, `2->3`, `2->4`.
 
-#### Worked Example 2: Height count
+#### Worked Example 2: Malformed structure
 
-**Problem.** A chain of 6 nodes has what edge-height?
+**Problem.** Edges are `A->B`, `C->B`, with roots `A` and `C`. Is this one
+rooted tree?
 
-**Solution.** Height 5, because the longest root-leaf path has 5 edges.
+**Solution.** No. Node `B` has two parents, and there is no single root reaching
+all nodes under the one-parent rule.

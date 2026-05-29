@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:02-asymptotic-analysis-worked-1",
-    "problem": "Count assignments where `j` runs from `0` to `i-1` for each `i`.",
-    "setup": "Topic: Asymptotic Analysis; focus: Loop count.",
+    "problem": "Count `for i` then `for j < i` assignments.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "List the inner-loop lengths for each outer index before summing.",
+      "Convert the arithmetic series to `n(n-1)/2` and keep the dominant term."
     ],
-    "answer": "Total `0+1+...+(n-1)=n(n-1)/2`, so `Theta(n^2)`.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "The total is `0+1+...+(n-1)=n(n-1)/2`, so the tight class is `Theta(n^2)`.",
+    "check": "The final expression has matching quadratic upper and lower bounds."
   },
   {
     "id": "ex:02-asymptotic-analysis-worked-2",
-    "problem": "Solve `T(n)=T(n/2)+1`.",
-    "setup": "Topic: Asymptotic Analysis; focus: Recurrence.",
+    "problem": "Compare scan, sort-plus-search, and hash preprocessing for repeated membership queries.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Write the total cost in terms of both `n` and `q`.",
+      "Label hashing as expected cost under bounded load and good hash behavior."
     ],
-    "answer": "The input halves each level, giving `Theta(log n)` levels.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Scan costs `Theta(nq)`, sorting then binary search costs `Theta(n log n+q log n)`, and hashing costs expected `Theta(n+q)`.",
+    "check": "The answer names the condition that makes the hash-table bound valid."
   }
 ]

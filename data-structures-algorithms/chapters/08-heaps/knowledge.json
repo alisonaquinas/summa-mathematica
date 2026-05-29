@@ -4,6 +4,16 @@
     {
       "id": "def:data-structures-algorithms-heaps",
       "deps": []
+    },
+    {
+      "id": "def:08-priority-queue",
+      "deps": []
+    },
+    {
+      "id": "def:08-bottom-up-heapify",
+      "deps": [
+        "def:data-structures-algorithms-heaps"
+      ]
     }
   ],
   "theorems": [
@@ -12,7 +22,19 @@
       "deps": [
         "def:data-structures-algorithms-heaps"
       ]
+    },
+    {
+      "id": "thm:08-bottom-up-build-cost",
+      "deps": [
+        "def:08-bottom-up-heapify"
+      ]
     }
+  ],
+  "dependencies": [
+    "complete binary trees",
+    "array indexing",
+    "priority queues",
+    "sorting"
   ],
   "exports": [
     "def:data-structures-algorithms-heaps",
@@ -24,6 +46,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

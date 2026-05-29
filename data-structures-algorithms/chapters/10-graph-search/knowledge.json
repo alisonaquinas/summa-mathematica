@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-graph-search",
       "deps": []
+    },
+    {
+      "id": "def:10-bfs-layer",
+      "deps": [
+        "def:data-structures-algorithms-graph-search"
+      ]
+    },
+    {
+      "id": "def:10-dfs-finish-time",
+      "deps": [
+        "def:data-structures-algorithms-graph-search"
+      ]
     }
   ],
   "theorems": [
@@ -12,7 +24,19 @@
       "deps": [
         "def:data-structures-algorithms-graph-search"
       ]
+    },
+    {
+      "id": "thm:10-dfs-topological-sort-test",
+      "deps": [
+        "def:10-dfs-finish-time"
+      ]
     }
+  ],
+  "dependencies": [
+    "graph representations",
+    "queues",
+    "recursion stacks",
+    "directed cycles"
   ],
   "exports": [
     "def:data-structures-algorithms-graph-search",
@@ -24,6 +48,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

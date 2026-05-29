@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:02-asymptotic-analysis-routine",
+      "anchor": "exr:02-asymptotic-analysis-1",
       "difficulty": "routine",
-      "prompt": "Classify `5n log n + 20n + 3`.",
-      "originality_signature": "02-asymptotic-analysis-routine-remediated",
-      "solution_anchor": "sol:02-asymptotic-analysis-routine"
+      "prompt": "Classify `5n log n + 20n + 3` with a tight asymptotic bound and give the dominant term.",
+      "originality_signature": "02-asymptotic-analysis-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:02-asymptotic-analysis-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:02-asymptotic-analysis-conceptual",
+      "anchor": "exr:02-asymptotic-analysis-2",
       "difficulty": "medium",
-      "prompt": "Why is `O(n^2)` not the same as `Theta(n^2)`?",
-      "originality_signature": "02-asymptotic-analysis-conceptual-remediated",
-      "solution_anchor": "sol:02-asymptotic-analysis-conceptual"
+      "prompt": "Explain why `O(n^2)` is not the same claim as `Theta(n^2)` for an algorithm with linear running time.",
+      "originality_signature": "02-asymptotic-analysis-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:02-asymptotic-analysis-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:02-asymptotic-analysis-derivation",
+      "anchor": "exr:02-asymptotic-analysis-3",
       "difficulty": "medium",
-      "prompt": "Solve `T(n)=2T(n/2)+1`.",
-      "originality_signature": "02-asymptotic-analysis-derivation-remediated",
-      "solution_anchor": "sol:02-asymptotic-analysis-derivation"
+      "prompt": "Solve `T(n)=2T(n/2)+1` by describing the recursion-tree levels.",
+      "originality_signature": "02-asymptotic-analysis-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:02-asymptotic-analysis-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:02-asymptotic-analysis-synthesis",
+      "anchor": "exr:02-asymptotic-analysis-4",
       "difficulty": "medium",
-      "prompt": "Choose a method for `q` membership tests in a fixed list.",
-      "originality_signature": "02-asymptotic-analysis-synthesis-remediated",
-      "solution_anchor": "sol:02-asymptotic-analysis-synthesis"
+      "prompt": "Choose between scan, sort-plus-binary-search, and hashing for `q` membership tests in a fixed list.",
+      "originality_signature": "02-asymptotic-analysis-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:02-asymptotic-analysis-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:02-asymptotic-analysis-error-diagnosis",
+      "anchor": "exr:02-asymptotic-analysis-5",
       "difficulty": "challenge",
-      "prompt": "Fix: binary search is `O(1)` because it checks one middle item.",
-      "originality_signature": "02-asymptotic-analysis-error-diagnosis-remediated",
-      "solution_anchor": "sol:02-asymptotic-analysis-error-diagnosis"
+      "prompt": "Fix this claim: binary search is `O(1)` because each iteration checks one middle item.",
+      "originality_signature": "02-asymptotic-analysis-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:02-asymptotic-analysis-5"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:02-asymptotic-analysis-6",
+      "difficulty": "medium",
+      "prompt": "Show why doubling-array append has constant amortized cost even though one resize can copy many items.",
+      "originality_signature": "02-asymptotic-analysis-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:02-asymptotic-analysis-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:02-asymptotic-analysis-routine",
-      "exercise_anchor": "exr:02-asymptotic-analysis-routine",
-      "solution": "`Theta(n log n)`."
+      "anchor": "sol:02-asymptotic-analysis-1",
+      "exercise_anchor": "exr:02-asymptotic-analysis-1",
+      "solution": "`Theta(n log n)`, because the `n log n` term eventually dominates the linear and constant terms."
     },
     {
-      "anchor": "sol:02-asymptotic-analysis-conceptual",
-      "exercise_anchor": "exr:02-asymptotic-analysis-conceptual",
-      "solution": "`O(n^2)` is only an upper bound; a linear algorithm is also `O(n^2)`."
+      "anchor": "sol:02-asymptotic-analysis-2",
+      "exercise_anchor": "exr:02-asymptotic-analysis-2",
+      "solution": "`O(n^2)` is only an upper bound, so a linear algorithm satisfies it. `Theta(n^2)` also requires a quadratic lower bound, which linear time does not have."
     },
     {
-      "anchor": "sol:02-asymptotic-analysis-derivation",
-      "exercise_anchor": "exr:02-asymptotic-analysis-derivation",
-      "solution": "Level `k` has `2^k` nodes; summing to the leaves gives `Theta(n)`."
+      "anchor": "sol:02-asymptotic-analysis-3",
+      "exercise_anchor": "exr:02-asymptotic-analysis-3",
+      "solution": "Level `k` has `2^k` nodes with constant work each, and there are `log2 n` levels. The geometric sum has `Theta(n)` total nodes."
     },
     {
-      "anchor": "sol:02-asymptotic-analysis-synthesis",
-      "exercise_anchor": "exr:02-asymptotic-analysis-synthesis",
-      "solution": "Linear scan costs `O(nq)`, sorting then binary search costs `O(n log n+q log n)`, hashing costs expected `O(n+q)`."
+      "anchor": "sol:02-asymptotic-analysis-4",
+      "exercise_anchor": "exr:02-asymptotic-analysis-4",
+      "solution": "Scan costs `Theta(nq)`. Sorting first costs `Theta(n log n+q log n)`. Hashing costs expected `Theta(n+q)` under good hashing and bounded load factor."
     },
     {
-      "anchor": "sol:02-asymptotic-analysis-error-diagnosis",
-      "exercise_anchor": "exr:02-asymptotic-analysis-error-diagnosis",
-      "solution": "It checks one middle item per level and has `O(log n)` levels."
+      "anchor": "sol:02-asymptotic-analysis-5",
+      "exercise_anchor": "exr:02-asymptotic-analysis-5",
+      "solution": "Each iteration is constant work, but the number of iterations is logarithmic because the active range halves until it has size at most one."
+    },
+    {
+      "anchor": "sol:02-asymptotic-analysis-6",
+      "exercise_anchor": "exr:02-asymptotic-analysis-6",
+      "solution": "Across `n` appends, resize copy counts form `1+2+4+...<2n`. Adding `n` direct writes gives linear total work and constant amortized cost."
     }
   ]
 }

@@ -1,13 +1,16 @@
 # Source Map
 
+Teaching-audit remediation date: 2026-05-28.
+
 Load-bearing sources used for teaching alignment:
 
-- `ods-python-pdf ch.1`: Open Data Structures implementation backbone
-- `ods-python-pdf ch.2`: Open Data Structures implementation backbone
-- `open-guide-dsa-pdf ch.6`: Open Guide concept-first sequence
-- `opendsa-everything-web linear-structures`: OpenDSA module boundary map
+- `ods-python-pdf ch.1`: interface-first view of collections and operation contracts.
+- `ods-python-pdf ch.2`: array-backed and list-backed linear structures.
+- `open-guide-dsa-pdf ch.6`: stack, queue, deque, and application vocabulary.
+- `opendsa-everything-web linear-structures`: module boundary for linear structure operations and traces.
 
-Chapter remediation:
-- Replaced generic scaffold prose with source-aligned DSA teaching.
-- Added pseudocode, worked traces, correctness and complexity reasoning, examples, and solved exercises.
-- Rights posture: clean-room synthesis; no restricted prose copied.
+Source-specific alignment notes:
+- Chapter now teaches stack/queue/deque ADTs, circular arrays, linked nodes, bounded buffers, DFS/BFS frontiers with original traces, tables, proofs, or implementation walkthroughs.
+- The Summa repo-derived source is the load-bearing clean-room cache; external sources are alignment and boundary references according to rights posture.
+- Knuth references, where listed, remain restricted boundary checks only; no normalized restricted prose or examples are claimed.
+- OpenDSA remains a web/module boundary reference; no local OpenDSA mirror is claimed.

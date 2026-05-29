@@ -4,15 +4,38 @@
     {
       "id": "def:data-structures-algorithms-asymptotic-analysis",
       "deps": []
+    },
+    {
+      "id": "def:02-cost-model",
+      "deps": []
+    },
+    {
+      "id": "def:02-amortized-cost",
+      "deps": [
+        "def:02-cost-model"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-asymptotic-analysis-test",
       "deps": [
-        "def:data-structures-algorithms-asymptotic-analysis"
+        "def:data-structures-algorithms-asymptotic-analysis",
+        "def:02-cost-model"
+      ]
+    },
+    {
+      "id": "thm:02-amortized-resize-bound",
+      "deps": [
+        "def:02-amortized-cost"
       ]
     }
+  ],
+  "dependencies": [
+    "summations",
+    "logarithms",
+    "recursion trees",
+    "probability language"
   ],
   "exports": [
     "def:data-structures-algorithms-asymptotic-analysis",
@@ -24,6 +47,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

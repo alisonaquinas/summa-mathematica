@@ -1,13 +1,16 @@
 # Source Map
 
+Teaching-audit remediation date: 2026-05-28.
+
 Load-bearing sources used for teaching alignment:
 
-- `ods-python-pdf ch.11`: Open Data Structures implementation backbone
-- `open-guide-dsa-pdf ch.3`: Open Guide concept-first sequence
-- `opendsa-everything-web sorting`: OpenDSA module boundary map
-- `knuth-taocp-vol3-sorting-and-searching ch.5`: Knuth Vol. 3 boundary check
+- `ods-python-pdf ch.11`: comparison and non-comparison sorting alignment.
+- `open-guide-dsa-pdf ch.3`: sorting family concepts and recursion context.
+- `opendsa-everything-web sorting`: module boundary for sorting traces.
+- `knuth-taocp-vol3-sorting-and-searching ch.5`: restricted boundary check for sorting terminology.
 
-Chapter remediation:
-- Replaced generic scaffold prose with source-aligned DSA teaching.
-- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
-- Rights posture: clean-room synthesis; no restricted prose copied.
+Source-specific alignment notes:
+- Chapter now teaches merge/partition traces, stability, heapsort, non-comparison assumptions, external sorting with original traces, tables, proofs, or implementation walkthroughs.
+- The Summa repo-derived source is the load-bearing clean-room cache; external sources are alignment and boundary references according to rights posture.
+- Knuth references, where listed, remain restricted boundary checks only; no normalized restricted prose or examples are claimed.
+- OpenDSA remains a web/module boundary reference; no local OpenDSA mirror is claimed.

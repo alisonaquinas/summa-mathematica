@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-graphs",
       "deps": []
+    },
+    {
+      "id": "def:09-adjacency-list",
+      "deps": [
+        "def:data-structures-algorithms-graphs"
+      ]
+    },
+    {
+      "id": "def:09-adjacency-matrix",
+      "deps": [
+        "def:data-structures-algorithms-graphs"
+      ]
     }
   ],
   "theorems": [
@@ -12,7 +24,19 @@
       "deps": [
         "def:data-structures-algorithms-graphs"
       ]
+    },
+    {
+      "id": "thm:09-undirected-list-entry-count",
+      "deps": [
+        "def:09-adjacency-list"
+      ]
     }
+  ],
+  "dependencies": [
+    "sets and relations",
+    "arrays and lists",
+    "weighted records",
+    "sparse versus dense costs"
   ],
   "exports": [
     "def:data-structures-algorithms-graphs",
@@ -24,6 +48,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

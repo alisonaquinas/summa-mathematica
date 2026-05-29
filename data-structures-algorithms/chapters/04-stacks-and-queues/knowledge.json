@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-stacks-and-queues",
       "deps": []
+    },
+    {
+      "id": "def:04-circular-array-queue",
+      "deps": [
+        "def:data-structures-algorithms-stacks-and-queues"
+      ]
+    },
+    {
+      "id": "def:04-linked-backing-store",
+      "deps": [
+        "def:data-structures-algorithms-stacks-and-queues"
+      ]
     }
   ],
   "theorems": [
@@ -12,7 +24,19 @@
       "deps": [
         "def:data-structures-algorithms-stacks-and-queues"
       ]
+    },
+    {
+      "id": "thm:04-queue-wraparound-bound",
+      "deps": [
+        "def:04-circular-array-queue"
+      ]
     }
+  ],
+  "dependencies": [
+    "modular arithmetic",
+    "linked nodes",
+    "dynamic-array resizing",
+    "graph frontier discipline"
   ],
   "exports": [
     "def:data-structures-algorithms-stacks-and-queues",
@@ -24,6 +48,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

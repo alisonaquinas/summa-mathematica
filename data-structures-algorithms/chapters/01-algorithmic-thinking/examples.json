@@ -4,23 +4,23 @@
     "problem": "Trace `max_index` on `[3,1,6,6,2]`.",
     "setup": "Topic: Algorithmic Thinking; focus: Invariant trace.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Record the intended invariant: `best` names the first index holding the largest value seen so far.",
+      "Scan the array left to right and update `best` only when a strictly larger value appears.",
+      "Confirm that the tie at the second 6 does not change `best` under the first-maximum contract."
     ],
     "answer": "The `best` values are 0,0,2,2,2; output is index 2.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "check": "The trace preserves the invariant after every inspected position."
   },
   {
     "id": "ex:01-algorithmic-thinking-worked-2",
     "problem": "Test the claim that `best` is always the final index scanned on `[8,5,4]`.",
     "setup": "Topic: Algorithmic Thinking; focus: Counterexample.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Separate the claim being tested from the algorithm's actual maximum-index contract.",
+      "Trace `best` across each scanned value and compare it with the final scanned position.",
+      "Use the mismatch between `best` and the final index as the counterexample witness."
     ],
     "answer": "The final scanned index is 2, but the correct maximum index is 0, so the claim is false.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "check": "The counterexample names both the claimed output and the correct output."
   }
 ]

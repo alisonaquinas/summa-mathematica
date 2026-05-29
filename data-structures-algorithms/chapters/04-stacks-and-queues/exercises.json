@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:04-stacks-and-queues-routine",
+      "anchor": "exr:04-stacks-and-queues-1",
       "difficulty": "routine",
-      "prompt": "Trace queue operations `enqueue 4, enqueue 5, dequeue, enqueue 6, dequeue, dequeue`.",
-      "originality_signature": "04-stacks-and-queues-routine-remediated",
-      "solution_anchor": "sol:04-stacks-and-queues-routine"
+      "prompt": "Trace queue operations `enqueue 4, enqueue 5, dequeue, enqueue 6, dequeue, dequeue` and list outputs.",
+      "originality_signature": "04-stacks-and-queues-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:04-stacks-and-queues-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:04-stacks-and-queues-conceptual",
+      "anchor": "exr:04-stacks-and-queues-2",
       "difficulty": "medium",
-      "prompt": "Why does BFS use a queue, not a stack?",
-      "originality_signature": "04-stacks-and-queues-conceptual-remediated",
-      "solution_anchor": "sol:04-stacks-and-queues-conceptual"
+      "prompt": "Explain why BFS uses a queue instead of a stack when computing unweighted distance layers.",
+      "originality_signature": "04-stacks-and-queues-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:04-stacks-and-queues-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:04-stacks-and-queues-derivation",
+      "anchor": "exr:04-stacks-and-queues-3",
       "difficulty": "medium",
-      "prompt": "Give array formulas for circular enqueue/dequeue.",
-      "originality_signature": "04-stacks-and-queues-derivation-remediated",
-      "solution_anchor": "sol:04-stacks-and-queues-derivation"
+      "prompt": "Give circular-array formulas for enqueue and dequeue using `head`, `n`, and `capacity`.",
+      "originality_signature": "04-stacks-and-queues-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:04-stacks-and-queues-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:04-stacks-and-queues-synthesis",
+      "anchor": "exr:04-stacks-and-queues-4",
       "difficulty": "medium",
-      "prompt": "Give a deque use case.",
-      "originality_signature": "04-stacks-and-queues-synthesis-remediated",
-      "solution_anchor": "sol:04-stacks-and-queues-synthesis"
+      "prompt": "Choose an implementation for a queue with millions of operations and predictable upper capacity.",
+      "originality_signature": "04-stacks-and-queues-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:04-stacks-and-queues-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:04-stacks-and-queues-error-diagnosis",
+      "anchor": "exr:04-stacks-and-queues-5",
       "difficulty": "challenge",
-      "prompt": "Why is `head == tail` ambiguous?",
-      "originality_signature": "04-stacks-and-queues-error-diagnosis-remediated",
-      "solution_anchor": "sol:04-stacks-and-queues-error-diagnosis"
+      "prompt": "A queue stores only `head` and `tail`; `head == tail` means both empty and full. Fix the design.",
+      "originality_signature": "04-stacks-and-queues-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:04-stacks-and-queues-5"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:04-stacks-and-queues-6",
+      "difficulty": "medium",
+      "prompt": "Show why linked dequeue must update `tail` when the last node is removed.",
+      "originality_signature": "04-stacks-and-queues-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:04-stacks-and-queues-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:04-stacks-and-queues-routine",
-      "exercise_anchor": "exr:04-stacks-and-queues-routine",
-      "solution": "Outputs are 4,5,6."
+      "anchor": "sol:04-stacks-and-queues-1",
+      "exercise_anchor": "exr:04-stacks-and-queues-1",
+      "solution": "The outputs are `4,5,6`. FIFO order removes the oldest queued item each time a dequeue occurs."
     },
     {
-      "anchor": "sol:04-stacks-and-queues-conceptual",
-      "exercise_anchor": "exr:04-stacks-and-queues-conceptual",
-      "solution": "The queue preserves layer order; stack behavior dives down one branch."
+      "anchor": "sol:04-stacks-and-queues-2",
+      "exercise_anchor": "exr:04-stacks-and-queues-2",
+      "solution": "A queue processes all vertices discovered at distance `k` before vertices at distance `k+1`. A stack can dive deeper and destroy layer order."
     },
     {
-      "anchor": "sol:04-stacks-and-queues-derivation",
-      "exercise_anchor": "exr:04-stacks-and-queues-derivation",
-      "solution": "Enqueue at `(head+n) mod capacity`; dequeue at `head` then set `head=(head+1) mod capacity`."
+      "anchor": "sol:04-stacks-and-queues-3",
+      "exercise_anchor": "exr:04-stacks-and-queues-3",
+      "solution": "Enqueue writes `(head+n) mod capacity` and increments `n`. Dequeue reads `head`, sets `head=(head+1) mod capacity`, and decrements `n`."
     },
     {
-      "anchor": "sol:04-stacks-and-queues-synthesis",
-      "exercise_anchor": "exr:04-stacks-and-queues-synthesis",
-      "solution": "Sliding-window maximum removes expired items at front and inserts candidates at back."
+      "anchor": "sol:04-stacks-and-queues-4",
+      "exercise_anchor": "exr:04-stacks-and-queues-4",
+      "solution": "A circular array with fixed capacity avoids allocation and shifting. It needs explicit full handling, such as rejection or blocking."
     },
     {
-      "anchor": "sol:04-stacks-and-queues-error-diagnosis",
-      "exercise_anchor": "exr:04-stacks-and-queues-error-diagnosis",
-      "solution": "It can mean empty or full unless size is stored or one slot is reserved."
+      "anchor": "sol:04-stacks-and-queues-5",
+      "exercise_anchor": "exr:04-stacks-and-queues-5",
+      "solution": "Store a separate size field or reserve one unused slot. Then the implementation can distinguish no elements from all usable slots occupied."
+    },
+    {
+      "anchor": "sol:04-stacks-and-queues-6",
+      "exercise_anchor": "exr:04-stacks-and-queues-6",
+      "solution": "After removing the only node, `head` becomes null. If `tail` still points to the old node, the empty invariant fails and later enqueue can link from stale storage."
     }
   ]
 }

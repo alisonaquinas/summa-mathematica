@@ -1,13 +1,16 @@
 # Source Map
 
+Teaching-audit remediation date: 2026-05-28.
+
 Load-bearing sources used for teaching alignment:
 
-- `ods-python-pdf ch.6`: Open Data Structures implementation backbone
-- `open-guide-dsa-pdf ch.8`: Open Guide concept-first sequence
-- `opendsa-everything-web trees`: OpenDSA module boundary map
-- `knuth-taocp-vol1-fundamental-algorithms ch.2`: Knuth Vol. 1 boundary check
+- `ods-python-pdf ch.6`: tree representation and traversal alignment.
+- `open-guide-dsa-pdf ch.8`: rooted-tree terminology and recursive structure.
+- `opendsa-everything-web trees`: module boundary for tree traversals.
+- `knuth-taocp-vol1-fundamental-algorithms ch.2`: restricted boundary check for classical tree terminology.
 
-Chapter remediation:
-- Replaced generic scaffold prose with source-aligned DSA teaching.
-- Added pseudocode, worked traces, correctness and complexity reasoning, examples, and solved exercises.
-- Rights posture: clean-room synthesis; no restricted prose copied.
+Source-specific alignment notes:
+- Chapter now teaches tree terminology, child/parent representations, traversals, malformed-structure diagnostics with original traces, tables, proofs, or implementation walkthroughs.
+- The Summa repo-derived source is the load-bearing clean-room cache; external sources are alignment and boundary references according to rights posture.
+- Knuth references, where listed, remain restricted boundary checks only; no normalized restricted prose or examples are claimed.
+- OpenDSA remains a web/module boundary reference; no local OpenDSA mirror is claimed.

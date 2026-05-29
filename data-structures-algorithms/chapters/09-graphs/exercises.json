@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:09-graphs-routine",
+      "anchor": "exr:09-graphs-1",
       "difficulty": "routine",
-      "prompt": "For directed edges `1->2`, `1->3`, `3->2`, give outdegrees.",
-      "originality_signature": "09-graphs-routine-remediated",
-      "solution_anchor": "sol:09-graphs-routine"
+      "prompt": "For directed edges `1->2`, `1->3`, `3->2`, give every outdegree.",
+      "originality_signature": "09-graphs-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:09-graphs-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:09-graphs-conceptual",
+      "anchor": "exr:09-graphs-2",
       "difficulty": "medium",
-      "prompt": "When is a matrix preferable?",
-      "originality_signature": "09-graphs-conceptual-remediated",
-      "solution_anchor": "sol:09-graphs-conceptual"
+      "prompt": "When is an adjacency matrix preferable to adjacency lists?",
+      "originality_signature": "09-graphs-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:09-graphs-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:09-graphs-derivation",
+      "anchor": "exr:09-graphs-3",
       "difficulty": "medium",
-      "prompt": "Why is undirected list storage `Theta(V+E)`?",
-      "originality_signature": "09-graphs-derivation-remediated",
-      "solution_anchor": "sol:09-graphs-derivation"
+      "prompt": "Why is undirected adjacency-list storage `Theta(V+E)` despite storing each edge twice?",
+      "originality_signature": "09-graphs-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:09-graphs-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:09-graphs-synthesis",
+      "anchor": "exr:09-graphs-4",
       "difficulty": "medium",
-      "prompt": "Model package dependencies.",
-      "originality_signature": "09-graphs-synthesis-remediated",
-      "solution_anchor": "sol:09-graphs-synthesis"
+      "prompt": "Model package dependencies and state edge direction.",
+      "originality_signature": "09-graphs-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:09-graphs-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:09-graphs-error-diagnosis",
+      "anchor": "exr:09-graphs-5",
       "difficulty": "challenge",
-      "prompt": "One-way roads modeled as undirected. What fails?",
-      "originality_signature": "09-graphs-error-diagnosis-remediated",
-      "solution_anchor": "sol:09-graphs-error-diagnosis"
+      "prompt": "One-way roads are modeled as undirected edges. What fails?",
+      "originality_signature": "09-graphs-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:09-graphs-5"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:09-graphs-6",
+      "difficulty": "routine",
+      "prompt": "Represent weighted edge `A->B` with cost 5 in an adjacency list.",
+      "originality_signature": "09-graphs-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:09-graphs-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:09-graphs-routine",
-      "exercise_anchor": "exr:09-graphs-routine",
-      "solution": "`out(1)=2`, `out(2)=0`, `out(3)=1`."
+      "anchor": "sol:09-graphs-1",
+      "exercise_anchor": "exr:09-graphs-1",
+      "solution": "`out(1)=2`, `out(2)=0`, and `out(3)=1`, because outdegree counts only outgoing directed edges from each listed vertex."
     },
     {
-      "anchor": "sol:09-graphs-conceptual",
-      "exercise_anchor": "exr:09-graphs-conceptual",
-      "solution": "Dense graph or frequent edge-existence queries with acceptable `V^2` storage."
+      "anchor": "sol:09-graphs-2",
+      "exercise_anchor": "exr:09-graphs-2",
+      "solution": "Use a matrix for dense graphs or very frequent edge-existence queries when `Theta(V^2)` storage is acceptable."
     },
     {
-      "anchor": "sol:09-graphs-derivation",
-      "exercise_anchor": "exr:09-graphs-derivation",
-      "solution": "One header per vertex and two neighbor entries per edge."
+      "anchor": "sol:09-graphs-3",
+      "exercise_anchor": "exr:09-graphs-3",
+      "solution": "There is one list header per vertex and two neighbor records per undirected edge. `V+2E` simplifies to `Theta(V+E)`."
     },
     {
-      "anchor": "sol:09-graphs-synthesis",
-      "exercise_anchor": "exr:09-graphs-synthesis",
-      "solution": "Use a directed graph and document edge direction, such as dependency -> package."
+      "anchor": "sol:09-graphs-4",
+      "exercise_anchor": "exr:09-graphs-4",
+      "solution": "Use a directed graph. One clear convention is `package -> dependency`, meaning the source package requires the target package."
     },
     {
-      "anchor": "sol:09-graphs-error-diagnosis",
-      "exercise_anchor": "exr:09-graphs-error-diagnosis",
-      "solution": "Routes may include illegal reverse travel."
+      "anchor": "sol:09-graphs-5",
+      "exercise_anchor": "exr:09-graphs-5",
+      "solution": "The model permits illegal reverse travel, so reachability and shortest-path answers can include routes that cannot be driven."
+    },
+    {
+      "anchor": "sol:09-graphs-6",
+      "exercise_anchor": "exr:09-graphs-6",
+      "solution": "Store a record such as `Adj[A]=[(B,5)]`. Do not add `B->A` unless the road or relation is bidirectional."
     }
   ]
 }

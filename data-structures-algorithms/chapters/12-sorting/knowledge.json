@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-sorting",
       "deps": []
+    },
+    {
+      "id": "def:12-comparison-sort",
+      "deps": [
+        "def:data-structures-algorithms-sorting"
+      ]
+    },
+    {
+      "id": "def:12-stable-sort",
+      "deps": [
+        "def:data-structures-algorithms-sorting"
+      ]
     }
   ],
   "theorems": [
@@ -12,7 +24,19 @@
       "deps": [
         "def:data-structures-algorithms-sorting"
       ]
+    },
+    {
+      "id": "thm:12-comparison-lower-bound",
+      "deps": [
+        "def:12-comparison-sort"
+      ]
     }
+  ],
+  "dependencies": [
+    "asymptotic lower bounds",
+    "recursion",
+    "heaps",
+    "integer key domains"
   ],
   "exports": [
     "def:data-structures-algorithms-sorting",
@@ -24,6 +48,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

@@ -1,13 +1,16 @@
 # Source Map
 
+Teaching-audit remediation date: 2026-05-28.
+
 Load-bearing sources used for teaching alignment:
 
-- `open-guide-dsa-pdf ch.2`: Open Guide concept-first sequence
-- `open-guide-dsa-pdf ch.3`: Open Guide concept-first sequence
-- `ods-python-pdf ch.11`: Open Data Structures implementation backbone
-- `opendsa-everything-web recursion`: OpenDSA module boundary map
+- `open-guide-dsa-pdf ch.2`: recursion and divide/conquer concepts.
+- `open-guide-dsa-pdf ch.3`: mergesort and sorting recurrence context.
+- `ods-python-pdf ch.11`: sorting implementation recurrence alignment.
+- `opendsa-everything-web recursion`: module boundary for recursion traces.
 
-Chapter remediation:
-- Replaced generic scaffold prose with source-aligned DSA teaching.
-- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
-- Rights posture: clean-room synthesis; no restricted prose copied.
+Source-specific alignment notes:
+- Chapter now teaches shrinking measures, recursion trees, combine-heavy examples, recurrence solving with original traces, tables, proofs, or implementation walkthroughs.
+- The Summa repo-derived source is the load-bearing clean-room cache; external sources are alignment and boundary references according to rights posture.
+- Knuth references, where listed, remain restricted boundary checks only; no normalized restricted prose or examples are claimed.
+- OpenDSA remains a web/module boundary reference; no local OpenDSA mirror is claimed.

@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:10-graph-search-routine",
+      "anchor": "exr:10-graph-search-1",
       "difficulty": "routine",
-      "prompt": "Run BFS from `S` on edges `S-A`, `S-B`, `A-C`, `B-C`.",
-      "originality_signature": "10-graph-search-routine-remediated",
-      "solution_anchor": "sol:10-graph-search-routine"
+      "prompt": "Run BFS from `S` on edges `S-A`, `S-B`, `A-C`, `B-C` and give distances.",
+      "originality_signature": "10-graph-search-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:10-graph-search-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:10-graph-search-conceptual",
+      "anchor": "exr:10-graph-search-2",
       "difficulty": "medium",
-      "prompt": "Why queue for BFS?",
-      "originality_signature": "10-graph-search-conceptual-remediated",
-      "solution_anchor": "sol:10-graph-search-conceptual"
+      "prompt": "Explain why queue order is necessary for BFS shortest paths in unweighted graphs.",
+      "originality_signature": "10-graph-search-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:10-graph-search-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:10-graph-search-derivation",
+      "anchor": "exr:10-graph-search-3",
       "difficulty": "medium",
       "prompt": "Derive adjacency-list BFS cost.",
-      "originality_signature": "10-graph-search-derivation-remediated",
-      "solution_anchor": "sol:10-graph-search-derivation"
+      "originality_signature": "10-graph-search-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:10-graph-search-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:10-graph-search-synthesis",
+      "anchor": "exr:10-graph-search-4",
       "difficulty": "medium",
-      "prompt": "Choose BFS or DFS to test connectedness.",
-      "originality_signature": "10-graph-search-synthesis-remediated",
-      "solution_anchor": "sol:10-graph-search-synthesis"
+      "prompt": "Choose BFS or DFS to test connectedness in an undirected graph.",
+      "originality_signature": "10-graph-search-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:10-graph-search-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:10-graph-search-error-diagnosis",
+      "anchor": "exr:10-graph-search-5",
       "difficulty": "challenge",
-      "prompt": "Topological sort returns order on a directed cycle. What is wrong?",
-      "originality_signature": "10-graph-search-error-diagnosis-remediated",
-      "solution_anchor": "sol:10-graph-search-error-diagnosis"
+      "prompt": "Topological sort returns an order on a directed cycle. What is wrong?",
+      "originality_signature": "10-graph-search-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:10-graph-search-5"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:10-graph-search-6",
+      "difficulty": "medium",
+      "prompt": "Show why reverse DFS finish order works only for DAGs.",
+      "originality_signature": "10-graph-search-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:10-graph-search-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:10-graph-search-routine",
-      "exercise_anchor": "exr:10-graph-search-routine",
-      "solution": "Distances: `S=0`, `A=B=1`, `C=2`."
+      "anchor": "sol:10-graph-search-1",
+      "exercise_anchor": "exr:10-graph-search-1",
+      "solution": "Distances are `S=0`, `A=B=1`, and `C=2`. The first discovery of `C` fixes one valid parent."
     },
     {
-      "anchor": "sol:10-graph-search-conceptual",
-      "exercise_anchor": "exr:10-graph-search-conceptual",
-      "solution": "Queue order processes all distance-k vertices before distance-k+1 vertices."
+      "anchor": "sol:10-graph-search-2",
+      "exercise_anchor": "exr:10-graph-search-2",
+      "solution": "The queue processes all distance-`k` vertices before any distance-`k+1` vertex, so first discovery gives shortest unweighted distance."
     },
     {
-      "anchor": "sol:10-graph-search-derivation",
-      "exercise_anchor": "exr:10-graph-search-derivation",
-      "solution": "Each vertex enters the queue once and each adjacency entry is scanned once: `O(V+E)`."
+      "anchor": "sol:10-graph-search-3",
+      "exercise_anchor": "exr:10-graph-search-3",
+      "solution": "Each vertex enters the queue once, and each adjacency entry is scanned once. The total time is `O(V+E)`."
     },
     {
-      "anchor": "sol:10-graph-search-synthesis",
-      "exercise_anchor": "exr:10-graph-search-synthesis",
-      "solution": "Either works; start from one vertex and check whether all vertices were visited."
+      "anchor": "sol:10-graph-search-4",
+      "exercise_anchor": "exr:10-graph-search-4",
+      "solution": "Either works. Start from one vertex, mark reachable vertices, and compare the visited count with `V`. BFS also gives distances."
     },
     {
-      "anchor": "sol:10-graph-search-error-diagnosis",
-      "exercise_anchor": "exr:10-graph-search-error-diagnosis",
-      "solution": "A directed cycle has no topological order; cycle detection failed."
+      "anchor": "sol:10-graph-search-5",
+      "exercise_anchor": "exr:10-graph-search-5",
+      "solution": "A directed cycle has no topological order. DFS should detect a back edge or Kahn's algorithm should detect leftover vertices."
+    },
+    {
+      "anchor": "sol:10-graph-search-6",
+      "exercise_anchor": "exr:10-graph-search-6",
+      "solution": "In a DAG, every edge `u->v` finishes `v` before `u`, so reversing finish times places `u` before `v`. A back edge breaks this."
     }
   ]
 }

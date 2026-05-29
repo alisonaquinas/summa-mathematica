@@ -12,7 +12,7 @@
       "type": "conceptual",
       "anchor": "exr:18-data-structures-algorithms-synthesis-conceptual",
       "difficulty": "medium",
-      "prompt": "Why count preprocessing?",
+      "prompt": "Why must preprocessing cost be counted when comparing two data-structure designs?",
       "originality_signature": "18-data-structures-algorithms-synthesis-conceptual-remediation-2026-05-26",
       "solution_anchor": "sol:18-data-structures-algorithms-synthesis-conceptual"
     },

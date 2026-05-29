@@ -1,14 +1,12 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 17/20
 
-- question form: explicit opening question.
-- objections: procedure-only, example-only, and edge-case objections are
-  addressed.
-- contrary: concise principle about object, hypotheses, construction, and
-  verification.
-- main answer: definitions/theorems precede examples.
-- replies: replies match all objections.
-- logical flow: topic concepts lead to method and verification.
+- question form: opening question frames the implementation or proof choice.
+- objections: procedure-only, representation-only, and edge-case objections are addressed in diagnostics.
+- contrary: definitions and invariants precede examples.
+- main answer: the chapter distinguishes priority queues, bottom-up build, heapsort, meldable boundary, priority-update diagnostics.
+- replies: exercises include routine, conceptual, derivation, synthesis, and error-diagnosis work.
+- logical flow: contract, representation, trace, proof, cost, and failure modes appear in order.
 - voice: impersonal mathematical exposition.
-- term control: Priority queue ADT, heap order versus sorted order, implicit array representation, parent/child indexing are distinguished.
+- term control: source-specific terms are used without claiming restricted-source cache evidence.

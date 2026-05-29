@@ -22,62 +22,77 @@ exports:
 
 ### Teaching Target
 
-This remediated chapter teaches from the DSA source spine: [cite: open-guide-dsa-pdf], [cite: open-guide-dsa-pdf], [cite: ods-python-pdf], [cite: opendsa-everything-web].
+Question: what shrinks, what combines, and what recurrence does that force?
 
-Load-bearing ideas:
-
-- recursive decomposition
-- base case
-- combine step
-- shrinking measure
-- recurrences
-- induction proof
+Divide and conquer works when subproblems are smaller and mostly independent.
+The combine step may be trivial, as in binary search, or load-bearing, as in
+mergesort.
 
 ### Definitions And Contracts
 
 > [!def] Divide And Conquer Core Idea {#def:data-structures-algorithms-divide-and-conquer}
 > Divide and conquer solves a problem by splitting it into smaller independent subproblems, solving them recursively, and combining their answers.
 
-The design must name what shrinks. Binary search shrinks an interval. Mergesort shrinks array length. The base case stops recursion before the problem becomes invalid. The combine step may be trivial or central.
+> [!def] Shrinking Measure {#def:14-shrinking-measure}
+> A shrinking measure is a nonnegative quantity, such as interval length, that strictly decreases on every recursive call.
+
+> [!def] Recursion Tree {#def:14-recursion-tree}
+> A recursion tree organizes recursive-call costs by level so total work can be summed across the tree.
+
+### Design Table
+
+| problem | subproblems | combine | recurrence |
+|---|---|---|---|
+| binary search | one half interval | compare midpoint | `T(n)=T(n/2)+O(1)` |
+| mergesort | two halves | linear merge | `T(n)=2T(n/2)+O(n)` |
+| max in array | two halves | max of two answers | `T(n)=2T(n/2)+O(1)` |
+| closest-pair style tasks | two halves plus boundary work | combine-heavy | recurrence depends on boundary scan |
 
 ### Pseudocode
 
 ```text
-binary_search(A, x, lo, hi):
+safe_binary_search(A, x, lo, hi):
     if lo > hi: return not_found
-    mid = (lo + hi) // 2
+    mid = lo + (hi - lo) // 2
     if A[mid] == x: return mid
-    if x < A[mid]: return binary_search(A,x,lo,mid-1)
-    return binary_search(A,x,mid+1,hi)
+    if x < A[mid]: return safe_binary_search(A, x, lo, mid-1)
+    return safe_binary_search(A, x, mid+1, hi)
 ```
 
-### Worked Trace
+### Recursion Tree Walkthrough
 
-Search for 14 in `[2,5,8,11,14,17,20]`. Middle 11 sends search right to indices 4..6. Middle 17 sends search left to 4..4. Index 4 stores 14.
+For `T(n)=2T(n/2)+n`, level 0 costs `n`. Level 1 has two calls of size `n/2`,
+total `n`. Level 2 has four calls of size `n/4`, total `n`. After `log2 n`
+levels, leaves have size 1. Summing `n` across `log n` levels gives
+`Theta(n log n)`.
+
+For `T(n)=2T(n/2)+1`, internal levels have total work `1+2+4+...+n/2`, and
+leaves contribute `Theta(n)`, so total work is `Theta(n)`.
+
+### Combine-Heavy Example
+
+To count inversions while sorting, recursively count inversions in each half,
+then merge while counting split inversions. When a right-half item is copied
+before remaining left-half items, it forms inversions with all unmerged left
+items. The combine step is still linear, so the recurrence remains
+`T(n)=2T(n/2)+O(n)`.
 
 ### Correctness And Cost
 
 > [!thm] Divide And Conquer Use Test {#thm:data-structures-algorithms-divide-and-conquer-test}
-> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> A divide-and-conquer solution is complete only when it states the shrinking measure, base case, subproblem contract, combine rule, recurrence, and induction proof idea.
 > [!proof]
-> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
+> The shrinking measure proves termination. The base case gives correct answers at minimal size. The induction hypothesis gives correct recursive answers for smaller subproblems. The combine rule must transform those answers into the original answer, and the recurrence counts the same calls and combine work.
 
-Binary search satisfies `T(n)=T(n/2)+O(1)=O(log n)`. Mergesort satisfies `T(n)=2T(n/2)+O(n)=O(n log n)`. Correctness is usually induction on input size plus a combine-step argument.
+> [!thm] Binary Search Interval Invariant {#thm:14-binary-search-invariant}
+> Binary search is correct when the target, if present, remains inside the active sorted interval after every comparison.
+> [!proof]
+> If `x < A[mid]`, sorted order excludes `mid` and every index to its right. If `x > A[mid]`, sorted order excludes `mid` and every index to its left. The recursive interval strictly shrinks, so the search either finds `x` or proves no active position remains.
 
 ### Failure Diagnostics
 
-If subproblems overlap heavily, dynamic programming may fit better. If recursive calls do not shrink, termination fails. In fixed-width languages, compute midpoint as `lo+(hi-lo)//2`.
-
-### Worked Examples
-
-#### Worked Example 1: Recurrence setup
-
-**Problem.** Mergesort splits into halves and merges linearly. Write recurrence.
-
-**Solution.** `T(n)=2T(n/2)+cn`, with base `T(1)=d`.
-
-#### Worked Example 2: Base case
-
-**Problem.** Base case for recursive maximum of an array slice?
-
-**Solution.** A one-element slice returns that element; empty slice requires a stated policy.
+- Recursing on `[lo, mid]` and `[mid, hi]` can fail to shrink a two-item range.
+- Naive Fibonacci has overlapping subproblems; memoization or DP is the right
+  repair.
+- A recurrence copied from memory is invalid unless it matches the actual
+  number of calls and combine work.

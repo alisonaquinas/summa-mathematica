@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:05-hash-tables-worked-1",
-    "problem": "Use `m=4`, `h(k)=k`; insert 5,9,2.",
-    "setup": "Topic: Hash Tables; focus: Chaining trace.",
+    "problem": "Insert keys `6,10,14` into a size-4 linear-probing table with `h(k)=k`.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Compute the home bucket for every key before placing it.",
+      "Replay the probe sequence, wrapping around when the index reaches table size."
     ],
-    "answer": "5 and 9 map to bucket 1; 2 maps to bucket 2.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "All three keys hash to slot 2; they occupy slots 2, 3, and 0 in that order.",
+    "check": "The probe sequence stays reachable from each key's home slot."
   },
   {
     "id": "ex:05-hash-tables-worked-2",
-    "problem": "Linear-probe keys 6,10,14 into table size 4.",
-    "setup": "Topic: Hash Tables; focus: Probe trace.",
+    "problem": "Delete the middle item in a linear-probing cluster and then search for a later item.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Mark the deleted slot as a tombstone rather than empty.",
+      "Continue search through tombstones until a live match or true empty slot appears."
     ],
-    "answer": "All hash to 2; they occupy 2,3,0 in wraparound order.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "A tombstone preserves search for later clustered keys; clearing the slot can produce a false missing result.",
+    "check": "The answer identifies why deletion changes the search invariant."
   }
 ]

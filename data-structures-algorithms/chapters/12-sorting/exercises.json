@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:12-sorting-routine",
+      "anchor": "exr:12-sorting-1",
       "difficulty": "routine",
-      "prompt": "Insertion-sort trace `[5,2,4]`.",
-      "originality_signature": "12-sorting-routine-remediated",
-      "solution_anchor": "sol:12-sorting-routine"
+      "prompt": "Insertion-sort trace `[5,2,4]` and list arrays after each insertion.",
+      "originality_signature": "12-sorting-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:12-sorting-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:12-sorting-conceptual",
+      "anchor": "exr:12-sorting-2",
       "difficulty": "medium",
-      "prompt": "Why is stability useful?",
-      "originality_signature": "12-sorting-conceptual-remediated",
-      "solution_anchor": "sol:12-sorting-conceptual"
+      "prompt": "Explain why stability is useful for multi-key records.",
+      "originality_signature": "12-sorting-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:12-sorting-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:12-sorting-derivation",
+      "anchor": "exr:12-sorting-3",
       "difficulty": "medium",
-      "prompt": "State the comparison lower-bound idea.",
-      "originality_signature": "12-sorting-derivation-remediated",
-      "solution_anchor": "sol:12-sorting-derivation"
+      "prompt": "State the decision-tree lower-bound idea for comparison sorting.",
+      "originality_signature": "12-sorting-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:12-sorting-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:12-sorting-synthesis",
+      "anchor": "exr:12-sorting-4",
       "difficulty": "medium",
-      "prompt": "Choose a stable sort for huge records on disk.",
-      "originality_signature": "12-sorting-synthesis-remediated",
-      "solution_anchor": "sol:12-sorting-synthesis"
+      "prompt": "Choose a stable sort for huge records stored on disk.",
+      "originality_signature": "12-sorting-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:12-sorting-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:12-sorting-error-diagnosis",
+      "anchor": "exr:12-sorting-5",
       "difficulty": "challenge",
       "prompt": "Counting sort on sparse 64-bit IDs fails why?",
-      "originality_signature": "12-sorting-error-diagnosis-remediated",
-      "solution_anchor": "sol:12-sorting-error-diagnosis"
+      "originality_signature": "12-sorting-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:12-sorting-5"
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:12-sorting-6",
+      "difficulty": "routine",
+      "prompt": "Partition `[6,2,8,5,1]` around pivot 5 and state what is guaranteed afterward.",
+      "originality_signature": "12-sorting-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:12-sorting-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:12-sorting-routine",
-      "exercise_anchor": "exr:12-sorting-routine",
-      "solution": "After 2: `[2,5,4]`; after 4: `[2,4,5]`."
+      "anchor": "sol:12-sorting-1",
+      "exercise_anchor": "exr:12-sorting-1",
+      "solution": "After inserting `2`, the array is `[2,5,4]`. After inserting `4`, it is `[2,4,5]`."
     },
     {
-      "anchor": "sol:12-sorting-conceptual",
-      "exercise_anchor": "exr:12-sorting-conceptual",
-      "solution": "It preserves previous ordering among equal-key records, enabling multi-key sorts."
+      "anchor": "sol:12-sorting-2",
+      "exercise_anchor": "exr:12-sorting-2",
+      "solution": "A stable sort preserves previous ordering among equal-key records, so sorting least-significant key first can build a lexicographic multi-key order."
     },
     {
-      "anchor": "sol:12-sorting-derivation",
-      "exercise_anchor": "exr:12-sorting-derivation",
-      "solution": "A binary decision tree must distinguish `n!` permutations, so some path has length `Omega(n log n)`."
+      "anchor": "sol:12-sorting-3",
+      "exercise_anchor": "exr:12-sorting-3",
+      "solution": "A binary comparison tree must distinguish `n!` permutations. Some root-to-leaf path has length at least `log2(n!)=Omega(n log n)`."
     },
     {
-      "anchor": "sol:12-sorting-synthesis",
-      "exercise_anchor": "exr:12-sorting-synthesis",
-      "solution": "External merge sort."
+      "anchor": "sol:12-sorting-4",
+      "exercise_anchor": "exr:12-sorting-4",
+      "solution": "External merge sort is appropriate because it forms sorted runs and merges sequentially, reducing random disk access while preserving stability if merge is stable."
     },
     {
-      "anchor": "sol:12-sorting-error-diagnosis",
-      "exercise_anchor": "exr:12-sorting-error-diagnosis",
-      "solution": "The count array is too large even for few inputs."
+      "anchor": "sol:12-sorting-5",
+      "exercise_anchor": "exr:12-sorting-5",
+      "solution": "The key universe is enormous, so the count array would be far too large even when the number of records is small."
+    },
+    {
+      "anchor": "sol:12-sorting-6",
+      "exercise_anchor": "exr:12-sorting-6",
+      "solution": "One valid partition is `[2,1,5,8,6]`. Values left of 5 are at most the pivot, and values right of it are greater."
     }
   ]
 }

@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:08-heaps-routine",
+      "anchor": "exr:08-heaps-1",
       "difficulty": "routine",
-      "prompt": "Insert 1 into min-heap `[3,6,4,9]`.",
-      "originality_signature": "08-heaps-routine-remediated",
-      "solution_anchor": "sol:08-heaps-routine"
+      "prompt": "Insert `1` into min-heap `[3,6,4,9]` and show the array after swaps.",
+      "originality_signature": "08-heaps-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:08-heaps-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:08-heaps-conceptual",
+      "anchor": "exr:08-heaps-2",
       "difficulty": "medium",
-      "prompt": "Why is a heap good for scheduling?",
-      "originality_signature": "08-heaps-conceptual-remediated",
-      "solution_anchor": "sol:08-heaps-conceptual"
+      "prompt": "Explain why a heap is good for scheduling by next priority but poor for sorted iteration.",
+      "originality_signature": "08-heaps-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:08-heaps-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:08-heaps-derivation",
+      "anchor": "exr:08-heaps-3",
       "difficulty": "medium",
-      "prompt": "Why is heap height logarithmic?",
-      "originality_signature": "08-heaps-derivation-remediated",
-      "solution_anchor": "sol:08-heaps-derivation"
+      "prompt": "Why is heap height logarithmic in the number of items?",
+      "originality_signature": "08-heaps-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:08-heaps-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:08-heaps-synthesis",
+      "anchor": "exr:08-heaps-4",
       "difficulty": "medium",
-      "prompt": "Heap or balanced BST for extract-min plus membership?",
-      "originality_signature": "08-heaps-synthesis-remediated",
-      "solution_anchor": "sol:08-heaps-synthesis"
+      "prompt": "Choose a heap or balanced BST for extract-min plus frequent membership queries.",
+      "originality_signature": "08-heaps-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:08-heaps-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:08-heaps-error-diagnosis",
+      "anchor": "exr:08-heaps-5",
       "difficulty": "challenge",
-      "prompt": "Max-heap uses min-heap comparison. What happens?",
-      "originality_signature": "08-heaps-error-diagnosis-remediated",
-      "solution_anchor": "sol:08-heaps-error-diagnosis"
+      "prompt": "A max-heap implementation uses min-heap comparison. What invariant fails?",
+      "originality_signature": "08-heaps-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:08-heaps-5"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:08-heaps-6",
+      "difficulty": "medium",
+      "prompt": "Explain why bottom-up heap build is linear rather than `n log n`.",
+      "originality_signature": "08-heaps-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:08-heaps-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:08-heaps-routine",
-      "exercise_anchor": "exr:08-heaps-routine",
-      "solution": "Append then swap with 6 and 3, yielding `[1,3,4,9,6]`."
+      "anchor": "sol:08-heaps-1",
+      "exercise_anchor": "exr:08-heaps-1",
+      "solution": "Append `1`, swap with `6`, then swap with `3`, yielding `[1,3,4,9,6]`. Heap order is restored along the insertion path."
     },
     {
-      "anchor": "sol:08-heaps-conceptual",
-      "exercise_anchor": "exr:08-heaps-conceptual",
-      "solution": "The next priority item is at the root and updates are logarithmic."
+      "anchor": "sol:08-heaps-2",
+      "exercise_anchor": "exr:08-heaps-2",
+      "solution": "The next priority item is always at the root, but the rest of the array is only heap-ordered. Sorted iteration requires repeated extraction."
     },
     {
-      "anchor": "sol:08-heaps-derivation",
-      "exercise_anchor": "exr:08-heaps-derivation",
-      "solution": "A complete binary tree of height `h` has `Theta(2^h)` nodes, so `h=Theta(log n)`."
+      "anchor": "sol:08-heaps-3",
+      "exercise_anchor": "exr:08-heaps-3",
+      "solution": "A complete binary tree of height `h` stores `Theta(2^h)` nodes. Solving for `h` gives `Theta(log n)`."
     },
     {
-      "anchor": "sol:08-heaps-synthesis",
-      "exercise_anchor": "exr:08-heaps-synthesis",
-      "solution": "BST if membership matters; heap if priority removal dominates."
+      "anchor": "sol:08-heaps-4",
+      "exercise_anchor": "exr:08-heaps-4",
+      "solution": "Use a balanced BST if membership and deletion by key matter. Use a heap if repeated priority removal dominates and membership can be handled separately."
     },
     {
-      "anchor": "sol:08-heaps-error-diagnosis",
-      "exercise_anchor": "exr:08-heaps-error-diagnosis",
-      "solution": "Large priorities can sink, so the root may not be maximum."
+      "anchor": "sol:08-heaps-5",
+      "exercise_anchor": "exr:08-heaps-5",
+      "solution": "Small keys rise toward the root, so the root may be minimum rather than maximum. `extract_max` can return the wrong item."
+    },
+    {
+      "anchor": "sol:08-heaps-6",
+      "exercise_anchor": "exr:08-heaps-6",
+      "solution": "Most nodes are leaves or near leaves and move only a few levels. Summing movement by height gives a constant multiple of `n`."
     }
   ]
 }

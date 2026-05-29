@@ -1,11 +1,14 @@
 # Source Map
 
+Teaching-audit remediation date: 2026-05-28.
+
 Load-bearing sources used for teaching alignment:
 
-- `open-guide-dsa-pdf ch.12`: Open Guide concept-first sequence
-- `opendsa-everything-web limits-of-computing`: OpenDSA module boundary map
+- `open-guide-dsa-pdf ch.12`: certificates, reductions, TSP, approximations, and heuristics.
+- `opendsa-everything-web limits-of-computing`: module boundary for hard-problem language.
 
-Chapter remediation:
-- Replaced generic scaffold prose with source-aligned DSA teaching.
-- Added pseudocode, traces, correctness and complexity reasoning, examples, and solved exercises.
-- Rights posture: clean-room synthesis; no restricted prose copied.
+Source-specific alignment notes:
+- Chapter now teaches certificates, reductions, NP-complete language, approximation and heuristic boundaries with original traces, tables, proofs, or implementation walkthroughs.
+- The Summa repo-derived source is the load-bearing clean-room cache; external sources are alignment and boundary references according to rights posture.
+- Knuth references, where listed, remain restricted boundary checks only; no normalized restricted prose or examples are claimed.
+- OpenDSA remains a web/module boundary reference; no local OpenDSA mirror is claimed.

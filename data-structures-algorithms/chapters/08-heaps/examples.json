@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:08-heaps-worked-1",
-    "problem": "For zero-based index 6, find parent and children.",
-    "setup": "Topic: Heaps; focus: Index formulas.",
+    "problem": "Build a min-heap from `[9,5,6,2,3]` using bottom-up heapify.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the invariant or representation.",
-      "Trace state changes.",
-      "Check result and cost."
+      "Start at the last internal node and trickle down before moving left.",
+      "At each node, swap with the smaller child until heap order is restored."
     ],
-    "answer": "Parent 2; children 13 and 14 if within size.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Trickling index 1 then index 0 yields `[2,3,6,5,9]`.",
+    "check": "Every parent is no larger than its children."
   },
   {
     "id": "ex:08-heaps-worked-2",
-    "problem": "Extract min from `[1,4,2,8,5]`.",
-    "setup": "Topic: Heaps; focus: Extract trace.",
+    "problem": "Use a heap to sort by repeatedly extracting the minimum from `[4,1,3,2]`.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the invariant or representation.",
-      "Trace state changes.",
-      "Check result and cost."
+      "Build the heap before removing roots.",
+      "Each extraction outputs the root and repairs the remaining heap by trickling down."
     ],
-    "answer": "Move 5 to root, swap with 2; output 1 and heap `[2,4,5,8]`.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "The extracted sequence is `1,2,3,4`; the heap is not scanned as though it were already sorted.",
+    "check": "The output is sorted because each root is the current minimum."
   }
 ]

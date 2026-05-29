@@ -4,15 +4,40 @@
     {
       "id": "def:data-structures-algorithms-hash-tables",
       "deps": []
+    },
+    {
+      "id": "def:05-load-factor",
+      "deps": [
+        "def:data-structures-algorithms-hash-tables"
+      ]
+    },
+    {
+      "id": "def:05-tombstone",
+      "deps": [
+        "def:data-structures-algorithms-hash-tables"
+      ]
     }
   ],
   "theorems": [
     {
       "id": "thm:data-structures-algorithms-hash-tables-test",
       "deps": [
-        "def:data-structures-algorithms-hash-tables"
+        "def:data-structures-algorithms-hash-tables",
+        "def:05-load-factor"
+      ]
+    },
+    {
+      "id": "thm:05-tombstone-search-preservation",
+      "deps": [
+        "def:05-tombstone"
       ]
     }
+  ],
+  "dependencies": [
+    "dictionary ADT",
+    "modular arithmetic",
+    "array resizing",
+    "expected versus worst-case cost"
   ],
   "exports": [
     "def:data-structures-algorithms-hash-tables",
@@ -24,6 +49,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:14-divide-and-conquer-worked-1",
-    "problem": "Mergesort splits into halves and merges linearly. Write recurrence.",
-    "setup": "Topic: Divide And Conquer; focus: Recurrence setup.",
+    "problem": "Solve `T(n)=2T(n/2)+n` by a recursion tree.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Sum the total combine work at each level rather than only along one path.",
+      "Count the number of levels until subproblem size reaches one."
     ],
-    "answer": "`T(n)=2T(n/2)+cn`, with base `T(1)=d`.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Each level costs `n`, and there are `log2 n` levels, so total work is `Theta(n log n)`.",
+    "check": "The recurrence tree matches two half-size calls and linear combine work."
   },
   {
     "id": "ex:14-divide-and-conquer-worked-2",
-    "problem": "Base case for recursive maximum of an array slice?",
-    "setup": "Topic: Divide And Conquer; focus: Base case.",
+    "problem": "Count inversions during merge for left `[2,6,9]` and right `[1,7]`.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "When a right item precedes remaining left items, count all unmerged left items.",
+      "Continue the ordinary stable merge after adding the split inversions."
     ],
-    "answer": "A one-element slice returns that element; empty slice requires a stated policy.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "`1` contributes three split inversions with `2,6,9`; `7` contributes one split inversion with `9`, for four split inversions.",
+    "check": "The count uses the sorted halves to avoid checking every cross pair."
   }
 ]

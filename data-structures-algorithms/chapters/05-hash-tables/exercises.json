@@ -2,70 +2,83 @@
   "exercises": [
     {
       "type": "routine",
-      "anchor": "exr:05-hash-tables-routine",
+      "anchor": "exr:05-hash-tables-1",
       "difficulty": "routine",
-      "prompt": "Compute buckets for 21,22,28 with `m=7`.",
-      "originality_signature": "05-hash-tables-routine-remediated",
-      "solution_anchor": "sol:05-hash-tables-routine"
+      "prompt": "Compute buckets for keys `21,22,28` with `m=7` and `h(k)=k`.",
+      "originality_signature": "05-hash-tables-1-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:05-hash-tables-1"
     },
     {
       "type": "conceptual",
-      "anchor": "exr:05-hash-tables-conceptual",
+      "anchor": "exr:05-hash-tables-2",
       "difficulty": "medium",
-      "prompt": "Why are hash tables poor for range queries?",
-      "originality_signature": "05-hash-tables-conceptual-remediated",
-      "solution_anchor": "sol:05-hash-tables-conceptual"
+      "prompt": "Explain why hash tables are poor for range queries such as all keys between 100 and 200.",
+      "originality_signature": "05-hash-tables-2-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:05-hash-tables-2"
     },
     {
       "type": "derivation",
-      "anchor": "exr:05-hash-tables-derivation",
+      "anchor": "exr:05-hash-tables-3",
       "difficulty": "medium",
-      "prompt": "What happens when load factor 0.8 exceeds threshold 0.75?",
-      "originality_signature": "05-hash-tables-derivation-remediated",
-      "solution_anchor": "sol:05-hash-tables-derivation"
+      "prompt": "A table of size 8 has 6 live keys and threshold 0.75. What should happen before inserting one more key?",
+      "originality_signature": "05-hash-tables-3-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:05-hash-tables-3"
     },
     {
       "type": "synthesis",
-      "anchor": "exr:05-hash-tables-synthesis",
+      "anchor": "exr:05-hash-tables-4",
       "difficulty": "medium",
-      "prompt": "Choose chaining or open addressing for many deletes.",
-      "originality_signature": "05-hash-tables-synthesis-remediated",
-      "solution_anchor": "sol:05-hash-tables-synthesis"
+      "prompt": "Choose chaining or open addressing for a workload with frequent deletes and unpredictable key distribution.",
+      "originality_signature": "05-hash-tables-4-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:05-hash-tables-4"
     },
     {
       "type": "error-diagnosis",
-      "anchor": "exr:05-hash-tables-error-diagnosis",
+      "anchor": "exr:05-hash-tables-5",
       "difficulty": "challenge",
       "prompt": "Why can clearing a deleted slot break linear probing?",
-      "originality_signature": "05-hash-tables-error-diagnosis-remediated",
-      "solution_anchor": "sol:05-hash-tables-error-diagnosis"
+      "originality_signature": "05-hash-tables-5-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:05-hash-tables-5"
+    },
+    {
+      "type": "derivation",
+      "anchor": "exr:05-hash-tables-6",
+      "difficulty": "medium",
+      "prompt": "Give a hash-code rule for a compound key `(x,y)` and state the equality constraint it must respect.",
+      "originality_signature": "05-hash-tables-6-teaching-audit-2026-05-28",
+      "solution_anchor": "sol:05-hash-tables-6"
     }
   ],
   "solutions": [
     {
-      "anchor": "sol:05-hash-tables-routine",
-      "exercise_anchor": "exr:05-hash-tables-routine",
-      "solution": "21 and 28 map to 0; 22 maps to 1."
+      "anchor": "sol:05-hash-tables-1",
+      "exercise_anchor": "exr:05-hash-tables-1",
+      "solution": "`21` and `28` map to bucket `0`, while `22` maps to bucket `1`. This shows collision is possible even with simple integers."
     },
     {
-      "anchor": "sol:05-hash-tables-conceptual",
-      "exercise_anchor": "exr:05-hash-tables-conceptual",
-      "solution": "Hashing destroys sorted order, so range queries may scan all entries."
+      "anchor": "sol:05-hash-tables-2",
+      "exercise_anchor": "exr:05-hash-tables-2",
+      "solution": "Hashing deliberately destroys sorted order. Without an ordered index, the table may need to scan all live entries to answer a range query."
     },
     {
-      "anchor": "sol:05-hash-tables-derivation",
-      "exercise_anchor": "exr:05-hash-tables-derivation",
-      "solution": "Resize and rehash live keys into a larger table."
+      "anchor": "sol:05-hash-tables-3",
+      "exercise_anchor": "exr:05-hash-tables-3",
+      "solution": "The current load is already `6/8=0.75`; another insertion gives `7/8`. Resize first or during insertion, then rehash live keys into the larger table."
     },
     {
-      "anchor": "sol:05-hash-tables-synthesis",
-      "exercise_anchor": "exr:05-hash-tables-synthesis",
-      "solution": "Chaining is simpler; open addressing needs tombstones or cluster repair."
+      "anchor": "sol:05-hash-tables-4",
+      "exercise_anchor": "exr:05-hash-tables-4",
+      "solution": "Chaining is usually simpler because deletion removes an item from a bucket list. Open addressing needs tombstones, cleanup, or cluster repair to preserve search routes."
     },
     {
-      "anchor": "sol:05-hash-tables-error-diagnosis",
-      "exercise_anchor": "exr:05-hash-tables-error-diagnosis",
-      "solution": "Search may stop early at the empty slot and miss keys placed later in the probe chain."
+      "anchor": "sol:05-hash-tables-5",
+      "exercise_anchor": "exr:05-hash-tables-5",
+      "solution": "Search stops at a truly empty slot. Clearing a slot inside a cluster makes search stop before keys that were placed later in the same probe sequence."
+    },
+    {
+      "anchor": "sol:05-hash-tables-6",
+      "exercise_anchor": "exr:05-hash-tables-6",
+      "solution": "Mix both `x` and `y` with a separator before compression. If two compound keys are equal, their hash codes must be equal before bucket compression."
     }
   ]
 }

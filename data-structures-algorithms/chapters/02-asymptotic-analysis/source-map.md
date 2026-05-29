@@ -1,13 +1,16 @@
 # Source Map
 
+Teaching-audit remediation date: 2026-05-28.
+
 Load-bearing sources used for teaching alignment:
 
-- `open-guide-dsa-pdf ch.1`: Open Guide concept-first sequence
-- `ods-python-pdf ch.1`: Open Data Structures implementation backbone
-- `opendsa-everything-web algorithm-analysis`: OpenDSA module boundary map
-- `knuth-taocp-vol1-fundamental-algorithms ch.1`: Knuth Vol. 1 boundary check
+- `open-guide-dsa-pdf ch.1`: analysis vocabulary, input-size discipline, and growth comparisons.
+- `ods-python-pdf ch.1`: implementation-facing cost models and amortized resizing context.
+- `opendsa-everything-web algorithm-analysis`: module boundary for summations, recurrence reasoning, and algorithm-analysis practice.
+- `knuth-taocp-vol1-fundamental-algorithms ch.1`: restricted boundary check for classical analysis terminology.
 
-Chapter remediation:
-- Replaced generic scaffold prose with source-aligned DSA teaching.
-- Added pseudocode, worked traces, correctness and complexity reasoning, examples, and solved exercises.
-- Rights posture: clean-room synthesis; no restricted prose copied.
+Source-specific alignment notes:
+- Chapter now teaches Big-O/Big-Omega/Big-Theta, worst/average/expected/amortized cost, recurrences, lower bounds with original traces, tables, proofs, or implementation walkthroughs.
+- The Summa repo-derived source is the load-bearing clean-room cache; external sources are alignment and boundary references according to rights posture.
+- Knuth references, where listed, remain restricted boundary checks only; no normalized restricted prose or examples are claimed.
+- OpenDSA remains a web/module boundary reference; no local OpenDSA mirror is claimed.

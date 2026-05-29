@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:12-sorting-worked-1",
-    "problem": "Sort `(a,3),(b,2),(c,3)` by key stably.",
-    "setup": "Topic: Sorting; focus: Stable output.",
+    "problem": "Merge `[2,7,9]` and `[1,7,8]` stably.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Compare only the current heads of the two sorted lists.",
+      "When equal keys appear, take the left run first to preserve earlier relative order."
     ],
-    "answer": "`(b,2),(a,3),(c,3)`.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "The stable merge is `[1,2,7L,7R,8,9]`.",
+    "check": "Equal keys from the left run remain before equal keys from the right run."
   },
   {
     "id": "ex:12-sorting-worked-2",
-    "problem": "Can counting sort handle arbitrary 64-bit IDs by allocating max-key slots?",
-    "setup": "Topic: Sorting; focus: Counting fit.",
+    "problem": "Partition `[6,2,8,5,1]` around pivot 5 with the Lomuto rule.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Maintain the boundary between values known to be at most the pivot and unclassified values.",
+      "After the scan, swap the pivot into the boundary position."
     ],
-    "answer": "No. The key universe is too large for practical memory.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "The partition result can be `[2,1,5,8,6]`, with pivot 5 in final index 2.",
+    "check": "The left side is at most the pivot and the right side is greater."
   }
 ]

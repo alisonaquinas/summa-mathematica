@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-divide-and-conquer",
       "deps": []
+    },
+    {
+      "id": "def:14-shrinking-measure",
+      "deps": [
+        "def:data-structures-algorithms-divide-and-conquer"
+      ]
+    },
+    {
+      "id": "def:14-recursion-tree",
+      "deps": [
+        "def:data-structures-algorithms-divide-and-conquer"
+      ]
     }
   ],
   "theorems": [
@@ -12,7 +24,19 @@
       "deps": [
         "def:data-structures-algorithms-divide-and-conquer"
       ]
+    },
+    {
+      "id": "thm:14-binary-search-invariant",
+      "deps": [
+        "def:14-shrinking-measure"
+      ]
     }
+  ],
+  "dependencies": [
+    "recursion",
+    "summations",
+    "binary search",
+    "sorting"
   ],
   "exports": [
     "def:data-structures-algorithms-divide-and-conquer",
@@ -24,6 +48,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

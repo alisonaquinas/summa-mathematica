@@ -21,68 +21,74 @@ exports:
 
 ### Teaching Target
 
-This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web].
+Question: which frontier rule reveals the structure needed: layers, components,
+cycles, or topological order?
 
-Load-bearing ideas:
-
-- BFS
-- DFS
-- visited set
-- frontier
-- components
-- topological order
-- O(V+E)
+BFS and DFS both mark vertices to avoid repeated work. BFS uses a queue and
+builds unweighted distance layers. DFS uses recursion or an explicit stack and
+records discovery/finish structure.
 
 ### Definitions And Contracts
 
 > [!def] Graph Search Core Idea {#def:data-structures-algorithms-graph-search}
 > Graph search explores vertices by maintaining a frontier and a visited set so every reachable vertex is processed at most once.
 
-BFS uses a queue and discovers vertices by unweighted distance layers. DFS uses recursion or a stack and follows one branch before backtracking. The visited set prevents cycles from causing repeated work or nontermination.
+> [!def] BFS Layer {#def:10-bfs-layer}
+> A BFS layer is the set of vertices discovered at the same unweighted distance from the start vertex.
+
+> [!def] DFS Finish Time {#def:10-dfs-finish-time}
+> DFS finish time records when all outgoing recursive searches from a vertex are complete.
 
 ### Pseudocode
 
 ```text
-BFS(s):
-    mark s visited; dist[s] = 0
-    Q.enqueue(s)
-    while Q not empty:
-        u = Q.dequeue()
-        for v in Adj[u]:
-            if v not visited:
-                mark v visited
-                dist[v] = dist[u] + 1
-                parent[v] = u
-                Q.enqueue(v)
+DFS(u):
+    color[u] = gray
+    for v in Adj[u]:
+        if color[v] == white:
+            parent[v] = u
+            DFS(v)
+        else if color[v] == gray:
+            report directed cycle
+    color[u] = black
+    push u onto finish_stack
 ```
 
-### Worked Trace
+BFS differs by using a queue and assigning `dist[v]=dist[u]+1` when a white
+neighbor is first discovered.
 
-Edges `A-B`, `A-C`, `B-D`, `C-D`; BFS from `A` starts `[A]`, discovers `B,C`, then discovers `D` from `B`. When `C` sees `D`, it is already visited. Distances are 0,1,1,2.
+### Worked Traces
+
+BFS on undirected edges `A-B`, `A-C`, `B-D`, `C-D` from `A`: queue starts
+`[A]`, discovers `B,C`, then discovers `D` from `B`. Distances are
+`A=0`, `B=C=1`, `D=2`. When `C` sees `D`, the vertex is already visited, so the
+parent remains `B`.
+
+DFS on directed edges `A->B`, `A->C`, `B->D`, `C->D`: visit `A`, then `B`,
+then `D`; finish `D`, finish `B`; visit `C`, see finished `D`, finish `C`,
+finish `A`. Reverse finish order is `A,C,B,D`, a valid topological order for
+these edges.
+
+Directed cycle trace: `A->B`, `B->C`, `C->A`. DFS colors `A,B,C` gray. When
+`C` sees `A` still gray, the edge is a back edge, so no topological order
+exists.
 
 ### Correctness And Cost
 
 > [!thm] Graph Search Use Test {#thm:data-structures-algorithms-graph-search-test}
-> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> A graph-search solution is complete only when it states BFS or DFS, frontier discipline, visited-state timing, parent/finish output, and `O(V+E)` adjacency-list cost.
 > [!proof]
-> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
+> The frontier rule determines exploration order. Marking on discovery prevents duplicate frontier entries. Parents record the search forest. With adjacency lists, each vertex is discovered once and each adjacency entry is scanned once.
 
-BFS correctness follows from the layer invariant: when a vertex leaves the queue, no shorter unweighted path remains undiscovered. DFS supports cycle detection and topological sorting. With adjacency lists, each vertex is marked once and each edge scanned a constant number of times, so `O(V+E)`.
+> [!thm] DFS Topological Sort Test {#thm:10-dfs-topological-sort-test}
+> Reverse DFS finish order is a topological order exactly when no directed back edge is found.
+> [!proof]
+> In a DAG, for every edge `u->v`, DFS finishes `v` before `u` whether `v` is found from `u` or was already finished. Thus reversing finish times places `u` before `v`. A back edge points to an active ancestor and forms a directed cycle, which contradicts topological ordering.
 
 ### Failure Diagnostics
 
-Marking visited only on dequeue can enqueue duplicates. A topological order is invalid if a back edge reveals a cycle. BFS shortest-path claims fail for unequal edge weights.
-
-### Worked Examples
-
-#### Worked Example 1: BFS queue
-
-**Problem.** Trace BFS from 1 with edges `1-2`, `1-3`, `2-4`.
-
-**Solution.** Queue evolves `[1]`, `[2,3]`, `[3,4]`, `[4]`, `[]`; distances are 0,1,1,2.
-
-#### Worked Example 2: DFS finish
-
-**Problem.** DFS finishes `D,B,C,A`; what reverse-finish candidate appears?
-
-**Solution.** `A,C,B,D`, subject to checking all DAG edges.
+- Marking BFS vertices only on dequeue can enqueue the same vertex many times.
+- BFS shortest-path claims require unweighted or equal-weight edges.
+- DFS recursion depth can be `Theta(V)` on a chain.
+- A topological-sort routine must reject directed cycles, not return a
+  misleading order.

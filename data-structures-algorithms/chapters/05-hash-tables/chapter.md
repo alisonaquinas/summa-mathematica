@@ -22,64 +22,114 @@ exports:
 
 ### Teaching Target
 
-This remediated chapter teaches from the DSA source spine: [cite: ods-python-pdf], [cite: open-guide-dsa-pdf], [cite: opendsa-everything-web], [cite: knuth-taocp-vol3-sorting-and-searching].
+Question: when may a dictionary ignore order and still promise fast lookup?
 
-Load-bearing ideas:
-
-- dictionary ADT
-- hash function
-- chaining
-- open addressing
-- load factor
-- tombstones
+Hash tables turn keys into candidate locations. The promise is conditional:
+hash codes must spread the keys, collision handling must preserve search
+routes, and resizing must keep load factor bounded.
 
 ### Definitions And Contracts
 
 > [!def] Hash Tables Core Idea {#def:data-structures-algorithms-hash-tables}
 > A hash table implements a dictionary by mapping each key through a hash function to one or more candidate table locations.
 
-The dictionary contract is `put(k,v)`, `get(k)`, and `remove(k)`. A hash code is compressed to a bucket such as `h(k) mod m`. Collisions are inevitable, so the table must use chaining, probing, or another explicit collision policy.
+> [!def] Load Factor {#def:05-load-factor}
+> Load factor is `n/m`, the number of live dictionary entries divided by the number of table slots or buckets.
+
+> [!def] Tombstone {#def:05-tombstone}
+> A tombstone marks a deleted open-addressing slot so search does not stop before later keys in the same probe chain.
+
+### Hash-Code Construction
+
+A hash table should hash the whole key, not one convenient fragment. For a pair
+`(course, section)`, a simple clean-room polynomial combiner is:
+
+```text
+hash_pair(a, b):
+    h = 1469598103934665603
+    for byte in bytes(a): h = mix(h, byte)
+    h = mix(h, separator)
+    for byte in bytes(b): h = mix(h, byte)
+    return h
+```
+
+The exact mixing function is implementation-specific, but the design rule is
+stable: equal keys must produce equal hash codes, and nearby-looking keys should
+not be forced into the same bucket by ignoring fields.
+
+### Collision Table
+
+| policy | insertion idea | deletion issue | good fit |
+|---|---|---|---|
+| chaining | store a small list per bucket | remove from the bucket list | many deletes, simple resizing |
+| linear probing | scan consecutive slots | tombstones or cluster repair required | compact memory and cache locality |
+| quadratic/double probing | use wider probe pattern | search must replay same probe rule | reducing primary clustering |
 
 ### Pseudocode
 
 ```text
-chained_put(k, v):
-    b = h(k) mod m
-    for pair in table[b]:
-        if pair.key == k:
-            pair.value = v; return
-    table[b].append((k,v))
-    n = n + 1
-    if n/m > 0.75: resize()
+linear_get(k):
+    i = h(k) mod m
+    while table[i] is not EMPTY:
+        if table[i] is LIVE and table[i].key == k:
+            return table[i].value
+        i = (i + 1) mod m
+    return missing
 ```
 
-### Worked Trace
+### Worked Traces
 
-With `m=5` and `h(k)=k`, keys 12,7,17 all map to bucket 2. Chaining stores a list in bucket 2. Linear probing stores 12 at slot 2, 7 at 3, and 17 at 4 after probing.
+With `m=5` and `h(k)=k`, keys `12,7,17` all map to bucket 2. Chaining stores a
+three-item bucket at index 2. Linear probing stores `12` at slot 2, `7` at 3,
+and `17` at 4.
+
+Deletion trace: table size 7 contains key `10` at slot 3 and key `17` at slot
+4 because both hash to 3. Deleting `10` must leave a tombstone at slot 3. If
+slot 3 becomes empty, search for `17` starts at 3, sees empty, and wrongly
+reports missing.
+
+Resize trace: if table size 4 holds keys `5,9,13`, load is `0.75`. Inserting
+`17` would make load `1.0`. Grow to size 8 and reinsert live keys by their new
+bucket numbers; do not copy old positions blindly, because `k mod 4` and
+`k mod 8` differ.
 
 ### Correctness And Cost
 
 > [!thm] Hash Tables Use Test {#thm:data-structures-algorithms-hash-tables-test}
-> A solution is complete only when it states the contract, traces the construction, gives a correctness reason, and derives the relevant cost.
+> A hash-table claim is complete only when it states the dictionary contract, hash/compression rule, collision policy, deletion policy, resizing trigger, and expected/worst-case cost.
 > [!proof]
-> The contract fixes the required output. The invariant, recurrence, exchange step, or representation rule explains why the construction returns that output. The cost follows from the operations actually performed.
+> The dictionary contract fixes observable behavior. The hash and compression rules identify candidate locations. The collision and deletion policies preserve search reachability. The resizing trigger maintains bounded load. Expected `O(1)` cost follows only under good spread and bounded load; worst-case collision remains `O(n)`.
 
-With good hashing and bounded load factor, expected search/insert/delete are `O(1)`; worst case is `O(n)` under heavy collision. Open addressing deletion uses tombstones or cluster repair. Trees fit ordered and range queries better than hash tables.
+> [!thm] Tombstone Search Preservation {#thm:05-tombstone-search-preservation}
+> In linear probing, replacing a deleted occupied slot by `EMPTY` can break future search.
+> [!proof]
+> Search stops at the first `EMPTY` slot because no later key in that probe sequence could have crossed it during insertion. If deletion creates a false empty slot inside an existing cluster, that stopping rule becomes false. A tombstone keeps the route open while still allowing the slot to be reused.
 
 ### Failure Diagnostics
 
-A hash function using only the first character clusters common prefixes. Never resizing makes probes long. Clearing a deleted probe slot can make later keys unreachable.
+- Hashing only the first character clusters names such as `smith`, `stone`, and
+  `santos`.
+- Clearing open-addressing deletions makes later keys unreachable.
+- Ordered operations such as predecessor, successor, and range scan do not
+  follow from dictionary hashing.
+- Adversarial keys can force worst-case behavior unless the implementation uses
+  a stronger hash policy or fallback structure.
 
 ### Worked Examples
 
-#### Worked Example 1: Chaining trace
+#### Worked Example 1: Compound key
 
-**Problem.** Use `m=4`, `h(k)=k`; insert 5,9,2.
+**Problem.** Why is `hash(last_name)` insufficient for student records keyed by
+`(last_name, id)`?
 
-**Solution.** 5 and 9 map to bucket 1; 2 maps to bucket 2.
+**Solution.** It treats many distinct records as if only their last name
+matters. The dictionary equality rule uses both fields, so the hash code should
+mix both fields before compression.
 
-#### Worked Example 2: Probe trace
+#### Worked Example 2: Probe repair
 
-**Problem.** Linear-probe keys 6,10,14 into table size 4.
+**Problem.** Table size 5 has `10` at slot 0, `15` at slot 1, and `20` at slot
+2. Delete `15`. What happens when searching for `20`?
 
-**Solution.** All hash to 2; they occupy 2,3,0 in wraparound order.
+**Solution.** If slot 1 is cleared, search for `20` stops early after slot 0
+and slot 1. With a tombstone at slot 1, search continues to slot 2 and succeeds.

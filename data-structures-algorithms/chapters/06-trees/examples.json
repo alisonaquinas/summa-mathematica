@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:06-trees-worked-1",
-    "problem": "Find preorder and postorder for root `r` with children `a,b`, where `a` has child `c`.",
-    "setup": "Topic: Trees; focus: Traversal orders.",
+    "problem": "Find preorder, postorder, and level order for root `A` with children `B,C,D`, where `C` has children `E,F`.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Use the ordered child lists to decide the next recursive call in preorder and postorder.",
+      "Use a queue for level order so all depth-one nodes appear before depth-two nodes."
     ],
-    "answer": "Preorder `r,a,c,b`; postorder `c,a,b,r`.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Preorder is `A,B,C,E,F,D`; postorder is `B,E,F,C,D,A`; level order is `A,B,C,D,E,F`.",
+    "check": "The three answers follow different traversal contracts on the same tree."
   },
   {
     "id": "ex:06-trees-worked-2",
-    "problem": "A chain of 6 nodes has what edge-height?",
-    "setup": "Topic: Trees; focus: Height count.",
+    "problem": "Check whether parent array `[-1,0,0,2,2]` defines a rooted tree.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Verify that exactly one root marker appears and every other entry names one parent.",
+      "Follow parent links from each node to confirm that no cycle blocks the path to the root."
     ],
-    "answer": "Height 5, because the longest root-leaf path has 5 edges.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "It defines a tree rooted at 0 with edges `0->1`, `0->2`, `2->3`, and `2->4`.",
+    "check": "Every nonroot has one parent and all paths reach the root."
   }
 ]

@@ -1,26 +1,24 @@
 [
   {
     "id": "ex:17-intractability-worked-1",
-    "problem": "Convert minimum vertex cover to decision form.",
-    "setup": "Topic: Intractability; focus: Decision conversion.",
+    "problem": "Verify a vertex-cover certificate `C={a,c}` for edges `ab,bc,cd` and `K=2`.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Check certificate size before scanning edges.",
+      "For each edge, confirm at least one endpoint belongs to the proposed cover."
     ],
-    "answer": "Ask whether graph `G` has a vertex cover of size at most `K`.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "The edge `cd` is covered by `c`, `bc` by `c`, and `ab` by `a`; the certificate passes.",
+    "check": "Verification is polynomial because each edge is checked once."
   },
   {
     "id": "ex:17-intractability-worked-2",
-    "problem": "Subset-sum target 10 with certificate `{3,7}`.",
-    "setup": "Topic: Intractability; focus: Certificate check.",
+    "problem": "Reduce independent set size at least `k` to vertex cover size at most `|V|-k` on the same graph.",
+    "setup": "Teaching-audit remediation 2026-05-28.",
     "steps": [
-      "State the contract or representation.",
-      "Trace the concrete state changes.",
-      "Check the result against the rule."
+      "Keep the graph unchanged and transform only the requested size bound.",
+      "Use the complement relation to prove yes instances are preserved both ways."
     ],
-    "answer": "Check both numbers occur in the instance and sum to 10.",
-    "check": "The answer must satisfy the chapter invariant or operation contract."
+    "answer": "Map `(G,k)` to `(G, |V|-k)` for vertex cover.",
+    "check": "An independent set and the complement vertex cover certify each other."
   }
 ]

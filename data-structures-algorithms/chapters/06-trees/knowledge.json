@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-trees",
       "deps": []
+    },
+    {
+      "id": "def:06-tree-representation",
+      "deps": [
+        "def:data-structures-algorithms-trees"
+      ]
+    },
+    {
+      "id": "def:06-traversal-order",
+      "deps": [
+        "def:data-structures-algorithms-trees"
+      ]
     }
   ],
   "theorems": [
@@ -12,7 +24,19 @@
       "deps": [
         "def:data-structures-algorithms-trees"
       ]
+    },
+    {
+      "id": "thm:06-traversal-visits-once",
+      "deps": [
+        "def:06-traversal-order"
+      ]
     }
+  ],
+  "dependencies": [
+    "rooted graphs",
+    "recursion",
+    "queues",
+    "node representations"
   ],
   "exports": [
     "def:data-structures-algorithms-trees",
@@ -24,6 +48,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

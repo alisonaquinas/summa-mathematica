@@ -4,6 +4,18 @@
     {
       "id": "def:data-structures-algorithms-intractability",
       "deps": []
+    },
+    {
+      "id": "def:17-polynomial-reduction",
+      "deps": [
+        "def:data-structures-algorithms-intractability"
+      ]
+    },
+    {
+      "id": "def:17-coping-strategy",
+      "deps": [
+        "def:data-structures-algorithms-intractability"
+      ]
     }
   ],
   "theorems": [
@@ -12,7 +24,19 @@
       "deps": [
         "def:data-structures-algorithms-intractability"
       ]
+    },
+    {
+      "id": "thm:17-independent-set-vertex-cover-complement",
+      "deps": [
+        "def:17-polynomial-reduction"
+      ]
     }
+  ],
+  "dependencies": [
+    "graphs",
+    "decision problems",
+    "polynomial time",
+    "proof by reduction"
   ],
   "exports": [
     "def:data-structures-algorithms-intractability",
@@ -24,6 +48,7 @@
     "has_correctness_or_proof_reasoning": true,
     "has_complexity_reasoning": true,
     "has_diagnostic_exercises": true,
-    "source_aligned": true
+    "source_aligned": true,
+    "teaching_audit_2026_05_28_remediated": true
   }
 }

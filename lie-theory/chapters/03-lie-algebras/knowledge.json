@@ -1,0 +1,21 @@
+{
+  "chapter": "03-lie-algebras",
+  "definitions": [
+    {
+      "id": "def:lie-theory-lie-algebras",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-lie-algebras",
+      "deps": [
+        "def:lie-theory-lie-algebras"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-lie-algebras",
+    "thm:lie-theory-lie-algebras"
+  ]
+}

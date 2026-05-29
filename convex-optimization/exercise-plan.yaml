@@ -1,0 +1,69 @@
+book: convex-optimization
+status: planned
+chapters:
+- chapter: 01-convex-sets
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 02-convex-functions
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 03-convex-problems
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 04-duality
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 05-kkt-conditions
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 06-gradient-and-subgradient-methods
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 07-proximal-and-splitting-methods
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 08-newton-and-interior-point-methods
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 09-applications
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 10-online-and-stochastic-optimization
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 11-convex-optimization-synthesis
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing

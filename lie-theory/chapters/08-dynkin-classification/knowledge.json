@@ -1,0 +1,21 @@
+{
+  "chapter": "08-dynkin-classification",
+  "definitions": [
+    {
+      "id": "def:lie-theory-dynkin-classification",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-dynkin-classification",
+      "deps": [
+        "def:lie-theory-dynkin-classification"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-dynkin-classification",
+    "thm:lie-theory-dynkin-classification"
+  ]
+}

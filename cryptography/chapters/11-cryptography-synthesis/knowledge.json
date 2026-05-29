@@ -1,0 +1,21 @@
+{
+  "chapter": "11-cryptography-synthesis",
+  "definitions": [
+    {
+      "id": "def:cryptography-cryptography-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-cryptography-synthesis",
+      "deps": [
+        "def:cryptography-cryptography-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-cryptography-synthesis",
+    "thm:cryptography-cryptography-synthesis"
+  ]
+}

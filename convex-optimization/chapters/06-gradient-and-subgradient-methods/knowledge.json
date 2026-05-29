@@ -1,0 +1,21 @@
+{
+  "chapter": "06-gradient-and-subgradient-methods",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-gradient-and-subgradient-methods",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-gradient-and-subgradient-methods",
+      "deps": [
+        "def:convex-optimization-gradient-and-subgradient-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-gradient-and-subgradient-methods",
+    "thm:convex-optimization-gradient-and-subgradient-methods"
+  ]
+}

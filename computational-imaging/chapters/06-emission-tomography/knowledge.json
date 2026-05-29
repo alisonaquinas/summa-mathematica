@@ -1,0 +1,21 @@
+{
+  "chapter": "06-emission-tomography",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-emission-tomography",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-emission-tomography",
+      "deps": [
+        "def:computational-imaging-emission-tomography"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-emission-tomography",
+    "thm:computational-imaging-emission-tomography"
+  ]
+}

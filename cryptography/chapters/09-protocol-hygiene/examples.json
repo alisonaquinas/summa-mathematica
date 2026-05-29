@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:cryptography-protocol-hygiene",
+    "problem": "Classify a starter task for Protocol Hygiene.",
+    "setup": "The task mentions replay, context binding, TLS orientation.",
+    "steps": [
+      "List the mathematical objects and hypotheses in the task.",
+      "Match each object to one of the chapter targets.",
+      "Route the task here only if the matched target is load-bearing."
+    ],
+    "answer": "The task belongs in Protocol Hygiene when the target concepts control the solution.",
+    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+  }
+]

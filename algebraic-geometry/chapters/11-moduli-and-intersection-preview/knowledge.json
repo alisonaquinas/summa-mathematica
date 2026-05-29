@@ -1,0 +1,21 @@
+{
+  "chapter": "11-moduli-and-intersection-preview",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-moduli-and-intersection-preview",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-moduli-and-intersection-preview",
+      "deps": [
+        "def:algebraic-geometry-moduli-and-intersection-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-moduli-and-intersection-preview",
+    "thm:algebraic-geometry-moduli-and-intersection-preview"
+  ]
+}

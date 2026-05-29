@@ -1,0 +1,28 @@
+{
+  "book": "signal-processing",
+  "exports": [
+    "book:signal-processing",
+    "def:signal-processing-signals-and-systems",
+    "thm:signal-processing-signals-and-systems",
+    "def:signal-processing-sampling-and-quantization",
+    "thm:signal-processing-sampling-and-quantization",
+    "def:signal-processing-lti-systems-and-convolution",
+    "thm:signal-processing-lti-systems-and-convolution",
+    "def:signal-processing-fourier-analysis-for-signals",
+    "thm:signal-processing-fourier-analysis-for-signals",
+    "def:signal-processing-z-transform",
+    "thm:signal-processing-z-transform",
+    "def:signal-processing-fft-and-spectral-estimation",
+    "thm:signal-processing-fft-and-spectral-estimation",
+    "def:signal-processing-fir-and-iir-filter-design",
+    "thm:signal-processing-fir-and-iir-filter-design",
+    "def:signal-processing-random-signals-and-psd",
+    "thm:signal-processing-random-signals-and-psd",
+    "def:signal-processing-estimation-and-detection",
+    "thm:signal-processing-estimation-and-detection",
+    "def:signal-processing-modulation-and-communications",
+    "thm:signal-processing-modulation-and-communications",
+    "def:signal-processing-signal-processing-synthesis",
+    "thm:signal-processing-signal-processing-synthesis"
+  ]
+}

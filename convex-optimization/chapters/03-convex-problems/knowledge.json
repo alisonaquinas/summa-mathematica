@@ -1,0 +1,21 @@
+{
+  "chapter": "03-convex-problems",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-convex-problems",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-convex-problems",
+      "deps": [
+        "def:convex-optimization-convex-problems"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-convex-problems",
+    "thm:convex-optimization-convex-problems"
+  ]
+}

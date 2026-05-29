@@ -1,0 +1,21 @@
+{
+  "chapter": "05-bundles-and-tensors",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-bundles-and-tensors",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-bundles-and-tensors",
+      "deps": [
+        "def:differential-geometry-bundles-and-tensors"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-bundles-and-tensors",
+    "thm:differential-geometry-bundles-and-tensors"
+  ]
+}

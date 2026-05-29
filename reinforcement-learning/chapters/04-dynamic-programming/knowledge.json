@@ -1,0 +1,21 @@
+{
+  "chapter": "04-dynamic-programming",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-dynamic-programming",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-dynamic-programming",
+      "deps": [
+        "def:reinforcement-learning-dynamic-programming"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-dynamic-programming",
+    "thm:reinforcement-learning-dynamic-programming"
+  ]
+}

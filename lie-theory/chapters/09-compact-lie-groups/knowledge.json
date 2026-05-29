@@ -1,0 +1,21 @@
+{
+  "chapter": "09-compact-lie-groups",
+  "definitions": [
+    {
+      "id": "def:lie-theory-compact-lie-groups",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-compact-lie-groups",
+      "deps": [
+        "def:lie-theory-compact-lie-groups"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-compact-lie-groups",
+    "thm:lie-theory-compact-lie-groups"
+  ]
+}

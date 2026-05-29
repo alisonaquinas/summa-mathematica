@@ -1,0 +1,21 @@
+{
+  "chapter": "06-fft-and-spectral-estimation",
+  "definitions": [
+    {
+      "id": "def:signal-processing-fft-and-spectral-estimation",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-fft-and-spectral-estimation",
+      "deps": [
+        "def:signal-processing-fft-and-spectral-estimation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-fft-and-spectral-estimation",
+    "thm:signal-processing-fft-and-spectral-estimation"
+  ]
+}

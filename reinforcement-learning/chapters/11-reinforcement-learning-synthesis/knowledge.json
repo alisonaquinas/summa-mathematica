@@ -1,0 +1,21 @@
+{
+  "chapter": "11-reinforcement-learning-synthesis",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-reinforcement-learning-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-reinforcement-learning-synthesis",
+      "deps": [
+        "def:reinforcement-learning-reinforcement-learning-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-reinforcement-learning-synthesis",
+    "thm:reinforcement-learning-reinforcement-learning-synthesis"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "06-q-learning-and-sarsa",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-q-learning-and-sarsa",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-q-learning-and-sarsa",
+      "deps": [
+        "def:reinforcement-learning-q-learning-and-sarsa"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-q-learning-and-sarsa",
+    "thm:reinforcement-learning-q-learning-and-sarsa"
+  ]
+}

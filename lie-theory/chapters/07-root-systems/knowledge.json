@@ -1,0 +1,21 @@
+{
+  "chapter": "07-root-systems",
+  "definitions": [
+    {
+      "id": "def:lie-theory-root-systems",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-root-systems",
+      "deps": [
+        "def:lie-theory-root-systems"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-root-systems",
+    "thm:lie-theory-root-systems"
+  ]
+}

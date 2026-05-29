@@ -1,0 +1,21 @@
+{
+  "chapter": "09-protocol-hygiene",
+  "definitions": [
+    {
+      "id": "def:cryptography-protocol-hygiene",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-protocol-hygiene",
+      "deps": [
+        "def:cryptography-protocol-hygiene"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-protocol-hygiene",
+    "thm:cryptography-protocol-hygiene"
+  ]
+}

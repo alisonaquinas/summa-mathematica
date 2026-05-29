@@ -1,0 +1,78 @@
+{
+  "slug": "signal-processing",
+  "title": "Signal Processing",
+  "version": "0.1.0",
+  "scope_statement": "Planned clean-room textbook stub for discrete signals, spectra, filtering, random signals, detection, and communication-oriented workflows.",
+  "prerequisites": [
+    "linear-algebra",
+    "probability-statistics",
+    "harmonic-analysis"
+  ],
+  "sources": [
+    "signal-processing-source-notes"
+  ],
+  "chapters": [
+    {
+      "id": "01-signals-and-systems",
+      "title": "Signals And Systems",
+      "status": "planned"
+    },
+    {
+      "id": "02-sampling-and-quantization",
+      "title": "Sampling And Quantization",
+      "status": "planned"
+    },
+    {
+      "id": "03-lti-systems-and-convolution",
+      "title": "LTI Systems And Convolution",
+      "status": "planned"
+    },
+    {
+      "id": "04-fourier-analysis-for-signals",
+      "title": "Fourier Analysis For Signals",
+      "status": "planned"
+    },
+    {
+      "id": "05-z-transform",
+      "title": "Z Transform",
+      "status": "planned"
+    },
+    {
+      "id": "06-fft-and-spectral-estimation",
+      "title": "FFT And Spectral Estimation",
+      "status": "planned"
+    },
+    {
+      "id": "07-fir-and-iir-filter-design",
+      "title": "FIR And IIR Filter Design",
+      "status": "planned"
+    },
+    {
+      "id": "08-random-signals-and-psd",
+      "title": "Random Signals And PSD",
+      "status": "planned"
+    },
+    {
+      "id": "09-estimation-and-detection",
+      "title": "Estimation And Detection",
+      "status": "planned"
+    },
+    {
+      "id": "10-modulation-and-communications",
+      "title": "Modulation And Communications",
+      "status": "planned"
+    },
+    {
+      "id": "11-signal-processing-synthesis",
+      "title": "Signal Processing Synthesis",
+      "status": "planned"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "exports": [
+    "book:signal-processing"
+  ]
+}

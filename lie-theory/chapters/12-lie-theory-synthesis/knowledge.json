@@ -1,0 +1,21 @@
+{
+  "chapter": "12-lie-theory-synthesis",
+  "definitions": [
+    {
+      "id": "def:lie-theory-lie-theory-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-lie-theory-synthesis",
+      "deps": [
+        "def:lie-theory-lie-theory-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-lie-theory-synthesis",
+    "thm:lie-theory-lie-theory-synthesis"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "05-schemes-and-spec",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-schemes-and-spec",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-schemes-and-spec",
+      "deps": [
+        "def:algebraic-geometry-schemes-and-spec"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-schemes-and-spec",
+    "thm:algebraic-geometry-schemes-and-spec"
+  ]
+}

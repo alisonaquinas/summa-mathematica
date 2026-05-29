@@ -1,0 +1,21 @@
+{
+  "chapter": "08-digital-signatures",
+  "definitions": [
+    {
+      "id": "def:cryptography-digital-signatures",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-digital-signatures",
+      "deps": [
+        "def:cryptography-digital-signatures"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-digital-signatures",
+    "thm:cryptography-digital-signatures"
+  ]
+}

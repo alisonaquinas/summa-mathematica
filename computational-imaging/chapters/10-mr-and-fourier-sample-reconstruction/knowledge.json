@@ -1,0 +1,21 @@
+{
+  "chapter": "10-mr-and-fourier-sample-reconstruction",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-mr-and-fourier-sample-reconstruction",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-mr-and-fourier-sample-reconstruction",
+      "deps": [
+        "def:computational-imaging-mr-and-fourier-sample-reconstruction"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-mr-and-fourier-sample-reconstruction",
+    "thm:computational-imaging-mr-and-fourier-sample-reconstruction"
+  ]
+}

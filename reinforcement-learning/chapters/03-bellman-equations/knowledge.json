@@ -1,0 +1,21 @@
+{
+  "chapter": "03-bellman-equations",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-bellman-equations",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-bellman-equations",
+      "deps": [
+        "def:reinforcement-learning-bellman-equations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-bellman-equations",
+    "thm:reinforcement-learning-bellman-equations"
+  ]
+}

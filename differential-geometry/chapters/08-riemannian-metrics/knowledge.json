@@ -1,0 +1,21 @@
+{
+  "chapter": "08-riemannian-metrics",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-riemannian-metrics",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-riemannian-metrics",
+      "deps": [
+        "def:differential-geometry-riemannian-metrics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-riemannian-metrics",
+    "thm:differential-geometry-riemannian-metrics"
+  ]
+}

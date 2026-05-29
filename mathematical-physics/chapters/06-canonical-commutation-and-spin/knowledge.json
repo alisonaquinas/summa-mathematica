@@ -1,0 +1,21 @@
+{
+  "chapter": "06-canonical-commutation-and-spin",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-canonical-commutation-and-spin",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-canonical-commutation-and-spin",
+      "deps": [
+        "def:mathematical-physics-canonical-commutation-and-spin"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-canonical-commutation-and-spin",
+    "thm:mathematical-physics-canonical-commutation-and-spin"
+  ]
+}

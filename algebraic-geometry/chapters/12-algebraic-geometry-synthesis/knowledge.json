@@ -1,0 +1,21 @@
+{
+  "chapter": "12-algebraic-geometry-synthesis",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-algebraic-geometry-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-algebraic-geometry-synthesis",
+      "deps": [
+        "def:algebraic-geometry-algebraic-geometry-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-algebraic-geometry-synthesis",
+    "thm:algebraic-geometry-algebraic-geometry-synthesis"
+  ]
+}

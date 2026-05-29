@@ -1,0 +1,21 @@
+{
+  "chapter": "07-integration-and-de-rham",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-integration-and-de-rham",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-integration-and-de-rham",
+      "deps": [
+        "def:differential-geometry-integration-and-de-rham"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-integration-and-de-rham",
+    "thm:differential-geometry-integration-and-de-rham"
+  ]
+}

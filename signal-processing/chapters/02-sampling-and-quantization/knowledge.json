@@ -1,0 +1,21 @@
+{
+  "chapter": "02-sampling-and-quantization",
+  "definitions": [
+    {
+      "id": "def:signal-processing-sampling-and-quantization",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-sampling-and-quantization",
+      "deps": [
+        "def:signal-processing-sampling-and-quantization"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-sampling-and-quantization",
+    "thm:signal-processing-sampling-and-quantization"
+  ]
+}

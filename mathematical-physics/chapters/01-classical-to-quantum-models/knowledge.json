@@ -1,0 +1,21 @@
+{
+  "chapter": "01-classical-to-quantum-models",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-classical-to-quantum-models",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-classical-to-quantum-models",
+      "deps": [
+        "def:mathematical-physics-classical-to-quantum-models"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-classical-to-quantum-models",
+    "thm:mathematical-physics-classical-to-quantum-models"
+  ]
+}

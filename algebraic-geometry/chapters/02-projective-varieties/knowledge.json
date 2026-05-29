@@ -1,0 +1,21 @@
+{
+  "chapter": "02-projective-varieties",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-projective-varieties",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-projective-varieties",
+      "deps": [
+        "def:algebraic-geometry-projective-varieties"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-projective-varieties",
+    "thm:algebraic-geometry-projective-varieties"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "04-solvable-nilpotent-semisimple",
+  "definitions": [
+    {
+      "id": "def:lie-theory-solvable-nilpotent-semisimple",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-solvable-nilpotent-semisimple",
+      "deps": [
+        "def:lie-theory-solvable-nilpotent-semisimple"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-solvable-nilpotent-semisimple",
+    "thm:lie-theory-solvable-nilpotent-semisimple"
+  ]
+}

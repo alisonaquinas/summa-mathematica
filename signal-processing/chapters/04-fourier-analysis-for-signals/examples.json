@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:signal-processing-fourier-analysis-for-signals",
+    "problem": "Classify a starter task for Fourier Analysis For Signals.",
+    "setup": "The task mentions DTFT, DFT, frequency response.",
+    "steps": [
+      "List the mathematical objects and hypotheses in the task.",
+      "Match each object to one of the chapter targets.",
+      "Route the task here only if the matched target is load-bearing."
+    ],
+    "answer": "The task belongs in Fourier Analysis For Signals when the target concepts control the solution.",
+    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "chapter": "11-noncompact-and-advanced-routes",
+  "definitions": [
+    {
+      "id": "def:lie-theory-noncompact-and-advanced-routes",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-noncompact-and-advanced-routes",
+      "deps": [
+        "def:lie-theory-noncompact-and-advanced-routes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-noncompact-and-advanced-routes",
+    "thm:lie-theory-noncompact-and-advanced-routes"
+  ]
+}

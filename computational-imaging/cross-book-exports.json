@@ -1,0 +1,28 @@
+{
+  "book": "computational-imaging",
+  "exports": [
+    "book:computational-imaging",
+    "def:computational-imaging-imaging-models",
+    "thm:computational-imaging-imaging-models",
+    "def:computational-imaging-radon-transform-and-sinograms",
+    "thm:computational-imaging-radon-transform-and-sinograms",
+    "def:computational-imaging-fourier-slice-and-fbp",
+    "thm:computational-imaging-fourier-slice-and-fbp",
+    "def:computational-imaging-ct-system-geometries",
+    "thm:computational-imaging-ct-system-geometries",
+    "def:computational-imaging-statistical-ct",
+    "thm:computational-imaging-statistical-ct",
+    "def:computational-imaging-emission-tomography",
+    "thm:computational-imaging-emission-tomography",
+    "def:computational-imaging-regularization",
+    "thm:computational-imaging-regularization",
+    "def:computational-imaging-optimization-transfer",
+    "thm:computational-imaging-optimization-transfer",
+    "def:computational-imaging-resolution-and-noise",
+    "thm:computational-imaging-resolution-and-noise",
+    "def:computational-imaging-mr-and-fourier-sample-reconstruction",
+    "thm:computational-imaging-mr-and-fourier-sample-reconstruction",
+    "def:computational-imaging-computational-imaging-synthesis",
+    "thm:computational-imaging-computational-imaging-synthesis"
+  ]
+}

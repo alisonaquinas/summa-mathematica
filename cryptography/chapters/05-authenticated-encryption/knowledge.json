@@ -1,0 +1,21 @@
+{
+  "chapter": "05-authenticated-encryption",
+  "definitions": [
+    {
+      "id": "def:cryptography-authenticated-encryption",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-authenticated-encryption",
+      "deps": [
+        "def:cryptography-authenticated-encryption"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-authenticated-encryption",
+    "thm:cryptography-authenticated-encryption"
+  ]
+}

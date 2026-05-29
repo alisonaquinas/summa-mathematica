@@ -1,0 +1,21 @@
+{
+  "chapter": "09-exploration-and-regret",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-exploration-and-regret",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-exploration-and-regret",
+      "deps": [
+        "def:reinforcement-learning-exploration-and-regret"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-exploration-and-regret",
+    "thm:reinforcement-learning-exploration-and-regret"
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:computational-imaging-imaging-models",
+    "problem": "Classify a starter task for Imaging Models.",
+    "setup": "The task mentions forward model, system matrix, noise model.",
+    "steps": [
+      "List the mathematical objects and hypotheses in the task.",
+      "Match each object to one of the chapter targets.",
+      "Route the task here only if the matched target is load-bearing."
+    ],
+    "answer": "The task belongs in Imaging Models when the target concepts control the solution.",
+    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+  }
+]

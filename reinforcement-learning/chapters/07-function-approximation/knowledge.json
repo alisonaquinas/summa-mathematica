@@ -1,0 +1,21 @@
+{
+  "chapter": "07-function-approximation",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-function-approximation",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-function-approximation",
+      "deps": [
+        "def:reinforcement-learning-function-approximation"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-function-approximation",
+    "thm:reinforcement-learning-function-approximation"
+  ]
+}

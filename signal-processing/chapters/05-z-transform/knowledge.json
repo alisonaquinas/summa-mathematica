@@ -1,0 +1,21 @@
+{
+  "chapter": "05-z-transform",
+  "definitions": [
+    {
+      "id": "def:signal-processing-z-transform",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-z-transform",
+      "deps": [
+        "def:signal-processing-z-transform"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-z-transform",
+    "thm:signal-processing-z-transform"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "02-hilbert-space-quantum-mechanics",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-hilbert-space-quantum-mechanics",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-hilbert-space-quantum-mechanics",
+      "deps": [
+        "def:mathematical-physics-hilbert-space-quantum-mechanics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-hilbert-space-quantum-mechanics",
+    "thm:mathematical-physics-hilbert-space-quantum-mechanics"
+  ]
+}

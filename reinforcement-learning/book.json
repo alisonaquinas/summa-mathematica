@@ -1,0 +1,78 @@
+{
+  "slug": "reinforcement-learning",
+  "title": "Reinforcement Learning",
+  "version": "0.1.0",
+  "scope_statement": "Planned clean-room textbook stub for MDPs, Bellman equations, prediction, control, exploration, and approximate reinforcement learning.",
+  "prerequisites": [
+    "machine-learning",
+    "probability-statistics",
+    "data-structures-algorithms"
+  ],
+  "sources": [
+    "reinforcement-learning-source-notes"
+  ],
+  "chapters": [
+    {
+      "id": "01-agent-environment-loop",
+      "title": "Agent Environment Loop",
+      "status": "planned"
+    },
+    {
+      "id": "02-markov-decision-processes",
+      "title": "Markov Decision Processes",
+      "status": "planned"
+    },
+    {
+      "id": "03-bellman-equations",
+      "title": "Bellman Equations",
+      "status": "planned"
+    },
+    {
+      "id": "04-dynamic-programming",
+      "title": "Dynamic Programming",
+      "status": "planned"
+    },
+    {
+      "id": "05-monte-carlo-and-td-prediction",
+      "title": "Monte Carlo And TD Prediction",
+      "status": "planned"
+    },
+    {
+      "id": "06-q-learning-and-sarsa",
+      "title": "Q Learning And SARSA",
+      "status": "planned"
+    },
+    {
+      "id": "07-function-approximation",
+      "title": "Function Approximation",
+      "status": "planned"
+    },
+    {
+      "id": "08-actor-critic-and-policy-gradient",
+      "title": "Actor Critic And Policy Gradient",
+      "status": "planned"
+    },
+    {
+      "id": "09-exploration-and-regret",
+      "title": "Exploration And Regret",
+      "status": "planned"
+    },
+    {
+      "id": "10-batch-offline-and-deep-rl-preview",
+      "title": "Batch Offline And Deep RL Preview",
+      "status": "planned"
+    },
+    {
+      "id": "11-reinforcement-learning-synthesis",
+      "title": "Reinforcement Learning Synthesis",
+      "status": "planned"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "exports": [
+    "book:reinforcement-learning"
+  ]
+}

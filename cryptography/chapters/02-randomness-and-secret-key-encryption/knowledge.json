@@ -1,0 +1,21 @@
+{
+  "chapter": "02-randomness-and-secret-key-encryption",
+  "definitions": [
+    {
+      "id": "def:cryptography-randomness-and-secret-key-encryption",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-randomness-and-secret-key-encryption",
+      "deps": [
+        "def:cryptography-randomness-and-secret-key-encryption"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-randomness-and-secret-key-encryption",
+    "thm:cryptography-randomness-and-secret-key-encryption"
+  ]
+}

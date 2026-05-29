@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:reinforcement-learning-monte-carlo-and-td-prediction",
+    "problem": "Classify a starter task for Monte Carlo And TD Prediction.",
+    "setup": "The task mentions Monte Carlo, TD(0), eligibility traces.",
+    "steps": [
+      "List the mathematical objects and hypotheses in the task.",
+      "Match each object to one of the chapter targets.",
+      "Route the task here only if the matched target is load-bearing."
+    ],
+    "answer": "The task belongs in Monte Carlo And TD Prediction when the target concepts control the solution.",
+    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+  }
+]

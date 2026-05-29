@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:signal-processing-lti-systems-and-convolution",
+    "problem": "Classify a starter task for LTI Systems And Convolution.",
+    "setup": "The task mentions impulse response, convolution, stability.",
+    "steps": [
+      "List the mathematical objects and hypotheses in the task.",
+      "Match each object to one of the chapter targets.",
+      "Route the task here only if the matched target is load-bearing."
+    ],
+    "answer": "The task belongs in LTI Systems And Convolution when the target concepts control the solution.",
+    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+  }
+]

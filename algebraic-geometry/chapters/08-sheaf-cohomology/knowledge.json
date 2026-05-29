@@ -1,0 +1,21 @@
+{
+  "chapter": "08-sheaf-cohomology",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-sheaf-cohomology",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-sheaf-cohomology",
+      "deps": [
+        "def:algebraic-geometry-sheaf-cohomology"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-sheaf-cohomology",
+    "thm:algebraic-geometry-sheaf-cohomology"
+  ]
+}

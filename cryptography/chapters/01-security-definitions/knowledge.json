@@ -1,0 +1,21 @@
+{
+  "chapter": "01-security-definitions",
+  "definitions": [
+    {
+      "id": "def:cryptography-security-definitions",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-security-definitions",
+      "deps": [
+        "def:cryptography-security-definitions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-security-definitions",
+    "thm:cryptography-security-definitions"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "01-signals-and-systems",
+  "definitions": [
+    {
+      "id": "def:signal-processing-signals-and-systems",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-signals-and-systems",
+      "deps": [
+        "def:signal-processing-signals-and-systems"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-signals-and-systems",
+    "thm:signal-processing-signals-and-systems"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "book": "differential-geometry",
+  "exports": [
+    "book:differential-geometry",
+    "def:differential-geometry-smooth-manifolds",
+    "thm:differential-geometry-smooth-manifolds",
+    "def:differential-geometry-submanifolds-and-regular-values",
+    "thm:differential-geometry-submanifolds-and-regular-values",
+    "def:differential-geometry-tangent-spaces",
+    "thm:differential-geometry-tangent-spaces",
+    "def:differential-geometry-vector-fields-and-flows",
+    "thm:differential-geometry-vector-fields-and-flows",
+    "def:differential-geometry-bundles-and-tensors",
+    "thm:differential-geometry-bundles-and-tensors",
+    "def:differential-geometry-differential-forms",
+    "thm:differential-geometry-differential-forms",
+    "def:differential-geometry-integration-and-de-rham",
+    "thm:differential-geometry-integration-and-de-rham",
+    "def:differential-geometry-riemannian-metrics",
+    "thm:differential-geometry-riemannian-metrics",
+    "def:differential-geometry-connections-and-geodesics",
+    "thm:differential-geometry-connections-and-geodesics",
+    "def:differential-geometry-curvature",
+    "thm:differential-geometry-curvature",
+    "def:differential-geometry-lie-groups-and-bundles",
+    "thm:differential-geometry-lie-groups-and-bundles",
+    "def:differential-geometry-differential-geometry-synthesis",
+    "thm:differential-geometry-differential-geometry-synthesis"
+  ]
+}

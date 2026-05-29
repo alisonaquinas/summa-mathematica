@@ -1,0 +1,21 @@
+{
+  "chapter": "06-number-theoretic-assumptions",
+  "definitions": [
+    {
+      "id": "def:cryptography-number-theoretic-assumptions",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-number-theoretic-assumptions",
+      "deps": [
+        "def:cryptography-number-theoretic-assumptions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-number-theoretic-assumptions",
+    "thm:cryptography-number-theoretic-assumptions"
+  ]
+}

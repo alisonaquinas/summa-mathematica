@@ -1,0 +1,21 @@
+{
+  "chapter": "03-block-ciphers-and-modes",
+  "definitions": [
+    {
+      "id": "def:cryptography-block-ciphers-and-modes",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-block-ciphers-and-modes",
+      "deps": [
+        "def:cryptography-block-ciphers-and-modes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-block-ciphers-and-modes",
+    "thm:cryptography-block-ciphers-and-modes"
+  ]
+}

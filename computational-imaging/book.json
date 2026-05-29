@@ -1,0 +1,79 @@
+{
+  "slug": "computational-imaging",
+  "title": "Computational Imaging",
+  "version": "0.1.0",
+  "scope_statement": "Planned clean-room textbook stub for tomography, statistical image reconstruction, regularized inverse problems, and imaging-specific quality analysis.",
+  "prerequisites": [
+    "signal-processing",
+    "numerical-analysis",
+    "probability-statistics",
+    "computer-vision"
+  ],
+  "sources": [
+    "computational-imaging-source-notes"
+  ],
+  "chapters": [
+    {
+      "id": "01-imaging-models",
+      "title": "Imaging Models",
+      "status": "planned"
+    },
+    {
+      "id": "02-radon-transform-and-sinograms",
+      "title": "Radon Transform And Sinograms",
+      "status": "planned"
+    },
+    {
+      "id": "03-fourier-slice-and-fbp",
+      "title": "Fourier Slice And FBP",
+      "status": "planned"
+    },
+    {
+      "id": "04-ct-system-geometries",
+      "title": "CT System Geometries",
+      "status": "planned"
+    },
+    {
+      "id": "05-statistical-ct",
+      "title": "Statistical CT",
+      "status": "planned"
+    },
+    {
+      "id": "06-emission-tomography",
+      "title": "Emission Tomography",
+      "status": "planned"
+    },
+    {
+      "id": "07-regularization",
+      "title": "Regularization",
+      "status": "planned"
+    },
+    {
+      "id": "08-optimization-transfer",
+      "title": "Optimization Transfer",
+      "status": "planned"
+    },
+    {
+      "id": "09-resolution-and-noise",
+      "title": "Resolution And Noise",
+      "status": "planned"
+    },
+    {
+      "id": "10-mr-and-fourier-sample-reconstruction",
+      "title": "MR And Fourier Sample Reconstruction",
+      "status": "planned"
+    },
+    {
+      "id": "11-computational-imaging-synthesis",
+      "title": "Computational Imaging Synthesis",
+      "status": "planned"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "exports": [
+    "book:computational-imaging"
+  ]
+}

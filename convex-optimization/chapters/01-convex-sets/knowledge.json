@@ -1,0 +1,21 @@
+{
+  "chapter": "01-convex-sets",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-convex-sets",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-convex-sets",
+      "deps": [
+        "def:convex-optimization-convex-sets"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-convex-sets",
+    "thm:convex-optimization-convex-sets"
+  ]
+}

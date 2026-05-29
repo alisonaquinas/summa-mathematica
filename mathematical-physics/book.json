@@ -1,0 +1,84 @@
+{
+  "slug": "mathematical-physics",
+  "title": "Mathematical Physics",
+  "version": "0.1.0",
+  "scope_statement": "Planned clean-room textbook stub for quantum mechanics, self-adjoint operators, representation methods, and general relativity.",
+  "prerequisites": [
+    "functional-analysis",
+    "differential-geometry",
+    "lie-theory",
+    "partial-differential-equations"
+  ],
+  "sources": [
+    "mathematical-physics-source-notes"
+  ],
+  "chapters": [
+    {
+      "id": "01-classical-to-quantum-models",
+      "title": "Classical To Quantum Models",
+      "status": "planned"
+    },
+    {
+      "id": "02-hilbert-space-quantum-mechanics",
+      "title": "Hilbert Space Quantum Mechanics",
+      "status": "planned"
+    },
+    {
+      "id": "03-unbounded-operators",
+      "title": "Unbounded Operators",
+      "status": "planned"
+    },
+    {
+      "id": "04-schrodinger-evolution",
+      "title": "Schrodinger Evolution",
+      "status": "planned"
+    },
+    {
+      "id": "05-fourier-and-spectral-methods",
+      "title": "Fourier And Spectral Methods",
+      "status": "planned"
+    },
+    {
+      "id": "06-canonical-commutation-and-spin",
+      "title": "Canonical Commutation And Spin",
+      "status": "planned"
+    },
+    {
+      "id": "07-oscillator-and-hydrogen",
+      "title": "Oscillator And Hydrogen",
+      "status": "planned"
+    },
+    {
+      "id": "08-spacetime-manifolds",
+      "title": "Spacetime Manifolds",
+      "status": "planned"
+    },
+    {
+      "id": "09-einstein-equations",
+      "title": "Einstein Equations",
+      "status": "planned"
+    },
+    {
+      "id": "10-black-holes-and-cosmology",
+      "title": "Black Holes And Cosmology",
+      "status": "planned"
+    },
+    {
+      "id": "11-qft-and-scattering-preview",
+      "title": "QFT And Scattering Preview",
+      "status": "planned"
+    },
+    {
+      "id": "12-mathematical-physics-synthesis",
+      "title": "Mathematical Physics Synthesis",
+      "status": "planned"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "exports": [
+    "book:mathematical-physics"
+  ]
+}

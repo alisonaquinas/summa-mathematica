@@ -1,0 +1,21 @@
+{
+  "chapter": "05-monte-carlo-and-td-prediction",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-monte-carlo-and-td-prediction",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-monte-carlo-and-td-prediction",
+      "deps": [
+        "def:reinforcement-learning-monte-carlo-and-td-prediction"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-monte-carlo-and-td-prediction",
+    "thm:reinforcement-learning-monte-carlo-and-td-prediction"
+  ]
+}

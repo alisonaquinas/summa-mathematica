@@ -1,0 +1,78 @@
+{
+  "slug": "convex-optimization",
+  "title": "Convex Optimization",
+  "version": "0.1.0",
+  "scope_statement": "Planned clean-room textbook stub for convex analysis, duality, KKT conditions, first-order methods, interior-point methods, and online optimization.",
+  "prerequisites": [
+    "linear-algebra",
+    "calculus-sequence",
+    "numerical-analysis"
+  ],
+  "sources": [
+    "convex-optimization-source-notes"
+  ],
+  "chapters": [
+    {
+      "id": "01-convex-sets",
+      "title": "Convex Sets",
+      "status": "planned"
+    },
+    {
+      "id": "02-convex-functions",
+      "title": "Convex Functions",
+      "status": "planned"
+    },
+    {
+      "id": "03-convex-problems",
+      "title": "Convex Problems",
+      "status": "planned"
+    },
+    {
+      "id": "04-duality",
+      "title": "Duality",
+      "status": "planned"
+    },
+    {
+      "id": "05-kkt-conditions",
+      "title": "KKT Conditions",
+      "status": "planned"
+    },
+    {
+      "id": "06-gradient-and-subgradient-methods",
+      "title": "Gradient And Subgradient Methods",
+      "status": "planned"
+    },
+    {
+      "id": "07-proximal-and-splitting-methods",
+      "title": "Proximal And Splitting Methods",
+      "status": "planned"
+    },
+    {
+      "id": "08-newton-and-interior-point-methods",
+      "title": "Newton And Interior Point Methods",
+      "status": "planned"
+    },
+    {
+      "id": "09-applications",
+      "title": "Applications",
+      "status": "planned"
+    },
+    {
+      "id": "10-online-and-stochastic-optimization",
+      "title": "Online And Stochastic Optimization",
+      "status": "planned"
+    },
+    {
+      "id": "11-convex-optimization-synthesis",
+      "title": "Convex Optimization Synthesis",
+      "status": "planned"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "exports": [
+    "book:convex-optimization"
+  ]
+}

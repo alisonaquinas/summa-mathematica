@@ -1,0 +1,21 @@
+{
+  "chapter": "09-einstein-equations",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-einstein-equations",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-einstein-equations",
+      "deps": [
+        "def:mathematical-physics-einstein-equations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-einstein-equations",
+    "thm:mathematical-physics-einstein-equations"
+  ]
+}

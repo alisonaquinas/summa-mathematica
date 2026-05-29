@@ -1,0 +1,21 @@
+{
+  "chapter": "02-markov-decision-processes",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-markov-decision-processes",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-markov-decision-processes",
+      "deps": [
+        "def:reinforcement-learning-markov-decision-processes"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-markov-decision-processes",
+    "thm:reinforcement-learning-markov-decision-processes"
+  ]
+}

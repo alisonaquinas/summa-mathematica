@@ -1,0 +1,83 @@
+{
+  "slug": "algebraic-geometry",
+  "title": "Algebraic Geometry",
+  "version": "0.1.0",
+  "scope_statement": "Planned clean-room textbook stub for varieties, schemes, sheaves, divisors, curves, and toric examples.",
+  "prerequisites": [
+    "abstract-algebra",
+    "commutative-algebra",
+    "topology"
+  ],
+  "sources": [
+    "algebraic-geometry-source-notes"
+  ],
+  "chapters": [
+    {
+      "id": "01-affine-varieties",
+      "title": "Affine Varieties",
+      "status": "planned"
+    },
+    {
+      "id": "02-projective-varieties",
+      "title": "Projective Varieties",
+      "status": "planned"
+    },
+    {
+      "id": "03-morphisms-and-rational-maps",
+      "title": "Morphisms And Rational Maps",
+      "status": "planned"
+    },
+    {
+      "id": "04-dimension-and-smoothness",
+      "title": "Dimension And Smoothness",
+      "status": "planned"
+    },
+    {
+      "id": "05-schemes-and-spec",
+      "title": "Schemes And Spec",
+      "status": "planned"
+    },
+    {
+      "id": "06-scheme-morphisms",
+      "title": "Scheme Morphisms",
+      "status": "planned"
+    },
+    {
+      "id": "07-divisors-and-line-bundles",
+      "title": "Divisors And Line Bundles",
+      "status": "planned"
+    },
+    {
+      "id": "08-sheaf-cohomology",
+      "title": "Sheaf Cohomology",
+      "status": "planned"
+    },
+    {
+      "id": "09-curves-and-riemann-roch",
+      "title": "Curves And Riemann Roch",
+      "status": "planned"
+    },
+    {
+      "id": "10-toric-varieties",
+      "title": "Toric Varieties",
+      "status": "planned"
+    },
+    {
+      "id": "11-moduli-and-intersection-preview",
+      "title": "Moduli And Intersection Preview",
+      "status": "planned"
+    },
+    {
+      "id": "12-algebraic-geometry-synthesis",
+      "title": "Algebraic Geometry Synthesis",
+      "status": "planned"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "exports": [
+    "book:algebraic-geometry"
+  ]
+}

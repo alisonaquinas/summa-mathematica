@@ -1,0 +1,21 @@
+{
+  "chapter": "08-optimization-transfer",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-optimization-transfer",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-optimization-transfer",
+      "deps": [
+        "def:computational-imaging-optimization-transfer"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-optimization-transfer",
+    "thm:computational-imaging-optimization-transfer"
+  ]
+}

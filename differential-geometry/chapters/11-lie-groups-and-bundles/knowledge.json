@@ -1,0 +1,21 @@
+{
+  "chapter": "11-lie-groups-and-bundles",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-lie-groups-and-bundles",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-lie-groups-and-bundles",
+      "deps": [
+        "def:differential-geometry-lie-groups-and-bundles"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-lie-groups-and-bundles",
+    "thm:differential-geometry-lie-groups-and-bundles"
+  ]
+}

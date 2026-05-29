@@ -1,0 +1,21 @@
+{
+  "chapter": "01-rings-and-ideals",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-rings-and-ideals",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-rings-and-ideals",
+      "deps": [
+        "def:commutative-algebra-rings-and-ideals"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-rings-and-ideals",
+    "thm:commutative-algebra-rings-and-ideals"
+  ]
+}

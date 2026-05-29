@@ -1,0 +1,21 @@
+{
+  "chapter": "07-public-key-encryption",
+  "definitions": [
+    {
+      "id": "def:cryptography-public-key-encryption",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-public-key-encryption",
+      "deps": [
+        "def:cryptography-public-key-encryption"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-public-key-encryption",
+    "thm:cryptography-public-key-encryption"
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "exr:computational-imaging-fourier-slice-and-fbp-definition",
+    "prompt": "Write the central definition needed for Fourier Slice And FBP and give one example.",
+    "solution": "Use the source-index targets to choose a canonical example; expand during full chapter authoring."
+  },
+  {
+    "id": "exr:computational-imaging-fourier-slice-and-fbp-routing",
+    "prompt": "Give one problem that belongs in Fourier Slice And FBP and one that should route elsewhere.",
+    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+  }
+]

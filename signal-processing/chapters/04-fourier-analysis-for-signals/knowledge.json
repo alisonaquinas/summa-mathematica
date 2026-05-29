@@ -1,0 +1,21 @@
+{
+  "chapter": "04-fourier-analysis-for-signals",
+  "definitions": [
+    {
+      "id": "def:signal-processing-fourier-analysis-for-signals",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-fourier-analysis-for-signals",
+      "deps": [
+        "def:signal-processing-fourier-analysis-for-signals"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-fourier-analysis-for-signals",
+    "thm:signal-processing-fourier-analysis-for-signals"
+  ]
+}

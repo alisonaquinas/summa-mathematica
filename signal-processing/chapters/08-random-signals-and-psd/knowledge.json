@@ -1,0 +1,21 @@
+{
+  "chapter": "08-random-signals-and-psd",
+  "definitions": [
+    {
+      "id": "def:signal-processing-random-signals-and-psd",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-random-signals-and-psd",
+      "deps": [
+        "def:signal-processing-random-signals-and-psd"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-random-signals-and-psd",
+    "thm:signal-processing-random-signals-and-psd"
+  ]
+}

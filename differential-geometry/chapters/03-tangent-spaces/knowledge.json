@@ -1,0 +1,21 @@
+{
+  "chapter": "03-tangent-spaces",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-tangent-spaces",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-tangent-spaces",
+      "deps": [
+        "def:differential-geometry-tangent-spaces"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-tangent-spaces",
+    "thm:differential-geometry-tangent-spaces"
+  ]
+}

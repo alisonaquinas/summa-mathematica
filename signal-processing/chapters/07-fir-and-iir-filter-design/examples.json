@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:signal-processing-fir-and-iir-filter-design",
+    "problem": "Classify a starter task for FIR And IIR Filter Design.",
+    "setup": "The task mentions FIR windows, IIR transforms, filter specs.",
+    "steps": [
+      "List the mathematical objects and hypotheses in the task.",
+      "Match each object to one of the chapter targets.",
+      "Route the task here only if the matched target is load-bearing."
+    ],
+    "answer": "The task belongs in FIR And IIR Filter Design when the target concepts control the solution.",
+    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+  }
+]

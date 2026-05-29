@@ -1,0 +1,12 @@
+[
+  {
+    "id": "exr:reinforcement-learning-monte-carlo-and-td-prediction-definition",
+    "prompt": "Write the central definition needed for Monte Carlo And TD Prediction and give one example.",
+    "solution": "Use the source-index targets to choose a canonical example; expand during full chapter authoring."
+  },
+  {
+    "id": "exr:reinforcement-learning-monte-carlo-and-td-prediction-routing",
+    "prompt": "Give one problem that belongs in Monte Carlo And TD Prediction and one that should route elsewhere.",
+    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+  }
+]

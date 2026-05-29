@@ -1,0 +1,21 @@
+{
+  "chapter": "11-convex-optimization-synthesis",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-convex-optimization-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-convex-optimization-synthesis",
+      "deps": [
+        "def:convex-optimization-convex-optimization-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-convex-optimization-synthesis",
+    "thm:convex-optimization-convex-optimization-synthesis"
+  ]
+}

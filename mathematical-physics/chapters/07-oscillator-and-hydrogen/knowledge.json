@@ -1,0 +1,21 @@
+{
+  "chapter": "07-oscillator-and-hydrogen",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-oscillator-and-hydrogen",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-oscillator-and-hydrogen",
+      "deps": [
+        "def:mathematical-physics-oscillator-and-hydrogen"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-oscillator-and-hydrogen",
+    "thm:mathematical-physics-oscillator-and-hydrogen"
+  ]
+}

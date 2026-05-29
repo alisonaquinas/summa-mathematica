@@ -1,0 +1,21 @@
+{
+  "chapter": "11-signal-processing-synthesis",
+  "definitions": [
+    {
+      "id": "def:signal-processing-signal-processing-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-signal-processing-synthesis",
+      "deps": [
+        "def:signal-processing-signal-processing-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-signal-processing-synthesis",
+    "thm:signal-processing-signal-processing-synthesis"
+  ]
+}

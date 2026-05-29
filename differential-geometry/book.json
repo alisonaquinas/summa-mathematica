@@ -1,0 +1,83 @@
+{
+  "slug": "differential-geometry",
+  "title": "Differential Geometry",
+  "version": "0.1.0",
+  "scope_statement": "Planned clean-room textbook stub for manifolds, tangent geometry, differential forms, Riemannian curvature, and bundle bridges.",
+  "prerequisites": [
+    "calculus-sequence",
+    "linear-algebra",
+    "topology"
+  ],
+  "sources": [
+    "differential-geometry-source-notes"
+  ],
+  "chapters": [
+    {
+      "id": "01-smooth-manifolds",
+      "title": "Smooth Manifolds",
+      "status": "planned"
+    },
+    {
+      "id": "02-submanifolds-and-regular-values",
+      "title": "Submanifolds And Regular Values",
+      "status": "planned"
+    },
+    {
+      "id": "03-tangent-spaces",
+      "title": "Tangent Spaces",
+      "status": "planned"
+    },
+    {
+      "id": "04-vector-fields-and-flows",
+      "title": "Vector Fields And Flows",
+      "status": "planned"
+    },
+    {
+      "id": "05-bundles-and-tensors",
+      "title": "Bundles And Tensors",
+      "status": "planned"
+    },
+    {
+      "id": "06-differential-forms",
+      "title": "Differential Forms",
+      "status": "planned"
+    },
+    {
+      "id": "07-integration-and-de-rham",
+      "title": "Integration And De Rham",
+      "status": "planned"
+    },
+    {
+      "id": "08-riemannian-metrics",
+      "title": "Riemannian Metrics",
+      "status": "planned"
+    },
+    {
+      "id": "09-connections-and-geodesics",
+      "title": "Connections And Geodesics",
+      "status": "planned"
+    },
+    {
+      "id": "10-curvature",
+      "title": "Curvature",
+      "status": "planned"
+    },
+    {
+      "id": "11-lie-groups-and-bundles",
+      "title": "Lie Groups And Bundles",
+      "status": "planned"
+    },
+    {
+      "id": "12-differential-geometry-synthesis",
+      "title": "Differential Geometry Synthesis",
+      "status": "planned"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "exports": [
+    "book:differential-geometry"
+  ]
+}

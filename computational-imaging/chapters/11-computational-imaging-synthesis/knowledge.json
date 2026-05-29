@@ -1,0 +1,21 @@
+{
+  "chapter": "11-computational-imaging-synthesis",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-computational-imaging-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-computational-imaging-synthesis",
+      "deps": [
+        "def:computational-imaging-computational-imaging-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-computational-imaging-synthesis",
+    "thm:computational-imaging-computational-imaging-synthesis"
+  ]
+}

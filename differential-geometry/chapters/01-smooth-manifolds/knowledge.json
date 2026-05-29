@@ -1,0 +1,21 @@
+{
+  "chapter": "01-smooth-manifolds",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-smooth-manifolds",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-smooth-manifolds",
+      "deps": [
+        "def:differential-geometry-smooth-manifolds"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-smooth-manifolds",
+    "thm:differential-geometry-smooth-manifolds"
+  ]
+}

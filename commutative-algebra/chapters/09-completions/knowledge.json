@@ -1,0 +1,21 @@
+{
+  "chapter": "09-completions",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-completions",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-completions",
+      "deps": [
+        "def:commutative-algebra-completions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-completions",
+    "thm:commutative-algebra-completions"
+  ]
+}

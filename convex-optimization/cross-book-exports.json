@@ -1,0 +1,28 @@
+{
+  "book": "convex-optimization",
+  "exports": [
+    "book:convex-optimization",
+    "def:convex-optimization-convex-sets",
+    "thm:convex-optimization-convex-sets",
+    "def:convex-optimization-convex-functions",
+    "thm:convex-optimization-convex-functions",
+    "def:convex-optimization-convex-problems",
+    "thm:convex-optimization-convex-problems",
+    "def:convex-optimization-duality",
+    "thm:convex-optimization-duality",
+    "def:convex-optimization-kkt-conditions",
+    "thm:convex-optimization-kkt-conditions",
+    "def:convex-optimization-gradient-and-subgradient-methods",
+    "thm:convex-optimization-gradient-and-subgradient-methods",
+    "def:convex-optimization-proximal-and-splitting-methods",
+    "thm:convex-optimization-proximal-and-splitting-methods",
+    "def:convex-optimization-newton-and-interior-point-methods",
+    "thm:convex-optimization-newton-and-interior-point-methods",
+    "def:convex-optimization-applications",
+    "thm:convex-optimization-applications",
+    "def:convex-optimization-online-and-stochastic-optimization",
+    "thm:convex-optimization-online-and-stochastic-optimization",
+    "def:convex-optimization-convex-optimization-synthesis",
+    "thm:convex-optimization-convex-optimization-synthesis"
+  ]
+}

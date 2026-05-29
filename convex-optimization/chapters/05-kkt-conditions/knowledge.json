@@ -1,0 +1,21 @@
+{
+  "chapter": "05-kkt-conditions",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-kkt-conditions",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-kkt-conditions",
+      "deps": [
+        "def:convex-optimization-kkt-conditions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-kkt-conditions",
+    "thm:convex-optimization-kkt-conditions"
+  ]
+}

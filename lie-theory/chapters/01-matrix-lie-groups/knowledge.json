@@ -1,0 +1,21 @@
+{
+  "chapter": "01-matrix-lie-groups",
+  "definitions": [
+    {
+      "id": "def:lie-theory-matrix-lie-groups",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-matrix-lie-groups",
+      "deps": [
+        "def:lie-theory-matrix-lie-groups"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-matrix-lie-groups",
+    "thm:lie-theory-matrix-lie-groups"
+  ]
+}

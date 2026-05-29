@@ -1,0 +1,21 @@
+{
+  "chapter": "07-regularization",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-regularization",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-regularization",
+      "deps": [
+        "def:computational-imaging-regularization"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-regularization",
+    "thm:computational-imaging-regularization"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "12-mathematical-physics-synthesis",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-mathematical-physics-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-mathematical-physics-synthesis",
+      "deps": [
+        "def:mathematical-physics-mathematical-physics-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-mathematical-physics-synthesis",
+    "thm:mathematical-physics-mathematical-physics-synthesis"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "05-fourier-and-spectral-methods",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-fourier-and-spectral-methods",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-fourier-and-spectral-methods",
+      "deps": [
+        "def:mathematical-physics-fourier-and-spectral-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-fourier-and-spectral-methods",
+    "thm:mathematical-physics-fourier-and-spectral-methods"
+  ]
+}

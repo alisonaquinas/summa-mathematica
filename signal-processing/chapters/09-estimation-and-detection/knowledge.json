@@ -1,0 +1,21 @@
+{
+  "chapter": "09-estimation-and-detection",
+  "definitions": [
+    {
+      "id": "def:signal-processing-estimation-and-detection",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-estimation-and-detection",
+      "deps": [
+        "def:signal-processing-estimation-and-detection"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-estimation-and-detection",
+    "thm:signal-processing-estimation-and-detection"
+  ]
+}

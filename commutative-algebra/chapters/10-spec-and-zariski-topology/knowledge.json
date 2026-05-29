@@ -1,0 +1,21 @@
+{
+  "chapter": "10-spec-and-zariski-topology",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-spec-and-zariski-topology",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-spec-and-zariski-topology",
+      "deps": [
+        "def:commutative-algebra-spec-and-zariski-topology"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-spec-and-zariski-topology",
+    "thm:commutative-algebra-spec-and-zariski-topology"
+  ]
+}

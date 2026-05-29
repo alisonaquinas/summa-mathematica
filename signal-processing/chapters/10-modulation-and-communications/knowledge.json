@@ -1,0 +1,21 @@
+{
+  "chapter": "10-modulation-and-communications",
+  "definitions": [
+    {
+      "id": "def:signal-processing-modulation-and-communications",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-modulation-and-communications",
+      "deps": [
+        "def:signal-processing-modulation-and-communications"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-modulation-and-communications",
+    "thm:signal-processing-modulation-and-communications"
+  ]
+}

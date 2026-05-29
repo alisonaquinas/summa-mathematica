@@ -1,0 +1,28 @@
+{
+  "book": "reinforcement-learning",
+  "exports": [
+    "book:reinforcement-learning",
+    "def:reinforcement-learning-agent-environment-loop",
+    "thm:reinforcement-learning-agent-environment-loop",
+    "def:reinforcement-learning-markov-decision-processes",
+    "thm:reinforcement-learning-markov-decision-processes",
+    "def:reinforcement-learning-bellman-equations",
+    "thm:reinforcement-learning-bellman-equations",
+    "def:reinforcement-learning-dynamic-programming",
+    "thm:reinforcement-learning-dynamic-programming",
+    "def:reinforcement-learning-monte-carlo-and-td-prediction",
+    "thm:reinforcement-learning-monte-carlo-and-td-prediction",
+    "def:reinforcement-learning-q-learning-and-sarsa",
+    "thm:reinforcement-learning-q-learning-and-sarsa",
+    "def:reinforcement-learning-function-approximation",
+    "thm:reinforcement-learning-function-approximation",
+    "def:reinforcement-learning-actor-critic-and-policy-gradient",
+    "thm:reinforcement-learning-actor-critic-and-policy-gradient",
+    "def:reinforcement-learning-exploration-and-regret",
+    "thm:reinforcement-learning-exploration-and-regret",
+    "def:reinforcement-learning-batch-offline-and-deep-rl-preview",
+    "thm:reinforcement-learning-batch-offline-and-deep-rl-preview",
+    "def:reinforcement-learning-reinforcement-learning-synthesis",
+    "thm:reinforcement-learning-reinforcement-learning-synthesis"
+  ]
+}

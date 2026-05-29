@@ -1,0 +1,12 @@
+[
+  {
+    "id": "exr:reinforcement-learning-agent-environment-loop-definition",
+    "prompt": "Write the central definition needed for Agent Environment Loop and give one example.",
+    "solution": "Use the source-index targets to choose a canonical example; expand during full chapter authoring."
+  },
+  {
+    "id": "exr:reinforcement-learning-agent-environment-loop-routing",
+    "prompt": "Give one problem that belongs in Agent Environment Loop and one that should route elsewhere.",
+    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "chapter": "11-qft-and-scattering-preview",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-qft-and-scattering-preview",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-qft-and-scattering-preview",
+      "deps": [
+        "def:mathematical-physics-qft-and-scattering-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-qft-and-scattering-preview",
+    "thm:mathematical-physics-qft-and-scattering-preview"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "02-modules-and-exactness",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-modules-and-exactness",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-modules-and-exactness",
+      "deps": [
+        "def:commutative-algebra-modules-and-exactness"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-modules-and-exactness",
+    "thm:commutative-algebra-modules-and-exactness"
+  ]
+}

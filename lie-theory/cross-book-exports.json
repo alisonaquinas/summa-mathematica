@@ -1,0 +1,30 @@
+{
+  "book": "lie-theory",
+  "exports": [
+    "book:lie-theory",
+    "def:lie-theory-matrix-lie-groups",
+    "thm:lie-theory-matrix-lie-groups",
+    "def:lie-theory-exponential-map-and-bch",
+    "thm:lie-theory-exponential-map-and-bch",
+    "def:lie-theory-lie-algebras",
+    "thm:lie-theory-lie-algebras",
+    "def:lie-theory-solvable-nilpotent-semisimple",
+    "thm:lie-theory-solvable-nilpotent-semisimple",
+    "def:lie-theory-representations",
+    "thm:lie-theory-representations",
+    "def:lie-theory-sl2-and-highest-weights",
+    "thm:lie-theory-sl2-and-highest-weights",
+    "def:lie-theory-root-systems",
+    "thm:lie-theory-root-systems",
+    "def:lie-theory-dynkin-classification",
+    "thm:lie-theory-dynkin-classification",
+    "def:lie-theory-compact-lie-groups",
+    "thm:lie-theory-compact-lie-groups",
+    "def:lie-theory-characters-and-weyl-formulas",
+    "thm:lie-theory-characters-and-weyl-formulas",
+    "def:lie-theory-noncompact-and-advanced-routes",
+    "thm:lie-theory-noncompact-and-advanced-routes",
+    "def:lie-theory-lie-theory-synthesis",
+    "thm:lie-theory-lie-theory-synthesis"
+  ]
+}

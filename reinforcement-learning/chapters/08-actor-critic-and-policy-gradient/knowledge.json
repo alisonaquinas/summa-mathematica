@@ -1,0 +1,21 @@
+{
+  "chapter": "08-actor-critic-and-policy-gradient",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-actor-critic-and-policy-gradient",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-actor-critic-and-policy-gradient",
+      "deps": [
+        "def:reinforcement-learning-actor-critic-and-policy-gradient"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-actor-critic-and-policy-gradient",
+    "thm:reinforcement-learning-actor-critic-and-policy-gradient"
+  ]
+}

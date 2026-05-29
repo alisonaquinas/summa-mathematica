@@ -1,0 +1,21 @@
+{
+  "chapter": "11-homological-preview",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-homological-preview",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-homological-preview",
+      "deps": [
+        "def:commutative-algebra-homological-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-homological-preview",
+    "thm:commutative-algebra-homological-preview"
+  ]
+}

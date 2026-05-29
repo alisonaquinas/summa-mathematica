@@ -1,0 +1,21 @@
+{
+  "chapter": "10-black-holes-and-cosmology",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-black-holes-and-cosmology",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-black-holes-and-cosmology",
+      "deps": [
+        "def:mathematical-physics-black-holes-and-cosmology"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-black-holes-and-cosmology",
+    "thm:mathematical-physics-black-holes-and-cosmology"
+  ]
+}

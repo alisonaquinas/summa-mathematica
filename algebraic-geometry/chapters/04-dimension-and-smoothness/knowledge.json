@@ -1,0 +1,21 @@
+{
+  "chapter": "04-dimension-and-smoothness",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-dimension-and-smoothness",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-dimension-and-smoothness",
+      "deps": [
+        "def:algebraic-geometry-dimension-and-smoothness"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-dimension-and-smoothness",
+    "thm:algebraic-geometry-dimension-and-smoothness"
+  ]
+}

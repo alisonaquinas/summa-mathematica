@@ -1,0 +1,21 @@
+{
+  "chapter": "08-newton-and-interior-point-methods",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-newton-and-interior-point-methods",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-newton-and-interior-point-methods",
+      "deps": [
+        "def:convex-optimization-newton-and-interior-point-methods"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-newton-and-interior-point-methods",
+    "thm:convex-optimization-newton-and-interior-point-methods"
+  ]
+}

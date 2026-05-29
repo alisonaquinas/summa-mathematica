@@ -1,0 +1,21 @@
+{
+  "chapter": "02-convex-functions",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-convex-functions",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-convex-functions",
+      "deps": [
+        "def:convex-optimization-convex-functions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-convex-functions",
+    "thm:convex-optimization-convex-functions"
+  ]
+}

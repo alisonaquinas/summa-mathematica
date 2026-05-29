@@ -1,0 +1,21 @@
+{
+  "chapter": "05-primary-decomposition",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-primary-decomposition",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-primary-decomposition",
+      "deps": [
+        "def:commutative-algebra-primary-decomposition"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-primary-decomposition",
+    "thm:commutative-algebra-primary-decomposition"
+  ]
+}

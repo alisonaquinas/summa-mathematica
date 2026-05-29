@@ -1,0 +1,21 @@
+{
+  "chapter": "10-online-and-stochastic-optimization",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-online-and-stochastic-optimization",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-online-and-stochastic-optimization",
+      "deps": [
+        "def:convex-optimization-online-and-stochastic-optimization"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-online-and-stochastic-optimization",
+    "thm:convex-optimization-online-and-stochastic-optimization"
+  ]
+}

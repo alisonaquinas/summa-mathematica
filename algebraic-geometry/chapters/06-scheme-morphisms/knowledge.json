@@ -1,0 +1,21 @@
+{
+  "chapter": "06-scheme-morphisms",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-scheme-morphisms",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-scheme-morphisms",
+      "deps": [
+        "def:algebraic-geometry-scheme-morphisms"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-scheme-morphisms",
+    "thm:algebraic-geometry-scheme-morphisms"
+  ]
+}

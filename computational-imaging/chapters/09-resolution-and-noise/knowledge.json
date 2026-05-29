@@ -1,0 +1,21 @@
+{
+  "chapter": "09-resolution-and-noise",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-resolution-and-noise",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-resolution-and-noise",
+      "deps": [
+        "def:computational-imaging-resolution-and-noise"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-resolution-and-noise",
+    "thm:computational-imaging-resolution-and-noise"
+  ]
+}

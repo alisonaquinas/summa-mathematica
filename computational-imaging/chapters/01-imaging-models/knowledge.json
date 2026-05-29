@@ -1,0 +1,21 @@
+{
+  "chapter": "01-imaging-models",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-imaging-models",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-imaging-models",
+      "deps": [
+        "def:computational-imaging-imaging-models"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-imaging-models",
+    "thm:computational-imaging-imaging-models"
+  ]
+}

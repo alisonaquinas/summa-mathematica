@@ -1,0 +1,21 @@
+{
+  "chapter": "08-spacetime-manifolds",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-spacetime-manifolds",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-spacetime-manifolds",
+      "deps": [
+        "def:mathematical-physics-spacetime-manifolds"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-spacetime-manifolds",
+    "thm:mathematical-physics-spacetime-manifolds"
+  ]
+}

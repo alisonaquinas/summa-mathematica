@@ -1,0 +1,21 @@
+{
+  "chapter": "09-connections-and-geodesics",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-connections-and-geodesics",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-connections-and-geodesics",
+      "deps": [
+        "def:differential-geometry-connections-and-geodesics"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-connections-and-geodesics",
+    "thm:differential-geometry-connections-and-geodesics"
+  ]
+}

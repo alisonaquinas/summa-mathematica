@@ -1,0 +1,21 @@
+{
+  "chapter": "01-agent-environment-loop",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-agent-environment-loop",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-agent-environment-loop",
+      "deps": [
+        "def:reinforcement-learning-agent-environment-loop"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-agent-environment-loop",
+    "thm:reinforcement-learning-agent-environment-loop"
+  ]
+}

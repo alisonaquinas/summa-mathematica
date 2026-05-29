@@ -1,0 +1,21 @@
+{
+  "chapter": "04-vector-fields-and-flows",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-vector-fields-and-flows",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-vector-fields-and-flows",
+      "deps": [
+        "def:differential-geometry-vector-fields-and-flows"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-vector-fields-and-flows",
+    "thm:differential-geometry-vector-fields-and-flows"
+  ]
+}

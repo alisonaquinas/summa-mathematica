@@ -1,0 +1,21 @@
+{
+  "chapter": "08-dimension-theory",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-dimension-theory",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-dimension-theory",
+      "deps": [
+        "def:commutative-algebra-dimension-theory"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-dimension-theory",
+    "thm:commutative-algebra-dimension-theory"
+  ]
+}

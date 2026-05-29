@@ -1,0 +1,21 @@
+{
+  "chapter": "04-tensor-products-and-flatness",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-tensor-products-and-flatness",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-tensor-products-and-flatness",
+      "deps": [
+        "def:commutative-algebra-tensor-products-and-flatness"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-tensor-products-and-flatness",
+    "thm:commutative-algebra-tensor-products-and-flatness"
+  ]
+}

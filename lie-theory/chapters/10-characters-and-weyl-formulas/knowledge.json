@@ -1,0 +1,21 @@
+{
+  "chapter": "10-characters-and-weyl-formulas",
+  "definitions": [
+    {
+      "id": "def:lie-theory-characters-and-weyl-formulas",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-characters-and-weyl-formulas",
+      "deps": [
+        "def:lie-theory-characters-and-weyl-formulas"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-characters-and-weyl-formulas",
+    "thm:lie-theory-characters-and-weyl-formulas"
+  ]
+}

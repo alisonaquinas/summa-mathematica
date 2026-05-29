@@ -1,0 +1,81 @@
+{
+  "slug": "commutative-algebra",
+  "title": "Commutative Algebra",
+  "version": "0.1.0",
+  "scope_statement": "Planned clean-room textbook stub for rings, modules, localization, flatness, dimension, completions, and Spec.",
+  "prerequisites": [
+    "abstract-algebra"
+  ],
+  "sources": [
+    "commutative-algebra-source-notes"
+  ],
+  "chapters": [
+    {
+      "id": "01-rings-and-ideals",
+      "title": "Rings And Ideals",
+      "status": "planned"
+    },
+    {
+      "id": "02-modules-and-exactness",
+      "title": "Modules And Exactness",
+      "status": "planned"
+    },
+    {
+      "id": "03-localization",
+      "title": "Localization",
+      "status": "planned"
+    },
+    {
+      "id": "04-tensor-products-and-flatness",
+      "title": "Tensor Products And Flatness",
+      "status": "planned"
+    },
+    {
+      "id": "05-primary-decomposition",
+      "title": "Primary Decomposition",
+      "status": "planned"
+    },
+    {
+      "id": "06-integral-extensions",
+      "title": "Integral Extensions",
+      "status": "planned"
+    },
+    {
+      "id": "07-noetherian-and-artinian-rings",
+      "title": "Noetherian And Artinian Rings",
+      "status": "planned"
+    },
+    {
+      "id": "08-dimension-theory",
+      "title": "Dimension Theory",
+      "status": "planned"
+    },
+    {
+      "id": "09-completions",
+      "title": "Completions",
+      "status": "planned"
+    },
+    {
+      "id": "10-spec-and-zariski-topology",
+      "title": "Spec And Zariski Topology",
+      "status": "planned"
+    },
+    {
+      "id": "11-homological-preview",
+      "title": "Homological Preview",
+      "status": "planned"
+    },
+    {
+      "id": "12-commutative-algebra-synthesis",
+      "title": "Commutative Algebra Synthesis",
+      "status": "planned"
+    }
+  ],
+  "originality": {
+    "ngram_n": 8,
+    "paraphrase_tier_c": []
+  },
+  "exports": [
+    "book:commutative-algebra"
+  ]
+}

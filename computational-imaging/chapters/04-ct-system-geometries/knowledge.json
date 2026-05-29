@@ -1,0 +1,21 @@
+{
+  "chapter": "04-ct-system-geometries",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-ct-system-geometries",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-ct-system-geometries",
+      "deps": [
+        "def:computational-imaging-ct-system-geometries"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-ct-system-geometries",
+    "thm:computational-imaging-ct-system-geometries"
+  ]
+}

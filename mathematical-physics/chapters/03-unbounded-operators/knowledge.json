@@ -1,0 +1,21 @@
+{
+  "chapter": "03-unbounded-operators",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-unbounded-operators",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-unbounded-operators",
+      "deps": [
+        "def:mathematical-physics-unbounded-operators"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-unbounded-operators",
+    "thm:mathematical-physics-unbounded-operators"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "04-hashes-and-macs",
+  "definitions": [
+    {
+      "id": "def:cryptography-hashes-and-macs",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-hashes-and-macs",
+      "deps": [
+        "def:cryptography-hashes-and-macs"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-hashes-and-macs",
+    "thm:cryptography-hashes-and-macs"
+  ]
+}

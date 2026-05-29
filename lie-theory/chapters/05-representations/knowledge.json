@@ -1,0 +1,21 @@
+{
+  "chapter": "05-representations",
+  "definitions": [
+    {
+      "id": "def:lie-theory-representations",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-representations",
+      "deps": [
+        "def:lie-theory-representations"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-representations",
+    "thm:lie-theory-representations"
+  ]
+}

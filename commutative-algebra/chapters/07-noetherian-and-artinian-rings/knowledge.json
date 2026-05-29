@@ -1,0 +1,21 @@
+{
+  "chapter": "07-noetherian-and-artinian-rings",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-noetherian-and-artinian-rings",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-noetherian-and-artinian-rings",
+      "deps": [
+        "def:commutative-algebra-noetherian-and-artinian-rings"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-noetherian-and-artinian-rings",
+    "thm:commutative-algebra-noetherian-and-artinian-rings"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "02-exponential-map-and-bch",
+  "definitions": [
+    {
+      "id": "def:lie-theory-exponential-map-and-bch",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-exponential-map-and-bch",
+      "deps": [
+        "def:lie-theory-exponential-map-and-bch"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-exponential-map-and-bch",
+    "thm:lie-theory-exponential-map-and-bch"
+  ]
+}

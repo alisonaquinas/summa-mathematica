@@ -1,0 +1,21 @@
+{
+  "chapter": "06-sl2-and-highest-weights",
+  "definitions": [
+    {
+      "id": "def:lie-theory-sl2-and-highest-weights",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:lie-theory-sl2-and-highest-weights",
+      "deps": [
+        "def:lie-theory-sl2-and-highest-weights"
+      ]
+    }
+  ],
+  "exports": [
+    "def:lie-theory-sl2-and-highest-weights",
+    "thm:lie-theory-sl2-and-highest-weights"
+  ]
+}

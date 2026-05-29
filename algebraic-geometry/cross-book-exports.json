@@ -1,0 +1,30 @@
+{
+  "book": "algebraic-geometry",
+  "exports": [
+    "book:algebraic-geometry",
+    "def:algebraic-geometry-affine-varieties",
+    "thm:algebraic-geometry-affine-varieties",
+    "def:algebraic-geometry-projective-varieties",
+    "thm:algebraic-geometry-projective-varieties",
+    "def:algebraic-geometry-morphisms-and-rational-maps",
+    "thm:algebraic-geometry-morphisms-and-rational-maps",
+    "def:algebraic-geometry-dimension-and-smoothness",
+    "thm:algebraic-geometry-dimension-and-smoothness",
+    "def:algebraic-geometry-schemes-and-spec",
+    "thm:algebraic-geometry-schemes-and-spec",
+    "def:algebraic-geometry-scheme-morphisms",
+    "thm:algebraic-geometry-scheme-morphisms",
+    "def:algebraic-geometry-divisors-and-line-bundles",
+    "thm:algebraic-geometry-divisors-and-line-bundles",
+    "def:algebraic-geometry-sheaf-cohomology",
+    "thm:algebraic-geometry-sheaf-cohomology",
+    "def:algebraic-geometry-curves-and-riemann-roch",
+    "thm:algebraic-geometry-curves-and-riemann-roch",
+    "def:algebraic-geometry-toric-varieties",
+    "thm:algebraic-geometry-toric-varieties",
+    "def:algebraic-geometry-moduli-and-intersection-preview",
+    "thm:algebraic-geometry-moduli-and-intersection-preview",
+    "def:algebraic-geometry-algebraic-geometry-synthesis",
+    "thm:algebraic-geometry-algebraic-geometry-synthesis"
+  ]
+}

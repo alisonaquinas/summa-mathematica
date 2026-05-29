@@ -1,0 +1,21 @@
+{
+  "chapter": "03-fourier-slice-and-fbp",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-fourier-slice-and-fbp",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-fourier-slice-and-fbp",
+      "deps": [
+        "def:computational-imaging-fourier-slice-and-fbp"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-fourier-slice-and-fbp",
+    "thm:computational-imaging-fourier-slice-and-fbp"
+  ]
+}

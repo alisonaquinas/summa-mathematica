@@ -1,0 +1,69 @@
+book: cryptography
+status: planned
+chapters:
+- chapter: 01-security-definitions
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 02-randomness-and-secret-key-encryption
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 03-block-ciphers-and-modes
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 04-hashes-and-macs
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 05-authenticated-encryption
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 06-number-theoretic-assumptions
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 07-public-key-encryption
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 08-digital-signatures
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 09-protocol-hygiene
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 10-post-quantum-and-zero-knowledge-preview
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 11-cryptography-synthesis
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing

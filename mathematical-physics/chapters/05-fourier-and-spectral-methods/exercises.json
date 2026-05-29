@@ -1,0 +1,12 @@
+[
+  {
+    "id": "exr:mathematical-physics-fourier-and-spectral-methods-definition",
+    "prompt": "Write the central definition needed for Fourier And Spectral Methods and give one example.",
+    "solution": "Use the source-index targets to choose a canonical example; expand during full chapter authoring."
+  },
+  {
+    "id": "exr:mathematical-physics-fourier-and-spectral-methods-routing",
+    "prompt": "Give one problem that belongs in Fourier And Spectral Methods and one that should route elsewhere.",
+    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+  }
+]

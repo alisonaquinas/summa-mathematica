@@ -1,0 +1,21 @@
+{
+  "chapter": "12-commutative-algebra-synthesis",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-commutative-algebra-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-commutative-algebra-synthesis",
+      "deps": [
+        "def:commutative-algebra-commutative-algebra-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-commutative-algebra-synthesis",
+    "thm:commutative-algebra-commutative-algebra-synthesis"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "book": "mathematical-physics",
+  "exports": [
+    "book:mathematical-physics",
+    "def:mathematical-physics-classical-to-quantum-models",
+    "thm:mathematical-physics-classical-to-quantum-models",
+    "def:mathematical-physics-hilbert-space-quantum-mechanics",
+    "thm:mathematical-physics-hilbert-space-quantum-mechanics",
+    "def:mathematical-physics-unbounded-operators",
+    "thm:mathematical-physics-unbounded-operators",
+    "def:mathematical-physics-schrodinger-evolution",
+    "thm:mathematical-physics-schrodinger-evolution",
+    "def:mathematical-physics-fourier-and-spectral-methods",
+    "thm:mathematical-physics-fourier-and-spectral-methods",
+    "def:mathematical-physics-canonical-commutation-and-spin",
+    "thm:mathematical-physics-canonical-commutation-and-spin",
+    "def:mathematical-physics-oscillator-and-hydrogen",
+    "thm:mathematical-physics-oscillator-and-hydrogen",
+    "def:mathematical-physics-spacetime-manifolds",
+    "thm:mathematical-physics-spacetime-manifolds",
+    "def:mathematical-physics-einstein-equations",
+    "thm:mathematical-physics-einstein-equations",
+    "def:mathematical-physics-black-holes-and-cosmology",
+    "thm:mathematical-physics-black-holes-and-cosmology",
+    "def:mathematical-physics-qft-and-scattering-preview",
+    "thm:mathematical-physics-qft-and-scattering-preview",
+    "def:mathematical-physics-mathematical-physics-synthesis",
+    "thm:mathematical-physics-mathematical-physics-synthesis"
+  ]
+}

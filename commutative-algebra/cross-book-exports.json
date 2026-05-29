@@ -1,0 +1,30 @@
+{
+  "book": "commutative-algebra",
+  "exports": [
+    "book:commutative-algebra",
+    "def:commutative-algebra-rings-and-ideals",
+    "thm:commutative-algebra-rings-and-ideals",
+    "def:commutative-algebra-modules-and-exactness",
+    "thm:commutative-algebra-modules-and-exactness",
+    "def:commutative-algebra-localization",
+    "thm:commutative-algebra-localization",
+    "def:commutative-algebra-tensor-products-and-flatness",
+    "thm:commutative-algebra-tensor-products-and-flatness",
+    "def:commutative-algebra-primary-decomposition",
+    "thm:commutative-algebra-primary-decomposition",
+    "def:commutative-algebra-integral-extensions",
+    "thm:commutative-algebra-integral-extensions",
+    "def:commutative-algebra-noetherian-and-artinian-rings",
+    "thm:commutative-algebra-noetherian-and-artinian-rings",
+    "def:commutative-algebra-dimension-theory",
+    "thm:commutative-algebra-dimension-theory",
+    "def:commutative-algebra-completions",
+    "thm:commutative-algebra-completions",
+    "def:commutative-algebra-spec-and-zariski-topology",
+    "thm:commutative-algebra-spec-and-zariski-topology",
+    "def:commutative-algebra-homological-preview",
+    "thm:commutative-algebra-homological-preview",
+    "def:commutative-algebra-commutative-algebra-synthesis",
+    "thm:commutative-algebra-commutative-algebra-synthesis"
+  ]
+}

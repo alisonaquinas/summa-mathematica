@@ -1,0 +1,21 @@
+{
+  "chapter": "03-morphisms-and-rational-maps",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-morphisms-and-rational-maps",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-morphisms-and-rational-maps",
+      "deps": [
+        "def:algebraic-geometry-morphisms-and-rational-maps"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-morphisms-and-rational-maps",
+    "thm:algebraic-geometry-morphisms-and-rational-maps"
+  ]
+}

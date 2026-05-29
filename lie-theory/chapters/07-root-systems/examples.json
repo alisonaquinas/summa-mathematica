@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:lie-theory-root-systems",
+    "problem": "Classify a starter task for Root Systems.",
+    "setup": "The task mentions Cartan subalgebras, roots, Weyl group.",
+    "steps": [
+      "List the mathematical objects and hypotheses in the task.",
+      "Match each object to one of the chapter targets.",
+      "Route the task here only if the matched target is load-bearing."
+    ],
+    "answer": "The task belongs in Root Systems when the target concepts control the solution.",
+    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+  }
+]

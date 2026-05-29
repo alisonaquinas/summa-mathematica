@@ -1,0 +1,21 @@
+{
+  "chapter": "09-curves-and-riemann-roch",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-curves-and-riemann-roch",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-curves-and-riemann-roch",
+      "deps": [
+        "def:algebraic-geometry-curves-and-riemann-roch"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-curves-and-riemann-roch",
+    "thm:algebraic-geometry-curves-and-riemann-roch"
+  ]
+}

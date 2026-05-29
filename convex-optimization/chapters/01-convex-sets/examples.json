@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:convex-optimization-convex-sets",
+    "problem": "Classify a starter task for Convex Sets.",
+    "setup": "The task mentions convex combinations, cones, separation.",
+    "steps": [
+      "List the mathematical objects and hypotheses in the task.",
+      "Match each object to one of the chapter targets.",
+      "Route the task here only if the matched target is load-bearing."
+    ],
+    "answer": "The task belongs in Convex Sets when the target concepts control the solution.",
+    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+  }
+]

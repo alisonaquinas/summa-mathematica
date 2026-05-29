@@ -1,0 +1,21 @@
+{
+  "chapter": "02-submanifolds-and-regular-values",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-submanifolds-and-regular-values",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-submanifolds-and-regular-values",
+      "deps": [
+        "def:differential-geometry-submanifolds-and-regular-values"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-submanifolds-and-regular-values",
+    "thm:differential-geometry-submanifolds-and-regular-values"
+  ]
+}

@@ -1,0 +1,69 @@
+book: signal-processing
+status: planned
+chapters:
+- chapter: 01-signals-and-systems
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 02-sampling-and-quantization
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 03-lti-systems-and-convolution
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 04-fourier-analysis-for-signals
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 05-z-transform
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 06-fft-and-spectral-estimation
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 07-fir-and-iir-filter-design
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 08-random-signals-and-psd
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 09-estimation-and-detection
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 10-modulation-and-communications
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 11-signal-processing-synthesis
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing

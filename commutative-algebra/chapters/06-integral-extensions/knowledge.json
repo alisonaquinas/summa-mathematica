@@ -1,0 +1,21 @@
+{
+  "chapter": "06-integral-extensions",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-integral-extensions",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-integral-extensions",
+      "deps": [
+        "def:commutative-algebra-integral-extensions"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-integral-extensions",
+    "thm:commutative-algebra-integral-extensions"
+  ]
+}

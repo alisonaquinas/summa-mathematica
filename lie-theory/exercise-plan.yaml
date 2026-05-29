@@ -1,0 +1,75 @@
+book: lie-theory
+status: planned
+chapters:
+- chapter: 01-matrix-lie-groups
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 02-exponential-map-and-bch
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 03-lie-algebras
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 04-solvable-nilpotent-semisimple
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 05-representations
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 06-sl2-and-highest-weights
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 07-root-systems
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 08-dynkin-classification
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 09-compact-lie-groups
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 10-characters-and-weyl-formulas
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 11-noncompact-and-advanced-routes
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing
+- chapter: 12-lie-theory-synthesis
+  status: planned
+  exercise_targets:
+    - definition check
+    - proof or computation route
+    - boundary routing

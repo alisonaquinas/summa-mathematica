@@ -1,0 +1,21 @@
+{
+  "chapter": "12-differential-geometry-synthesis",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-differential-geometry-synthesis",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-differential-geometry-synthesis",
+      "deps": [
+        "def:differential-geometry-differential-geometry-synthesis"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-differential-geometry-synthesis",
+    "thm:differential-geometry-differential-geometry-synthesis"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "10-batch-offline-and-deep-rl-preview",
+  "definitions": [
+    {
+      "id": "def:reinforcement-learning-batch-offline-and-deep-rl-preview",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:reinforcement-learning-batch-offline-and-deep-rl-preview",
+      "deps": [
+        "def:reinforcement-learning-batch-offline-and-deep-rl-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:reinforcement-learning-batch-offline-and-deep-rl-preview",
+    "thm:reinforcement-learning-batch-offline-and-deep-rl-preview"
+  ]
+}

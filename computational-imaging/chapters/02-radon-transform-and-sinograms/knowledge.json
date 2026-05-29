@@ -1,0 +1,21 @@
+{
+  "chapter": "02-radon-transform-and-sinograms",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-radon-transform-and-sinograms",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-radon-transform-and-sinograms",
+      "deps": [
+        "def:computational-imaging-radon-transform-and-sinograms"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-radon-transform-and-sinograms",
+    "thm:computational-imaging-radon-transform-and-sinograms"
+  ]
+}

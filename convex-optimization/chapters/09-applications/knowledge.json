@@ -1,0 +1,21 @@
+{
+  "chapter": "09-applications",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-applications",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-applications",
+      "deps": [
+        "def:convex-optimization-applications"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-applications",
+    "thm:convex-optimization-applications"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "07-fir-and-iir-filter-design",
+  "definitions": [
+    {
+      "id": "def:signal-processing-fir-and-iir-filter-design",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-fir-and-iir-filter-design",
+      "deps": [
+        "def:signal-processing-fir-and-iir-filter-design"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-fir-and-iir-filter-design",
+    "thm:signal-processing-fir-and-iir-filter-design"
+  ]
+}

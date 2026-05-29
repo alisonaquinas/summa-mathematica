@@ -1,0 +1,21 @@
+{
+  "chapter": "06-differential-forms",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-differential-forms",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-differential-forms",
+      "deps": [
+        "def:differential-geometry-differential-forms"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-differential-forms",
+    "thm:differential-geometry-differential-forms"
+  ]
+}

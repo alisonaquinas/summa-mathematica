@@ -1,0 +1,12 @@
+[
+  {
+    "id": "exr:cryptography-hashes-and-macs-definition",
+    "prompt": "Write the central definition needed for Hashes And MACs and give one example.",
+    "solution": "Use the source-index targets to choose a canonical example; expand during full chapter authoring."
+  },
+  {
+    "id": "exr:cryptography-hashes-and-macs-routing",
+    "prompt": "Give one problem that belongs in Hashes And MACs and one that should route elsewhere.",
+    "solution": "The in-scope problem must require a listed target; the out-of-scope problem should require a prerequisite or continuation topic."
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "chapter": "03-localization",
+  "definitions": [
+    {
+      "id": "def:commutative-algebra-localization",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:commutative-algebra-localization",
+      "deps": [
+        "def:commutative-algebra-localization"
+      ]
+    }
+  ],
+  "exports": [
+    "def:commutative-algebra-localization",
+    "thm:commutative-algebra-localization"
+  ]
+}

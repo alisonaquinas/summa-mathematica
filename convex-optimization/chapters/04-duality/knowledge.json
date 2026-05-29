@@ -1,0 +1,21 @@
+{
+  "chapter": "04-duality",
+  "definitions": [
+    {
+      "id": "def:convex-optimization-duality",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:convex-optimization-duality",
+      "deps": [
+        "def:convex-optimization-duality"
+      ]
+    }
+  ],
+  "exports": [
+    "def:convex-optimization-duality",
+    "thm:convex-optimization-duality"
+  ]
+}

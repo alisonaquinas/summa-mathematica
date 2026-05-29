@@ -1,0 +1,21 @@
+{
+  "chapter": "04-schrodinger-evolution",
+  "definitions": [
+    {
+      "id": "def:mathematical-physics-schrodinger-evolution",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:mathematical-physics-schrodinger-evolution",
+      "deps": [
+        "def:mathematical-physics-schrodinger-evolution"
+      ]
+    }
+  ],
+  "exports": [
+    "def:mathematical-physics-schrodinger-evolution",
+    "thm:mathematical-physics-schrodinger-evolution"
+  ]
+}

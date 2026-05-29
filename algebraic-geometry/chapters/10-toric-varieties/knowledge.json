@@ -1,0 +1,21 @@
+{
+  "chapter": "10-toric-varieties",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-toric-varieties",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-toric-varieties",
+      "deps": [
+        "def:algebraic-geometry-toric-varieties"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-toric-varieties",
+    "thm:algebraic-geometry-toric-varieties"
+  ]
+}

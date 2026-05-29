@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex:algebraic-geometry-dimension-and-smoothness",
+    "problem": "Classify a starter task for Dimension And Smoothness.",
+    "setup": "The task mentions Krull dimension, tangent spaces, singular loci.",
+    "steps": [
+      "List the mathematical objects and hypotheses in the task.",
+      "Match each object to one of the chapter targets.",
+      "Route the task here only if the matched target is load-bearing."
+    ],
+    "answer": "The task belongs in Dimension And Smoothness when the target concepts control the solution.",
+    "check": "This is a stub example; replacement work should add concrete computations or proofs."
+  }
+]

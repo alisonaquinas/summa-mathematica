@@ -1,0 +1,21 @@
+{
+  "chapter": "10-post-quantum-and-zero-knowledge-preview",
+  "definitions": [
+    {
+      "id": "def:cryptography-post-quantum-and-zero-knowledge-preview",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:cryptography-post-quantum-and-zero-knowledge-preview",
+      "deps": [
+        "def:cryptography-post-quantum-and-zero-knowledge-preview"
+      ]
+    }
+  ],
+  "exports": [
+    "def:cryptography-post-quantum-and-zero-knowledge-preview",
+    "thm:cryptography-post-quantum-and-zero-knowledge-preview"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "chapter": "05-statistical-ct",
+  "definitions": [
+    {
+      "id": "def:computational-imaging-statistical-ct",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:computational-imaging-statistical-ct",
+      "deps": [
+        "def:computational-imaging-statistical-ct"
+      ]
+    }
+  ],
+  "exports": [
+    "def:computational-imaging-statistical-ct",
+    "thm:computational-imaging-statistical-ct"
+  ]
+}

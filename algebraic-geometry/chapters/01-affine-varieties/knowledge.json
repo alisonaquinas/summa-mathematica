@@ -1,0 +1,21 @@
+{
+  "chapter": "01-affine-varieties",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-affine-varieties",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-affine-varieties",
+      "deps": [
+        "def:algebraic-geometry-affine-varieties"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-affine-varieties",
+    "thm:algebraic-geometry-affine-varieties"
+  ]
+}

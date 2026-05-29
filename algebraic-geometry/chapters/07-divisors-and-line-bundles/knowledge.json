@@ -1,0 +1,21 @@
+{
+  "chapter": "07-divisors-and-line-bundles",
+  "definitions": [
+    {
+      "id": "def:algebraic-geometry-divisors-and-line-bundles",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:algebraic-geometry-divisors-and-line-bundles",
+      "deps": [
+        "def:algebraic-geometry-divisors-and-line-bundles"
+      ]
+    }
+  ],
+  "exports": [
+    "def:algebraic-geometry-divisors-and-line-bundles",
+    "thm:algebraic-geometry-divisors-and-line-bundles"
+  ]
+}

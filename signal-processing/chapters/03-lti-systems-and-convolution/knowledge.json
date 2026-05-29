@@ -1,0 +1,21 @@
+{
+  "chapter": "03-lti-systems-and-convolution",
+  "definitions": [
+    {
+      "id": "def:signal-processing-lti-systems-and-convolution",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:signal-processing-lti-systems-and-convolution",
+      "deps": [
+        "def:signal-processing-lti-systems-and-convolution"
+      ]
+    }
+  ],
+  "exports": [
+    "def:signal-processing-lti-systems-and-convolution",
+    "thm:signal-processing-lti-systems-and-convolution"
+  ]
+}

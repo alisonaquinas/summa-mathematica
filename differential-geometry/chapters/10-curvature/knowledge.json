@@ -1,0 +1,21 @@
+{
+  "chapter": "10-curvature",
+  "definitions": [
+    {
+      "id": "def:differential-geometry-curvature",
+      "deps": []
+    }
+  ],
+  "theorems": [
+    {
+      "id": "thm:differential-geometry-curvature",
+      "deps": [
+        "def:differential-geometry-curvature"
+      ]
+    }
+  ],
+  "exports": [
+    "def:differential-geometry-curvature",
+    "thm:differential-geometry-curvature"
+  ]
+}

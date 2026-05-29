@@ -76,55 +76,96 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Laplace transforms are an IVP method because initial data enter derivative transforms immediately.
+
+Switches and impulses require time-domain interpretation and interval checks.
+
+Convolution is the inverse route when a product of transforms does not simplify by partial fractions.
+
+Load-bearing topic coverage in this chapter is explicit: Laplace transform, exponential order, transform table, inverse transform, shifting, unit step, impulse, convolution, IVP algebra.
+
 ### Worked development
 
-- `y_double_prime+4y=8`, zero initial data, gives `Y=8/(s(s^2+4))` and `y=2-2cos(2t)`.
+**Development 1.** Solve `y_double_prime+y=0`, `y(0)=2`, `y_prime(0)=1`.
+- transform to `(s^2Y-2s-1)+Y=0`
+- solve `Y=(2s+1)/(s^2+1)`
+- invert
+Conclusion: `y=2cos t+sin t`.
+Verification: Initial data and equation hold.
 
-- inversion uses factoring, completing squares, and partial fractions.
+**Development 2.** Invert `1/(s(s+3))`.
+- partial fractions `A/s+B/(s+3)`
+- `A=1/3`, `B=-1/3`
+- invert
+Conclusion: `(1/3)(1-e^(-3t))`.
+Verification: Retransforming returns `1/(s(s+3))`.
 
-- `u(t-a)g(t-a)` transforms to `e^(-as)G(s)`.
+**Development 3.** Transform `u(t-2)(t-2)^3`.
+- use second shifting theorem
+- `a=2`, `f(t)=t^3`
+- `F=6/s^4`
+Conclusion: `6e^(-2s)/s^4`.
+Verification: The function is zero before `t=2`.
 
-- products in s require convolution unless partial fractions avoid it.
+**Development 4.** Solve `y_double_prime+y=delta(t-1)`, zero data.
+- transform `(s^2+1)Y=e^(-s)`
+- solve `Y=e^(-s)/(s^2+1)`
+- invert shifted sine
+Conclusion: `y=u(t-1)sin(t-1)`.
+Verification: Zero before impulse and correct velocity jump at `t=1`.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Piecewise forcing graph marks switch time a and rewrites post-switch time as `t-a`.
+Book figure `fig-de-10-transform-workflow` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| time IVP -> algebra in s -> partial fractions -> inverse | use as a required check before accepting an answer |
+| unit step shifts time origin | use as a required check before accepting an answer |
+| impulse creates jump in derivative/state | use as a required check before accepting an answer |
+| convolution handles products in s | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: `y_double_prime+4y=8`, zero initial data, gives `Y=8/(s(s^2+4))` and `y=2-2cos(2t)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `y_double_prime+y=0`, `y(0)=2`, `y_prime(0)=1`.
+> 1. transform to `(s^2Y-2s-1)+Y=0`
+> 2. solve `Y=(2s+1)/(s^2+1)`
+> 3. invert
+> Answer: `y=2cos t+sin t`.
+> Check: Initial data and equation hold.
+>
 
 > [!example] Worked example 2
-> Problem: inversion uses factoring, completing squares, and partial fractions.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Invert `1/(s(s+3))`.
+> 1. partial fractions `A/s+B/(s+3)`
+> 2. `A=1/3`, `B=-1/3`
+> 3. invert
+> Answer: `(1/3)(1-e^(-3t))`.
+> Check: Retransforming returns `1/(s(s+3))`.
+>
 
 > [!example] Worked example 3
-> Problem: `u(t-a)g(t-a)` transforms to `e^(-as)G(s)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Transform `u(t-2)(t-2)^3`.
+> 1. use second shifting theorem
+> 2. `a=2`, `f(t)=t^3`
+> 3. `F=6/s^4`
+> Answer: `6e^(-2s)/s^4`.
+> Check: The function is zero before `t=2`.
+>
 
 > [!example] Worked example 4
-> Problem: products in s require convolution unless partial fractions avoid it.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `y_double_prime+y=delta(t-1)`, zero data.
+> 1. transform `(s^2+1)Y=e^(-s)`
+> 2. solve `Y=e^(-s)/(s^2+1)`
+> 3. invert shifted sine
+> Answer: `y=u(t-1)sin(t-1)`.
+> Check: Zero before impulse and correct velocity jump at `t=1`.
+>
 
 ### Verification workshop
 

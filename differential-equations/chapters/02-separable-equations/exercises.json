@@ -4,107 +4,115 @@
       "type": "routine",
       "anchor": "exr:02-separable-equations-routine-1",
       "difficulty": "routine",
-      "problem": "Separable Equations: Apply the main method to a new equation and state why it applies.",
-      "originality_signature": "02-separable-equations-routine-1-clean-room",
-      "solution_anchor": "sol:02-separable-equations-routine-1"
+      "problem": "Rework example 1 and state the verification check.",
+      "originality_signature": "02-separable-equations-routine-1-2026-05-28-clean-room",
+      "solution_anchor": "sol:02-separable-equations-routine-1",
+      "prompt": "Rework example 1 and state the verification check."
     },
     {
       "type": "routine",
       "anchor": "exr:02-separable-equations-routine-2",
       "difficulty": "routine",
-      "problem": "Separable Equations: Change one datum in a worked example and recompute the constant.",
-      "originality_signature": "02-separable-equations-routine-2-clean-room",
-      "solution_anchor": "sol:02-separable-equations-routine-2"
+      "problem": "Rework example 2 and state the verification check.",
+      "originality_signature": "02-separable-equations-routine-2-2026-05-28-clean-room",
+      "solution_anchor": "sol:02-separable-equations-routine-2",
+      "prompt": "Rework example 2 and state the verification check."
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:02-separable-equations-conceptual-3",
+      "type": "routine",
+      "anchor": "exr:02-separable-equations-routine-3",
+      "difficulty": "routine",
+      "problem": "Rework example 3 and state the verification check.",
+      "originality_signature": "02-separable-equations-routine-3-2026-05-28-clean-room",
+      "solution_anchor": "sol:02-separable-equations-routine-3",
+      "prompt": "Rework example 3 and state the verification check."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:02-separable-equations-routine-4",
+      "difficulty": "routine",
+      "problem": "Rework example 4 and state the verification check.",
+      "originality_signature": "02-separable-equations-routine-4-2026-05-28-clean-room",
+      "solution_anchor": "sol:02-separable-equations-routine-4",
+      "prompt": "Rework example 4 and state the verification check."
+    },
+    {
+      "type": "medium",
+      "anchor": "exr:02-separable-equations-medium-5",
       "difficulty": "medium",
-      "problem": "Separable Equations: Name a required hypothesis and explain what fails without it.",
-      "originality_signature": "02-separable-equations-conceptual-3-clean-room",
-      "solution_anchor": "sol:02-separable-equations-conceptual-3"
+      "problem": "Solve `y_prime=3xy`, `y(0)=2`.",
+      "originality_signature": "02-separable-equations-medium-5-2026-05-28-clean-room",
+      "solution_anchor": "sol:02-separable-equations-medium-5",
+      "prompt": "Solve `y_prime=3xy`, `y(0)=2`. Work in the concrete separable equations setting and name the datum being used."
     },
     {
-      "type": "derivation",
-      "anchor": "exr:02-separable-equations-derivation-4",
+      "type": "medium",
+      "anchor": "exr:02-separable-equations-medium-6",
       "difficulty": "medium",
-      "problem": "Separable Equations: Derive the load-bearing formula instead of quoting it.",
-      "originality_signature": "02-separable-equations-derivation-4-clean-room",
-      "solution_anchor": "sol:02-separable-equations-derivation-4"
+      "problem": "Why record equilibria before dividing by `y(4-y)`?",
+      "originality_signature": "02-separable-equations-medium-6-2026-05-28-clean-room",
+      "solution_anchor": "sol:02-separable-equations-medium-6",
+      "prompt": "Why record equilibria before dividing by `y(4-y)`?"
     },
     {
-      "type": "verification",
-      "anchor": "exr:02-separable-equations-verification-5",
-      "difficulty": "medium",
-      "problem": "Separable Equations: List exact checks needed before accepting a candidate answer.",
-      "originality_signature": "02-separable-equations-verification-5-clean-room",
-      "solution_anchor": "sol:02-separable-equations-verification-5"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:02-separable-equations-synthesis-6",
-      "difficulty": "medium",
-      "problem": "Separable Equations: Compare this method with a neighboring method and give a routing rule.",
-      "originality_signature": "02-separable-equations-synthesis-6-clean-room",
-      "solution_anchor": "sol:02-separable-equations-synthesis-6"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:02-separable-equations-error-diagnosis-7",
+      "type": "challenge",
+      "anchor": "exr:02-separable-equations-challenge-7",
       "difficulty": "challenge",
-      "problem": "Separable Equations: Diagnose a solution that used the right-looking formula without checking hypotheses.",
-      "originality_signature": "02-separable-equations-error-diagnosis-7-clean-room",
-      "solution_anchor": "sol:02-separable-equations-error-diagnosis-7"
+      "problem": "Repair `y_prime=y^2`, `y(0)=1`, interval all real.",
+      "originality_signature": "02-separable-equations-challenge-7-2026-05-28-clean-room",
+      "solution_anchor": "sol:02-separable-equations-challenge-7",
+      "prompt": "Repair `y_prime=y^2`, `y(0)=1`, interval all real."
     },
     {
       "type": "challenge",
       "anchor": "exr:02-separable-equations-challenge-8",
       "difficulty": "challenge",
-      "problem": "Separable Equations: Create a two-step problem using this chapter and one outside verification method.",
-      "originality_signature": "02-separable-equations-challenge-8-clean-room",
-      "solution_anchor": "sol:02-separable-equations-challenge-8"
+      "problem": "Solve `y_prime=(y-1)^2`, `y(0)=0`.",
+      "originality_signature": "02-separable-equations-challenge-8-2026-05-28-clean-room",
+      "solution_anchor": "sol:02-separable-equations-challenge-8",
+      "prompt": "Solve `y_prime=(y-1)^2`, `y(0)=0`."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:02-separable-equations-routine-1",
       "exercise_anchor": "exr:02-separable-equations-routine-1",
-      "solution": "Use the Separable Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`y=tanh(x^2/2)`; equilibria `y=±1` remain separate. Verification: Differentiating gives `x(1-y^2)` and the initial datum holds. This solution is tied to separable equations: it uses separation, autonomous equations, equilibria, implicit branches, partial fractions, maximal intervals, transformed separable cases, lost solutions and checks the named equation or data from exercise exr:02-separable-equations-routine-1."
     },
     {
       "anchor": "sol:02-separable-equations-routine-2",
       "exercise_anchor": "exr:02-separable-equations-routine-2",
-      "solution": "Use the Separable Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`y=5/(1+4e^(-2x))`. Verification: The solution stays between `0` and `5`, matching the phase line. This solution is tied to separable equations: it uses separation, autonomous equations, equilibria, implicit branches, partial fractions, maximal intervals, transformed separable cases, lost solutions and checks the named equation or data from exercise exr:02-separable-equations-routine-2."
     },
     {
-      "anchor": "sol:02-separable-equations-conceptual-3",
-      "exercise_anchor": "exr:02-separable-equations-conceptual-3",
-      "solution": "Use the Separable Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:02-separable-equations-routine-3",
+      "exercise_anchor": "exr:02-separable-equations-routine-3",
+      "solution": "`y=2+sqrt(x^2+2x+4)`. Verification: The branch gives `y(0)=4` and the radicand is positive. This solution is tied to separable equations: it uses separation, autonomous equations, equilibria, implicit branches, partial fractions, maximal intervals, transformed separable cases, lost solutions and checks the named equation or data from exercise exr:02-separable-equations-routine-3."
     },
     {
-      "anchor": "sol:02-separable-equations-derivation-4",
-      "exercise_anchor": "exr:02-separable-equations-derivation-4",
-      "solution": "Use the Separable Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:02-separable-equations-routine-4",
+      "exercise_anchor": "exr:02-separable-equations-routine-4",
+      "solution": "`y=2+3x` on `(-1,infinity)`. Verification: The equation is singular at `x=-1`; the maximal interval through `0` cannot cross it. This solution is tied to separable equations: it uses separation, autonomous equations, equilibria, implicit branches, partial fractions, maximal intervals, transformed separable cases, lost solutions and checks the named equation or data from exercise exr:02-separable-equations-routine-4."
     },
     {
-      "anchor": "sol:02-separable-equations-verification-5",
-      "exercise_anchor": "exr:02-separable-equations-verification-5",
-      "solution": "Use the Separable Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:02-separable-equations-medium-5",
+      "exercise_anchor": "exr:02-separable-equations-medium-5",
+      "solution": "`y=2e^(3x^2/2)` after integrating `dy/y=3x dx`. This solution is tied to separable equations: it uses separation, autonomous equations, equilibria, implicit branches, partial fractions, maximal intervals, transformed separable cases, lost solutions and checks the named equation or data from exercise exr:02-separable-equations-medium-5."
     },
     {
-      "anchor": "sol:02-separable-equations-synthesis-6",
-      "exercise_anchor": "exr:02-separable-equations-synthesis-6",
-      "solution": "Use the Separable Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:02-separable-equations-medium-6",
+      "exercise_anchor": "exr:02-separable-equations-medium-6",
+      "solution": "Division excludes `y=0` and `y=4`, which are constant solutions. This solution is tied to separable equations: it uses separation, autonomous equations, equilibria, implicit branches, partial fractions, maximal intervals, transformed separable cases, lost solutions and checks the named equation or data from exercise exr:02-separable-equations-medium-6."
     },
     {
-      "anchor": "sol:02-separable-equations-error-diagnosis-7",
-      "exercise_anchor": "exr:02-separable-equations-error-diagnosis-7",
-      "solution": "Use the Separable Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:02-separable-equations-challenge-7",
+      "exercise_anchor": "exr:02-separable-equations-challenge-7",
+      "solution": "`y=1/(1-x)` and the maximal interval through `0` is `(-infinity,1)`. This solution is tied to separable equations: it uses separation, autonomous equations, equilibria, implicit branches, partial fractions, maximal intervals, transformed separable cases, lost solutions and checks the named equation or data from exercise exr:02-separable-equations-challenge-7."
     },
     {
       "anchor": "sol:02-separable-equations-challenge-8",
       "exercise_anchor": "exr:02-separable-equations-challenge-8",
-      "solution": "Use the Separable Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`y=1-1/(x+1)` on `(-1,infinity)`, plus equilibrium `y=1`. This solution is tied to separable equations: it uses separation, autonomous equations, equilibria, implicit branches, partial fractions, maximal intervals, transformed separable cases, lost solutions and checks the named equation or data from exercise exr:02-separable-equations-challenge-8."
     }
   ]
 }

@@ -1,13 +1,14 @@
 # Aquinas Style Scorecard
 
-score: 18/20
+score: 16/20
 
-- question form: asks how to use Laplace transforms as a reliable method.
-- objections: compact-recipe, example-only, and optional-verification objections are answered.
-- contrary: reliability requires hypotheses, construction, data, interval, and verification.
-- main answer: chapter-specific definitions and theorems precede source map, examples, and verification.
-- replies: replies match the objections and the chapter failure modes.
-- logical flow: source scope leads to method, worked examples, figure-equivalent checks, exercises, and audit.
-- voice: impersonal mathematical exposition.
+- question form: asks how to use laplace transform as a reliable method, with hypotheses and verification before computation.
+- objections: answers compact-recipe, example-only, and optional-verification objections using chapter-specific failure modes.
+- contrary: reliability requires lawful structure, data fit, domain or endpoint control, and independent checks.
+- main answer: definitions remain first, then source-map depth, worked development, figure artifact, examples, and verification.
+- replies: replies match the objections and now have concrete examples and sidecar solutions behind them.
+- logical flow: source scope leads to method choice, computations, visual/table artifact, exercises, and verification rather than generic scaffolding.
+- voice: impersonal mathematical exposition with direct learner-facing method checks.
 - term control: Laplace transform, exponential order, transform table, inverse transform, shifting, unit step, impulse, convolution, IVP algebra are named and kept distinct.
-- chapter-specific verification: Retransform the answer or substitute on each interval separated by switches or impulses.
+- chapter-specific verification: Initial data and equation hold.
+- recalibration note: score changed from the prior uniform 18/20 to 16/20 because this review now records teaching risk, not only form compliance.

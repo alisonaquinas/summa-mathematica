@@ -1,3 +1,76 @@
 {
-  "figures": []
+  "figures": [
+    {
+      "id": "fig-de-01-modeling-balance",
+      "engine": "svg",
+      "src": "fig-de-01-modeling-balance.svg",
+      "alt": "01 modeling balance"
+    },
+    {
+      "id": "fig-de-02-separable-branches",
+      "engine": "svg",
+      "src": "fig-de-02-separable-branches.svg",
+      "alt": "02 separable branches"
+    },
+    {
+      "id": "fig-de-03-first-order-routing",
+      "engine": "svg",
+      "src": "fig-de-03-first-order-routing.svg",
+      "alt": "03 first order routing"
+    },
+    {
+      "id": "fig-de-04-direction-numerics",
+      "engine": "svg",
+      "src": "fig-de-04-direction-numerics.svg",
+      "alt": "04 direction numerics"
+    },
+    {
+      "id": "fig-de-05-second-order-methods",
+      "engine": "svg",
+      "src": "fig-de-05-second-order-methods.svg",
+      "alt": "05 second order methods"
+    },
+    {
+      "id": "fig-de-06-resonance-response",
+      "engine": "svg",
+      "src": "fig-de-06-resonance-response.svg",
+      "alt": "06 resonance response"
+    },
+    {
+      "id": "fig-de-07-system-flow",
+      "engine": "svg",
+      "src": "fig-de-07-system-flow.svg",
+      "alt": "07 system flow"
+    },
+    {
+      "id": "fig-de-08-nullcline-chart",
+      "engine": "svg",
+      "src": "fig-de-08-nullcline-chart.svg",
+      "alt": "08 nullcline chart"
+    },
+    {
+      "id": "fig-de-09-series-recurrence",
+      "engine": "svg",
+      "src": "fig-de-09-series-recurrence.svg",
+      "alt": "09 series recurrence"
+    },
+    {
+      "id": "fig-de-10-transform-workflow",
+      "engine": "svg",
+      "src": "fig-de-10-transform-workflow.svg",
+      "alt": "10 transform workflow"
+    },
+    {
+      "id": "fig-de-11-bvp-modes",
+      "engine": "svg",
+      "src": "fig-de-11-bvp-modes.svg",
+      "alt": "11 bvp modes"
+    },
+    {
+      "id": "fig-de-12-routing-dashboard",
+      "engine": "svg",
+      "src": "fig-de-12-routing-dashboard.svg",
+      "alt": "12 routing dashboard"
+    }
+  ]
 }

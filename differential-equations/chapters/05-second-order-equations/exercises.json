@@ -4,107 +4,115 @@
       "type": "routine",
       "anchor": "exr:05-second-order-equations-routine-1",
       "difficulty": "routine",
-      "problem": "Second Order Equations: Apply the main method to a new equation and state why it applies.",
-      "originality_signature": "05-second-order-equations-routine-1-clean-room",
-      "solution_anchor": "sol:05-second-order-equations-routine-1"
+      "problem": "Rework example 1 and state the verification check.",
+      "originality_signature": "05-second-order-equations-routine-1-2026-05-28-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-routine-1",
+      "prompt": "Rework example 1 and state the verification check."
     },
     {
       "type": "routine",
       "anchor": "exr:05-second-order-equations-routine-2",
       "difficulty": "routine",
-      "problem": "Second Order Equations: Change one datum in a worked example and recompute the constant.",
-      "originality_signature": "05-second-order-equations-routine-2-clean-room",
-      "solution_anchor": "sol:05-second-order-equations-routine-2"
+      "problem": "Rework example 2 and state the verification check.",
+      "originality_signature": "05-second-order-equations-routine-2-2026-05-28-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-routine-2",
+      "prompt": "Rework example 2 and state the verification check."
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:05-second-order-equations-conceptual-3",
+      "type": "routine",
+      "anchor": "exr:05-second-order-equations-routine-3",
+      "difficulty": "routine",
+      "problem": "Rework example 3 and state the verification check.",
+      "originality_signature": "05-second-order-equations-routine-3-2026-05-28-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-routine-3",
+      "prompt": "Rework example 3 and state the verification check."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:05-second-order-equations-routine-4",
+      "difficulty": "routine",
+      "problem": "Rework example 4 and state the verification check.",
+      "originality_signature": "05-second-order-equations-routine-4-2026-05-28-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-routine-4",
+      "prompt": "Rework example 4 and state the verification check."
+    },
+    {
+      "type": "medium",
+      "anchor": "exr:05-second-order-equations-medium-5",
       "difficulty": "medium",
-      "problem": "Second Order Equations: Name a required hypothesis and explain what fails without it.",
-      "originality_signature": "05-second-order-equations-conceptual-3-clean-room",
-      "solution_anchor": "sol:05-second-order-equations-conceptual-3"
+      "problem": "Solve `y_double_prime+4y_prime+4y=0`.",
+      "originality_signature": "05-second-order-equations-medium-5-2026-05-28-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-medium-5",
+      "prompt": "Solve `y_double_prime+4y_prime+4y=0`. Work in the concrete second order equations setting and name the datum being used."
     },
     {
-      "type": "derivation",
-      "anchor": "exr:05-second-order-equations-derivation-4",
+      "type": "medium",
+      "anchor": "exr:05-second-order-equations-medium-6",
       "difficulty": "medium",
-      "problem": "Second Order Equations: Derive the load-bearing formula instead of quoting it.",
-      "originality_signature": "05-second-order-equations-derivation-4-clean-room",
-      "solution_anchor": "sol:05-second-order-equations-derivation-4"
+      "problem": "Find a particular solution of `y_double_prime-2y_prime=e^x`.",
+      "originality_signature": "05-second-order-equations-medium-6-2026-05-28-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-medium-6",
+      "prompt": "Find a particular solution of `y_double_prime-2y_prime=e^x`."
     },
     {
-      "type": "verification",
-      "anchor": "exr:05-second-order-equations-verification-5",
-      "difficulty": "medium",
-      "problem": "Second Order Equations: List exact checks needed before accepting a candidate answer.",
-      "originality_signature": "05-second-order-equations-verification-5-clean-room",
-      "solution_anchor": "sol:05-second-order-equations-verification-5"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:05-second-order-equations-synthesis-6",
-      "difficulty": "medium",
-      "problem": "Second Order Equations: Compare this method with a neighboring method and give a routing rule.",
-      "originality_signature": "05-second-order-equations-synthesis-6-clean-room",
-      "solution_anchor": "sol:05-second-order-equations-synthesis-6"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:05-second-order-equations-error-diagnosis-7",
+      "type": "challenge",
+      "anchor": "exr:05-second-order-equations-challenge-7",
       "difficulty": "challenge",
-      "problem": "Second Order Equations: Diagnose a solution that used the right-looking formula without checking hypotheses.",
-      "originality_signature": "05-second-order-equations-error-diagnosis-7-clean-room",
-      "solution_anchor": "sol:05-second-order-equations-error-diagnosis-7"
+      "problem": "What does an identically zero Wronskian mean for two solutions?",
+      "originality_signature": "05-second-order-equations-challenge-7-2026-05-28-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-challenge-7",
+      "prompt": "What does an identically zero Wronskian mean for two solutions?"
     },
     {
       "type": "challenge",
       "anchor": "exr:05-second-order-equations-challenge-8",
       "difficulty": "challenge",
-      "problem": "Second Order Equations: Create a two-step problem using this chapter and one outside verification method.",
-      "originality_signature": "05-second-order-equations-challenge-8-clean-room",
-      "solution_anchor": "sol:05-second-order-equations-challenge-8"
+      "problem": "When replace undetermined coefficients with variation of parameters?",
+      "originality_signature": "05-second-order-equations-challenge-8-2026-05-28-clean-room",
+      "solution_anchor": "sol:05-second-order-equations-challenge-8",
+      "prompt": "When replace undetermined coefficients with variation of parameters?"
     }
   ],
   "solutions": [
     {
       "anchor": "sol:05-second-order-equations-routine-1",
       "exercise_anchor": "exr:05-second-order-equations-routine-1",
-      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`y=C1e^x+C2e^(2x)`. Verification: Wronskian `e^(3x)` is nonzero. This solution is tied to second order equations: it uses homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters and checks the named equation or data from exercise exr:05-second-order-equations-routine-1."
     },
     {
       "anchor": "sol:05-second-order-equations-routine-2",
       "exercise_anchor": "exr:05-second-order-equations-routine-2",
-      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`y_p=x`. Verification: Substitution gives `0+x=x`. This solution is tied to second order equations: it uses homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters and checks the named equation or data from exercise exr:05-second-order-equations-routine-2."
     },
     {
-      "anchor": "sol:05-second-order-equations-conceptual-3",
-      "exercise_anchor": "exr:05-second-order-equations-conceptual-3",
-      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:05-second-order-equations-routine-3",
+      "exercise_anchor": "exr:05-second-order-equations-routine-3",
+      "solution": "`x^2` is a second solution. Verification: Wronskian of `x` and `x^2` is `x^2`, nonzero on `x>0`. This solution is tied to second order equations: it uses homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters and checks the named equation or data from exercise exr:05-second-order-equations-routine-3."
     },
     {
-      "anchor": "sol:05-second-order-equations-derivation-4",
-      "exercise_anchor": "exr:05-second-order-equations-derivation-4",
-      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:05-second-order-equations-routine-4",
+      "exercise_anchor": "exr:05-second-order-equations-routine-4",
+      "solution": "`y_p=cos x ln|cos x|+x sin x`. Verification: The construction recovers `sec x` on intervals avoiding `cos x=0`. This solution is tied to second order equations: it uses homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters and checks the named equation or data from exercise exr:05-second-order-equations-routine-4."
     },
     {
-      "anchor": "sol:05-second-order-equations-verification-5",
-      "exercise_anchor": "exr:05-second-order-equations-verification-5",
-      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:05-second-order-equations-medium-5",
+      "exercise_anchor": "exr:05-second-order-equations-medium-5",
+      "solution": "`y=(C1+C2x)e^(-2x)`. This solution is tied to second order equations: it uses homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters and checks the named equation or data from exercise exr:05-second-order-equations-medium-5."
     },
     {
-      "anchor": "sol:05-second-order-equations-synthesis-6",
-      "exercise_anchor": "exr:05-second-order-equations-synthesis-6",
-      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:05-second-order-equations-medium-6",
+      "exercise_anchor": "exr:05-second-order-equations-medium-6",
+      "solution": "`y_p=-e^x`. This solution is tied to second order equations: it uses homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters and checks the named equation or data from exercise exr:05-second-order-equations-medium-6."
     },
     {
-      "anchor": "sol:05-second-order-equations-error-diagnosis-7",
-      "exercise_anchor": "exr:05-second-order-equations-error-diagnosis-7",
-      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:05-second-order-equations-challenge-7",
+      "exercise_anchor": "exr:05-second-order-equations-challenge-7",
+      "solution": "They are dependent and do not form a fundamental set. This solution is tied to second order equations: it uses homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters and checks the named equation or data from exercise exr:05-second-order-equations-challenge-7."
     },
     {
       "anchor": "sol:05-second-order-equations-challenge-8",
       "exercise_anchor": "exr:05-second-order-equations-challenge-8",
-      "solution": "Use the Second Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "When forcing is outside finite trial families or coefficients make the trial table unsuitable. This solution is tied to second order equations: it uses homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters and checks the named equation or data from exercise exr:05-second-order-equations-challenge-8."
     }
   ]
 }

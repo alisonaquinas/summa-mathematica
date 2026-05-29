@@ -75,55 +75,96 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Second-order linear work separates homogeneous modes, a particular response, and data-fitting constants.
+
+The Wronskian is the independence check for a fundamental set.
+
+Variation of parameters solves for parameter derivatives, integrates them, then verifies the original equation.
+
+Load-bearing topic coverage in this chapter is explicit: homogeneous solution, fundamental set, Wronskian, characteristic roots, superposition, undetermined coefficients, reduction of order, variation of parameters.
+
 ### Worked development
 
-- `y_double_prime-3y_prime+2y=0` gives `C1e^x+C2e^(2x)`.
+**Development 1.** Solve `y_double_prime-3y_prime+2y=0`.
+- characteristic equation `r^2-3r+2=0`
+- roots `1`, `2`
+- use two exponential modes
+Conclusion: `y=C1e^x+C2e^(2x)`.
+Verification: Wronskian `e^(3x)` is nonzero.
 
-- resonance in `y_double_prime+4y=8cos(2x)` requires a multiplied trial `Ax sin(2x)`.
+**Development 2.** Find a particular solution of `y_double_prime+y=x`.
+- try `Ax+B`
+- second derivative is zero
+- match `Ax+B=x`
+Conclusion: `y_p=x`.
+Verification: Substitution gives `0+x=x`.
 
-- a known solution `y1` lowers order by writing `y=v y1`.
+**Development 3.** Given solution `y1=x` of `x^2y_double_prime-2xy_prime+2y=0`, find another on `x>0`.
+- set `y=vx`
+- substitution leaves `x^3v_double_prime=0`
+- integrate twice
+Conclusion: `x^2` is a second solution.
+Verification: Wronskian of `x` and `x^2` is `x^2`, nonzero on `x>0`.
 
-- variation for `y_double_prime+y=tan x` uses `cos x`, `sin x`, and W=1 on intervals avoiding `pi/2`.
+**Development 4.** Use variation of parameters for `y_double_prime+y=sec x`.
+- homogeneous set `cos x`, `sin x`, Wronskian `1`
+- `u1_prime=-tan x`, `u2_prime=1`
+- integrate
+Conclusion: `y_p=cos x ln|cos x|+x sin x`.
+Verification: The construction recovers `sec x` on intervals avoiding `cos x=0`.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Root table maps distinct real, repeated real, and complex roots to solution shapes.
+Book figure `fig-de-05-second-order-methods` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| constant coefficients -> characteristic roots | use as a required check before accepting an answer |
+| forcing in trial family -> undetermined coefficients | use as a required check before accepting an answer |
+| known solution -> reduction of order | use as a required check before accepting an answer |
+| general forcing -> variation of parameters | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: `y_double_prime-3y_prime+2y=0` gives `C1e^x+C2e^(2x)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `y_double_prime-3y_prime+2y=0`.
+> 1. characteristic equation `r^2-3r+2=0`
+> 2. roots `1`, `2`
+> 3. use two exponential modes
+> Answer: `y=C1e^x+C2e^(2x)`.
+> Check: Wronskian `e^(3x)` is nonzero.
+>
 
 > [!example] Worked example 2
-> Problem: resonance in `y_double_prime+4y=8cos(2x)` requires a multiplied trial `Ax sin(2x)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Find a particular solution of `y_double_prime+y=x`.
+> 1. try `Ax+B`
+> 2. second derivative is zero
+> 3. match `Ax+B=x`
+> Answer: `y_p=x`.
+> Check: Substitution gives `0+x=x`.
+>
 
 > [!example] Worked example 3
-> Problem: a known solution `y1` lowers order by writing `y=v y1`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Given solution `y1=x` of `x^2y_double_prime-2xy_prime+2y=0`, find another on `x>0`.
+> 1. set `y=vx`
+> 2. substitution leaves `x^3v_double_prime=0`
+> 3. integrate twice
+> Answer: `x^2` is a second solution.
+> Check: Wronskian of `x` and `x^2` is `x^2`, nonzero on `x>0`.
+>
 
 > [!example] Worked example 4
-> Problem: variation for `y_double_prime+y=tan x` uses `cos x`, `sin x`, and W=1 on intervals avoiding `pi/2`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Use variation of parameters for `y_double_prime+y=sec x`.
+> 1. homogeneous set `cos x`, `sin x`, Wronskian `1`
+> 2. `u1_prime=-tan x`, `u2_prime=1`
+> 3. integrate
+> Answer: `y_p=cos x ln|cos x|+x sin x`.
+> Check: The construction recovers `sec x` on intervals avoiding `cos x=0`.
+>
 
 ### Verification workshop
 

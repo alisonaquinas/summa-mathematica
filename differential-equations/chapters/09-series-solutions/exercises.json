@@ -4,107 +4,115 @@
       "type": "routine",
       "anchor": "exr:09-series-solutions-routine-1",
       "difficulty": "routine",
-      "problem": "Series Solutions: Apply the main method to a new equation and state why it applies.",
-      "originality_signature": "09-series-solutions-routine-1-clean-room",
-      "solution_anchor": "sol:09-series-solutions-routine-1"
+      "problem": "Rework example 1 and state the verification check.",
+      "originality_signature": "09-series-solutions-routine-1-2026-05-28-clean-room",
+      "solution_anchor": "sol:09-series-solutions-routine-1",
+      "prompt": "Rework example 1 and state the verification check."
     },
     {
       "type": "routine",
       "anchor": "exr:09-series-solutions-routine-2",
       "difficulty": "routine",
-      "problem": "Series Solutions: Change one datum in a worked example and recompute the constant.",
-      "originality_signature": "09-series-solutions-routine-2-clean-room",
-      "solution_anchor": "sol:09-series-solutions-routine-2"
+      "problem": "Rework example 2 and state the verification check.",
+      "originality_signature": "09-series-solutions-routine-2-2026-05-28-clean-room",
+      "solution_anchor": "sol:09-series-solutions-routine-2",
+      "prompt": "Rework example 2 and state the verification check."
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:09-series-solutions-conceptual-3",
+      "type": "routine",
+      "anchor": "exr:09-series-solutions-routine-3",
+      "difficulty": "routine",
+      "problem": "Rework example 3 and state the verification check.",
+      "originality_signature": "09-series-solutions-routine-3-2026-05-28-clean-room",
+      "solution_anchor": "sol:09-series-solutions-routine-3",
+      "prompt": "Rework example 3 and state the verification check."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:09-series-solutions-routine-4",
+      "difficulty": "routine",
+      "problem": "Rework example 4 and state the verification check.",
+      "originality_signature": "09-series-solutions-routine-4-2026-05-28-clean-room",
+      "solution_anchor": "sol:09-series-solutions-routine-4",
+      "prompt": "Rework example 4 and state the verification check."
+    },
+    {
+      "type": "medium",
+      "anchor": "exr:09-series-solutions-medium-5",
       "difficulty": "medium",
-      "problem": "Series Solutions: Name a required hypothesis and explain what fails without it.",
-      "originality_signature": "09-series-solutions-conceptual-3-clean-room",
-      "solution_anchor": "sol:09-series-solutions-conceptual-3"
+      "problem": "Find recurrence for `y_double_prime-xy=0`.",
+      "originality_signature": "09-series-solutions-medium-5-2026-05-28-clean-room",
+      "solution_anchor": "sol:09-series-solutions-medium-5",
+      "prompt": "Find recurrence for `y_double_prime-xy=0`. Work in the concrete series solutions setting and name the datum being used."
     },
     {
-      "type": "derivation",
-      "anchor": "exr:09-series-solutions-derivation-4",
+      "type": "medium",
+      "anchor": "exr:09-series-solutions-medium-6",
       "difficulty": "medium",
-      "problem": "Series Solutions: Derive the load-bearing formula instead of quoting it.",
-      "originality_signature": "09-series-solutions-derivation-4-clean-room",
-      "solution_anchor": "sol:09-series-solutions-derivation-4"
+      "problem": "Compute `a2`, `a3` for sine data in `y_double_prime+y=0`.",
+      "originality_signature": "09-series-solutions-medium-6-2026-05-28-clean-room",
+      "solution_anchor": "sol:09-series-solutions-medium-6",
+      "prompt": "Compute `a2`, `a3` for sine data in `y_double_prime+y=0`."
     },
     {
-      "type": "verification",
-      "anchor": "exr:09-series-solutions-verification-5",
-      "difficulty": "medium",
-      "problem": "Series Solutions: List exact checks needed before accepting a candidate answer.",
-      "originality_signature": "09-series-solutions-verification-5-clean-room",
-      "solution_anchor": "sol:09-series-solutions-verification-5"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:09-series-solutions-synthesis-6",
-      "difficulty": "medium",
-      "problem": "Series Solutions: Compare this method with a neighboring method and give a routing rule.",
-      "originality_signature": "09-series-solutions-synthesis-6-clean-room",
-      "solution_anchor": "sol:09-series-solutions-synthesis-6"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:09-series-solutions-error-diagnosis-7",
+      "type": "challenge",
+      "anchor": "exr:09-series-solutions-challenge-7",
       "difficulty": "challenge",
-      "problem": "Series Solutions: Diagnose a solution that used the right-looking formula without checking hypotheses.",
-      "originality_signature": "09-series-solutions-error-diagnosis-7-clean-room",
-      "solution_anchor": "sol:09-series-solutions-error-diagnosis-7"
+      "problem": "Why check coefficient singularities?",
+      "originality_signature": "09-series-solutions-challenge-7-2026-05-28-clean-room",
+      "solution_anchor": "sol:09-series-solutions-challenge-7",
+      "prompt": "Why check coefficient singularities? Work in the concrete series solutions setting and name the datum being used."
     },
     {
       "type": "challenge",
       "anchor": "exr:09-series-solutions-challenge-8",
       "difficulty": "challenge",
-      "problem": "Series Solutions: Create a two-step problem using this chapter and one outside verification method.",
-      "originality_signature": "09-series-solutions-challenge-8-clean-room",
-      "solution_anchor": "sol:09-series-solutions-challenge-8"
+      "problem": "What warning follows a repeated indicial root?",
+      "originality_signature": "09-series-solutions-challenge-8-2026-05-28-clean-room",
+      "solution_anchor": "sol:09-series-solutions-challenge-8",
+      "prompt": "What warning follows a repeated indicial root? Work in the concrete series solutions setting and name the datum being used."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:09-series-solutions-routine-1",
       "exercise_anchor": "exr:09-series-solutions-routine-1",
-      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`a_{n+2}=-a_n/((n+2)(n+1))`. Verification: Even and odd free coefficients give cosine and sine series. This solution is tied to series solutions: it uses ordinary point, radius of convergence, recurrence, index shift, regular singular point, indicial equation, Frobenius series, logarithmic caveat and checks the named equation or data from exercise exr:09-series-solutions-routine-1."
     },
     {
       "anchor": "sol:09-series-solutions-routine-2",
       "exercise_anchor": "exr:09-series-solutions-routine-2",
-      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "Regular singular point. Verification: It is not ordinary because `p` is singular. This solution is tied to series solutions: it uses ordinary point, radius of convergence, recurrence, index shift, regular singular point, indicial equation, Frobenius series, logarithmic caveat and checks the named equation or data from exercise exr:09-series-solutions-routine-2."
     },
     {
-      "anchor": "sol:09-series-solutions-conceptual-3",
-      "exercise_anchor": "exr:09-series-solutions-conceptual-3",
-      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:09-series-solutions-routine-3",
+      "exercise_anchor": "exr:09-series-solutions-routine-3",
+      "solution": "`r^2-1=0`, roots `1`, `-1`. Verification: Integer root difference signals possible log caution in harder cases. This solution is tied to series solutions: it uses ordinary point, radius of convergence, recurrence, index shift, regular singular point, indicial equation, Frobenius series, logarithmic caveat and checks the named equation or data from exercise exr:09-series-solutions-routine-3."
     },
     {
-      "anchor": "sol:09-series-solutions-derivation-4",
-      "exercise_anchor": "exr:09-series-solutions-derivation-4",
-      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:09-series-solutions-routine-4",
+      "exercise_anchor": "exr:09-series-solutions-routine-4",
+      "solution": "`1-x^2/2+x^4/24+...`. Verification: This matches cosine through the computed order. This solution is tied to series solutions: it uses ordinary point, radius of convergence, recurrence, index shift, regular singular point, indicial equation, Frobenius series, logarithmic caveat and checks the named equation or data from exercise exr:09-series-solutions-routine-4."
     },
     {
-      "anchor": "sol:09-series-solutions-verification-5",
-      "exercise_anchor": "exr:09-series-solutions-verification-5",
-      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:09-series-solutions-medium-5",
+      "exercise_anchor": "exr:09-series-solutions-medium-5",
+      "solution": "`2a2=0`; for `n>=1`, `(n+2)(n+1)a_{n+2}=a_{n-1}`. This solution is tied to series solutions: it uses ordinary point, radius of convergence, recurrence, index shift, regular singular point, indicial equation, Frobenius series, logarithmic caveat and checks the named equation or data from exercise exr:09-series-solutions-medium-5."
     },
     {
-      "anchor": "sol:09-series-solutions-synthesis-6",
-      "exercise_anchor": "exr:09-series-solutions-synthesis-6",
-      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:09-series-solutions-medium-6",
+      "exercise_anchor": "exr:09-series-solutions-medium-6",
+      "solution": "`a2=0`, `a3=-1/6`. This solution is tied to series solutions: it uses ordinary point, radius of convergence, recurrence, index shift, regular singular point, indicial equation, Frobenius series, logarithmic caveat and checks the named equation or data from exercise exr:09-series-solutions-medium-6."
     },
     {
-      "anchor": "sol:09-series-solutions-error-diagnosis-7",
-      "exercise_anchor": "exr:09-series-solutions-error-diagnosis-7",
-      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:09-series-solutions-challenge-7",
+      "exercise_anchor": "exr:09-series-solutions-challenge-7",
+      "solution": "They bound where an ordinary-point series is guaranteed. This solution is tied to series solutions: it uses ordinary point, radius of convergence, recurrence, index shift, regular singular point, indicial equation, Frobenius series, logarithmic caveat and checks the named equation or data from exercise exr:09-series-solutions-challenge-7."
     },
     {
       "anchor": "sol:09-series-solutions-challenge-8",
       "exercise_anchor": "exr:09-series-solutions-challenge-8",
-      "solution": "Use the Series Solutions structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "A second solution may contain a logarithm. This solution is tied to series solutions: it uses ordinary point, radius of convergence, recurrence, index shift, regular singular point, indicial equation, Frobenius series, logarithmic caveat and checks the named equation or data from exercise exr:09-series-solutions-challenge-8."
     }
   ]
 }

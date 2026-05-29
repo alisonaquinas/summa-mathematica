@@ -12,6 +12,54 @@
     {
       "id": "def:differential-equations-systems-of-equations-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-state-vector",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-matrix-system",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-eigenvalue",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-eigenvector",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-fundamental-matrix",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-matrix-exponential",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-variation-of-constants",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-systems-of-equations-phase-interpretation",
+      "deps": [
+        "def:differential-equations-systems-of-equations-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +72,49 @@
     {
       "id": "thm:differential-equations-systems-of-equations-verification-test",
       "deps": [
-        "def:differential-equations-systems-of-equations-core"
+        "def:differential-equations-systems-of-equations-core",
+        "def:differential-equations-systems-of-equations-verification"
       ]
     },
     {
       "id": "thm:differential-equations-systems-of-equations-routing-test",
       "deps": [
+        "def:differential-equations-systems-of-equations-core",
+        "def:differential-equations-systems-of-equations-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-systems-of-equations-method-selection",
+      "deps": [
         "def:differential-equations-systems-of-equations-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-systems-of-equations-error-check",
+      "deps": [
+        "def:differential-equations-systems-of-equations-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-systems-of-equations-core",
     "def:differential-equations-systems-of-equations-verification",
     "def:differential-equations-systems-of-equations-source-scope",
+    "def:differential-equations-systems-of-equations-state-vector",
+    "def:differential-equations-systems-of-equations-matrix-system",
+    "def:differential-equations-systems-of-equations-eigenvalue",
+    "def:differential-equations-systems-of-equations-eigenvector",
+    "def:differential-equations-systems-of-equations-fundamental-matrix",
+    "def:differential-equations-systems-of-equations-matrix-exponential",
+    "def:differential-equations-systems-of-equations-variation-of-constants",
+    "def:differential-equations-systems-of-equations-phase-interpretation",
     "thm:differential-equations-systems-of-equations-working-test",
     "thm:differential-equations-systems-of-equations-verification-test",
-    "thm:differential-equations-systems-of-equations-routing-test"
+    "thm:differential-equations-systems-of-equations-routing-test",
+    "prop:differential-equations-systems-of-equations-method-selection",
+    "lemma:differential-equations-systems-of-equations-error-check"
   ]
 }

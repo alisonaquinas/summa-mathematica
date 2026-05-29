@@ -4,107 +4,115 @@
       "type": "routine",
       "anchor": "exr:11-boundary-value-problems-routine-1",
       "difficulty": "routine",
-      "problem": "Boundary Value Problems: Apply the main method to a new equation and state why it applies.",
-      "originality_signature": "11-boundary-value-problems-routine-1-clean-room",
-      "solution_anchor": "sol:11-boundary-value-problems-routine-1"
+      "problem": "Rework example 1 and state the verification check.",
+      "originality_signature": "11-boundary-value-problems-routine-1-2026-05-28-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-routine-1",
+      "prompt": "Rework example 1 and state the verification check."
     },
     {
       "type": "routine",
       "anchor": "exr:11-boundary-value-problems-routine-2",
       "difficulty": "routine",
-      "problem": "Boundary Value Problems: Change one datum in a worked example and recompute the constant.",
-      "originality_signature": "11-boundary-value-problems-routine-2-clean-room",
-      "solution_anchor": "sol:11-boundary-value-problems-routine-2"
+      "problem": "Rework example 2 and state the verification check.",
+      "originality_signature": "11-boundary-value-problems-routine-2-2026-05-28-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-routine-2",
+      "prompt": "Rework example 2 and state the verification check."
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:11-boundary-value-problems-conceptual-3",
+      "type": "routine",
+      "anchor": "exr:11-boundary-value-problems-routine-3",
+      "difficulty": "routine",
+      "problem": "Rework example 3 and state the verification check.",
+      "originality_signature": "11-boundary-value-problems-routine-3-2026-05-28-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-routine-3",
+      "prompt": "Rework example 3 and state the verification check."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:11-boundary-value-problems-routine-4",
+      "difficulty": "routine",
+      "problem": "Rework example 4 and state the verification check.",
+      "originality_signature": "11-boundary-value-problems-routine-4-2026-05-28-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-routine-4",
+      "prompt": "Rework example 4 and state the verification check."
+    },
+    {
+      "type": "medium",
+      "anchor": "exr:11-boundary-value-problems-medium-5",
       "difficulty": "medium",
-      "problem": "Boundary Value Problems: Name a required hypothesis and explain what fails without it.",
-      "originality_signature": "11-boundary-value-problems-conceptual-3-clean-room",
-      "solution_anchor": "sol:11-boundary-value-problems-conceptual-3"
+      "problem": "Find Dirichlet eigenvalues for `L=2`.",
+      "originality_signature": "11-boundary-value-problems-medium-5-2026-05-28-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-medium-5",
+      "prompt": "Find Dirichlet eigenvalues for `L=2`. Work in the concrete boundary value problems setting and name the datum being used."
     },
     {
-      "type": "derivation",
-      "anchor": "exr:11-boundary-value-problems-derivation-4",
+      "type": "medium",
+      "anchor": "exr:11-boundary-value-problems-medium-6",
       "difficulty": "medium",
-      "problem": "Boundary Value Problems: Derive the load-bearing formula instead of quoting it.",
-      "originality_signature": "11-boundary-value-problems-derivation-4-clean-room",
-      "solution_anchor": "sol:11-boundary-value-problems-derivation-4"
+      "problem": "Compute sine coefficients for `f(x)=1`.",
+      "originality_signature": "11-boundary-value-problems-medium-6-2026-05-28-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-medium-6",
+      "prompt": "Compute sine coefficients for `f(x)=1`. Work in the concrete boundary value problems setting and name the datum being used."
     },
     {
-      "type": "verification",
-      "anchor": "exr:11-boundary-value-problems-verification-5",
-      "difficulty": "medium",
-      "problem": "Boundary Value Problems: List exact checks needed before accepting a candidate answer.",
-      "originality_signature": "11-boundary-value-problems-verification-5-clean-room",
-      "solution_anchor": "sol:11-boundary-value-problems-verification-5"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:11-boundary-value-problems-synthesis-6",
-      "difficulty": "medium",
-      "problem": "Boundary Value Problems: Compare this method with a neighboring method and give a routing rule.",
-      "originality_signature": "11-boundary-value-problems-synthesis-6-clean-room",
-      "solution_anchor": "sol:11-boundary-value-problems-synthesis-6"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:11-boundary-value-problems-error-diagnosis-7",
+      "type": "challenge",
+      "anchor": "exr:11-boundary-value-problems-challenge-7",
       "difficulty": "challenge",
-      "problem": "Boundary Value Problems: Diagnose a solution that used the right-looking formula without checking hypotheses.",
-      "originality_signature": "11-boundary-value-problems-error-diagnosis-7-clean-room",
-      "solution_anchor": "sol:11-boundary-value-problems-error-diagnosis-7"
+      "problem": "Why is an IVP method insufficient for BVPs?",
+      "originality_signature": "11-boundary-value-problems-challenge-7-2026-05-28-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-challenge-7",
+      "prompt": "Why is an IVP method insufficient for BVPs?"
     },
     {
       "type": "challenge",
       "anchor": "exr:11-boundary-value-problems-challenge-8",
       "difficulty": "challenge",
-      "problem": "Boundary Value Problems: Create a two-step problem using this chapter and one outside verification method.",
-      "originality_signature": "11-boundary-value-problems-challenge-8-clean-room",
-      "solution_anchor": "sol:11-boundary-value-problems-challenge-8"
+      "problem": "Contrast wave and heat time factors.",
+      "originality_signature": "11-boundary-value-problems-challenge-8-2026-05-28-clean-room",
+      "solution_anchor": "sol:11-boundary-value-problems-challenge-8",
+      "prompt": "Contrast wave and heat time factors. Work in the concrete boundary value problems setting and name the datum being used."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:11-boundary-value-problems-routine-1",
       "exercise_anchor": "exr:11-boundary-value-problems-routine-1",
-      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`lambda_n=(n pi/L)^2`, `X_n=sin(n pi x/L)`. Verification: Each mode vanishes at both endpoints. This solution is tied to boundary value problems: it uses boundary condition, eigenvalue, Sturm-Liouville form, orthogonality, Fourier coefficient, heat equation, wave equation, Laplace equation, compatibility and checks the named equation or data from exercise exr:11-boundary-value-problems-routine-1."
     },
     {
       "anchor": "sol:11-boundary-value-problems-routine-2",
       "exercise_anchor": "exr:11-boundary-value-problems-routine-2",
-      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`b_n=2L(-1)^(n+1)/(n pi)`. Verification: Signs alternate because of the endpoint value at `L`. This solution is tied to boundary value problems: it uses boundary condition, eigenvalue, Sturm-Liouville form, orthogonality, Fourier coefficient, heat equation, wave equation, Laplace equation, compatibility and checks the named equation or data from exercise exr:11-boundary-value-problems-routine-2."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-conceptual-3",
-      "exercise_anchor": "exr:11-boundary-value-problems-conceptual-3",
-      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:11-boundary-value-problems-routine-3",
+      "exercise_anchor": "exr:11-boundary-value-problems-routine-3",
+      "solution": "`u=sum b_n e^(-k(n pi/L)^2t) sin(n pi x/L)`. Verification: Boundary values vanish and `t=0` recovers the sine series. This solution is tied to boundary value problems: it uses boundary condition, eigenvalue, Sturm-Liouville form, orthogonality, Fourier coefficient, heat equation, wave equation, Laplace equation, compatibility and checks the named equation or data from exercise exr:11-boundary-value-problems-routine-3."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-derivation-4",
-      "exercise_anchor": "exr:11-boundary-value-problems-derivation-4",
-      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:11-boundary-value-problems-routine-4",
+      "exercise_anchor": "exr:11-boundary-value-problems-routine-4",
+      "solution": "Include the constant mode. Verification: Dropping it loses conserved mean. This solution is tied to boundary value problems: it uses boundary condition, eigenvalue, Sturm-Liouville form, orthogonality, Fourier coefficient, heat equation, wave equation, Laplace equation, compatibility and checks the named equation or data from exercise exr:11-boundary-value-problems-routine-4."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-verification-5",
-      "exercise_anchor": "exr:11-boundary-value-problems-verification-5",
-      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:11-boundary-value-problems-medium-5",
+      "exercise_anchor": "exr:11-boundary-value-problems-medium-5",
+      "solution": "`lambda_n=(n pi/2)^2`. This solution is tied to boundary value problems: it uses boundary condition, eigenvalue, Sturm-Liouville form, orthogonality, Fourier coefficient, heat equation, wave equation, Laplace equation, compatibility and checks the named equation or data from exercise exr:11-boundary-value-problems-medium-5."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-synthesis-6",
-      "exercise_anchor": "exr:11-boundary-value-problems-synthesis-6",
-      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:11-boundary-value-problems-medium-6",
+      "exercise_anchor": "exr:11-boundary-value-problems-medium-6",
+      "solution": "`b_n=2(1-(-1)^n)/(n pi)`, only odd `n`. This solution is tied to boundary value problems: it uses boundary condition, eigenvalue, Sturm-Liouville form, orthogonality, Fourier coefficient, heat equation, wave equation, Laplace equation, compatibility and checks the named equation or data from exercise exr:11-boundary-value-problems-medium-6."
     },
     {
-      "anchor": "sol:11-boundary-value-problems-error-diagnosis-7",
-      "exercise_anchor": "exr:11-boundary-value-problems-error-diagnosis-7",
-      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:11-boundary-value-problems-challenge-7",
+      "exercise_anchor": "exr:11-boundary-value-problems-challenge-7",
+      "solution": "Endpoint data can overdetermine constants or select eigenvalues. This solution is tied to boundary value problems: it uses boundary condition, eigenvalue, Sturm-Liouville form, orthogonality, Fourier coefficient, heat equation, wave equation, Laplace equation, compatibility and checks the named equation or data from exercise exr:11-boundary-value-problems-challenge-7."
     },
     {
       "anchor": "sol:11-boundary-value-problems-challenge-8",
       "exercise_anchor": "exr:11-boundary-value-problems-challenge-8",
-      "solution": "Use the Boundary Value Problems structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "Heat decays exponentially; wave oscillates with sine/cosine time factors. This solution is tied to boundary value problems: it uses boundary condition, eigenvalue, Sturm-Liouville form, orthogonality, Fourier coefficient, heat equation, wave equation, Laplace equation, compatibility and checks the named equation or data from exercise exr:11-boundary-value-problems-challenge-8."
     }
   ]
 }

@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='220' viewBox='0 0 760 220' role='img'>
+<rect x='1' y='1' width='758' height='218' fill='#ffffff' stroke='#222' stroke-width='2'/>
+<text x='24' y='34' font-family='Arial, sans-serif' font-size='20' font-weight='700' fill='#111'>12 routing dashboard</text>
+<rect x='24' y='48' width='712' height='34' fill='#d9edf7' stroke='#555'/>
+<text x='38' y='70' font-family='Arial, sans-serif' font-size='15' fill='#111'>structure first: separable, linear, exact, system, endpoint</text>
+<rect x='24' y='90' width='712' height='34' fill='#dff0d8' stroke='#555'/>
+<text x='38' y='112' font-family='Arial, sans-serif' font-size='15' fill='#111'>data type: IVP, BVP, forcing switch, singular point</text>
+<rect x='24' y='132' width='712' height='34' fill='#fcf8e3' stroke='#555'/>
+<text x='38' y='154' font-family='Arial, sans-serif' font-size='15' fill='#111'>solve then cross-check: symbolic, qualitative, numerical, physical</text>
+</svg>

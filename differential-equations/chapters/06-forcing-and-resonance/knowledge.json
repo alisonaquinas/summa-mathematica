@@ -12,6 +12,60 @@
     {
       "id": "def:differential-equations-forcing-and-resonance-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-mass-spring-damper",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-damping-regimes",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-transient",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-steady-state",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-resonance",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-beats",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-amplitude",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-phase-lag",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-forcing-and-resonance-rlc-circuit",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +78,50 @@
     {
       "id": "thm:differential-equations-forcing-and-resonance-verification-test",
       "deps": [
-        "def:differential-equations-forcing-and-resonance-core"
+        "def:differential-equations-forcing-and-resonance-core",
+        "def:differential-equations-forcing-and-resonance-verification"
       ]
     },
     {
       "id": "thm:differential-equations-forcing-and-resonance-routing-test",
       "deps": [
+        "def:differential-equations-forcing-and-resonance-core",
+        "def:differential-equations-forcing-and-resonance-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-forcing-and-resonance-method-selection",
+      "deps": [
         "def:differential-equations-forcing-and-resonance-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-forcing-and-resonance-error-check",
+      "deps": [
+        "def:differential-equations-forcing-and-resonance-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-forcing-and-resonance-core",
     "def:differential-equations-forcing-and-resonance-verification",
     "def:differential-equations-forcing-and-resonance-source-scope",
+    "def:differential-equations-forcing-and-resonance-mass-spring-damper",
+    "def:differential-equations-forcing-and-resonance-damping-regimes",
+    "def:differential-equations-forcing-and-resonance-transient",
+    "def:differential-equations-forcing-and-resonance-steady-state",
+    "def:differential-equations-forcing-and-resonance-resonance",
+    "def:differential-equations-forcing-and-resonance-beats",
+    "def:differential-equations-forcing-and-resonance-amplitude",
+    "def:differential-equations-forcing-and-resonance-phase-lag",
+    "def:differential-equations-forcing-and-resonance-rlc-circuit",
     "thm:differential-equations-forcing-and-resonance-working-test",
     "thm:differential-equations-forcing-and-resonance-verification-test",
-    "thm:differential-equations-forcing-and-resonance-routing-test"
+    "thm:differential-equations-forcing-and-resonance-routing-test",
+    "prop:differential-equations-forcing-and-resonance-method-selection",
+    "lemma:differential-equations-forcing-and-resonance-error-check"
   ]
 }

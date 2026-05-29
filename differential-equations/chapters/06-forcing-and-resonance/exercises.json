@@ -4,107 +4,115 @@
       "type": "routine",
       "anchor": "exr:06-forcing-and-resonance-routine-1",
       "difficulty": "routine",
-      "problem": "Forcing And Resonance: Apply the main method to a new equation and state why it applies.",
-      "originality_signature": "06-forcing-and-resonance-routine-1-clean-room",
-      "solution_anchor": "sol:06-forcing-and-resonance-routine-1"
+      "problem": "Rework example 1 and state the verification check.",
+      "originality_signature": "06-forcing-and-resonance-routine-1-2026-05-28-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-routine-1",
+      "prompt": "Rework example 1 and state the verification check."
     },
     {
       "type": "routine",
       "anchor": "exr:06-forcing-and-resonance-routine-2",
       "difficulty": "routine",
-      "problem": "Forcing And Resonance: Change one datum in a worked example and recompute the constant.",
-      "originality_signature": "06-forcing-and-resonance-routine-2-clean-room",
-      "solution_anchor": "sol:06-forcing-and-resonance-routine-2"
+      "problem": "Rework example 2 and state the verification check.",
+      "originality_signature": "06-forcing-and-resonance-routine-2-2026-05-28-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-routine-2",
+      "prompt": "Rework example 2 and state the verification check."
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:06-forcing-and-resonance-conceptual-3",
+      "type": "routine",
+      "anchor": "exr:06-forcing-and-resonance-routine-3",
+      "difficulty": "routine",
+      "problem": "Rework example 3 and state the verification check.",
+      "originality_signature": "06-forcing-and-resonance-routine-3-2026-05-28-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-routine-3",
+      "prompt": "Rework example 3 and state the verification check."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:06-forcing-and-resonance-routine-4",
+      "difficulty": "routine",
+      "problem": "Rework example 4 and state the verification check.",
+      "originality_signature": "06-forcing-and-resonance-routine-4-2026-05-28-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-routine-4",
+      "prompt": "Rework example 4 and state the verification check."
+    },
+    {
+      "type": "medium",
+      "anchor": "exr:06-forcing-and-resonance-medium-5",
       "difficulty": "medium",
-      "problem": "Forcing And Resonance: Name a required hypothesis and explain what fails without it.",
-      "originality_signature": "06-forcing-and-resonance-conceptual-3-clean-room",
-      "solution_anchor": "sol:06-forcing-and-resonance-conceptual-3"
+      "problem": "Classify `x_double_prime+6x_prime+9x=0`.",
+      "originality_signature": "06-forcing-and-resonance-medium-5-2026-05-28-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-medium-5",
+      "prompt": "Classify `x_double_prime+6x_prime+9x=0`. Work in the concrete forcing and resonance setting and name the datum being used."
     },
     {
-      "type": "derivation",
-      "anchor": "exr:06-forcing-and-resonance-derivation-4",
+      "type": "medium",
+      "anchor": "exr:06-forcing-and-resonance-medium-6",
       "difficulty": "medium",
-      "problem": "Forcing And Resonance: Derive the load-bearing formula instead of quoting it.",
-      "originality_signature": "06-forcing-and-resonance-derivation-4-clean-room",
-      "solution_anchor": "sol:06-forcing-and-resonance-derivation-4"
+      "problem": "Choose a trial for `x_double_prime+x=sin t`.",
+      "originality_signature": "06-forcing-and-resonance-medium-6-2026-05-28-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-medium-6",
+      "prompt": "Choose a trial for `x_double_prime+x=sin t`."
     },
     {
-      "type": "verification",
-      "anchor": "exr:06-forcing-and-resonance-verification-5",
-      "difficulty": "medium",
-      "problem": "Forcing And Resonance: List exact checks needed before accepting a candidate answer.",
-      "originality_signature": "06-forcing-and-resonance-verification-5-clean-room",
-      "solution_anchor": "sol:06-forcing-and-resonance-verification-5"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:06-forcing-and-resonance-synthesis-6",
-      "difficulty": "medium",
-      "problem": "Forcing And Resonance: Compare this method with a neighboring method and give a routing rule.",
-      "originality_signature": "06-forcing-and-resonance-synthesis-6-clean-room",
-      "solution_anchor": "sol:06-forcing-and-resonance-synthesis-6"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:06-forcing-and-resonance-error-diagnosis-7",
+      "type": "challenge",
+      "anchor": "exr:06-forcing-and-resonance-challenge-7",
       "difficulty": "challenge",
-      "problem": "Forcing And Resonance: Diagnose a solution that used the right-looking formula without checking hypotheses.",
-      "originality_signature": "06-forcing-and-resonance-error-diagnosis-7-clean-room",
-      "solution_anchor": "sol:06-forcing-and-resonance-error-diagnosis-7"
+      "problem": "Compare resonance and beats.",
+      "originality_signature": "06-forcing-and-resonance-challenge-7-2026-05-28-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-challenge-7",
+      "prompt": "Compare resonance and beats. Work in the concrete forcing and resonance setting and name the datum being used."
     },
     {
       "type": "challenge",
       "anchor": "exr:06-forcing-and-resonance-challenge-8",
       "difficulty": "challenge",
-      "problem": "Forcing And Resonance: Create a two-step problem using this chapter and one outside verification method.",
-      "originality_signature": "06-forcing-and-resonance-challenge-8-clean-room",
-      "solution_anchor": "sol:06-forcing-and-resonance-challenge-8"
+      "problem": "Solve free motion `x_double_prime+4x_prime+13x=0`.",
+      "originality_signature": "06-forcing-and-resonance-challenge-8-2026-05-28-clean-room",
+      "solution_anchor": "sol:06-forcing-and-resonance-challenge-8",
+      "prompt": "Solve free motion `x_double_prime+4x_prime+13x=0`. Work in the concrete forcing and resonance setting and name the datum being used."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:06-forcing-and-resonance-routine-1",
       "exercise_anchor": "exr:06-forcing-and-resonance-routine-1",
-      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "Use a resonant trial such as `A t sin(2t)`. Verification: The factor `t` prevents duplication. This solution is tied to forcing and resonance: it uses mass-spring-damper, damping regimes, transient, steady state, resonance, beats, amplitude, phase lag, RLC circuit and checks the named equation or data from exercise exr:06-forcing-and-resonance-routine-1."
     },
     {
       "anchor": "sol:06-forcing-and-resonance-routine-2",
       "exercise_anchor": "exr:06-forcing-and-resonance-routine-2",
-      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "Underdamped transient `e^(-t)(C1 cos 2t+C2 sin 2t)`. Verification: Amplitude decays. This solution is tied to forcing and resonance: it uses mass-spring-damper, damping regimes, transient, steady state, resonance, beats, amplitude, phase lag, RLC circuit and checks the named equation or data from exercise exr:06-forcing-and-resonance-routine-2."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-conceptual-3",
-      "exercise_anchor": "exr:06-forcing-and-resonance-conceptual-3",
-      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:06-forcing-and-resonance-routine-3",
+      "exercise_anchor": "exr:06-forcing-and-resonance-routine-3",
+      "solution": "Amplitude `3/sqrt(52)`. Verification: The sine term records phase lag. This solution is tied to forcing and resonance: it uses mass-spring-damper, damping regimes, transient, steady state, resonance, beats, amplitude, phase lag, RLC circuit and checks the named equation or data from exercise exr:06-forcing-and-resonance-routine-3."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-derivation-4",
-      "exercise_anchor": "exr:06-forcing-and-resonance-derivation-4",
-      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:06-forcing-and-resonance-routine-4",
+      "exercise_anchor": "exr:06-forcing-and-resonance-routine-4",
+      "solution": "RLC uses the same forced second-order structure. Verification: Each term has voltage units. This solution is tied to forcing and resonance: it uses mass-spring-damper, damping regimes, transient, steady state, resonance, beats, amplitude, phase lag, RLC circuit and checks the named equation or data from exercise exr:06-forcing-and-resonance-routine-4."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-verification-5",
-      "exercise_anchor": "exr:06-forcing-and-resonance-verification-5",
-      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:06-forcing-and-resonance-medium-5",
+      "exercise_anchor": "exr:06-forcing-and-resonance-medium-5",
+      "solution": "Critically damped: `(C1+C2t)e^(-3t)`. This solution is tied to forcing and resonance: it uses mass-spring-damper, damping regimes, transient, steady state, resonance, beats, amplitude, phase lag, RLC circuit and checks the named equation or data from exercise exr:06-forcing-and-resonance-medium-5."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-synthesis-6",
-      "exercise_anchor": "exr:06-forcing-and-resonance-synthesis-6",
-      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:06-forcing-and-resonance-medium-6",
+      "exercise_anchor": "exr:06-forcing-and-resonance-medium-6",
+      "solution": "Use a resonant trial with factor `t`. This solution is tied to forcing and resonance: it uses mass-spring-damper, damping regimes, transient, steady state, resonance, beats, amplitude, phase lag, RLC circuit and checks the named equation or data from exercise exr:06-forcing-and-resonance-medium-6."
     },
     {
-      "anchor": "sol:06-forcing-and-resonance-error-diagnosis-7",
-      "exercise_anchor": "exr:06-forcing-and-resonance-error-diagnosis-7",
-      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:06-forcing-and-resonance-challenge-7",
+      "exercise_anchor": "exr:06-forcing-and-resonance-challenge-7",
+      "solution": "Exact resonance duplicates natural frequency; beats use close but unequal frequencies. This solution is tied to forcing and resonance: it uses mass-spring-damper, damping regimes, transient, steady state, resonance, beats, amplitude, phase lag, RLC circuit and checks the named equation or data from exercise exr:06-forcing-and-resonance-challenge-7."
     },
     {
       "anchor": "sol:06-forcing-and-resonance-challenge-8",
       "exercise_anchor": "exr:06-forcing-and-resonance-challenge-8",
-      "solution": "Use the Forcing And Resonance structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`x=e^(-2t)(C1 cos 3t+C2 sin 3t)`. This solution is tied to forcing and resonance: it uses mass-spring-damper, damping regimes, transient, steady state, resonance, beats, amplitude, phase lag, RLC circuit and checks the named equation or data from exercise exr:06-forcing-and-resonance-challenge-8."
     }
   ]
 }

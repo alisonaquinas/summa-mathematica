@@ -1,50 +1,52 @@
 [
   {
     "id": "ex:01-modeling-with-odes-1",
-    "problem": "growth from two measurements: `P_prime=kP`, `P(0)=120`, `P(4)=270`, so `k=(1/4)ln(270/120)`.",
+    "problem": "A culture satisfies `P_prime=kP`, with `P(0)=120` and `P(4)=270`. Find the fitted model.",
     "setup": "Modeling With Odes worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "`P(t)=120e^(kt)`",
+      "`270=120e^(4k)`, so `k=(1/4)ln(9/4)`",
+      "write `P(t)=120e^((ln(9/4))t/4)`"
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`P(t)=120e^((ln(9/4))t/4)`.",
+    "check": "At `t=4`, the factor is `9/4`, giving `270`; units of `k` are inverse time."
   },
   {
     "id": "ex:01-modeling-with-odes-2",
-    "problem": "cooling with offset: `T=25+60e^(-kt)` reaches 55 at t=10, so `k=(ln 2)/10`.",
+    "problem": "A cup in a `25` degree room cools from `85` to `55` in `10` minutes.",
     "setup": "Modeling With Odes worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "use offset form `T=25+Ce^(-kt)`",
+      "initial data give `C=60`",
+      "`55=25+60e^(-10k)`, so `k=(ln 2)/10`",
+      "Record the modeling with odes datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`T(t)=25+60e^(-(ln 2)t/10)`.",
+    "check": "The model decreases toward `25`, not toward `0`, and gives `55` at `t=10`."
   },
   {
     "id": "ex:01-modeling-with-odes-3",
-    "problem": "mixing: a 200 L tank with input 2 g/min and outflow `S/40` has `S_prime=2-S/40` and tends to 80 g.",
+    "problem": "A 200 L tank receives salt at `2` g/min and drains at `5` L/min. Build the salt equation.",
     "setup": "Modeling With Odes worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "let `S(t)` be grams of salt",
+      "outflow concentration is `S/200`, so salt outflow is `5S/200=S/40`",
+      "balance inflow minus outflow"
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`S_prime=2-S/40`, with equilibrium `S=80` g.",
+    "check": "Below `80` the derivative is positive; above `80` it is negative."
   },
   {
     "id": "ex:01-modeling-with-odes-4",
-    "problem": "falling with linear drag gives `v_prime=g-(c/m)v` and terminal velocity `mg/c`.",
+    "problem": "A falling body with linear drag has downward velocity `v`, mass `m`, drag `c`, gravity `g`.",
     "setup": "Modeling With Odes worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "choose downward positive",
+      "Newton law gives `m v_prime=mg-cv`",
+      "terminal velocity solves `0=mg-cv`",
+      "Record the modeling with odes datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`v_prime=g-(c/m)v`; terminal velocity is `mg/c`.",
+    "check": "For `v<mg/c`, acceleration is positive; for `v>mg/c`, drag dominates."
   }
 ]

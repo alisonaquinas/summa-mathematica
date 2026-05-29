@@ -12,6 +12,60 @@
     {
       "id": "def:differential-equations-laplace-transform-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-laplace-transform",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-exponential-order",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-transform-table",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-inverse-transform",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-shifting",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-unit-step",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-impulse",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-convolution",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-laplace-transform-ivp-algebra",
+      "deps": [
+        "def:differential-equations-laplace-transform-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +78,50 @@
     {
       "id": "thm:differential-equations-laplace-transform-verification-test",
       "deps": [
-        "def:differential-equations-laplace-transform-core"
+        "def:differential-equations-laplace-transform-core",
+        "def:differential-equations-laplace-transform-verification"
       ]
     },
     {
       "id": "thm:differential-equations-laplace-transform-routing-test",
       "deps": [
+        "def:differential-equations-laplace-transform-core",
+        "def:differential-equations-laplace-transform-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-laplace-transform-method-selection",
+      "deps": [
         "def:differential-equations-laplace-transform-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-laplace-transform-error-check",
+      "deps": [
+        "def:differential-equations-laplace-transform-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-laplace-transform-core",
     "def:differential-equations-laplace-transform-verification",
     "def:differential-equations-laplace-transform-source-scope",
+    "def:differential-equations-laplace-transform-laplace-transform",
+    "def:differential-equations-laplace-transform-exponential-order",
+    "def:differential-equations-laplace-transform-transform-table",
+    "def:differential-equations-laplace-transform-inverse-transform",
+    "def:differential-equations-laplace-transform-shifting",
+    "def:differential-equations-laplace-transform-unit-step",
+    "def:differential-equations-laplace-transform-impulse",
+    "def:differential-equations-laplace-transform-convolution",
+    "def:differential-equations-laplace-transform-ivp-algebra",
     "thm:differential-equations-laplace-transform-working-test",
     "thm:differential-equations-laplace-transform-verification-test",
-    "thm:differential-equations-laplace-transform-routing-test"
+    "thm:differential-equations-laplace-transform-routing-test",
+    "prop:differential-equations-laplace-transform-method-selection",
+    "lemma:differential-equations-laplace-transform-error-check"
   ]
 }

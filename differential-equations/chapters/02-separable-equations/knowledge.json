@@ -12,6 +12,54 @@
     {
       "id": "def:differential-equations-separable-equations-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-separable-equations-separation",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-separable-equations-autonomous-equations",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-separable-equations-equilibria",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-separable-equations-implicit-branches",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-separable-equations-partial-fractions",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-separable-equations-maximal-intervals",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-separable-equations-transformed-separable-cases",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-separable-equations-lost-solutions",
+      "deps": [
+        "def:differential-equations-separable-equations-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +72,49 @@
     {
       "id": "thm:differential-equations-separable-equations-verification-test",
       "deps": [
-        "def:differential-equations-separable-equations-core"
+        "def:differential-equations-separable-equations-core",
+        "def:differential-equations-separable-equations-verification"
       ]
     },
     {
       "id": "thm:differential-equations-separable-equations-routing-test",
       "deps": [
+        "def:differential-equations-separable-equations-core",
+        "def:differential-equations-separable-equations-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-separable-equations-method-selection",
+      "deps": [
         "def:differential-equations-separable-equations-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-separable-equations-error-check",
+      "deps": [
+        "def:differential-equations-separable-equations-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-separable-equations-core",
     "def:differential-equations-separable-equations-verification",
     "def:differential-equations-separable-equations-source-scope",
+    "def:differential-equations-separable-equations-separation",
+    "def:differential-equations-separable-equations-autonomous-equations",
+    "def:differential-equations-separable-equations-equilibria",
+    "def:differential-equations-separable-equations-implicit-branches",
+    "def:differential-equations-separable-equations-partial-fractions",
+    "def:differential-equations-separable-equations-maximal-intervals",
+    "def:differential-equations-separable-equations-transformed-separable-cases",
+    "def:differential-equations-separable-equations-lost-solutions",
     "thm:differential-equations-separable-equations-working-test",
     "thm:differential-equations-separable-equations-verification-test",
-    "thm:differential-equations-separable-equations-routing-test"
+    "thm:differential-equations-separable-equations-routing-test",
+    "prop:differential-equations-separable-equations-method-selection",
+    "lemma:differential-equations-separable-equations-error-check"
   ]
 }

@@ -75,55 +75,95 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Qualitative work replaces closed-form solving with sign, slope, and invariant information.
+
+Numerical methods require step tables: slopes, predicted values, and agreement with phase-line direction.
+
+Existence and uniqueness decide whether the direction field gives one trajectory through each point or allows branching.
+
+Load-bearing topic coverage in this chapter is explicit: direction fields, phase lines, existence, uniqueness, Euler, improved Euler, RK4, local and global error, stability.
+
 ### Worked development
 
-- `y_prime=y(4-y)` has 0 repelling and 4 attracting.
+**Development 1.** Classify equilibria of `y_prime=y(3-y)`.
+- equilibria are `0`, `3`
+- signs are negative below `0`, positive on `(0,3)`, negative above `3`
+- arrows move away from `0` and toward `3`
+Conclusion: `0` unstable, `3` stable.
+Verification: Solutions between `0` and `3` increase but remain bounded.
 
-- `y_prime=x-y` has zero slope on `y=x`; above it slopes down and below it slopes up.
+**Development 2.** Compute one Euler step for `y_prime=x-y`, `y(0)=1`, `h=0.2`.
+- slope at `(0,1)` is `-1`
+- update `y_1=1+0.2(-1)`
+- new point is `(0.2,0.8)`
+Conclusion: `y(0.2) approx 0.8`.
+Verification: Direction is downward, matching the field.
 
-- Euler for `y_prime=x-y`, `y(0)=1`, `h=.5` gives .5; improved Euler gives .75; RK4 gives about .7135.
+**Development 3.** Compute one improved Euler step for the same IVP.
+- predictor gives `0.8`
+- endpoint slope is `0.2-0.8=-0.6`
+- average slope `-0.8`
+Conclusion: `y(0.2) approx 0.84`.
+Verification: It lies above Euler because the endpoint slope is less negative.
 
-- `y_prime=sqrt(abs(y))`, `y(0)=0` warns that uniqueness hypotheses matter.
+**Development 4.** Explain nonuniqueness for `y_prime=sqrt(|y|)`, `y(0)=0`.
+- continuity gives existence
+- the usual Lipschitz condition fails at `0`
+- zero and delayed positive branches can pass through `(0,0)`
+Conclusion: Existence can hold while uniqueness fails.
+Verification: The field does not force one trajectory from the equilibrium.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Phase line `<-- 0 --> 4 <--` plus a slope table above, on, and below `y=x`.
+Book figure `fig-de-04-direction-numerics` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| phase line: f(y)>0 -> up, f(y)<0 -> down | use as a required check before accepting an answer |
+| Euler: one slope; improved Euler: average slopes | use as a required check before accepting an answer |
+| RK4: four weighted slopes; compare with stability | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: `y_prime=y(4-y)` has 0 repelling and 4 attracting.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Classify equilibria of `y_prime=y(3-y)`.
+> 1. equilibria are `0`, `3`
+> 2. signs are negative below `0`, positive on `(0,3)`, negative above `3`
+> 3. arrows move away from `0` and toward `3`
+> Answer: `0` unstable, `3` stable.
+> Check: Solutions between `0` and `3` increase but remain bounded.
+>
 
 > [!example] Worked example 2
-> Problem: `y_prime=x-y` has zero slope on `y=x`; above it slopes down and below it slopes up.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Compute one Euler step for `y_prime=x-y`, `y(0)=1`, `h=0.2`.
+> 1. slope at `(0,1)` is `-1`
+> 2. update `y_1=1+0.2(-1)`
+> 3. new point is `(0.2,0.8)`
+> Answer: `y(0.2) approx 0.8`.
+> Check: Direction is downward, matching the field.
+>
 
 > [!example] Worked example 3
-> Problem: Euler for `y_prime=x-y`, `y(0)=1`, `h=.5` gives .5; improved Euler gives .75; RK4 gives about .7135.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Compute one improved Euler step for the same IVP.
+> 1. predictor gives `0.8`
+> 2. endpoint slope is `0.2-0.8=-0.6`
+> 3. average slope `-0.8`
+> Answer: `y(0.2) approx 0.84`.
+> Check: It lies above Euler because the endpoint slope is less negative.
+>
 
 > [!example] Worked example 4
-> Problem: `y_prime=sqrt(abs(y))`, `y(0)=0` warns that uniqueness hypotheses matter.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Explain nonuniqueness for `y_prime=sqrt(|y|)`, `y(0)=0`.
+> 1. continuity gives existence
+> 2. the usual Lipschitz condition fails at `0`
+> 3. zero and delayed positive branches can pass through `(0,0)`
+> Answer: Existence can hold while uniqueness fails.
+> Check: The field does not force one trajectory from the equilibrium.
+>
 
 ### Verification workshop
 

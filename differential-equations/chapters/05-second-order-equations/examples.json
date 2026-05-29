@@ -1,50 +1,54 @@
 [
   {
     "id": "ex:05-second-order-equations-1",
-    "problem": "`y_double_prime-3y_prime+2y=0` gives `C1e^x+C2e^(2x)`.",
-    "setup": "Second Order Equations worked example 1",
+    "problem": "Solve `y_double_prime-3y_prime+2y=0`.",
+    "setup": "Second-Order Equations worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "characteristic equation `r^2-3r+2=0`",
+      "roots `1`, `2`",
+      "use two exponential modes",
+      "Record the second order equations datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y=C1e^x+C2e^(2x)`.",
+    "check": "Wronskian `e^(3x)` is nonzero."
   },
   {
     "id": "ex:05-second-order-equations-2",
-    "problem": "resonance in `y_double_prime+4y=8cos(2x)` requires a multiplied trial `Ax sin(2x)`.",
-    "setup": "Second Order Equations worked example 2",
+    "problem": "Find a particular solution of `y_double_prime+y=x`.",
+    "setup": "Second-Order Equations worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "try `Ax+B`",
+      "second derivative is zero",
+      "match `Ax+B=x`",
+      "Record the second order equations datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y_p=x`.",
+    "check": "Substitution gives `0+x=x`."
   },
   {
     "id": "ex:05-second-order-equations-3",
-    "problem": "a known solution `y1` lowers order by writing `y=v y1`.",
-    "setup": "Second Order Equations worked example 3",
+    "problem": "Given solution `y1=x` of `x^2y_double_prime-2xy_prime+2y=0`, find another on `x>0`.",
+    "setup": "Second-Order Equations worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "set `y=vx`",
+      "substitution leaves `x^3v_double_prime=0`",
+      "integrate twice",
+      "Record the second order equations datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`x^2` is a second solution.",
+    "check": "Wronskian of `x` and `x^2` is `x^2`, nonzero on `x>0`."
   },
   {
     "id": "ex:05-second-order-equations-4",
-    "problem": "variation for `y_double_prime+y=tan x` uses `cos x`, `sin x`, and W=1 on intervals avoiding `pi/2`.",
-    "setup": "Second Order Equations worked example 4",
+    "problem": "Use variation of parameters for `y_double_prime+y=sec x`.",
+    "setup": "Second-Order Equations worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "homogeneous set `cos x`, `sin x`, Wronskian `1`",
+      "`u1_prime=-tan x`, `u2_prime=1`",
+      "integrate",
+      "Record the second order equations datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y_p=cos x ln|cos x|+x sin x`.",
+    "check": "The construction recovers `sec x` on intervals avoiding `cos x=0`."
   }
 ]

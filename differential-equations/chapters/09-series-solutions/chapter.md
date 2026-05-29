@@ -76,55 +76,96 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Series solutions are coefficient algorithms; index alignment is the main computation.
+
+Ordinary points and regular singular points use different assumptions, and radius is controlled by coefficient singularities.
+
+Frobenius work starts with the indicial equation; recurrence comes after roots are known.
+
+Load-bearing topic coverage in this chapter is explicit: ordinary point, radius of convergence, recurrence, index shift, regular singular point, indicial equation, Frobenius series, logarithmic caveat.
+
 ### Worked development
 
-- `y_double_prime+y=0` gives recurrence `(n+2)(n+1)a_{n+2}+a_n=0`.
+**Development 1.** Find the recurrence for `y_double_prime+y=0`.
+- `y_double_prime=sum (n+2)(n+1)a_{n+2}x^n`
+- add `sum a_n x^n`
+- set coefficients to zero
+Conclusion: `a_{n+2}=-a_n/((n+2)(n+1))`.
+Verification: Even and odd free coefficients give cosine and sine series.
 
-- `y_prime=xy` gives `a1=0` and `(n+1)a_{n+1}=a_{n-1}`.
+**Development 2.** Classify `x y_double_prime+y_prime+x y=0` at `x=0`.
+- standard form has `p=1/x`, `q=1`
+- `x p=1` analytic
+- `x^2 q=x^2` analytic
+Conclusion: Regular singular point.
+Verification: It is not ordinary because `p` is singular.
 
-- regular singular equations produce an indicial equation from the lowest power.
+**Development 3.** Find indicial equation for `x^2y_double_prime+x y_prime-y=0`.
+- try `y=x^r`
+- collect `[r(r-1)+r-1]x^r`
+- simplify
+Conclusion: `r^2-1=0`, roots `1`, `-1`.
+Verification: Integer root difference signals possible log caution in harder cases.
 
-- repeated indicial roots may require logarithmic second solutions.
+**Development 4.** Compute first terms for `y_double_prime+y=0`, `y(0)=1`, `y_prime(0)=0`.
+- `a0=1`, `a1=0`
+- recurrence gives `a2=-1/2`, `a3=0`, `a4=1/24`
+- write terms
+Conclusion: `1-x^2/2+x^4/24+...`.
+Verification: This matches cosine through the computed order.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Coefficient table with columns n, equation, coefficient value, and dependency prevents index loss.
+Book figure `fig-de-09-series-recurrence` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| ordinary point: y=sum a_n x^n | use as a required check before accepting an answer |
+| align powers by index shift | use as a required check before accepting an answer |
+| regular singular: y=sum a_n x^(n+r); indicial first | use as a required check before accepting an answer |
+| root collision may force log term | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: `y_double_prime+y=0` gives recurrence `(n+2)(n+1)a_{n+2}+a_n=0`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Find the recurrence for `y_double_prime+y=0`.
+> 1. `y_double_prime=sum (n+2)(n+1)a_{n+2}x^n`
+> 2. add `sum a_n x^n`
+> 3. set coefficients to zero
+> Answer: `a_{n+2}=-a_n/((n+2)(n+1))`.
+> Check: Even and odd free coefficients give cosine and sine series.
+>
 
 > [!example] Worked example 2
-> Problem: `y_prime=xy` gives `a1=0` and `(n+1)a_{n+1}=a_{n-1}`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Classify `x y_double_prime+y_prime+x y=0` at `x=0`.
+> 1. standard form has `p=1/x`, `q=1`
+> 2. `x p=1` analytic
+> 3. `x^2 q=x^2` analytic
+> Answer: Regular singular point.
+> Check: It is not ordinary because `p` is singular.
+>
 
 > [!example] Worked example 3
-> Problem: regular singular equations produce an indicial equation from the lowest power.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Find indicial equation for `x^2y_double_prime+x y_prime-y=0`.
+> 1. try `y=x^r`
+> 2. collect `[r(r-1)+r-1]x^r`
+> 3. simplify
+> Answer: `r^2-1=0`, roots `1`, `-1`.
+> Check: Integer root difference signals possible log caution in harder cases.
+>
 
 > [!example] Worked example 4
-> Problem: repeated indicial roots may require logarithmic second solutions.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Compute first terms for `y_double_prime+y=0`, `y(0)=1`, `y_prime(0)=0`.
+> 1. `a0=1`, `a1=0`
+> 2. recurrence gives `a2=-1/2`, `a3=0`, `a4=1/24`
+> 3. write terms
+> Answer: `1-x^2/2+x^4/24+...`.
+> Check: This matches cosine through the computed order.
+>
 
 ### Verification workshop
 

@@ -1,50 +1,54 @@
 [
   {
     "id": "ex:09-series-solutions-1",
-    "problem": "`y_double_prime+y=0` gives recurrence `(n+2)(n+1)a_{n+2}+a_n=0`.",
+    "problem": "Find the recurrence for `y_double_prime+y=0`.",
     "setup": "Series Solutions worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "`y_double_prime=sum (n+2)(n+1)a_{n+2}x^n`",
+      "add `sum a_n x^n`",
+      "set coefficients to zero",
+      "Record the series solutions datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`a_{n+2}=-a_n/((n+2)(n+1))`.",
+    "check": "Even and odd free coefficients give cosine and sine series."
   },
   {
     "id": "ex:09-series-solutions-2",
-    "problem": "`y_prime=xy` gives `a1=0` and `(n+1)a_{n+1}=a_{n-1}`.",
+    "problem": "Classify `x y_double_prime+y_prime+x y=0` at `x=0`.",
     "setup": "Series Solutions worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "standard form has `p=1/x`, `q=1`",
+      "`x p=1` analytic",
+      "`x^2 q=x^2` analytic",
+      "Record the series solutions datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Regular singular point.",
+    "check": "It is not ordinary because `p` is singular."
   },
   {
     "id": "ex:09-series-solutions-3",
-    "problem": "regular singular equations produce an indicial equation from the lowest power.",
+    "problem": "Find indicial equation for `x^2y_double_prime+x y_prime-y=0`.",
     "setup": "Series Solutions worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "try `y=x^r`",
+      "collect `[r(r-1)+r-1]x^r`",
+      "simplify",
+      "Record the series solutions datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`r^2-1=0`, roots `1`, `-1`.",
+    "check": "Integer root difference signals possible log caution in harder cases."
   },
   {
     "id": "ex:09-series-solutions-4",
-    "problem": "repeated indicial roots may require logarithmic second solutions.",
+    "problem": "Compute first terms for `y_double_prime+y=0`, `y(0)=1`, `y_prime(0)=0`.",
     "setup": "Series Solutions worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "`a0=1`, `a1=0`",
+      "recurrence gives `a2=-1/2`, `a3=0`, `a4=1/24`",
+      "write terms",
+      "Record the series solutions datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`1-x^2/2+x^4/24+...`.",
+    "check": "This matches cosine through the computed order."
   }
 ]

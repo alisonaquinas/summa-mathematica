@@ -12,6 +12,54 @@
     {
       "id": "def:differential-equations-series-solutions-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-series-solutions-ordinary-point",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-series-solutions-radius-of-convergence",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-series-solutions-recurrence",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-series-solutions-index-shift",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-series-solutions-regular-singular-point",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-series-solutions-indicial-equation",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-series-solutions-frobenius-series",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-series-solutions-logarithmic-caveat",
+      "deps": [
+        "def:differential-equations-series-solutions-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +72,49 @@
     {
       "id": "thm:differential-equations-series-solutions-verification-test",
       "deps": [
-        "def:differential-equations-series-solutions-core"
+        "def:differential-equations-series-solutions-core",
+        "def:differential-equations-series-solutions-verification"
       ]
     },
     {
       "id": "thm:differential-equations-series-solutions-routing-test",
       "deps": [
+        "def:differential-equations-series-solutions-core",
+        "def:differential-equations-series-solutions-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-series-solutions-method-selection",
+      "deps": [
         "def:differential-equations-series-solutions-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-series-solutions-error-check",
+      "deps": [
+        "def:differential-equations-series-solutions-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-series-solutions-core",
     "def:differential-equations-series-solutions-verification",
     "def:differential-equations-series-solutions-source-scope",
+    "def:differential-equations-series-solutions-ordinary-point",
+    "def:differential-equations-series-solutions-radius-of-convergence",
+    "def:differential-equations-series-solutions-recurrence",
+    "def:differential-equations-series-solutions-index-shift",
+    "def:differential-equations-series-solutions-regular-singular-point",
+    "def:differential-equations-series-solutions-indicial-equation",
+    "def:differential-equations-series-solutions-frobenius-series",
+    "def:differential-equations-series-solutions-logarithmic-caveat",
     "thm:differential-equations-series-solutions-working-test",
     "thm:differential-equations-series-solutions-verification-test",
-    "thm:differential-equations-series-solutions-routing-test"
+    "thm:differential-equations-series-solutions-routing-test",
+    "prop:differential-equations-series-solutions-method-selection",
+    "lemma:differential-equations-series-solutions-error-check"
   ]
 }

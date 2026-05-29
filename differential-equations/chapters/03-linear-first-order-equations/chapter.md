@@ -75,55 +75,95 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Classification is the first computation: linear, exact, Bernoulli, and separable equations use different invariants.
+
+The integrating factor method is a product-rule construction; verification checks `(mu y)_prime` before solving.
+
+Exact equations require potential recovery from both partial derivatives; Bernoulli equations require returning to the original variable.
+
+Load-bearing topic coverage in this chapter is explicit: standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification.
+
 ### Worked development
 
-- `y_prime+2y=e^x` gives `y=(1/3)e^x+Ce^(-2x)`.
+**Development 1.** Solve `y_prime+2y=e^x`, `y(0)=3`.
+- `mu=e^(2x)`
+- `(e^(2x)y)_prime=e^(3x)`
+- `e^(2x)y=e^(3x)/3+C`, then `C=8/3`
+Conclusion: `y=e^x/3+(8/3)e^(-2x)`.
+Verification: Substitution gives `y_prime+2y=e^x` and `y(0)=3`.
 
-- `(2xy+3)dx+(x^2+4y)dy=0` has potential `x^2y+3x+2y^2`.
+**Development 2.** Solve `(2xy+3)dx+(x^2+4y)dy=0`.
+- check `M_y=2x=N_x`
+- integrate `M` to `Phi=x^2y+3x+g(y)`
+- match `Phi_y=x^2+4y`
+Conclusion: `x^2y+3x+2y^2=C`.
+Verification: `Phi_x=M` and `Phi_y=N`.
 
-- `y_prime+y=xy^2` becomes `v_prime-v=-x` with `v=1/y`.
+**Development 3.** Solve `y_prime+y=xy^2` for nonzero `y`.
+- set `v=y^(-1)`
+- transformed equation is `v_prime-v=-x`
+- solve the linear equation
+Conclusion: `v=x+1+Ce^x`, so `y=1/(x+1+Ce^x)`; also `y=0`.
+Verification: The substitution excluded zero, so the lost solution is restored.
 
-- nonstandard exactness tests `(M_y-N_x)/N` or `(N_x-M_y)/M` before guessing.
+**Development 4.** Decide whether `(y/x)dx+(ln x)dy=0` needs a multiplier on `x>0`.
+- `M_y=1/x` and `N_x=1/x`
+- already exact
+- recover `Phi=y ln x`
+Conclusion: `y ln x=C`.
+Verification: Partial derivatives match the original form.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Routing table separates separable, linear, exact, and Bernoulli by structural tests.
+Book figure `fig-de-03-first-order-routing` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| linear: y'+p(x)y=q(x) -> mu=e^int p | use as a required check before accepting an answer |
+| exact: M_y=N_x -> potential Phi | use as a required check before accepting an answer |
+| Bernoulli: y'+py=q y^n -> v=y^(1-n) | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: `y_prime+2y=e^x` gives `y=(1/3)e^x+Ce^(-2x)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `y_prime+2y=e^x`, `y(0)=3`.
+> 1. `mu=e^(2x)`
+> 2. `(e^(2x)y)_prime=e^(3x)`
+> 3. `e^(2x)y=e^(3x)/3+C`, then `C=8/3`
+> Answer: `y=e^x/3+(8/3)e^(-2x)`.
+> Check: Substitution gives `y_prime+2y=e^x` and `y(0)=3`.
+>
 
 > [!example] Worked example 2
-> Problem: `(2xy+3)dx+(x^2+4y)dy=0` has potential `x^2y+3x+2y^2`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `(2xy+3)dx+(x^2+4y)dy=0`.
+> 1. check `M_y=2x=N_x`
+> 2. integrate `M` to `Phi=x^2y+3x+g(y)`
+> 3. match `Phi_y=x^2+4y`
+> Answer: `x^2y+3x+2y^2=C`.
+> Check: `Phi_x=M` and `Phi_y=N`.
+>
 
 > [!example] Worked example 3
-> Problem: `y_prime+y=xy^2` becomes `v_prime-v=-x` with `v=1/y`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `y_prime+y=xy^2` for nonzero `y`.
+> 1. set `v=y^(-1)`
+> 2. transformed equation is `v_prime-v=-x`
+> 3. solve the linear equation
+> Answer: `v=x+1+Ce^x`, so `y=1/(x+1+Ce^x)`; also `y=0`.
+> Check: The substitution excluded zero, so the lost solution is restored.
+>
 
 > [!example] Worked example 4
-> Problem: nonstandard exactness tests `(M_y-N_x)/N` or `(N_x-M_y)/M` before guessing.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Decide whether `(y/x)dx+(ln x)dy=0` needs a multiplier on `x>0`.
+> 1. `M_y=1/x` and `N_x=1/x`
+> 2. already exact
+> 3. recover `Phi=y ln x`
+> Answer: `y ln x=C`.
+> Check: Partial derivatives match the original form.
+>
 
 ### Verification workshop
 

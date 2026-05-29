@@ -75,55 +75,95 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Phase-plane analysis starts with nullclines because they show where horizontal or vertical motion stops.
+
+Linearization is local: hyperbolic equilibria inherit the Jacobian portrait nearby.
+
+Basins and global behavior come from region arrows, invariant curves, and barriers, not one Jacobian alone.
+
+Load-bearing topic coverage in this chapter is explicit: autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat.
+
 ### Worked development
 
-- `x_prime=x(2-x-y)`, `y_prime=y(1-x)` has nullclines and equilibria `(0,0)`, `(2,0)`, `(1,1)`.
+**Development 1.** For `x_prime=x(1-y)`, `y_prime=y(x-2)`, find equilibria.
+- `x_prime=0` when `x=0` or `y=1`
+- `y_prime=0` when `y=0` or `x=2`
+- intersect nullclines
+Conclusion: `(0,0)` and `(2,1)`.
+Verification: Both components vanish at both points.
 
-- on nullclines vectors are horizontal or vertical.
+**Development 2.** Linearize at `(2,1)`.
+- Jacobian `[[1-y,-x],[y,x-2]]`
+- at `(2,1)` gives `[[0,-2],[1,0]]`
+- eigenvalues solve `lambda^2+2=0`
+Conclusion: `lambda=± i sqrt(2)`.
+Verification: Purely imaginary eigenvalues require nonlinear caution.
 
-- damping changes centers to inward spirals.
+**Development 3.** Classify trace `-4`, determinant `3`, positive discriminant.
+- positive determinant
+- negative trace
+- positive discriminant
+Conclusion: Stable node.
+Verification: Both real eigenvalues are negative.
 
-- purely imaginary linearization can be inconclusive because nonlinear radial terms may decide stability.
+**Development 4.** Sign arrows for `x>2`, `0<y<1` in the predator-prey example.
+- `x_prime=x(1-y)>0`
+- `y_prime=y(x-2)>0`
+- arrows go northeast
+Conclusion: Motion is northeast in that region.
+Verification: Signs change when crossing nullclines.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Draw nullclines first, then sign arrows in each region, then eigenvectors near equilibria.
+Book figure `fig-de-08-nullcline-chart` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| x'=0 and y'=0 divide plane into regions | use as a required check before accepting an answer |
+| Jacobian classifies only hyperbolic local behavior | use as a required check before accepting an answer |
+| basins require arrows beyond local eigenvalues | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: `x_prime=x(2-x-y)`, `y_prime=y(1-x)` has nullclines and equilibria `(0,0)`, `(2,0)`, `(1,1)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: For `x_prime=x(1-y)`, `y_prime=y(x-2)`, find equilibria.
+> 1. `x_prime=0` when `x=0` or `y=1`
+> 2. `y_prime=0` when `y=0` or `x=2`
+> 3. intersect nullclines
+> Answer: `(0,0)` and `(2,1)`.
+> Check: Both components vanish at both points.
+>
 
 > [!example] Worked example 2
-> Problem: on nullclines vectors are horizontal or vertical.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Linearize at `(2,1)`.
+> 1. Jacobian `[[1-y,-x],[y,x-2]]`
+> 2. at `(2,1)` gives `[[0,-2],[1,0]]`
+> 3. eigenvalues solve `lambda^2+2=0`
+> Answer: `lambda=± i sqrt(2)`.
+> Check: Purely imaginary eigenvalues require nonlinear caution.
+>
 
 > [!example] Worked example 3
-> Problem: damping changes centers to inward spirals.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Classify trace `-4`, determinant `3`, positive discriminant.
+> 1. positive determinant
+> 2. negative trace
+> 3. positive discriminant
+> Answer: Stable node.
+> Check: Both real eigenvalues are negative.
+>
 
 > [!example] Worked example 4
-> Problem: purely imaginary linearization can be inconclusive because nonlinear radial terms may decide stability.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Sign arrows for `x>2`, `0<y<1` in the predator-prey example.
+> 1. `x_prime=x(1-y)>0`
+> 2. `y_prime=y(x-2)>0`
+> 3. arrows go northeast
+> Answer: Motion is northeast in that region.
+> Check: Signs change when crossing nullclines.
+>
 
 ### Verification workshop
 

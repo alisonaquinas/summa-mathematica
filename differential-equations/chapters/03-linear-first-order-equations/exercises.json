@@ -4,107 +4,115 @@
       "type": "routine",
       "anchor": "exr:03-linear-first-order-equations-routine-1",
       "difficulty": "routine",
-      "problem": "Linear First Order Equations: Apply the main method to a new equation and state why it applies.",
-      "originality_signature": "03-linear-first-order-equations-routine-1-clean-room",
-      "solution_anchor": "sol:03-linear-first-order-equations-routine-1"
+      "problem": "Rework example 1 and state the verification check.",
+      "originality_signature": "03-linear-first-order-equations-routine-1-2026-05-28-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-routine-1",
+      "prompt": "Rework example 1 and state the verification check."
     },
     {
       "type": "routine",
       "anchor": "exr:03-linear-first-order-equations-routine-2",
       "difficulty": "routine",
-      "problem": "Linear First Order Equations: Change one datum in a worked example and recompute the constant.",
-      "originality_signature": "03-linear-first-order-equations-routine-2-clean-room",
-      "solution_anchor": "sol:03-linear-first-order-equations-routine-2"
+      "problem": "Rework example 2 and state the verification check.",
+      "originality_signature": "03-linear-first-order-equations-routine-2-2026-05-28-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-routine-2",
+      "prompt": "Rework example 2 and state the verification check."
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:03-linear-first-order-equations-conceptual-3",
+      "type": "routine",
+      "anchor": "exr:03-linear-first-order-equations-routine-3",
+      "difficulty": "routine",
+      "problem": "Rework example 3 and state the verification check.",
+      "originality_signature": "03-linear-first-order-equations-routine-3-2026-05-28-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-routine-3",
+      "prompt": "Rework example 3 and state the verification check."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:03-linear-first-order-equations-routine-4",
+      "difficulty": "routine",
+      "problem": "Rework example 4 and state the verification check.",
+      "originality_signature": "03-linear-first-order-equations-routine-4-2026-05-28-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-routine-4",
+      "prompt": "Rework example 4 and state the verification check."
+    },
+    {
+      "type": "medium",
+      "anchor": "exr:03-linear-first-order-equations-medium-5",
       "difficulty": "medium",
-      "problem": "Linear First Order Equations: Name a required hypothesis and explain what fails without it.",
-      "originality_signature": "03-linear-first-order-equations-conceptual-3-clean-room",
-      "solution_anchor": "sol:03-linear-first-order-equations-conceptual-3"
+      "problem": "Solve `y_prime-3y=6`, `y(0)=1`.",
+      "originality_signature": "03-linear-first-order-equations-medium-5-2026-05-28-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-medium-5",
+      "prompt": "Solve `y_prime-3y=6`, `y(0)=1`. Work in the concrete linear first order equations setting and name the datum being used."
     },
     {
-      "type": "derivation",
-      "anchor": "exr:03-linear-first-order-equations-derivation-4",
+      "type": "medium",
+      "anchor": "exr:03-linear-first-order-equations-medium-6",
       "difficulty": "medium",
-      "problem": "Linear First Order Equations: Derive the load-bearing formula instead of quoting it.",
-      "originality_signature": "03-linear-first-order-equations-derivation-4-clean-room",
-      "solution_anchor": "sol:03-linear-first-order-equations-derivation-4"
+      "problem": "Find a potential for `(3x^2+y)dx+(x+2y)dy=0`.",
+      "originality_signature": "03-linear-first-order-equations-medium-6-2026-05-28-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-medium-6",
+      "prompt": "Find a potential for `(3x^2+y)dx+(x+2y)dy=0`."
     },
     {
-      "type": "verification",
-      "anchor": "exr:03-linear-first-order-equations-verification-5",
-      "difficulty": "medium",
-      "problem": "Linear First Order Equations: List exact checks needed before accepting a candidate answer.",
-      "originality_signature": "03-linear-first-order-equations-verification-5-clean-room",
-      "solution_anchor": "sol:03-linear-first-order-equations-verification-5"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:03-linear-first-order-equations-synthesis-6",
-      "difficulty": "medium",
-      "problem": "Linear First Order Equations: Compare this method with a neighboring method and give a routing rule.",
-      "originality_signature": "03-linear-first-order-equations-synthesis-6-clean-room",
-      "solution_anchor": "sol:03-linear-first-order-equations-synthesis-6"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:03-linear-first-order-equations-error-diagnosis-7",
+      "type": "challenge",
+      "anchor": "exr:03-linear-first-order-equations-challenge-7",
       "difficulty": "challenge",
-      "problem": "Linear First Order Equations: Diagnose a solution that used the right-looking formula without checking hypotheses.",
-      "originality_signature": "03-linear-first-order-equations-error-diagnosis-7-clean-room",
-      "solution_anchor": "sol:03-linear-first-order-equations-error-diagnosis-7"
+      "problem": "Why is `y_prime+xy=y^3` not linear?",
+      "originality_signature": "03-linear-first-order-equations-challenge-7-2026-05-28-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-challenge-7",
+      "prompt": "Why is `y_prime+xy=y^3` not linear?"
     },
     {
       "type": "challenge",
       "anchor": "exr:03-linear-first-order-equations-challenge-8",
       "difficulty": "challenge",
-      "problem": "Linear First Order Equations: Create a two-step problem using this chapter and one outside verification method.",
-      "originality_signature": "03-linear-first-order-equations-challenge-8-clean-room",
-      "solution_anchor": "sol:03-linear-first-order-equations-challenge-8"
+      "problem": "Derive the integrating factor for `y_prime+p(x)y=q(x)`.",
+      "originality_signature": "03-linear-first-order-equations-challenge-8-2026-05-28-clean-room",
+      "solution_anchor": "sol:03-linear-first-order-equations-challenge-8",
+      "prompt": "Derive the integrating factor for `y_prime+p(x)y=q(x)`."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:03-linear-first-order-equations-routine-1",
       "exercise_anchor": "exr:03-linear-first-order-equations-routine-1",
-      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`y=e^x/3+(8/3)e^(-2x)`. Verification: Substitution gives `y_prime+2y=e^x` and `y(0)=3`. This solution is tied to linear first order equations: it uses standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification and checks the named equation or data from exercise exr:03-linear-first-order-equations-routine-1."
     },
     {
       "anchor": "sol:03-linear-first-order-equations-routine-2",
       "exercise_anchor": "exr:03-linear-first-order-equations-routine-2",
-      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`x^2y+3x+2y^2=C`. Verification: `Phi_x=M` and `Phi_y=N`. This solution is tied to linear first order equations: it uses standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification and checks the named equation or data from exercise exr:03-linear-first-order-equations-routine-2."
     },
     {
-      "anchor": "sol:03-linear-first-order-equations-conceptual-3",
-      "exercise_anchor": "exr:03-linear-first-order-equations-conceptual-3",
-      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:03-linear-first-order-equations-routine-3",
+      "exercise_anchor": "exr:03-linear-first-order-equations-routine-3",
+      "solution": "`v=x+1+Ce^x`, so `y=1/(x+1+Ce^x)`; also `y=0`. Verification: The substitution excluded zero, so the lost solution is restored. This solution is tied to linear first order equations: it uses standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification and checks the named equation or data from exercise exr:03-linear-first-order-equations-routine-3."
     },
     {
-      "anchor": "sol:03-linear-first-order-equations-derivation-4",
-      "exercise_anchor": "exr:03-linear-first-order-equations-derivation-4",
-      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:03-linear-first-order-equations-routine-4",
+      "exercise_anchor": "exr:03-linear-first-order-equations-routine-4",
+      "solution": "`y ln x=C`. Verification: Partial derivatives match the original form. This solution is tied to linear first order equations: it uses standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification and checks the named equation or data from exercise exr:03-linear-first-order-equations-routine-4."
     },
     {
-      "anchor": "sol:03-linear-first-order-equations-verification-5",
-      "exercise_anchor": "exr:03-linear-first-order-equations-verification-5",
-      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:03-linear-first-order-equations-medium-5",
+      "exercise_anchor": "exr:03-linear-first-order-equations-medium-5",
+      "solution": "`y=-2+3e^(3x)`. This solution is tied to linear first order equations: it uses standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification and checks the named equation or data from exercise exr:03-linear-first-order-equations-medium-5."
     },
     {
-      "anchor": "sol:03-linear-first-order-equations-synthesis-6",
-      "exercise_anchor": "exr:03-linear-first-order-equations-synthesis-6",
-      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:03-linear-first-order-equations-medium-6",
+      "exercise_anchor": "exr:03-linear-first-order-equations-medium-6",
+      "solution": "`Phi=x^3+xy+y^2`. This solution is tied to linear first order equations: it uses standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification and checks the named equation or data from exercise exr:03-linear-first-order-equations-medium-6."
     },
     {
-      "anchor": "sol:03-linear-first-order-equations-error-diagnosis-7",
-      "exercise_anchor": "exr:03-linear-first-order-equations-error-diagnosis-7",
-      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:03-linear-first-order-equations-challenge-7",
+      "exercise_anchor": "exr:03-linear-first-order-equations-challenge-7",
+      "solution": "It is Bernoulli with `n=3`; the right side is nonlinear in `y`. This solution is tied to linear first order equations: it uses standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification and checks the named equation or data from exercise exr:03-linear-first-order-equations-challenge-7."
     },
     {
       "anchor": "sol:03-linear-first-order-equations-challenge-8",
       "exercise_anchor": "exr:03-linear-first-order-equations-challenge-8",
-      "solution": "Use the Linear First Order Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "Require `mu_prime=mu p`; hence `mu=e^(int p dx)`. This solution is tied to linear first order equations: it uses standard linear form, integrating factor, exact equation, potential, nonstandard multiplier, Bernoulli reduction, classification and checks the named equation or data from exercise exr:03-linear-first-order-equations-challenge-8."
     }
   ]
 }

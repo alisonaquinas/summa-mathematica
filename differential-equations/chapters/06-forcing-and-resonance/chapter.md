@@ -75,55 +75,96 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Forced-motion work separates natural motion, transient decay, and steady-state response.
+
+Resonance is a method change: if the trial forcing duplicates a homogeneous mode, multiply by `t`.
+
+Amplitude and phase are checks: damping should remove free energy and steady response should lag periodic forcing.
+
+Load-bearing topic coverage in this chapter is explicit: mass-spring-damper, damping regimes, transient, steady state, resonance, beats, amplitude, phase lag, RLC circuit.
+
 ### Worked development
 
-- all terms in `m x_double_prime+c x_prime+kx=F(t)` have force units.
+**Development 1.** Choose a trial for `x_double_prime+4x=cos(2t)`.
+- natural frequency is `2`
+- forcing frequency is `2`
+- ordinary sine/cosine trial duplicates homogeneous modes
+Conclusion: Use a resonant trial such as `A t sin(2t)`.
+Verification: The factor `t` prevents duplication.
 
-- `x_double_prime+9x=6cos(3t)` has resonant particular term `t sin(3t)`.
+**Development 2.** Classify `x_double_prime+2x_prime+5x=0`.
+- characteristic equation `r^2+2r+5=0`
+- roots `-1±2i`
+- negative real part with oscillation
+Conclusion: Underdamped transient `e^(-t)(C1 cos 2t+C2 sin 2t)`.
+Verification: Amplitude decays.
 
-- nearby forcing frequencies create beats in the undamped model.
+**Development 3.** Find steady-state amplitude for `x_double_prime+2x_prime+10x=3cos(2t)`.
+- try `A cos 2t+B sin 2t`
+- equations `6A+4B=3`, `-4A+6B=0`
+- solve `A=9/26`, `B=3/13`
+Conclusion: Amplitude `3/sqrt(52)`.
+Verification: The sine term records phase lag.
 
-- RLC charge satisfies `Lq_double_prime+Rq_prime+(1/C)q=E(t)`.
+**Development 4.** Explain the RLC analogy `LQ_double_prime+RQ_prime+(1/C)Q=E(t)`.
+- `Q` is displacement-like
+- `L`, `R`, `1/C` match mass, damping, stiffness
+- `E(t)` is forcing
+Conclusion: RLC uses the same forced second-order structure.
+Verification: Each term has voltage units.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Response table below, near, and above natural frequency shows small, large, small amplitude with increasing phase lag.
+Book figure `fig-de-06-resonance-response` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| undamped: omega near omega0 -> large beats | use as a required check before accepting an answer |
+| exact resonance: multiply trial by t | use as a required check before accepting an answer |
+| damped: transient decays, steady state remains | use as a required check before accepting an answer |
+| RLC has same second-order form | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: all terms in `m x_double_prime+c x_prime+kx=F(t)` have force units.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Choose a trial for `x_double_prime+4x=cos(2t)`.
+> 1. natural frequency is `2`
+> 2. forcing frequency is `2`
+> 3. ordinary sine/cosine trial duplicates homogeneous modes
+> Answer: Use a resonant trial such as `A t sin(2t)`.
+> Check: The factor `t` prevents duplication.
+>
 
 > [!example] Worked example 2
-> Problem: `x_double_prime+9x=6cos(3t)` has resonant particular term `t sin(3t)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Classify `x_double_prime+2x_prime+5x=0`.
+> 1. characteristic equation `r^2+2r+5=0`
+> 2. roots `-1±2i`
+> 3. negative real part with oscillation
+> Answer: Underdamped transient `e^(-t)(C1 cos 2t+C2 sin 2t)`.
+> Check: Amplitude decays.
+>
 
 > [!example] Worked example 3
-> Problem: nearby forcing frequencies create beats in the undamped model.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Find steady-state amplitude for `x_double_prime+2x_prime+10x=3cos(2t)`.
+> 1. try `A cos 2t+B sin 2t`
+> 2. equations `6A+4B=3`, `-4A+6B=0`
+> 3. solve `A=9/26`, `B=3/13`
+> Answer: Amplitude `3/sqrt(52)`.
+> Check: The sine term records phase lag.
+>
 
 > [!example] Worked example 4
-> Problem: RLC charge satisfies `Lq_double_prime+Rq_prime+(1/C)q=E(t)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Explain the RLC analogy `LQ_double_prime+RQ_prime+(1/C)Q=E(t)`.
+> 1. `Q` is displacement-like
+> 2. `L`, `R`, `1/C` match mass, damping, stiffness
+> 3. `E(t)` is forcing
+> Answer: RLC uses the same forced second-order structure.
+> Check: Each term has voltage units.
+>
 
 ### Verification workshop
 

@@ -12,6 +12,60 @@
     {
       "id": "def:differential-equations-boundary-value-problems-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-boundary-condition",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-eigenvalue",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-sturm-liouville-form",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-orthogonality",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-fourier-coefficient",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-heat-equation",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-wave-equation",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-laplace-equation",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-boundary-value-problems-compatibility",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +78,50 @@
     {
       "id": "thm:differential-equations-boundary-value-problems-verification-test",
       "deps": [
-        "def:differential-equations-boundary-value-problems-core"
+        "def:differential-equations-boundary-value-problems-core",
+        "def:differential-equations-boundary-value-problems-verification"
       ]
     },
     {
       "id": "thm:differential-equations-boundary-value-problems-routing-test",
       "deps": [
+        "def:differential-equations-boundary-value-problems-core",
+        "def:differential-equations-boundary-value-problems-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-boundary-value-problems-method-selection",
+      "deps": [
         "def:differential-equations-boundary-value-problems-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-boundary-value-problems-error-check",
+      "deps": [
+        "def:differential-equations-boundary-value-problems-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-boundary-value-problems-core",
     "def:differential-equations-boundary-value-problems-verification",
     "def:differential-equations-boundary-value-problems-source-scope",
+    "def:differential-equations-boundary-value-problems-boundary-condition",
+    "def:differential-equations-boundary-value-problems-eigenvalue",
+    "def:differential-equations-boundary-value-problems-sturm-liouville-form",
+    "def:differential-equations-boundary-value-problems-orthogonality",
+    "def:differential-equations-boundary-value-problems-fourier-coefficient",
+    "def:differential-equations-boundary-value-problems-heat-equation",
+    "def:differential-equations-boundary-value-problems-wave-equation",
+    "def:differential-equations-boundary-value-problems-laplace-equation",
+    "def:differential-equations-boundary-value-problems-compatibility",
     "thm:differential-equations-boundary-value-problems-working-test",
     "thm:differential-equations-boundary-value-problems-verification-test",
-    "thm:differential-equations-boundary-value-problems-routing-test"
+    "thm:differential-equations-boundary-value-problems-routing-test",
+    "prop:differential-equations-boundary-value-problems-method-selection",
+    "lemma:differential-equations-boundary-value-problems-error-check"
   ]
 }

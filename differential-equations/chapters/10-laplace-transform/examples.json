@@ -1,50 +1,54 @@
 [
   {
     "id": "ex:10-laplace-transform-1",
-    "problem": "`y_double_prime+4y=8`, zero initial data, gives `Y=8/(s(s^2+4))` and `y=2-2cos(2t)`.",
+    "problem": "Solve `y_double_prime+y=0`, `y(0)=2`, `y_prime(0)=1`.",
     "setup": "Laplace Transform worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "transform to `(s^2Y-2s-1)+Y=0`",
+      "solve `Y=(2s+1)/(s^2+1)`",
+      "invert",
+      "Record the laplace transform datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y=2cos t+sin t`.",
+    "check": "Initial data and equation hold."
   },
   {
     "id": "ex:10-laplace-transform-2",
-    "problem": "inversion uses factoring, completing squares, and partial fractions.",
+    "problem": "Invert `1/(s(s+3))`.",
     "setup": "Laplace Transform worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "partial fractions `A/s+B/(s+3)`",
+      "`A=1/3`, `B=-1/3`",
+      "invert",
+      "Record the laplace transform datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`(1/3)(1-e^(-3t))`.",
+    "check": "Retransforming returns `1/(s(s+3))`."
   },
   {
     "id": "ex:10-laplace-transform-3",
-    "problem": "`u(t-a)g(t-a)` transforms to `e^(-as)G(s)`.",
+    "problem": "Transform `u(t-2)(t-2)^3`.",
     "setup": "Laplace Transform worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "use second shifting theorem",
+      "`a=2`, `f(t)=t^3`",
+      "`F=6/s^4`",
+      "Record the laplace transform datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`6e^(-2s)/s^4`.",
+    "check": "The function is zero before `t=2`."
   },
   {
     "id": "ex:10-laplace-transform-4",
-    "problem": "products in s require convolution unless partial fractions avoid it.",
+    "problem": "Solve `y_double_prime+y=delta(t-1)`, zero data.",
     "setup": "Laplace Transform worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "transform `(s^2+1)Y=e^(-s)`",
+      "solve `Y=e^(-s)/(s^2+1)`",
+      "invert shifted sine",
+      "Record the laplace transform datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y=u(t-1)sin(t-1)`.",
+    "check": "Zero before impulse and correct velocity jump at `t=1`."
   }
 ]

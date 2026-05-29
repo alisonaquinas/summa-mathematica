@@ -1,50 +1,53 @@
 [
   {
     "id": "ex:04-qualitative-behavior-1",
-    "problem": "`y_prime=y(4-y)` has 0 repelling and 4 attracting.",
+    "problem": "Classify equilibria of `y_prime=y(3-y)`.",
     "setup": "Qualitative Behavior worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "equilibria are `0`, `3`",
+      "signs are negative below `0`, positive on `(0,3)`, negative above `3`",
+      "arrows move away from `0` and toward `3`"
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`0` unstable, `3` stable.",
+    "check": "Solutions between `0` and `3` increase but remain bounded."
   },
   {
     "id": "ex:04-qualitative-behavior-2",
-    "problem": "`y_prime=x-y` has zero slope on `y=x`; above it slopes down and below it slopes up.",
+    "problem": "Compute one Euler step for `y_prime=x-y`, `y(0)=1`, `h=0.2`.",
     "setup": "Qualitative Behavior worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "slope at `(0,1)` is `-1`",
+      "update `y_1=1+0.2(-1)`",
+      "new point is `(0.2,0.8)`",
+      "Record the qualitative behavior datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y(0.2) approx 0.8`.",
+    "check": "Direction is downward, matching the field."
   },
   {
     "id": "ex:04-qualitative-behavior-3",
-    "problem": "Euler for `y_prime=x-y`, `y(0)=1`, `h=.5` gives .5; improved Euler gives .75; RK4 gives about .7135.",
+    "problem": "Compute one improved Euler step for the same IVP.",
     "setup": "Qualitative Behavior worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "predictor gives `0.8`",
+      "endpoint slope is `0.2-0.8=-0.6`",
+      "average slope `-0.8`",
+      "Record the qualitative behavior datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y(0.2) approx 0.84`.",
+    "check": "It lies above Euler because the endpoint slope is less negative."
   },
   {
     "id": "ex:04-qualitative-behavior-4",
-    "problem": "`y_prime=sqrt(abs(y))`, `y(0)=0` warns that uniqueness hypotheses matter.",
+    "problem": "Explain nonuniqueness for `y_prime=sqrt(|y|)`, `y(0)=0`.",
     "setup": "Qualitative Behavior worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "continuity gives existence",
+      "the usual Lipschitz condition fails at `0`",
+      "zero and delayed positive branches can pass through `(0,0)`",
+      "Record the qualitative behavior datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Existence can hold while uniqueness fails.",
+    "check": "The field does not force one trajectory from the equilibrium."
   }
 ]

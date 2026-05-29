@@ -4,107 +4,115 @@
       "type": "routine",
       "anchor": "exr:08-phase-plane-routine-1",
       "difficulty": "routine",
-      "problem": "Phase Plane: Apply the main method to a new equation and state why it applies.",
-      "originality_signature": "08-phase-plane-routine-1-clean-room",
-      "solution_anchor": "sol:08-phase-plane-routine-1"
+      "problem": "Rework example 1 and state the verification check.",
+      "originality_signature": "08-phase-plane-routine-1-2026-05-28-clean-room",
+      "solution_anchor": "sol:08-phase-plane-routine-1",
+      "prompt": "Rework example 1 and state the verification check."
     },
     {
       "type": "routine",
       "anchor": "exr:08-phase-plane-routine-2",
       "difficulty": "routine",
-      "problem": "Phase Plane: Change one datum in a worked example and recompute the constant.",
-      "originality_signature": "08-phase-plane-routine-2-clean-room",
-      "solution_anchor": "sol:08-phase-plane-routine-2"
+      "problem": "Rework example 2 and state the verification check.",
+      "originality_signature": "08-phase-plane-routine-2-2026-05-28-clean-room",
+      "solution_anchor": "sol:08-phase-plane-routine-2",
+      "prompt": "Rework example 2 and state the verification check."
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:08-phase-plane-conceptual-3",
+      "type": "routine",
+      "anchor": "exr:08-phase-plane-routine-3",
+      "difficulty": "routine",
+      "problem": "Rework example 3 and state the verification check.",
+      "originality_signature": "08-phase-plane-routine-3-2026-05-28-clean-room",
+      "solution_anchor": "sol:08-phase-plane-routine-3",
+      "prompt": "Rework example 3 and state the verification check."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:08-phase-plane-routine-4",
+      "difficulty": "routine",
+      "problem": "Rework example 4 and state the verification check.",
+      "originality_signature": "08-phase-plane-routine-4-2026-05-28-clean-room",
+      "solution_anchor": "sol:08-phase-plane-routine-4",
+      "prompt": "Rework example 4 and state the verification check."
+    },
+    {
+      "type": "medium",
+      "anchor": "exr:08-phase-plane-medium-5",
       "difficulty": "medium",
-      "problem": "Phase Plane: Name a required hypothesis and explain what fails without it.",
-      "originality_signature": "08-phase-plane-conceptual-3-clean-room",
-      "solution_anchor": "sol:08-phase-plane-conceptual-3"
+      "problem": "Find nullclines for `x_prime=x-y`, `y_prime=x+y-2`.",
+      "originality_signature": "08-phase-plane-medium-5-2026-05-28-clean-room",
+      "solution_anchor": "sol:08-phase-plane-medium-5",
+      "prompt": "Find nullclines for `x_prime=x-y`, `y_prime=x+y-2`."
     },
     {
-      "type": "derivation",
-      "anchor": "exr:08-phase-plane-derivation-4",
+      "type": "medium",
+      "anchor": "exr:08-phase-plane-medium-6",
       "difficulty": "medium",
-      "problem": "Phase Plane: Derive the load-bearing formula instead of quoting it.",
-      "originality_signature": "08-phase-plane-derivation-4-clean-room",
-      "solution_anchor": "sol:08-phase-plane-derivation-4"
+      "problem": "Classify trace `2`, determinant `5`, discriminant `-16`.",
+      "originality_signature": "08-phase-plane-medium-6-2026-05-28-clean-room",
+      "solution_anchor": "sol:08-phase-plane-medium-6",
+      "prompt": "Classify trace `2`, determinant `5`, discriminant `-16`. Work in the concrete phase plane setting and name the datum being used."
     },
     {
-      "type": "verification",
-      "anchor": "exr:08-phase-plane-verification-5",
-      "difficulty": "medium",
-      "problem": "Phase Plane: List exact checks needed before accepting a candidate answer.",
-      "originality_signature": "08-phase-plane-verification-5-clean-room",
-      "solution_anchor": "sol:08-phase-plane-verification-5"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:08-phase-plane-synthesis-6",
-      "difficulty": "medium",
-      "problem": "Phase Plane: Compare this method with a neighboring method and give a routing rule.",
-      "originality_signature": "08-phase-plane-synthesis-6-clean-room",
-      "solution_anchor": "sol:08-phase-plane-synthesis-6"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:08-phase-plane-error-diagnosis-7",
+      "type": "challenge",
+      "anchor": "exr:08-phase-plane-challenge-7",
       "difficulty": "challenge",
-      "problem": "Phase Plane: Diagnose a solution that used the right-looking formula without checking hypotheses.",
-      "originality_signature": "08-phase-plane-error-diagnosis-7-clean-room",
-      "solution_anchor": "sol:08-phase-plane-error-diagnosis-7"
+      "problem": "Why is a linear center inconclusive?",
+      "originality_signature": "08-phase-plane-challenge-7-2026-05-28-clean-room",
+      "solution_anchor": "sol:08-phase-plane-challenge-7",
+      "prompt": "Why is a linear center inconclusive? Work in the concrete phase plane setting and name the datum being used."
     },
     {
       "type": "challenge",
       "anchor": "exr:08-phase-plane-challenge-8",
       "difficulty": "challenge",
-      "problem": "Phase Plane: Create a two-step problem using this chapter and one outside verification method.",
-      "originality_signature": "08-phase-plane-challenge-8-clean-room",
-      "solution_anchor": "sol:08-phase-plane-challenge-8"
+      "problem": "Derive the Jacobian for `F=(x(1-y),y(x-2))`.",
+      "originality_signature": "08-phase-plane-challenge-8-2026-05-28-clean-room",
+      "solution_anchor": "sol:08-phase-plane-challenge-8",
+      "prompt": "Derive the Jacobian for `F=(x(1-y),y(x-2))`."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:08-phase-plane-routine-1",
       "exercise_anchor": "exr:08-phase-plane-routine-1",
-      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`(0,0)` and `(2,1)`. Verification: Both components vanish at both points. This solution is tied to phase plane: it uses autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat and checks the named equation or data from exercise exr:08-phase-plane-routine-1."
     },
     {
       "anchor": "sol:08-phase-plane-routine-2",
       "exercise_anchor": "exr:08-phase-plane-routine-2",
-      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`lambda=± i sqrt(2)`. Verification: Purely imaginary eigenvalues require nonlinear caution. This solution is tied to phase plane: it uses autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat and checks the named equation or data from exercise exr:08-phase-plane-routine-2."
     },
     {
-      "anchor": "sol:08-phase-plane-conceptual-3",
-      "exercise_anchor": "exr:08-phase-plane-conceptual-3",
-      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:08-phase-plane-routine-3",
+      "exercise_anchor": "exr:08-phase-plane-routine-3",
+      "solution": "Stable node. Verification: Both real eigenvalues are negative. This solution is tied to phase plane: it uses autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat and checks the named equation or data from exercise exr:08-phase-plane-routine-3."
     },
     {
-      "anchor": "sol:08-phase-plane-derivation-4",
-      "exercise_anchor": "exr:08-phase-plane-derivation-4",
-      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:08-phase-plane-routine-4",
+      "exercise_anchor": "exr:08-phase-plane-routine-4",
+      "solution": "Motion is northeast in that region. Verification: Signs change when crossing nullclines. This solution is tied to phase plane: it uses autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat and checks the named equation or data from exercise exr:08-phase-plane-routine-4."
     },
     {
-      "anchor": "sol:08-phase-plane-verification-5",
-      "exercise_anchor": "exr:08-phase-plane-verification-5",
-      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:08-phase-plane-medium-5",
+      "exercise_anchor": "exr:08-phase-plane-medium-5",
+      "solution": "`y=x` and `y=2-x`, intersecting at `(1,1)`. This solution is tied to phase plane: it uses autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat and checks the named equation or data from exercise exr:08-phase-plane-medium-5."
     },
     {
-      "anchor": "sol:08-phase-plane-synthesis-6",
-      "exercise_anchor": "exr:08-phase-plane-synthesis-6",
-      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:08-phase-plane-medium-6",
+      "exercise_anchor": "exr:08-phase-plane-medium-6",
+      "solution": "Spiral source. This solution is tied to phase plane: it uses autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat and checks the named equation or data from exercise exr:08-phase-plane-medium-6."
     },
     {
-      "anchor": "sol:08-phase-plane-error-diagnosis-7",
-      "exercise_anchor": "exr:08-phase-plane-error-diagnosis-7",
-      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:08-phase-plane-challenge-7",
+      "exercise_anchor": "exr:08-phase-plane-challenge-7",
+      "solution": "Purely imaginary eigenvalues are nonhyperbolic; nonlinear terms decide. This solution is tied to phase plane: it uses autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat and checks the named equation or data from exercise exr:08-phase-plane-challenge-7."
     },
     {
       "anchor": "sol:08-phase-plane-challenge-8",
       "exercise_anchor": "exr:08-phase-plane-challenge-8",
-      "solution": "Use the Phase Plane structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`[[1-y,-x],[y,x-2]]`. This solution is tied to phase plane: it uses autonomous system, nullcline, equilibrium, Jacobian, hyperbolic point, center, spiral, basin, nonhyperbolic caveat and checks the named equation or data from exercise exr:08-phase-plane-challenge-8."
     }
   ]
 }

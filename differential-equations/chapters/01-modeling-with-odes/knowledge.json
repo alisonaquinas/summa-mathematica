@@ -12,6 +12,60 @@
     {
       "id": "def:differential-equations-modeling-with-odes-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-variables",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-units",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-signs",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-assumptions",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-proportional-growth",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-cooling-offset",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-mixing-balance",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-motion-with-resistance",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-modeling-with-odes-parameter-estimation",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,13 +78,27 @@
     {
       "id": "thm:differential-equations-modeling-with-odes-verification-test",
       "deps": [
-        "def:differential-equations-modeling-with-odes-core"
+        "def:differential-equations-modeling-with-odes-core",
+        "def:differential-equations-modeling-with-odes-verification"
       ]
     },
     {
       "id": "thm:differential-equations-modeling-with-odes-routing-test",
       "deps": [
+        "def:differential-equations-modeling-with-odes-core",
+        "def:differential-equations-modeling-with-odes-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-modeling-with-odes-method-selection",
+      "deps": [
         "def:differential-equations-modeling-with-odes-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-modeling-with-odes-error-check",
+      "deps": [
+        "def:differential-equations-modeling-with-odes-verification"
       ]
     }
   ],
@@ -39,8 +107,19 @@
     "def:differential-equations-modeling-with-odes-core",
     "def:differential-equations-modeling-with-odes-verification",
     "def:differential-equations-modeling-with-odes-source-scope",
+    "def:differential-equations-modeling-with-odes-variables",
+    "def:differential-equations-modeling-with-odes-units",
+    "def:differential-equations-modeling-with-odes-signs",
+    "def:differential-equations-modeling-with-odes-assumptions",
+    "def:differential-equations-modeling-with-odes-proportional-growth",
+    "def:differential-equations-modeling-with-odes-cooling-offset",
+    "def:differential-equations-modeling-with-odes-mixing-balance",
+    "def:differential-equations-modeling-with-odes-motion-with-resistance",
+    "def:differential-equations-modeling-with-odes-parameter-estimation",
     "thm:differential-equations-modeling-with-odes-working-test",
     "thm:differential-equations-modeling-with-odes-verification-test",
-    "thm:differential-equations-modeling-with-odes-routing-test"
+    "thm:differential-equations-modeling-with-odes-routing-test",
+    "prop:differential-equations-modeling-with-odes-method-selection",
+    "lemma:differential-equations-modeling-with-odes-error-check"
   ]
 }

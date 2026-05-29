@@ -12,6 +12,48 @@
     {
       "id": "def:differential-equations-linear-first-order-equations-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-linear-first-order-equations-standard-linear-form",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-linear-first-order-equations-integrating-factor",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-linear-first-order-equations-exact-equation",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-linear-first-order-equations-potential",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-linear-first-order-equations-nonstandard-multiplier",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-linear-first-order-equations-bernoulli-reduction",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-linear-first-order-equations-classification",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +66,48 @@
     {
       "id": "thm:differential-equations-linear-first-order-equations-verification-test",
       "deps": [
-        "def:differential-equations-linear-first-order-equations-core"
+        "def:differential-equations-linear-first-order-equations-core",
+        "def:differential-equations-linear-first-order-equations-verification"
       ]
     },
     {
       "id": "thm:differential-equations-linear-first-order-equations-routing-test",
       "deps": [
+        "def:differential-equations-linear-first-order-equations-core",
+        "def:differential-equations-linear-first-order-equations-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-linear-first-order-equations-method-selection",
+      "deps": [
         "def:differential-equations-linear-first-order-equations-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-linear-first-order-equations-error-check",
+      "deps": [
+        "def:differential-equations-linear-first-order-equations-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-linear-first-order-equations-core",
     "def:differential-equations-linear-first-order-equations-verification",
     "def:differential-equations-linear-first-order-equations-source-scope",
+    "def:differential-equations-linear-first-order-equations-standard-linear-form",
+    "def:differential-equations-linear-first-order-equations-integrating-factor",
+    "def:differential-equations-linear-first-order-equations-exact-equation",
+    "def:differential-equations-linear-first-order-equations-potential",
+    "def:differential-equations-linear-first-order-equations-nonstandard-multiplier",
+    "def:differential-equations-linear-first-order-equations-bernoulli-reduction",
+    "def:differential-equations-linear-first-order-equations-classification",
     "thm:differential-equations-linear-first-order-equations-working-test",
     "thm:differential-equations-linear-first-order-equations-verification-test",
-    "thm:differential-equations-linear-first-order-equations-routing-test"
+    "thm:differential-equations-linear-first-order-equations-routing-test",
+    "prop:differential-equations-linear-first-order-equations-method-selection",
+    "lemma:differential-equations-linear-first-order-equations-error-check"
   ]
 }

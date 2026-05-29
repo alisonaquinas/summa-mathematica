@@ -1,50 +1,51 @@
 [
   {
     "id": "ex:02-separable-equations-1",
-    "problem": "logistic partial fractions give `P=100/(1+4e^(-.4t))` from `P(0)=20`.",
+    "problem": "Solve `y_prime=x(1-y^2)`, `y(0)=0`.",
     "setup": "Separable Equations worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "record equilibria `y=1`, `y=-1`",
+      "integrate `dy/(1-y^2)=x dx` to `atanh(y)=x^2/2+C`",
+      "use `C=0`"
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y=tanh(x^2/2)`; equilibria `y=±1` remain separate.",
+    "check": "Differentiating gives `x(1-y^2)` and the initial datum holds."
   },
   {
     "id": "ex:02-separable-equations-2",
-    "problem": "`y_prime=x/y` gives `y^2=x^2+C`; initial data choose one sign.",
+    "problem": "Solve `y_prime=2y(1-y/5)`, `y(0)=1`.",
     "setup": "Separable Equations worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "list equilibria `0`, `5`",
+      "partial fractions give `ln|y/(5-y)|=2x+C`",
+      "datum gives `y/(5-y)=e^(2x)/4`",
+      "Record the separable equations datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y=5/(1+4e^(-2x))`.",
+    "check": "The solution stays between `0` and `5`, matching the phase line."
   },
   {
     "id": "ex:02-separable-equations-3",
-    "problem": "`y_prime=y^2`, `y(0)=1` gives `y=1/(1-x)` only on `(-infinity,1)`.",
+    "problem": "Solve `dy/dx=(x+1)/(y-2)`, `y(0)=4`.",
     "setup": "Separable Equations worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "separate `(y-2)dy=(x+1)dx`",
+      "integrate `(y-2)^2/2=x^2/2+x+C`",
+      "datum gives `C=2` and positive branch"
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y=2+sqrt(x^2+2x+4)`.",
+    "check": "The branch gives `y(0)=4` and the radicand is positive."
   },
   {
     "id": "ex:02-separable-equations-4",
-    "problem": "the substitution `u=x+y` turns `y_prime=(x+y)^2` into `u_prime=1+u^2`.",
+    "problem": "Solve `y_prime=(1+y)/(1+x)`, `y(0)=2`, and state interval.",
     "setup": "Separable Equations worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "separate `dy/(1+y)=dx/(1+x)`",
+      "integrate `ln|1+y|=ln|1+x|+C`",
+      "datum gives `1+y=3(1+x)`"
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y=2+3x` on `(-1,infinity)`.",
+    "check": "The equation is singular at `x=-1`; the maximal interval through `0` cannot cross it."
   }
 ]

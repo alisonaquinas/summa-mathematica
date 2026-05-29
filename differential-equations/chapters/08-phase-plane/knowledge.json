@@ -12,6 +12,60 @@
     {
       "id": "def:differential-equations-phase-plane-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-phase-plane-autonomous-system",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-phase-plane-nullcline",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-phase-plane-equilibrium",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-phase-plane-jacobian",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-phase-plane-hyperbolic-point",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-phase-plane-center",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-phase-plane-spiral",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-phase-plane-basin",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-phase-plane-nonhyperbolic-caveat",
+      "deps": [
+        "def:differential-equations-phase-plane-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +78,50 @@
     {
       "id": "thm:differential-equations-phase-plane-verification-test",
       "deps": [
-        "def:differential-equations-phase-plane-core"
+        "def:differential-equations-phase-plane-core",
+        "def:differential-equations-phase-plane-verification"
       ]
     },
     {
       "id": "thm:differential-equations-phase-plane-routing-test",
       "deps": [
+        "def:differential-equations-phase-plane-core",
+        "def:differential-equations-phase-plane-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-phase-plane-method-selection",
+      "deps": [
         "def:differential-equations-phase-plane-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-phase-plane-error-check",
+      "deps": [
+        "def:differential-equations-phase-plane-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-phase-plane-core",
     "def:differential-equations-phase-plane-verification",
     "def:differential-equations-phase-plane-source-scope",
+    "def:differential-equations-phase-plane-autonomous-system",
+    "def:differential-equations-phase-plane-nullcline",
+    "def:differential-equations-phase-plane-equilibrium",
+    "def:differential-equations-phase-plane-jacobian",
+    "def:differential-equations-phase-plane-hyperbolic-point",
+    "def:differential-equations-phase-plane-center",
+    "def:differential-equations-phase-plane-spiral",
+    "def:differential-equations-phase-plane-basin",
+    "def:differential-equations-phase-plane-nonhyperbolic-caveat",
     "thm:differential-equations-phase-plane-working-test",
     "thm:differential-equations-phase-plane-verification-test",
-    "thm:differential-equations-phase-plane-routing-test"
+    "thm:differential-equations-phase-plane-routing-test",
+    "prop:differential-equations-phase-plane-method-selection",
+    "lemma:differential-equations-phase-plane-error-check"
   ]
 }

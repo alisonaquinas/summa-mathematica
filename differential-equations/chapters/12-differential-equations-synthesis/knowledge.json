@@ -12,6 +12,66 @@
     {
       "id": "def:differential-equations-differential-equations-synthesis-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-method-routing",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-classification",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-domain-checks",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-symbolic-solution",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-qualitative-check",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-numerical-check",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-transform-method",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-series-method",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-systems",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-differential-equations-synthesis-bvp-synthesis",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +84,51 @@
     {
       "id": "thm:differential-equations-differential-equations-synthesis-verification-test",
       "deps": [
-        "def:differential-equations-differential-equations-synthesis-core"
+        "def:differential-equations-differential-equations-synthesis-core",
+        "def:differential-equations-differential-equations-synthesis-verification"
       ]
     },
     {
       "id": "thm:differential-equations-differential-equations-synthesis-routing-test",
       "deps": [
+        "def:differential-equations-differential-equations-synthesis-core",
+        "def:differential-equations-differential-equations-synthesis-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-differential-equations-synthesis-method-selection",
+      "deps": [
         "def:differential-equations-differential-equations-synthesis-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-differential-equations-synthesis-error-check",
+      "deps": [
+        "def:differential-equations-differential-equations-synthesis-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-differential-equations-synthesis-core",
     "def:differential-equations-differential-equations-synthesis-verification",
     "def:differential-equations-differential-equations-synthesis-source-scope",
+    "def:differential-equations-differential-equations-synthesis-method-routing",
+    "def:differential-equations-differential-equations-synthesis-classification",
+    "def:differential-equations-differential-equations-synthesis-domain-checks",
+    "def:differential-equations-differential-equations-synthesis-symbolic-solution",
+    "def:differential-equations-differential-equations-synthesis-qualitative-check",
+    "def:differential-equations-differential-equations-synthesis-numerical-check",
+    "def:differential-equations-differential-equations-synthesis-transform-method",
+    "def:differential-equations-differential-equations-synthesis-series-method",
+    "def:differential-equations-differential-equations-synthesis-systems",
+    "def:differential-equations-differential-equations-synthesis-bvp-synthesis",
     "thm:differential-equations-differential-equations-synthesis-working-test",
     "thm:differential-equations-differential-equations-synthesis-verification-test",
-    "thm:differential-equations-differential-equations-synthesis-routing-test"
+    "thm:differential-equations-differential-equations-synthesis-routing-test",
+    "prop:differential-equations-differential-equations-synthesis-method-selection",
+    "lemma:differential-equations-differential-equations-synthesis-error-check"
   ]
 }

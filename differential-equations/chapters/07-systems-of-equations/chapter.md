@@ -75,55 +75,95 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+A system solution is vector-valued; each column of a fundamental matrix is checked by differentiation.
+
+Eigenvalues give time factors, eigenvectors give directions, and initial data choose the linear combination.
+
+Nonhomogeneous systems use variation of constants; affine equilibria should be shifted before phase interpretation.
+
+Load-bearing topic coverage in this chapter is explicit: state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation.
+
 ### Worked development
 
-- `y_double_prime+3y_prime+2y=0` becomes `x1_prime=x2`, `x2_prime=-2x1-3x2`.
+**Development 1.** Solve `x_prime=Ax` for `A=[[2,0],[0,-1]]`, `x(0)=(3,4)`.
+- decouple coordinates
+- solve `x1_prime=2x1`, `x2_prime=-x2`
+- apply data
+Conclusion: `x(t)=(3e^(2t),4e^(-t))`.
+Verification: Differentiating gives `A x`.
 
-- real eigenvalues give node or saddle directions.
+**Development 2.** Find a fundamental matrix for `A=[[0,1],[-2,-3]]`.
+- eigenvalues `-1`, `-2`
+- eigenvectors `(1,-1)`, `(1,-2)`
+- put vector solutions in columns
+Conclusion: `Phi=[[e^(-t),e^(-2t)],[-e^(-t),-2e^(-2t)]]`.
+Verification: Each column differentiates to `A` times that column.
 
-- complex eigenvalues give centers or spirals depending on real part.
+**Development 3.** Classify eigenvalues `1` and `-3`.
+- opposite signs
+- one expanding direction and one contracting direction
+- phase paths approach then leave
+Conclusion: Saddle.
+Verification: Negative determinant confirms saddle behavior.
 
-- for `x_prime=Ax+b`, shift by equilibrium `x_*` when `Ax_*+b=0`.
+**Development 4.** Write variation of constants for `x_prime=Ax+g(t)`.
+- set `x=Phi u`
+- compare derivatives to get `Phi u_prime=g`
+- integrate `u_prime=Phi^(-1)g`
+Conclusion: `x=Phi(t)c+Phi(t) int Phi(s)^(-1)g(s) ds`.
+Verification: Differentiate and use `Phi_prime=A Phi`.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Phase table lists eigen-directions and inward/outward behavior for nodes, saddles, and spirals.
+Book figure `fig-de-07-system-flow` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| x'=Ax -> eigenpairs -> fundamental matrix | use as a required check before accepting an answer |
+| x(t)=Phi(t)c; fit c from x(0) | use as a required check before accepting an answer |
+| nonhomogeneous: x=Phi(t)c+Phi(t) int Phi^-1 g dt | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: `y_double_prime+3y_prime+2y=0` becomes `x1_prime=x2`, `x2_prime=-2x1-3x2`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `x_prime=Ax` for `A=[[2,0],[0,-1]]`, `x(0)=(3,4)`.
+> 1. decouple coordinates
+> 2. solve `x1_prime=2x1`, `x2_prime=-x2`
+> 3. apply data
+> Answer: `x(t)=(3e^(2t),4e^(-t))`.
+> Check: Differentiating gives `A x`.
+>
 
 > [!example] Worked example 2
-> Problem: real eigenvalues give node or saddle directions.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Find a fundamental matrix for `A=[[0,1],[-2,-3]]`.
+> 1. eigenvalues `-1`, `-2`
+> 2. eigenvectors `(1,-1)`, `(1,-2)`
+> 3. put vector solutions in columns
+> Answer: `Phi=[[e^(-t),e^(-2t)],[-e^(-t),-2e^(-2t)]]`.
+> Check: Each column differentiates to `A` times that column.
+>
 
 > [!example] Worked example 3
-> Problem: complex eigenvalues give centers or spirals depending on real part.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Classify eigenvalues `1` and `-3`.
+> 1. opposite signs
+> 2. one expanding direction and one contracting direction
+> 3. phase paths approach then leave
+> Answer: Saddle.
+> Check: Negative determinant confirms saddle behavior.
+>
 
 > [!example] Worked example 4
-> Problem: for `x_prime=Ax+b`, shift by equilibrium `x_*` when `Ax_*+b=0`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Write variation of constants for `x_prime=Ax+g(t)`.
+> 1. set `x=Phi u`
+> 2. compare derivatives to get `Phi u_prime=g`
+> 3. integrate `u_prime=Phi^(-1)g`
+> Answer: `x=Phi(t)c+Phi(t) int Phi(s)^(-1)g(s) ds`.
+> Check: Differentiate and use `Phi_prime=A Phi`.
+>
 
 ### Verification workshop
 

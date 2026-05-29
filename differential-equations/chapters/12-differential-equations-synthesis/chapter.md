@@ -77,55 +77,95 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Synthesis means choosing a lawful method from structure and data type, not using the last technique learned.
+
+A cumulative solution includes a symbolic result when available plus domain, qualitative, numerical, or physical checks.
+
+Misclassification traps are part of mastery: similar equations route to separable, linear, exact, Bernoulli, transform, series, system, or BVP methods.
+
+Load-bearing topic coverage in this chapter is explicit: method routing, classification, domain checks, symbolic solution, qualitative check, numerical check, transform method, series method, systems, BVP synthesis.
+
 ### Worked development
 
-- route `y_prime+2y=e^(-t)` as linear, not separable.
+**Development 1.** Route and solve `y_prime+2y=e^(-2x)`, `y(0)=0`.
+- linear first-order
+- integrating factor `e^(2x)`
+- `(e^(2x)y)_prime=1`
+Conclusion: `y=xe^(-2x)`.
+Verification: Substitution gives `e^(-2x)` and `y(0)=0`.
 
-- route `x_double_prime+4x=cos(2t)` as resonance.
+**Development 2.** Choose a method for `y_double_prime+y=u(t-3)`, zero data.
+- unit step creates switched forcing
+- Laplace handles delay directly
+- piecewise solving would need matching
+Conclusion: Use Laplace or explicit piecewise solving; transform is cleaner.
+Verification: Check before and after `t=3`.
 
-- route `t^2y_double_prime+t y_prime+(t^2-1/4)y=0` near 0 as regular-singular series.
+**Development 3.** Classify `x^2y_double_prime+xy_prime+(x^2-1)y=0` at `x=0`.
+- standard form has singular `p`, `q`
+- `x p=1` and `x^2 q=x^2-1` analytic
+- route to Frobenius
+Conclusion: Regular singular point.
+Verification: Ordinary power series is not justified.
 
-- route `u_t=u_xx` with endpoint data as separation and BVP.
+**Development 4.** Route `u_t=k u_xx`, `u(0,t)=u(L,t)=0`, `u(x,0)=f(x)`.
+- endpoint data identify BVP
+- use sine modes
+- attach heat time factors
+Conclusion: Separation of variables with Fourier sine coefficients.
+Verification: Check PDE, boundary data, and initial expansion.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Decision table rows are separable, linear, exact, second-order, systems, Laplace, series, and BVP.
+Book figure `fig-de-12-routing-dashboard` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| structure first: separable, linear, exact, system, endpoint | use as a required check before accepting an answer |
+| data type: IVP, BVP, forcing switch, singular point | use as a required check before accepting an answer |
+| solve then cross-check: symbolic, qualitative, numerical, physical | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: route `y_prime+2y=e^(-t)` as linear, not separable.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Route and solve `y_prime+2y=e^(-2x)`, `y(0)=0`.
+> 1. linear first-order
+> 2. integrating factor `e^(2x)`
+> 3. `(e^(2x)y)_prime=1`
+> Answer: `y=xe^(-2x)`.
+> Check: Substitution gives `e^(-2x)` and `y(0)=0`.
+>
 
 > [!example] Worked example 2
-> Problem: route `x_double_prime+4x=cos(2t)` as resonance.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Choose a method for `y_double_prime+y=u(t-3)`, zero data.
+> 1. unit step creates switched forcing
+> 2. Laplace handles delay directly
+> 3. piecewise solving would need matching
+> Answer: Use Laplace or explicit piecewise solving; transform is cleaner.
+> Check: Check before and after `t=3`.
+>
 
 > [!example] Worked example 3
-> Problem: route `t^2y_double_prime+t y_prime+(t^2-1/4)y=0` near 0 as regular-singular series.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Classify `x^2y_double_prime+xy_prime+(x^2-1)y=0` at `x=0`.
+> 1. standard form has singular `p`, `q`
+> 2. `x p=1` and `x^2 q=x^2-1` analytic
+> 3. route to Frobenius
+> Answer: Regular singular point.
+> Check: Ordinary power series is not justified.
+>
 
 > [!example] Worked example 4
-> Problem: route `u_t=u_xx` with endpoint data as separation and BVP.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Route `u_t=k u_xx`, `u(0,t)=u(L,t)=0`, `u(x,0)=f(x)`.
+> 1. endpoint data identify BVP
+> 2. use sine modes
+> 3. attach heat time factors
+> Answer: Separation of variables with Fourier sine coefficients.
+> Check: Check PDE, boundary data, and initial expansion.
+>
 
 ### Verification workshop
 

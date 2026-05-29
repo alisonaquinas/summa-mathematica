@@ -1,6 +1,6 @@
 # Book test report — `differential-equations`
 
-**Generated:** 2026-05-26T14:18:17+00:00
+**Generated:** 2026-05-29T00:02:25+00:00
 
 ## Gate A (build/render)
 
@@ -31,8 +31,20 @@ lint_cross_refs: all checks passed
 - book: C:\Users\aaqui\math-student-skills\summa-mathematica\differential-equations
 - mode: check
 
+- OK    [fig-de-01-modeling-balance] svg: source OK (check mode)
+- OK    [fig-de-02-separable-branches] svg: source OK (check mode)
+- OK    [fig-de-03-first-order-routing] svg: source OK (check mode)
+- OK    [fig-de-04-direction-numerics] svg: source OK (check mode)
+- OK    [fig-de-05-second-order-methods] svg: source OK (check mode)
+- OK    [fig-de-06-resonance-response] svg: source OK (check mode)
+- OK    [fig-de-07-system-flow] svg: source OK (check mode)
+- OK    [fig-de-08-nullcline-chart] svg: source OK (check mode)
+- OK    [fig-de-09-series-recurrence] svg: source OK (check mode)
+- OK    [fig-de-10-transform-workflow] svg: source OK (check mode)
+- OK    [fig-de-11-bvp-modes] svg: source OK (check mode)
+- OK    [fig-de-12-routing-dashboard] svg: source OK (check mode)
 
-## Summary: 0 ok, 0 xfail, 0 error(s)
+## Summary: 12 ok, 0 xfail, 0 error(s)
 ```
 
 ### A:latex — PASS

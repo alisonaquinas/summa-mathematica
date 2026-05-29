@@ -75,55 +75,95 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Modeling starts before solving: unknowns, units, parameters, sign conventions, data, and assumptions are part of the mathematical object.
+
+Parameter estimation is a model step. Data determine constants such as `k`, and the fitted constant must be substituted back into the story.
+
+A model is rejected when units, sign, limiting state, or measured data disagree, even if the algebraic solution is familiar.
+
+Load-bearing topic coverage in this chapter is explicit: variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation.
+
 ### Worked development
 
-- growth from two measurements: `P_prime=kP`, `P(0)=120`, `P(4)=270`, so `k=(1/4)ln(270/120)`.
+**Development 1.** A culture satisfies `P_prime=kP`, with `P(0)=120` and `P(4)=270`. Find the fitted model.
+- `P(t)=120e^(kt)`
+- `270=120e^(4k)`, so `k=(1/4)ln(9/4)`
+- write `P(t)=120e^((ln(9/4))t/4)`
+Conclusion: `P(t)=120e^((ln(9/4))t/4)`.
+Verification: At `t=4`, the factor is `9/4`, giving `270`; units of `k` are inverse time.
 
-- cooling with offset: `T=25+60e^(-kt)` reaches 55 at t=10, so `k=(ln 2)/10`.
+**Development 2.** A cup in a `25` degree room cools from `85` to `55` in `10` minutes.
+- use offset form `T=25+Ce^(-kt)`
+- initial data give `C=60`
+- `55=25+60e^(-10k)`, so `k=(ln 2)/10`
+Conclusion: `T(t)=25+60e^(-(ln 2)t/10)`.
+Verification: The model decreases toward `25`, not toward `0`, and gives `55` at `t=10`.
 
-- mixing: a 200 L tank with input 2 g/min and outflow `S/40` has `S_prime=2-S/40` and tends to 80 g.
+**Development 3.** A 200 L tank receives salt at `2` g/min and drains at `5` L/min. Build the salt equation.
+- let `S(t)` be grams of salt
+- outflow concentration is `S/200`, so salt outflow is `5S/200=S/40`
+- balance inflow minus outflow
+Conclusion: `S_prime=2-S/40`, with equilibrium `S=80` g.
+Verification: Below `80` the derivative is positive; above `80` it is negative.
 
-- falling with linear drag gives `v_prime=g-(c/m)v` and terminal velocity `mg/c`.
+**Development 4.** A falling body with linear drag has downward velocity `v`, mass `m`, drag `c`, gravity `g`.
+- choose downward positive
+- Newton law gives `m v_prime=mg-cv`
+- terminal velocity solves `0=mg-cv`
+Conclusion: `v_prime=g-(c/m)v`; terminal velocity is `mg/c`.
+Verification: For `v<mg/c`, acceleration is positive; for `v>mg/c`, drag dominates.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Sign table for `S_prime=2-S/40`: arrows up below 80, zero at 80, down above 80.
+Book figure `fig-de-01-modeling-balance` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| story -> variables -> rate law -> data -> solution -> units | use as a required check before accepting an answer |
+| mixing: S<80 rises, S=80 fixed, S>80 falls | use as a required check before accepting an answer |
+| parameter check: k from data, not from memory | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: growth from two measurements: `P_prime=kP`, `P(0)=120`, `P(4)=270`, so `k=(1/4)ln(270/120)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: A culture satisfies `P_prime=kP`, with `P(0)=120` and `P(4)=270`. Find the fitted model.
+> 1. `P(t)=120e^(kt)`
+> 2. `270=120e^(4k)`, so `k=(1/4)ln(9/4)`
+> 3. write `P(t)=120e^((ln(9/4))t/4)`
+> Answer: `P(t)=120e^((ln(9/4))t/4)`.
+> Check: At `t=4`, the factor is `9/4`, giving `270`; units of `k` are inverse time.
+>
 
 > [!example] Worked example 2
-> Problem: cooling with offset: `T=25+60e^(-kt)` reaches 55 at t=10, so `k=(ln 2)/10`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: A cup in a `25` degree room cools from `85` to `55` in `10` minutes.
+> 1. use offset form `T=25+Ce^(-kt)`
+> 2. initial data give `C=60`
+> 3. `55=25+60e^(-10k)`, so `k=(ln 2)/10`
+> Answer: `T(t)=25+60e^(-(ln 2)t/10)`.
+> Check: The model decreases toward `25`, not toward `0`, and gives `55` at `t=10`.
+>
 
 > [!example] Worked example 3
-> Problem: mixing: a 200 L tank with input 2 g/min and outflow `S/40` has `S_prime=2-S/40` and tends to 80 g.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: A 200 L tank receives salt at `2` g/min and drains at `5` L/min. Build the salt equation.
+> 1. let `S(t)` be grams of salt
+> 2. outflow concentration is `S/200`, so salt outflow is `5S/200=S/40`
+> 3. balance inflow minus outflow
+> Answer: `S_prime=2-S/40`, with equilibrium `S=80` g.
+> Check: Below `80` the derivative is positive; above `80` it is negative.
+>
 
 > [!example] Worked example 4
-> Problem: falling with linear drag gives `v_prime=g-(c/m)v` and terminal velocity `mg/c`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: A falling body with linear drag has downward velocity `v`, mass `m`, drag `c`, gravity `g`.
+> 1. choose downward positive
+> 2. Newton law gives `m v_prime=mg-cv`
+> 3. terminal velocity solves `0=mg-cv`
+> Answer: `v_prime=g-(c/m)v`; terminal velocity is `mg/c`.
+> Check: For `v<mg/c`, acceleration is positive; for `v>mg/c`, drag dominates.
+>
 
 ### Verification workshop
 

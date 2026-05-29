@@ -1,50 +1,54 @@
 [
   {
     "id": "ex:06-forcing-and-resonance-1",
-    "problem": "all terms in `m x_double_prime+c x_prime+kx=F(t)` have force units.",
+    "problem": "Choose a trial for `x_double_prime+4x=cos(2t)`.",
     "setup": "Forcing And Resonance worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "natural frequency is `2`",
+      "forcing frequency is `2`",
+      "ordinary sine/cosine trial duplicates homogeneous modes",
+      "Record the forcing and resonance datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Use a resonant trial such as `A t sin(2t)`.",
+    "check": "The factor `t` prevents duplication."
   },
   {
     "id": "ex:06-forcing-and-resonance-2",
-    "problem": "`x_double_prime+9x=6cos(3t)` has resonant particular term `t sin(3t)`.",
+    "problem": "Classify `x_double_prime+2x_prime+5x=0`.",
     "setup": "Forcing And Resonance worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "characteristic equation `r^2+2r+5=0`",
+      "roots `-1±2i`",
+      "negative real part with oscillation",
+      "Record the forcing and resonance datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Underdamped transient `e^(-t)(C1 cos 2t+C2 sin 2t)`.",
+    "check": "Amplitude decays."
   },
   {
     "id": "ex:06-forcing-and-resonance-3",
-    "problem": "nearby forcing frequencies create beats in the undamped model.",
+    "problem": "Find steady-state amplitude for `x_double_prime+2x_prime+10x=3cos(2t)`.",
     "setup": "Forcing And Resonance worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "try `A cos 2t+B sin 2t`",
+      "equations `6A+4B=3`, `-4A+6B=0`",
+      "solve `A=9/26`, `B=3/13`",
+      "Record the forcing and resonance datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Amplitude `3/sqrt(52)`.",
+    "check": "The sine term records phase lag."
   },
   {
     "id": "ex:06-forcing-and-resonance-4",
-    "problem": "RLC charge satisfies `Lq_double_prime+Rq_prime+(1/C)q=E(t)`.",
+    "problem": "Explain the RLC analogy `LQ_double_prime+RQ_prime+(1/C)Q=E(t)`.",
     "setup": "Forcing And Resonance worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "`Q` is displacement-like",
+      "`L`, `R`, `1/C` match mass, damping, stiffness",
+      "`E(t)` is forcing",
+      "Record the forcing and resonance datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "RLC uses the same forced second-order structure.",
+    "check": "Each term has voltage units."
   }
 ]

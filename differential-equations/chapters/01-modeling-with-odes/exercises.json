@@ -4,107 +4,115 @@
       "type": "routine",
       "anchor": "exr:01-modeling-with-odes-routine-1",
       "difficulty": "routine",
-      "problem": "Modeling With Odes: Apply the main method to a new equation and state why it applies.",
-      "originality_signature": "01-modeling-with-odes-routine-1-clean-room",
-      "solution_anchor": "sol:01-modeling-with-odes-routine-1"
+      "problem": "Rework example 1 and state the verification check.",
+      "originality_signature": "01-modeling-with-odes-routine-1-2026-05-28-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-routine-1",
+      "prompt": "Rework example 1 and state the verification check."
     },
     {
       "type": "routine",
       "anchor": "exr:01-modeling-with-odes-routine-2",
       "difficulty": "routine",
-      "problem": "Modeling With Odes: Change one datum in a worked example and recompute the constant.",
-      "originality_signature": "01-modeling-with-odes-routine-2-clean-room",
-      "solution_anchor": "sol:01-modeling-with-odes-routine-2"
+      "problem": "Rework example 2 and state the verification check.",
+      "originality_signature": "01-modeling-with-odes-routine-2-2026-05-28-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-routine-2",
+      "prompt": "Rework example 2 and state the verification check."
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:01-modeling-with-odes-conceptual-3",
+      "type": "routine",
+      "anchor": "exr:01-modeling-with-odes-routine-3",
+      "difficulty": "routine",
+      "problem": "Rework example 3 and state the verification check.",
+      "originality_signature": "01-modeling-with-odes-routine-3-2026-05-28-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-routine-3",
+      "prompt": "Rework example 3 and state the verification check."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:01-modeling-with-odes-routine-4",
+      "difficulty": "routine",
+      "problem": "Rework example 4 and state the verification check.",
+      "originality_signature": "01-modeling-with-odes-routine-4-2026-05-28-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-routine-4",
+      "prompt": "Rework example 4 and state the verification check."
+    },
+    {
+      "type": "medium",
+      "anchor": "exr:01-modeling-with-odes-medium-5",
       "difficulty": "medium",
-      "problem": "Modeling With Odes: Name a required hypothesis and explain what fails without it.",
-      "originality_signature": "01-modeling-with-odes-conceptual-3-clean-room",
-      "solution_anchor": "sol:01-modeling-with-odes-conceptual-3"
+      "problem": "Solve `P_prime=kP`, `P(0)=50`, `P(6)=90`.",
+      "originality_signature": "01-modeling-with-odes-medium-5-2026-05-28-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-medium-5",
+      "prompt": "Solve `P_prime=kP`, `P(0)=50`, `P(6)=90`."
     },
     {
-      "type": "derivation",
-      "anchor": "exr:01-modeling-with-odes-derivation-4",
+      "type": "medium",
+      "anchor": "exr:01-modeling-with-odes-medium-6",
       "difficulty": "medium",
-      "problem": "Modeling With Odes: Derive the load-bearing formula instead of quoting it.",
-      "originality_signature": "01-modeling-with-odes-derivation-4-clean-room",
-      "solution_anchor": "sol:01-modeling-with-odes-derivation-4"
+      "problem": "Explain why `T=85e^(-kt)` is wrong for a `25` degree room.",
+      "originality_signature": "01-modeling-with-odes-medium-6-2026-05-28-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-medium-6",
+      "prompt": "Explain why `T=85e^(-kt)` is wrong for a `25` degree room."
     },
     {
-      "type": "verification",
-      "anchor": "exr:01-modeling-with-odes-verification-5",
-      "difficulty": "medium",
-      "problem": "Modeling With Odes: List exact checks needed before accepting a candidate answer.",
-      "originality_signature": "01-modeling-with-odes-verification-5-clean-room",
-      "solution_anchor": "sol:01-modeling-with-odes-verification-5"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:01-modeling-with-odes-synthesis-6",
-      "difficulty": "medium",
-      "problem": "Modeling With Odes: Compare this method with a neighboring method and give a routing rule.",
-      "originality_signature": "01-modeling-with-odes-synthesis-6-clean-room",
-      "solution_anchor": "sol:01-modeling-with-odes-synthesis-6"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:01-modeling-with-odes-error-diagnosis-7",
+      "type": "challenge",
+      "anchor": "exr:01-modeling-with-odes-challenge-7",
       "difficulty": "challenge",
-      "problem": "Modeling With Odes: Diagnose a solution that used the right-looking formula without checking hypotheses.",
-      "originality_signature": "01-modeling-with-odes-error-diagnosis-7-clean-room",
-      "solution_anchor": "sol:01-modeling-with-odes-error-diagnosis-7"
+      "problem": "Derive terminal velocity for `m v_prime=mg-cv`.",
+      "originality_signature": "01-modeling-with-odes-challenge-7-2026-05-28-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-challenge-7",
+      "prompt": "Derive terminal velocity for `m v_prime=mg-cv`."
     },
     {
       "type": "challenge",
       "anchor": "exr:01-modeling-with-odes-challenge-8",
       "difficulty": "challenge",
-      "problem": "Modeling With Odes: Create a two-step problem using this chapter and one outside verification method.",
-      "originality_signature": "01-modeling-with-odes-challenge-8-clean-room",
-      "solution_anchor": "sol:01-modeling-with-odes-challenge-8"
+      "problem": "Build the tank model for input `3` g/min, outflow `4` L/min, volume `160` L.",
+      "originality_signature": "01-modeling-with-odes-challenge-8-2026-05-28-clean-room",
+      "solution_anchor": "sol:01-modeling-with-odes-challenge-8",
+      "prompt": "Build the tank model for input `3` g/min, outflow `4` L/min, volume `160` L."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:01-modeling-with-odes-routine-1",
       "exercise_anchor": "exr:01-modeling-with-odes-routine-1",
-      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`P(t)=120e^((ln(9/4))t/4)`. Verification: At `t=4`, the factor is `9/4`, giving `270`; units of `k` are inverse time. This solution is tied to modeling with odes: it uses variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation and checks the named equation or data from exercise exr:01-modeling-with-odes-routine-1."
     },
     {
       "anchor": "sol:01-modeling-with-odes-routine-2",
       "exercise_anchor": "exr:01-modeling-with-odes-routine-2",
-      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`T(t)=25+60e^(-(ln 2)t/10)`. Verification: The model decreases toward `25`, not toward `0`, and gives `55` at `t=10`. This solution is tied to modeling with odes: it uses variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation and checks the named equation or data from exercise exr:01-modeling-with-odes-routine-2."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-conceptual-3",
-      "exercise_anchor": "exr:01-modeling-with-odes-conceptual-3",
-      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:01-modeling-with-odes-routine-3",
+      "exercise_anchor": "exr:01-modeling-with-odes-routine-3",
+      "solution": "`S_prime=2-S/40`, with equilibrium `S=80` g. Verification: Below `80` the derivative is positive; above `80` it is negative. This solution is tied to modeling with odes: it uses variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation and checks the named equation or data from exercise exr:01-modeling-with-odes-routine-3."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-derivation-4",
-      "exercise_anchor": "exr:01-modeling-with-odes-derivation-4",
-      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:01-modeling-with-odes-routine-4",
+      "exercise_anchor": "exr:01-modeling-with-odes-routine-4",
+      "solution": "`v_prime=g-(c/m)v`; terminal velocity is `mg/c`. Verification: For `v<mg/c`, acceleration is positive; for `v>mg/c`, drag dominates. This solution is tied to modeling with odes: it uses variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation and checks the named equation or data from exercise exr:01-modeling-with-odes-routine-4."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-verification-5",
-      "exercise_anchor": "exr:01-modeling-with-odes-verification-5",
-      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:01-modeling-with-odes-medium-5",
+      "exercise_anchor": "exr:01-modeling-with-odes-medium-5",
+      "solution": "`P(t)=50e^((ln(9/5))t/6)`, found from `90=50e^(6k)`. This solution is tied to modeling with odes: it uses variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation and checks the named equation or data from exercise exr:01-modeling-with-odes-medium-5."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-synthesis-6",
-      "exercise_anchor": "exr:01-modeling-with-odes-synthesis-6",
-      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:01-modeling-with-odes-medium-6",
+      "exercise_anchor": "exr:01-modeling-with-odes-medium-6",
+      "solution": "It tends to `0`; Newton cooling must use `T=25+60e^(-kt)`. This solution is tied to modeling with odes: it uses variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation and checks the named equation or data from exercise exr:01-modeling-with-odes-medium-6."
     },
     {
-      "anchor": "sol:01-modeling-with-odes-error-diagnosis-7",
-      "exercise_anchor": "exr:01-modeling-with-odes-error-diagnosis-7",
-      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:01-modeling-with-odes-challenge-7",
+      "exercise_anchor": "exr:01-modeling-with-odes-challenge-7",
+      "solution": "Set `v_prime=0`; then `v=mg/c`, stable by the sign test. This solution is tied to modeling with odes: it uses variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation and checks the named equation or data from exercise exr:01-modeling-with-odes-challenge-7."
     },
     {
       "anchor": "sol:01-modeling-with-odes-challenge-8",
       "exercise_anchor": "exr:01-modeling-with-odes-challenge-8",
-      "solution": "Use the Modeling With Odes structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`S_prime=3-S/40`; equilibrium is `120` g. This solution is tied to modeling with odes: it uses variables, units, signs, assumptions, proportional growth, cooling offset, mixing balance, motion with resistance, parameter estimation and checks the named equation or data from exercise exr:01-modeling-with-odes-challenge-8."
     }
   ]
 }

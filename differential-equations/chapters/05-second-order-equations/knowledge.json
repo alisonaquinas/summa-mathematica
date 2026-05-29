@@ -12,6 +12,54 @@
     {
       "id": "def:differential-equations-second-order-equations-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-homogeneous-solution",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-fundamental-set",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-wronskian",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-characteristic-roots",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-superposition",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-undetermined-coefficients",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-reduction-of-order",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-second-order-equations-variation-of-parameters",
+      "deps": [
+        "def:differential-equations-second-order-equations-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +72,49 @@
     {
       "id": "thm:differential-equations-second-order-equations-verification-test",
       "deps": [
-        "def:differential-equations-second-order-equations-core"
+        "def:differential-equations-second-order-equations-core",
+        "def:differential-equations-second-order-equations-verification"
       ]
     },
     {
       "id": "thm:differential-equations-second-order-equations-routing-test",
       "deps": [
+        "def:differential-equations-second-order-equations-core",
+        "def:differential-equations-second-order-equations-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-second-order-equations-method-selection",
+      "deps": [
         "def:differential-equations-second-order-equations-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-second-order-equations-error-check",
+      "deps": [
+        "def:differential-equations-second-order-equations-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-second-order-equations-core",
     "def:differential-equations-second-order-equations-verification",
     "def:differential-equations-second-order-equations-source-scope",
+    "def:differential-equations-second-order-equations-homogeneous-solution",
+    "def:differential-equations-second-order-equations-fundamental-set",
+    "def:differential-equations-second-order-equations-wronskian",
+    "def:differential-equations-second-order-equations-characteristic-roots",
+    "def:differential-equations-second-order-equations-superposition",
+    "def:differential-equations-second-order-equations-undetermined-coefficients",
+    "def:differential-equations-second-order-equations-reduction-of-order",
+    "def:differential-equations-second-order-equations-variation-of-parameters",
     "thm:differential-equations-second-order-equations-working-test",
     "thm:differential-equations-second-order-equations-verification-test",
-    "thm:differential-equations-second-order-equations-routing-test"
+    "thm:differential-equations-second-order-equations-routing-test",
+    "prop:differential-equations-second-order-equations-method-selection",
+    "lemma:differential-equations-second-order-equations-error-check"
   ]
 }

@@ -1,50 +1,54 @@
 [
   {
     "id": "ex:12-differential-equations-synthesis-1",
-    "problem": "route `y_prime+2y=e^(-t)` as linear, not separable.",
+    "problem": "Route and solve `y_prime+2y=e^(-2x)`, `y(0)=0`.",
     "setup": "Differential Equations Synthesis worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "linear first-order",
+      "integrating factor `e^(2x)`",
+      "`(e^(2x)y)_prime=1`",
+      "Record the differential equations synthesis datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y=xe^(-2x)`.",
+    "check": "Substitution gives `e^(-2x)` and `y(0)=0`."
   },
   {
     "id": "ex:12-differential-equations-synthesis-2",
-    "problem": "route `x_double_prime+4x=cos(2t)` as resonance.",
+    "problem": "Choose a method for `y_double_prime+y=u(t-3)`, zero data.",
     "setup": "Differential Equations Synthesis worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "unit step creates switched forcing",
+      "Laplace handles delay directly",
+      "piecewise solving would need matching",
+      "Record the differential equations synthesis datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Use Laplace or explicit piecewise solving; transform is cleaner.",
+    "check": "Check before and after `t=3`."
   },
   {
     "id": "ex:12-differential-equations-synthesis-3",
-    "problem": "route `t^2y_double_prime+t y_prime+(t^2-1/4)y=0` near 0 as regular-singular series.",
+    "problem": "Classify `x^2y_double_prime+xy_prime+(x^2-1)y=0` at `x=0`.",
     "setup": "Differential Equations Synthesis worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "standard form has singular `p`, `q`",
+      "`x p=1` and `x^2 q=x^2-1` analytic",
+      "route to Frobenius",
+      "Record the differential equations synthesis datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Regular singular point.",
+    "check": "Ordinary power series is not justified."
   },
   {
     "id": "ex:12-differential-equations-synthesis-4",
-    "problem": "route `u_t=u_xx` with endpoint data as separation and BVP.",
+    "problem": "Route `u_t=k u_xx`, `u(0,t)=u(L,t)=0`, `u(x,0)=f(x)`.",
     "setup": "Differential Equations Synthesis worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "endpoint data identify BVP",
+      "use sine modes",
+      "attach heat time factors",
+      "Record the differential equations synthesis datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Separation of variables with Fourier sine coefficients.",
+    "check": "Check PDE, boundary data, and initial expansion."
   }
 ]

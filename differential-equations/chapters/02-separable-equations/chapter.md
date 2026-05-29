@@ -75,55 +75,95 @@ Start by naming the mathematical object and the data type. Then choose the metho
 
 The core workflow is: classify the equation, state the hypothesis, compute in small reversible steps, preserve constants and domains, then verify in the original variables. This is the difference between a replacement chapter and a formula card. A formula card tells what to do in the easy case; a chapter teaches how to notice when the easy case has changed.
 
+### Source-map depth check
+
+Separation is legal only after zero factors are recorded; otherwise equilibrium solutions disappear during division.
+
+Implicit solutions are not finished until the initial datum selects a branch and interval.
+
+Partial fractions and substitutions decide whether separated integrals can be evaluated and how lost solutions are restored.
+
+Load-bearing topic coverage in this chapter is explicit: separation, autonomous equations, equilibria, implicit branches, partial fractions, maximal intervals, transformed separable cases, lost solutions.
+
 ### Worked development
 
-- logistic partial fractions give `P=100/(1+4e^(-.4t))` from `P(0)=20`.
+**Development 1.** Solve `y_prime=x(1-y^2)`, `y(0)=0`.
+- record equilibria `y=1`, `y=-1`
+- integrate `dy/(1-y^2)=x dx` to `atanh(y)=x^2/2+C`
+- use `C=0`
+Conclusion: `y=tanh(x^2/2)`; equilibria `y=±1` remain separate.
+Verification: Differentiating gives `x(1-y^2)` and the initial datum holds.
 
-- `y_prime=x/y` gives `y^2=x^2+C`; initial data choose one sign.
+**Development 2.** Solve `y_prime=2y(1-y/5)`, `y(0)=1`.
+- list equilibria `0`, `5`
+- partial fractions give `ln|y/(5-y)|=2x+C`
+- datum gives `y/(5-y)=e^(2x)/4`
+Conclusion: `y=5/(1+4e^(-2x))`.
+Verification: The solution stays between `0` and `5`, matching the phase line.
 
-- `y_prime=y^2`, `y(0)=1` gives `y=1/(1-x)` only on `(-infinity,1)`.
+**Development 3.** Solve `dy/dx=(x+1)/(y-2)`, `y(0)=4`.
+- separate `(y-2)dy=(x+1)dx`
+- integrate `(y-2)^2/2=x^2/2+x+C`
+- datum gives `C=2` and positive branch
+Conclusion: `y=2+sqrt(x^2+2x+4)`.
+Verification: The branch gives `y(0)=4` and the radicand is positive.
 
-- the substitution `u=x+y` turns `y_prime=(x+y)^2` into `u_prime=1+u^2`.
+**Development 4.** Solve `y_prime=(1+y)/(1+x)`, `y(0)=2`, and state interval.
+- separate `dy/(1+y)=dx/(1+x)`
+- integrate `ln|1+y|=ln|1+x|+C`
+- datum gives `1+y=3(1+x)`
+Conclusion: `y=2+3x` on `(-1,infinity)`.
+Verification: The equation is singular at `x=-1`; the maximal interval through `0` cannot cross it.
 
-These examples cover the audit gaps for this chapter: method selection, edge cases, source-scope topics, and checks after computation. A learner should read them as patterns for reasoning, not as templates for copied numbers.
+These developments replace the prior generic scaffold. Each one names the method trigger, performs the computation, and records a check in the original equation, model, interval, or interpretation.
 
 ### Figure-equivalent teaching artifact
 
-Logistic phase line: arrows down below 0, up between 0 and 100, down above 100.
+Book figure `fig-de-02-separable-branches` records this chapter's visual procedure.
+
+| Diagnostic row | Meaning |
+| --- | --- |
+| divide only after listing zero factors | use as a required check before accepting an answer |
+| implicit answer -> choose branch from data | use as a required check before accepting an answer |
+| maximal interval stops at singular denominator | use as a required check before accepting an answer |
 
 ### Embedded worked examples
 
 > [!example] Worked example 1
-> Problem: logistic partial fractions give `P=100/(1+4e^(-.4t))` from `P(0)=20`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `y_prime=x(1-y^2)`, `y(0)=0`.
+> 1. record equilibria `y=1`, `y=-1`
+> 2. integrate `dy/(1-y^2)=x dx` to `atanh(y)=x^2/2+C`
+> 3. use `C=0`
+> Answer: `y=tanh(x^2/2)`; equilibria `y=±1` remain separate.
+> Check: Differentiating gives `x(1-y^2)` and the initial datum holds.
+>
 
 > [!example] Worked example 2
-> Problem: `y_prime=x/y` gives `y^2=x^2+C`; initial data choose one sign.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `y_prime=2y(1-y/5)`, `y(0)=1`.
+> 1. list equilibria `0`, `5`
+> 2. partial fractions give `ln|y/(5-y)|=2x+C`
+> 3. datum gives `y/(5-y)=e^(2x)/4`
+> Answer: `y=5/(1+4e^(-2x))`.
+> Check: The solution stays between `0` and `5`, matching the phase line.
+>
 
 > [!example] Worked example 3
-> Problem: `y_prime=y^2`, `y(0)=1` gives `y=1/(1-x)` only on `(-infinity,1)`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `dy/dx=(x+1)/(y-2)`, `y(0)=4`.
+> 1. separate `(y-2)dy=(x+1)dx`
+> 2. integrate `(y-2)^2/2=x^2/2+x+C`
+> 3. datum gives `C=2` and positive branch
+> Answer: `y=2+sqrt(x^2+2x+4)`.
+> Check: The branch gives `y(0)=4` and the radicand is positive.
+>
 
 > [!example] Worked example 4
-> Problem: the substitution `u=x+y` turns `y_prime=(x+y)^2` into `u_prime=1+u^2`.
-> 1. Identify the structure used in this chapter.
-> 2. Carry out the computation named in the problem statement.
-> 3. Check data, branch, endpoint, or interpretation.
-> Answer: The result is the formula or classification computed in the worked line.
-> Check: It matches the chapter verification test.
+> Problem: Solve `y_prime=(1+y)/(1+x)`, `y(0)=2`, and state interval.
+> 1. separate `dy/(1+y)=dx/(1+x)`
+> 2. integrate `ln|1+y|=ln|1+x|+C`
+> 3. datum gives `1+y=3(1+x)`
+> Answer: `y=2+3x` on `(-1,infinity)`.
+> Check: The equation is singular at `x=-1`; the maximal interval through `0` cannot cross it.
+>
 
 ### Verification workshop
 

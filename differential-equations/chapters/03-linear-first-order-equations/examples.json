@@ -1,50 +1,54 @@
 [
   {
     "id": "ex:03-linear-first-order-equations-1",
-    "problem": "`y_prime+2y=e^x` gives `y=(1/3)e^x+Ce^(-2x)`.",
-    "setup": "Linear First Order Equations worked example 1",
+    "problem": "Solve `y_prime+2y=e^x`, `y(0)=3`.",
+    "setup": "Linear First-Order Equations worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "`mu=e^(2x)`",
+      "`(e^(2x)y)_prime=e^(3x)`",
+      "`e^(2x)y=e^(3x)/3+C`, then `C=8/3`",
+      "Record the linear first order equations datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y=e^x/3+(8/3)e^(-2x)`.",
+    "check": "Substitution gives `y_prime+2y=e^x` and `y(0)=3`."
   },
   {
     "id": "ex:03-linear-first-order-equations-2",
-    "problem": "`(2xy+3)dx+(x^2+4y)dy=0` has potential `x^2y+3x+2y^2`.",
-    "setup": "Linear First Order Equations worked example 2",
+    "problem": "Solve `(2xy+3)dx+(x^2+4y)dy=0`.",
+    "setup": "Linear First-Order Equations worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "check `M_y=2x=N_x`",
+      "integrate `M` to `Phi=x^2y+3x+g(y)`",
+      "match `Phi_y=x^2+4y`",
+      "Record the linear first order equations datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`x^2y+3x+2y^2=C`.",
+    "check": "`Phi_x=M` and `Phi_y=N`."
   },
   {
     "id": "ex:03-linear-first-order-equations-3",
-    "problem": "`y_prime+y=xy^2` becomes `v_prime-v=-x` with `v=1/y`.",
-    "setup": "Linear First Order Equations worked example 3",
+    "problem": "Solve `y_prime+y=xy^2` for nonzero `y`.",
+    "setup": "Linear First-Order Equations worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "set `v=y^(-1)`",
+      "transformed equation is `v_prime-v=-x`",
+      "solve the linear equation",
+      "Record the linear first order equations datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`v=x+1+Ce^x`, so `y=1/(x+1+Ce^x)`; also `y=0`.",
+    "check": "The substitution excluded zero, so the lost solution is restored."
   },
   {
     "id": "ex:03-linear-first-order-equations-4",
-    "problem": "nonstandard exactness tests `(M_y-N_x)/N` or `(N_x-M_y)/M` before guessing.",
-    "setup": "Linear First Order Equations worked example 4",
+    "problem": "Decide whether `(y/x)dx+(ln x)dy=0` needs a multiplier on `x>0`.",
+    "setup": "Linear First-Order Equations worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "`M_y=1/x` and `N_x=1/x`",
+      "already exact",
+      "recover `Phi=y ln x`",
+      "Record the linear first order equations datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`y ln x=C`.",
+    "check": "Partial derivatives match the original form."
   }
 ]

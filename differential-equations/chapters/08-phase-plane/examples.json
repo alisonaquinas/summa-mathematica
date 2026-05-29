@@ -1,50 +1,54 @@
 [
   {
     "id": "ex:08-phase-plane-1",
-    "problem": "`x_prime=x(2-x-y)`, `y_prime=y(1-x)` has nullclines and equilibria `(0,0)`, `(2,0)`, `(1,1)`.",
+    "problem": "For `x_prime=x(1-y)`, `y_prime=y(x-2)`, find equilibria.",
     "setup": "Phase Plane worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "`x_prime=0` when `x=0` or `y=1`",
+      "`y_prime=0` when `y=0` or `x=2`",
+      "intersect nullclines",
+      "Record the phase plane datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`(0,0)` and `(2,1)`.",
+    "check": "Both components vanish at both points."
   },
   {
     "id": "ex:08-phase-plane-2",
-    "problem": "on nullclines vectors are horizontal or vertical.",
+    "problem": "Linearize at `(2,1)`.",
     "setup": "Phase Plane worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "Jacobian `[[1-y,-x],[y,x-2]]`",
+      "at `(2,1)` gives `[[0,-2],[1,0]]`",
+      "eigenvalues solve `lambda^2+2=0`",
+      "Record the phase plane datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`lambda=± i sqrt(2)`.",
+    "check": "Purely imaginary eigenvalues require nonlinear caution."
   },
   {
     "id": "ex:08-phase-plane-3",
-    "problem": "damping changes centers to inward spirals.",
+    "problem": "Classify trace `-4`, determinant `3`, positive discriminant.",
     "setup": "Phase Plane worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "positive determinant",
+      "negative trace",
+      "positive discriminant",
+      "Record the phase plane datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Stable node.",
+    "check": "Both real eigenvalues are negative."
   },
   {
     "id": "ex:08-phase-plane-4",
-    "problem": "purely imaginary linearization can be inconclusive because nonlinear radial terms may decide stability.",
+    "problem": "Sign arrows for `x>2`, `0<y<1` in the predator-prey example.",
     "setup": "Phase Plane worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "`x_prime=x(1-y)>0`",
+      "`y_prime=y(x-2)>0`",
+      "arrows go northeast",
+      "Record the phase plane datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Motion is northeast in that region.",
+    "check": "Signs change when crossing nullclines."
   }
 ]

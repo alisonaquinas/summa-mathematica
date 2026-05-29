@@ -12,6 +12,60 @@
     {
       "id": "def:differential-equations-qualitative-behavior-source-scope",
       "deps": []
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-direction-fields",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-phase-lines",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-existence",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-uniqueness",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-euler",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-improved-euler",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-rk4",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-local-and-global-error",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "def:differential-equations-qualitative-behavior-stability",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-core"
+      ]
     }
   ],
   "theorems": [
@@ -24,25 +78,50 @@
     {
       "id": "thm:differential-equations-qualitative-behavior-verification-test",
       "deps": [
-        "def:differential-equations-qualitative-behavior-core"
+        "def:differential-equations-qualitative-behavior-core",
+        "def:differential-equations-qualitative-behavior-verification"
       ]
     },
     {
       "id": "thm:differential-equations-qualitative-behavior-routing-test",
       "deps": [
+        "def:differential-equations-qualitative-behavior-core",
+        "def:differential-equations-qualitative-behavior-source-scope"
+      ]
+    },
+    {
+      "id": "prop:differential-equations-qualitative-behavior-method-selection",
+      "deps": [
         "def:differential-equations-qualitative-behavior-core"
+      ]
+    },
+    {
+      "id": "lemma:differential-equations-qualitative-behavior-error-check",
+      "deps": [
+        "def:differential-equations-qualitative-behavior-verification"
       ]
     }
   ],
   "dependencies": [
-    "def:differential-equations-modeling-with-odes-core"
+    "01-modeling-with-odes"
   ],
   "exports": [
     "def:differential-equations-qualitative-behavior-core",
     "def:differential-equations-qualitative-behavior-verification",
     "def:differential-equations-qualitative-behavior-source-scope",
+    "def:differential-equations-qualitative-behavior-direction-fields",
+    "def:differential-equations-qualitative-behavior-phase-lines",
+    "def:differential-equations-qualitative-behavior-existence",
+    "def:differential-equations-qualitative-behavior-uniqueness",
+    "def:differential-equations-qualitative-behavior-euler",
+    "def:differential-equations-qualitative-behavior-improved-euler",
+    "def:differential-equations-qualitative-behavior-rk4",
+    "def:differential-equations-qualitative-behavior-local-and-global-error",
+    "def:differential-equations-qualitative-behavior-stability",
     "thm:differential-equations-qualitative-behavior-working-test",
     "thm:differential-equations-qualitative-behavior-verification-test",
-    "thm:differential-equations-qualitative-behavior-routing-test"
+    "thm:differential-equations-qualitative-behavior-routing-test",
+    "prop:differential-equations-qualitative-behavior-method-selection",
+    "lemma:differential-equations-qualitative-behavior-error-check"
   ]
 }

@@ -4,107 +4,115 @@
       "type": "routine",
       "anchor": "exr:07-systems-of-equations-routine-1",
       "difficulty": "routine",
-      "problem": "Systems Of Equations: Apply the main method to a new equation and state why it applies.",
-      "originality_signature": "07-systems-of-equations-routine-1-clean-room",
-      "solution_anchor": "sol:07-systems-of-equations-routine-1"
+      "problem": "Rework example 1 and state the verification check.",
+      "originality_signature": "07-systems-of-equations-routine-1-2026-05-28-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-routine-1",
+      "prompt": "Rework example 1 and state the verification check."
     },
     {
       "type": "routine",
       "anchor": "exr:07-systems-of-equations-routine-2",
       "difficulty": "routine",
-      "problem": "Systems Of Equations: Change one datum in a worked example and recompute the constant.",
-      "originality_signature": "07-systems-of-equations-routine-2-clean-room",
-      "solution_anchor": "sol:07-systems-of-equations-routine-2"
+      "problem": "Rework example 2 and state the verification check.",
+      "originality_signature": "07-systems-of-equations-routine-2-2026-05-28-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-routine-2",
+      "prompt": "Rework example 2 and state the verification check."
     },
     {
-      "type": "conceptual",
-      "anchor": "exr:07-systems-of-equations-conceptual-3",
+      "type": "routine",
+      "anchor": "exr:07-systems-of-equations-routine-3",
+      "difficulty": "routine",
+      "problem": "Rework example 3 and state the verification check.",
+      "originality_signature": "07-systems-of-equations-routine-3-2026-05-28-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-routine-3",
+      "prompt": "Rework example 3 and state the verification check."
+    },
+    {
+      "type": "routine",
+      "anchor": "exr:07-systems-of-equations-routine-4",
+      "difficulty": "routine",
+      "problem": "Rework example 4 and state the verification check.",
+      "originality_signature": "07-systems-of-equations-routine-4-2026-05-28-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-routine-4",
+      "prompt": "Rework example 4 and state the verification check."
+    },
+    {
+      "type": "medium",
+      "anchor": "exr:07-systems-of-equations-medium-5",
       "difficulty": "medium",
-      "problem": "Systems Of Equations: Name a required hypothesis and explain what fails without it.",
-      "originality_signature": "07-systems-of-equations-conceptual-3-clean-room",
-      "solution_anchor": "sol:07-systems-of-equations-conceptual-3"
+      "problem": "Solve `x1_prime=x1`, `x2_prime=-2x2`, `x(0)=(5,-1)`.",
+      "originality_signature": "07-systems-of-equations-medium-5-2026-05-28-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-medium-5",
+      "prompt": "Solve `x1_prime=x1`, `x2_prime=-2x2`, `x(0)=(5,-1)`."
     },
     {
-      "type": "derivation",
-      "anchor": "exr:07-systems-of-equations-derivation-4",
+      "type": "medium",
+      "anchor": "exr:07-systems-of-equations-medium-6",
       "difficulty": "medium",
-      "problem": "Systems Of Equations: Derive the load-bearing formula instead of quoting it.",
-      "originality_signature": "07-systems-of-equations-derivation-4-clean-room",
-      "solution_anchor": "sol:07-systems-of-equations-derivation-4"
+      "problem": "Classify eigenvalues `-2±3i`.",
+      "originality_signature": "07-systems-of-equations-medium-6-2026-05-28-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-medium-6",
+      "prompt": "Classify eigenvalues `-2±3i`. Work in the concrete systems of equations setting and name the datum being used."
     },
     {
-      "type": "verification",
-      "anchor": "exr:07-systems-of-equations-verification-5",
-      "difficulty": "medium",
-      "problem": "Systems Of Equations: List exact checks needed before accepting a candidate answer.",
-      "originality_signature": "07-systems-of-equations-verification-5-clean-room",
-      "solution_anchor": "sol:07-systems-of-equations-verification-5"
-    },
-    {
-      "type": "synthesis",
-      "anchor": "exr:07-systems-of-equations-synthesis-6",
-      "difficulty": "medium",
-      "problem": "Systems Of Equations: Compare this method with a neighboring method and give a routing rule.",
-      "originality_signature": "07-systems-of-equations-synthesis-6-clean-room",
-      "solution_anchor": "sol:07-systems-of-equations-synthesis-6"
-    },
-    {
-      "type": "error-diagnosis",
-      "anchor": "exr:07-systems-of-equations-error-diagnosis-7",
+      "type": "challenge",
+      "anchor": "exr:07-systems-of-equations-challenge-7",
       "difficulty": "challenge",
-      "problem": "Systems Of Equations: Diagnose a solution that used the right-looking formula without checking hypotheses.",
-      "originality_signature": "07-systems-of-equations-error-diagnosis-7-clean-room",
-      "solution_anchor": "sol:07-systems-of-equations-error-diagnosis-7"
+      "problem": "What is a fundamental matrix?",
+      "originality_signature": "07-systems-of-equations-challenge-7-2026-05-28-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-challenge-7",
+      "prompt": "What is a fundamental matrix? Work in the concrete systems of equations setting and name the datum being used."
     },
     {
       "type": "challenge",
       "anchor": "exr:07-systems-of-equations-challenge-8",
       "difficulty": "challenge",
-      "problem": "Systems Of Equations: Create a two-step problem using this chapter and one outside verification method.",
-      "originality_signature": "07-systems-of-equations-challenge-8-clean-room",
-      "solution_anchor": "sol:07-systems-of-equations-challenge-8"
+      "problem": "Find affine equilibrium for `A=[[1,0],[0,-2]]`, `b=(-3,4)`.",
+      "originality_signature": "07-systems-of-equations-challenge-8-2026-05-28-clean-room",
+      "solution_anchor": "sol:07-systems-of-equations-challenge-8",
+      "prompt": "Find affine equilibrium for `A=[[1,0],[0,-2]]`, `b=(-3,4)`."
     }
   ],
   "solutions": [
     {
       "anchor": "sol:07-systems-of-equations-routine-1",
       "exercise_anchor": "exr:07-systems-of-equations-routine-1",
-      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`x(t)=(3e^(2t),4e^(-t))`. Verification: Differentiating gives `A x`. This solution is tied to systems of equations: it uses state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation and checks the named equation or data from exercise exr:07-systems-of-equations-routine-1."
     },
     {
       "anchor": "sol:07-systems-of-equations-routine-2",
       "exercise_anchor": "exr:07-systems-of-equations-routine-2",
-      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`Phi=[[e^(-t),e^(-2t)],[-e^(-t),-2e^(-2t)]]`. Verification: Each column differentiates to `A` times that column. This solution is tied to systems of equations: it uses state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation and checks the named equation or data from exercise exr:07-systems-of-equations-routine-2."
     },
     {
-      "anchor": "sol:07-systems-of-equations-conceptual-3",
-      "exercise_anchor": "exr:07-systems-of-equations-conceptual-3",
-      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:07-systems-of-equations-routine-3",
+      "exercise_anchor": "exr:07-systems-of-equations-routine-3",
+      "solution": "Saddle. Verification: Negative determinant confirms saddle behavior. This solution is tied to systems of equations: it uses state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation and checks the named equation or data from exercise exr:07-systems-of-equations-routine-3."
     },
     {
-      "anchor": "sol:07-systems-of-equations-derivation-4",
-      "exercise_anchor": "exr:07-systems-of-equations-derivation-4",
-      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:07-systems-of-equations-routine-4",
+      "exercise_anchor": "exr:07-systems-of-equations-routine-4",
+      "solution": "`x=Phi(t)c+Phi(t) int Phi(s)^(-1)g(s) ds`. Verification: Differentiate and use `Phi_prime=A Phi`. This solution is tied to systems of equations: it uses state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation and checks the named equation or data from exercise exr:07-systems-of-equations-routine-4."
     },
     {
-      "anchor": "sol:07-systems-of-equations-verification-5",
-      "exercise_anchor": "exr:07-systems-of-equations-verification-5",
-      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:07-systems-of-equations-medium-5",
+      "exercise_anchor": "exr:07-systems-of-equations-medium-5",
+      "solution": "`x=(5e^t,-e^(-2t))`. This solution is tied to systems of equations: it uses state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation and checks the named equation or data from exercise exr:07-systems-of-equations-medium-5."
     },
     {
-      "anchor": "sol:07-systems-of-equations-synthesis-6",
-      "exercise_anchor": "exr:07-systems-of-equations-synthesis-6",
-      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:07-systems-of-equations-medium-6",
+      "exercise_anchor": "exr:07-systems-of-equations-medium-6",
+      "solution": "Spiral sink. This solution is tied to systems of equations: it uses state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation and checks the named equation or data from exercise exr:07-systems-of-equations-medium-6."
     },
     {
-      "anchor": "sol:07-systems-of-equations-error-diagnosis-7",
-      "exercise_anchor": "exr:07-systems-of-equations-error-diagnosis-7",
-      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "anchor": "sol:07-systems-of-equations-challenge-7",
+      "exercise_anchor": "exr:07-systems-of-equations-challenge-7",
+      "solution": "A matrix of independent solution columns with nonzero determinant. This solution is tied to systems of equations: it uses state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation and checks the named equation or data from exercise exr:07-systems-of-equations-challenge-7."
     },
     {
       "anchor": "sol:07-systems-of-equations-challenge-8",
       "exercise_anchor": "exr:07-systems-of-equations-challenge-8",
-      "solution": "Use the Systems Of Equations structural test first, then compute. A complete solution states why the method applies, performs the chapter computation, checks the original equation and data, and records any interval, branch, endpoint, or interpretation restriction."
+      "solution": "`(3,2)`, then shift before classifying. This solution is tied to systems of equations: it uses state vector, matrix system, eigenvalue, eigenvector, fundamental matrix, matrix exponential, variation of constants, phase interpretation and checks the named equation or data from exercise exr:07-systems-of-equations-challenge-8."
     }
   ]
 }

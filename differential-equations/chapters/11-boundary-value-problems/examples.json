@@ -1,50 +1,53 @@
 [
   {
     "id": "ex:11-boundary-value-problems-1",
-    "problem": "Dirichlet heat gives `u=sum b_n sin(n pi x/L)e^(-k(n pi/L)^2t)`.",
+    "problem": "Solve `X_double_prime+lambda X=0`, `X(0)=X(L)=0` nontrivially.",
     "setup": "Boundary Value Problems worked example 1",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "zero and negative lambda give trivial solution",
+      "with `lambda=mu^2`, `X=A cos mu x+B sin mu x`",
+      "boundary data force `A=0`, `sin(mu L)=0`"
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`lambda_n=(n pi/L)^2`, `X_n=sin(n pi x/L)`.",
+    "check": "Each mode vanishes at both endpoints."
   },
   {
     "id": "ex:11-boundary-value-problems-2",
-    "problem": "Neumann ends include a constant mode.",
+    "problem": "Compute sine coefficient for `f(x)=x` on `(0,L)`.",
     "setup": "Boundary Value Problems worked example 2",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "use `b_n=(2/L)int_0^L x sin(n pi x/L) dx`",
+      "integrate by parts",
+      "endpoint term remains",
+      "Record the boundary value problems datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`b_n=2L(-1)^(n+1)/(n pi)`.",
+    "check": "Signs alternate because of the endpoint value at `L`."
   },
   {
     "id": "ex:11-boundary-value-problems-3",
-    "problem": "wave equations need initial displacement and initial velocity coefficients.",
+    "problem": "State heat solution with zero endpoint temperature and initial profile `f`.",
     "setup": "Boundary Value Problems worked example 3",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "use Dirichlet sine modes",
+      "time factor `e^(-k lambda_n t)`",
+      "attach sine coefficients",
+      "Record the boundary value problems datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "`u=sum b_n e^(-k(n pi/L)^2t) sin(n pi x/L)`.",
+    "check": "Boundary values vanish and `t=0` recovers the sine series."
   },
   {
     "id": "ex:11-boundary-value-problems-4",
-    "problem": "Laplace rectangle problems use hyperbolic factors in one variable and endpoint compatibility at corners.",
+    "problem": "State the Neumann heat compatibility issue.",
     "setup": "Boundary Value Problems worked example 4",
     "steps": [
-      "Identify the structural hypothesis.",
-      "Carry out the indicated computation.",
-      "Check data, interval, and interpretation."
+      "cosine modes satisfy derivative-zero endpoints",
+      "constant mode has eigenvalue `0`",
+      "average temperature persists",
+      "Record the boundary value problems datum, interval, and source-map topic before accepting the computed result."
     ],
-    "answer": "Computed in the chapter body.",
-    "check": "Matches the chapter verification test."
+    "answer": "Include the constant mode.",
+    "check": "Dropping it loses conserved mean."
   }
 ]

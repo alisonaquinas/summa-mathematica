@@ -6,10 +6,10 @@
     {
       "chapter": "01-wavelets-and-multiresolution",
       "title": "Wavelets And Multiresolution",
-      "notebook": "harmonic-analysis-ii/notebooks/built/01-wavelets-and-multiresolution.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:wavelets-and-multiresolution-routing",
         "ex:wavelets-and-multiresolution-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:frames-routing",
         "ex:frames-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:gabor-analysis-routing",
         "ex:gabor-analysis-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-time-frequency-localization",
       "title": "Time Frequency Localization",
-      "notebook": "harmonic-analysis-ii/notebooks/built/04-time-frequency-localization.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:time-frequency-localization-routing",
         "ex:time-frequency-localization-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:modulation-spaces-routing",
         "ex:modulation-spaces-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:phase-plane-methods-routing",
         "ex:phase-plane-methods-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:restriction-and-strichartz-routing",
         "ex:restriction-and-strichartz-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:microlocal-analysis-preview-routing",
         "ex:microlocal-analysis-preview-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-harmonic-analysis-ii-synthesis",
       "title": "Harmonic Analysis Ii Synthesis",
-      "notebook": "harmonic-analysis-ii/notebooks/built/10-harmonic-analysis-ii-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:harmonic-analysis-ii-synthesis-routing",
         "ex:harmonic-analysis-ii-synthesis-calculation"

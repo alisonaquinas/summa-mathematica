@@ -108,10 +108,10 @@
     {
       "chapter": "08-applications-of-integrals",
       "title": "Applications Of Integrals",
-      "notebook": "calculus-sequence/notebooks/built/08-applications-of-integrals.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:applications-integrals-area-between-curves",
         "ex:applications-integrals-volume-choice",
@@ -162,10 +162,10 @@
     {
       "chapter": "11-parametric-and-polar",
       "title": "Parametric And Polar",
-      "notebook": "calculus-sequence/notebooks/built/11-parametric-and-polar.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:parametric-polar-parametric-slope-speed",
         "ex:parametric-polar-velocity-acceleration-curvature",
@@ -178,10 +178,10 @@
     {
       "chapter": "12-vectors-and-space",
       "title": "Vectors And Space",
-      "notebook": "calculus-sequence/notebooks/built/12-vectors-and-space.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:projection-check",
         "ex:cross-product-area",
@@ -225,10 +225,10 @@
     {
       "chapter": "15-vector-fields",
       "title": "Vector Fields",
-      "notebook": "calculus-sequence/notebooks/built/15-vector-fields.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:radial-field-flow",
         "ex:flow-line-setup",
@@ -273,10 +273,10 @@
     {
       "chapter": "18-calculus-synthesis",
       "title": "Calculus Synthesis",
-      "notebook": "calculus-sequence/notebooks/built/18-calculus-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:synthesis-integral-choice",
         "ex:synthesis-local-global",

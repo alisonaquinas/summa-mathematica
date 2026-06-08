@@ -6,10 +6,10 @@
     {
       "chapter": "01-random-number-generation",
       "title": "Random Number Generation",
-      "notebook": "seminumerical-algorithms/notebooks/built/01-random-number-generation.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:random-number-generation-routing",
         "ex:random-number-generation-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:statistical-tests-for-randomness-routing",
         "ex:statistical-tests-for-randomness-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-integer-arithmetic-algorithms",
       "title": "Integer Arithmetic Algorithms",
-      "notebook": "seminumerical-algorithms/notebooks/built/03-integer-arithmetic-algorithms.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:integer-arithmetic-algorithms-routing",
         "ex:integer-arithmetic-algorithms-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-floating-point-algorithms",
       "title": "Floating Point Algorithms",
-      "notebook": "seminumerical-algorithms/notebooks/built/04-floating-point-algorithms.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:floating-point-algorithms-routing",
         "ex:floating-point-algorithms-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-polynomial-arithmetic",
       "title": "Polynomial Arithmetic",
-      "notebook": "seminumerical-algorithms/notebooks/built/05-polynomial-arithmetic.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:polynomial-arithmetic-routing",
         "ex:polynomial-arithmetic-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-modular-and-residue-methods",
       "title": "Modular And Residue Methods",
-      "notebook": "seminumerical-algorithms/notebooks/built/06-modular-and-residue-methods.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:modular-and-residue-methods-routing",
         "ex:modular-and-residue-methods-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:cryptographic-computation-boundaries-routing",
         "ex:cryptographic-computation-boundaries-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-seminumerical-algorithms-synthesis",
       "title": "Seminumerical Algorithms Synthesis",
-      "notebook": "seminumerical-algorithms/notebooks/built/08-seminumerical-algorithms-synthesis.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:seminumerical-algorithms-synthesis-routing",
         "ex:seminumerical-algorithms-synthesis-calculation"

@@ -32,10 +32,10 @@
     {
       "chapter": "03-functions-and-relations",
       "title": "Functions And Relations",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "proof-and-sets/notebooks/built/03-functions-and-relations.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
       "example_ids": [
         "ex:function-check",
         "ex:image-preimage",
@@ -49,7 +49,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:direct-proof-divisibility",
         "ex:direct-proof-subset"
@@ -58,10 +58,10 @@
     {
       "chapter": "05-contrapositive-and-contradiction",
       "title": "Contrapositive And Contradiction",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "proof-and-sets/notebooks/built/05-contrapositive-and-contradiction.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
       "example_ids": [
         "ex:contrapositive-parity",
         "ex:contradiction-membership",
@@ -77,7 +77,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:induction-sum",
         "ex:strong-induction-setup",
@@ -89,10 +89,10 @@
     {
       "chapter": "07-set-operations",
       "title": "Set Operations",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "proof-and-sets/notebooks/built/07-set-operations.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
       "example_ids": [
         "ex:set-distributive-law",
         "ex:de-morgan-complement",
@@ -118,10 +118,10 @@
     {
       "chapter": "09-orders",
       "title": "Orders",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "proof-and-sets/notebooks/built/09-orders.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
       "example_ids": [
         "ex:divisibility-order",
         "ex:minimal-not-least",
@@ -133,10 +133,10 @@
     {
       "chapter": "10-counting-and-cardinality",
       "title": "Counting And Cardinality",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "proof-and-sets/notebooks/built/10-counting-and-cardinality.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
       "example_ids": [
         "ex:even-integers-countable",
         "ex:diagonal-template",
@@ -153,7 +153,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:direct-or-contrapositive",
         "ex:set-equality-routing",

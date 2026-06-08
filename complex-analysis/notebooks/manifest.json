@@ -20,7 +20,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:holomorphic-functions-worked-check",
         "ex:holomorphic-functions-branch-domain"
@@ -30,9 +30,9 @@
       "chapter": "03-cauchy-riemann-equations",
       "title": "Cauchy Riemann Equations",
       "notebook": "complex-analysis/notebooks/built/03-cauchy-riemann-equations.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
       "example_ids": [
         "ex:cauchy-riemann-equations-worked-check"
       ]
@@ -68,7 +68,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:cauchy-theorem-worked-check",
         "ex:cauchy-theorem-derivative-formula"
@@ -92,7 +92,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:conformal-maps-worked-check",
         "ex:conformal-maps-cayley",
@@ -117,10 +117,10 @@
     {
       "chapter": "10-analytic-continuation",
       "title": "Analytic Continuation",
-      "notebook": "complex-analysis/notebooks/built/10-analytic-continuation.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:analytic-continuation-worked-check",
         "ex:analytic-continuation-log-monodromy",
@@ -132,10 +132,10 @@
     {
       "chapter": "11-meromorphic-functions",
       "title": "Meromorphic Functions",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "complex-analysis/notebooks/built/11-meromorphic-functions.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
       "example_ids": [
         "ex:meromorphic-functions-worked-check",
         "ex:meromorphic-functions-rouche"

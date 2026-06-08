@@ -36,10 +36,10 @@
     {
       "chapter": "03-homomorphisms",
       "title": "Homomorphisms",
-      "notebook": "abstract-algebra/notebooks/built/03-homomorphisms.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:cyclic-z18-to-z6",
         "ex:s3-sign-kernel",
@@ -94,10 +94,10 @@
     {
       "chapter": "07-ideals-and-quotients",
       "title": "Ideals And Quotients",
-      "notebook": "abstract-algebra/notebooks/built/07-ideals-and-quotients.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ideal-vs-subring",
         "ex:integer-principal-quotient",
@@ -125,10 +125,10 @@
     {
       "chapter": "09-modules",
       "title": "Modules",
-      "notebook": "abstract-algebra/notebooks/built/09-modules.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:z-module-abelian-group",
         "ex:vector-space-as-module",
@@ -175,10 +175,10 @@
     {
       "chapter": "12-galois-correspondence",
       "title": "Galois Correspondence",
-      "notebook": "abstract-algebra/notebooks/built/12-galois-correspondence.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:quadratic-correspondence",
         "ex:biquadratic-correspondence",
@@ -191,7 +191,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:grp-category-check",
         "ex:unit-group-functor",
@@ -202,10 +202,10 @@
     {
       "chapter": "14-universal-properties",
       "title": "Universal Properties",
-      "notebook": "abstract-algebra/notebooks/built/14-universal-properties.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:product-zmod-projections",
         "ex:module-coproduct-direct-sum",
@@ -224,7 +224,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:inverse-mod-seventy-nine",
         "ex:factor-screen-f3",
@@ -234,10 +234,10 @@
     {
       "chapter": "16-abstract-algebra-synthesis",
       "title": "Abstract Algebra Synthesis",
-      "notebook": "abstract-algebra/notebooks/built/16-abstract-algebra-synthesis.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:quotient-field-module-universal",
         "ex:galois-root-action-synthesis",

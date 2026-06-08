@@ -6,10 +6,10 @@
     {
       "chapter": "01-multirate-dsp",
       "title": "Multirate Dsp",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "signal-processing-ii/notebooks/built/01-multirate-dsp.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
       "example_ids": [
         "ex:multirate-dsp-routing",
         "ex:multirate-dsp-calculation"
@@ -20,8 +20,8 @@
       "title": "Filter Banks",
       "notebook": "signal-processing-ii/notebooks/built/02-filter-banks.ipynb",
       "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
       "example_ids": [
         "ex:filter-banks-routing",
         "ex:filter-banks-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:array-processing-routing",
         "ex:array-processing-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:beamforming-routing",
         "ex:beamforming-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:synthetic-aperture-processing-routing",
         "ex:synthetic-aperture-processing-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-adaptive-filtering-at-depth",
       "title": "Adaptive Filtering At Depth",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "signal-processing-ii/notebooks/built/07-adaptive-filtering-at-depth.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
       "example_ids": [
         "ex:adaptive-filtering-at-depth-routing",
         "ex:adaptive-filtering-at-depth-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-color-science-and-icc",
       "title": "Color Science And Icc",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "signal-processing-ii/notebooks/built/08-color-science-and-icc.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
       "example_ids": [
         "ex:color-science-and-icc-routing",
         "ex:color-science-and-icc-calculation"

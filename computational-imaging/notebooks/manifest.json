@@ -32,8 +32,8 @@
       "title": "Fourier Slice And FBP",
       "notebook": "computational-imaging/notebooks/built/03-fourier-slice-and-fbp.ipynb",
       "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:computational-imaging-fourier-slice-and-fbp",
         "ex:computational-imaging-fourier-slice-and-fbp-boundary"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:computational-imaging-ct-system-geometries",
         "ex:computational-imaging-ct-system-geometries-boundary"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-statistical-ct",
       "title": "Statistical CT",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "computational-imaging/notebooks/built/05-statistical-ct.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:computational-imaging-statistical-ct",
         "ex:computational-imaging-statistical-ct-boundary"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-emission-tomography",
       "title": "Emission Tomography",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "computational-imaging/notebooks/built/06-emission-tomography.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:computational-imaging-emission-tomography",
         "ex:computational-imaging-emission-tomography-boundary"
@@ -80,8 +80,8 @@
       "title": "Regularization",
       "notebook": "computational-imaging/notebooks/built/07-regularization.ipynb",
       "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:computational-imaging-regularization",
         "ex:computational-imaging-regularization-boundary"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-optimization-transfer",
       "title": "Optimization Transfer",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "computational-imaging/notebooks/built/08-optimization-transfer.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:computational-imaging-optimization-transfer",
         "ex:computational-imaging-optimization-transfer-boundary"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-resolution-and-noise",
       "title": "Resolution And Noise",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "computational-imaging/notebooks/built/09-resolution-and-noise.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:computational-imaging-resolution-and-noise",
         "ex:computational-imaging-resolution-and-noise-boundary"
@@ -116,8 +116,8 @@
       "title": "MR And Fourier Sample Reconstruction",
       "notebook": "computational-imaging/notebooks/built/10-mr-and-fourier-sample-reconstruction.ipynb",
       "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:computational-imaging-mr-and-fourier-sample-reconstruction",
         "ex:computational-imaging-mr-and-fourier-sample-reconstruction-boundary"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-computational-imaging-synthesis",
       "title": "Computational Imaging Synthesis",
-      "notebook": "computational-imaging/notebooks/built/11-computational-imaging-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:computational-imaging-computational-imaging-synthesis",
         "ex:computational-imaging-computational-imaging-synthesis-boundary"

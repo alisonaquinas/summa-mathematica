@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:characters-routing",
         "ex:characters-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:orthogonality-relations-routing",
         "ex:orthogonality-relations-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:maschke-and-semisimplicity-routing",
         "ex:maschke-and-semisimplicity-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-induced-representations",
       "title": "Induced Representations",
-      "notebook": "representation-theory/notebooks/built/05-induced-representations.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:induced-representations-routing",
         "ex:induced-representations-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:semisimple-algebras-routing",
         "ex:semisimple-algebras-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:character-tables-routing",
         "ex:character-tables-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-representation-theory-synthesis",
       "title": "Representation Theory Synthesis",
-      "notebook": "representation-theory/notebooks/built/09-representation-theory-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:representation-theory-synthesis-routing",
         "ex:representation-theory-synthesis-calculation"

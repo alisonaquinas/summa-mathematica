@@ -19,9 +19,9 @@
       "chapter": "02-laplacians-and-random-walks",
       "title": "Laplacians And Random Walks",
       "notebook": "graph-theory-combinatorics-ii/notebooks/built/02-laplacians-and-random-walks.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
       "example_ids": [
         "ex:laplacians-and-random-walks-routing",
         "ex:laplacians-and-random-walks-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-expanders-and-sparsification",
       "title": "Expanders And Sparsification",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/03-expanders-and-sparsification.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
       "example_ids": [
         "ex:expanders-and-sparsification-routing",
         "ex:expanders-and-sparsification-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-matroids-and-arboricity",
       "title": "Matroids And Arboricity",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/05-matroids-and-arboricity.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
       "example_ids": [
         "ex:matroids-and-arboricity-routing",
         "ex:matroids-and-arboricity-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-algorithmic-enumeration",
       "title": "Algorithmic Enumeration",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/07-algorithmic-enumeration.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
       "example_ids": [
         "ex:algorithmic-enumeration-routing",
         "ex:algorithmic-enumeration-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-sat-csp-and-exact-cover",
       "title": "Sat Csp And Exact Cover",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/08-sat-csp-and-exact-cover.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
       "example_ids": [
         "ex:sat-csp-and-exact-cover-routing",
         "ex:sat-csp-and-exact-cover-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-ramsey-and-hypergraph-methods",
       "title": "Ramsey And Hypergraph Methods",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/10-ramsey-and-hypergraph-methods.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
       "example_ids": [
         "ex:ramsey-and-hypergraph-methods-routing",
         "ex:ramsey-and-hypergraph-methods-calculation"

@@ -23,7 +23,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:02-separable-equations-1",
         "ex:02-separable-equations-2",
@@ -37,7 +37,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:03-linear-first-order-equations-1",
         "ex:03-linear-first-order-equations-2",
@@ -51,7 +51,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:04-qualitative-behavior-1",
         "ex:04-qualitative-behavior-2",
@@ -65,7 +65,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:05-second-order-equations-1",
         "ex:05-second-order-equations-2",
@@ -79,7 +79,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:06-forcing-and-resonance-1",
         "ex:06-forcing-and-resonance-2",
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:07-systems-of-equations-1",
         "ex:07-systems-of-equations-2",
@@ -107,7 +107,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:08-phase-plane-1",
         "ex:08-phase-plane-2",
@@ -119,9 +119,9 @@
       "chapter": "09-series-solutions",
       "title": "Series Solutions",
       "notebook": "differential-equations/notebooks/built/09-series-solutions.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
       "example_ids": [
         "ex:09-series-solutions-1",
         "ex:09-series-solutions-2",
@@ -149,7 +149,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:11-boundary-value-problems-1",
         "ex:11-boundary-value-problems-2",

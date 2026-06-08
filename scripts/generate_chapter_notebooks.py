@@ -615,6 +615,31 @@ print("The columns match in every finite truth assignment:", all(r[2] == r[3] fo
 
 
 CHAPTER_DEMO_CODE: dict[tuple[str, str], str] = {
+    ("algebra-foundations", "13-sequences-and-series"): r'''
+import numpy as np
+
+arithmetic = 7 + 4*np.arange(8)
+geometric = 3 * 2**np.arange(8)
+print("arithmetic terms:", arithmetic)
+print("common difference:", np.diff(arithmetic))
+print("geometric terms:", geometric)
+print("common ratio:", geometric[1:] / geometric[:-1])
+assert np.all(np.diff(arithmetic) == 4)
+assert np.all(geometric[1:] / geometric[:-1] == 2)
+''',
+    ("complex-analysis", "03-cauchy-riemann-equations"): r'''
+import sympy as sp
+
+x, y = sp.symbols("x y", real=True)
+u = x**2 - y**2
+v = 2*x*y
+ux, uy = sp.diff(u, x), sp.diff(u, y)
+vx, vy = sp.diff(v, x), sp.diff(v, y)
+print("u_x =", ux, "v_y =", vy)
+print("u_y =", uy, "-v_x =", -vx)
+print("Cauchy-Riemann holds:", sp.simplify(ux - vy) == 0 and sp.simplify(uy + vx) == 0)
+assert sp.simplify(ux - vy) == 0 and sp.simplify(uy + vx) == 0
+''',
     ("machine-learning", "06-classification"): r'''
 import numpy as np
 
@@ -699,6 +724,18 @@ print("perturbed solution =", x_perturbed)
 print("relative solution change =", np.linalg.norm(x_perturbed - x) / np.linalg.norm(x))
 assert np.linalg.cond(A) > 1e4
 ''',
+    ("numerical-analysis", "05-numerical-differentiation"): r'''
+import numpy as np
+
+f = np.sin
+x0 = 1.0
+truth = np.cos(x0)
+for h in [1e-1, 1e-2, 1e-3, 1e-4]:
+    forward = (f(x0 + h) - f(x0)) / h
+    central = (f(x0 + h) - f(x0 - h)) / (2*h)
+    print(h, "forward err", abs(forward - truth), "central err", abs(central - truth))
+assert abs((f(x0+1e-3)-f(x0-1e-3))/(2e-3) - truth) < 1e-6
+''',
     ("computational-imaging", "02-radon-transform-and-sinograms"): r'''
 import numpy as np
 import matplotlib.pyplot as plt
@@ -727,6 +764,30 @@ for ax in axes:
 plt.tight_layout()
 plt.show()
 ''',
+    ("computational-imaging", "07-regularization"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(2)
+n = 60
+x = np.zeros(n)
+x[18:42] = 1.0
+kernel = np.array([0.2, 0.6, 0.2])
+A = np.zeros((n, n))
+for i in range(n):
+    for offset, value in zip([-1, 0, 1], kernel):
+        j = i + offset
+        if 0 <= j < n:
+            A[i, j] += value
+y = A @ x + rng.normal(0, 0.05, n)
+for lam in [0.0, 0.1, 1.0]:
+    recon = np.linalg.solve(A.T @ A + lam*np.eye(n), A.T @ y)
+    plt.plot(recon, label=f"lambda={lam}")
+plt.plot(x, "k--", label="truth")
+plt.title("Tikhonov deblurring: data fit vs smoothness")
+plt.legend()
+plt.show()
+''',
     ("probability-statistics", "02-conditional-probability"): r'''
 prior = 0.02
 sensitivity = 0.95
@@ -748,6 +809,21 @@ print("f(t) =", f)
 print("Laplace transform =", F)
 print("inverse transform =", sp.simplify(back))
 assert sp.simplify(back - f) == 0
+''',
+    ("differential-equations", "09-series-solutions"): r'''
+import sympy as sp
+
+x = sp.symbols("x")
+terms = 8
+a = [sp.Integer(0)] * terms
+a[0] = 1
+a[1] = 0
+for k in range(terms - 2):
+    a[k+2] = -a[k] / ((k+2)*(k+1))
+series = sum(a[k] * x**k for k in range(terms))
+print("series approximation for y'' + y = 0, y(0)=1, y'(0)=0")
+print(series)
+print("residual through computed order =", sp.series(sp.diff(series, x, 2) + series, x, 0, terms-2))
 ''',
     ("abstract-algebra", "01-groups"): r'''
 import math
@@ -801,6 +877,24 @@ ax.set_title("RBF kernel similarity matrix")
 ax.axis("off")
 plt.show()
 ''',
+    ("machine-learning", "08-trees-and-ensembles"): r'''
+import numpy as np
+
+left_counts = np.array([8, 2])
+right_counts = np.array([3, 7])
+
+def gini(counts):
+    p = counts / counts.sum()
+    return 1 - np.sum(p**2)
+
+weighted = (left_counts.sum()*gini(left_counts) + right_counts.sum()*gini(right_counts)) / (left_counts.sum() + right_counts.sum())
+parent = gini(left_counts + right_counts)
+print("parent gini =", round(float(parent), 3))
+print("left/right gini =", round(float(gini(left_counts)), 3), round(float(gini(right_counts)), 3))
+print("weighted child gini =", round(float(weighted), 3))
+print("impurity decrease =", round(float(parent - weighted), 3))
+assert parent > weighted
+''',
     ("machine-learning", "09-neural-networks"): r'''
 import numpy as np
 
@@ -820,6 +914,26 @@ print(np.round(h, 3))
 print("predictions", np.round(pred.ravel(), 3))
 print("MSE before training =", round(loss, 4))
 ''',
+    ("machine-learning", "10-representation-learning"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(8)
+z = rng.normal(size=(80, 1))
+X = np.hstack([z, 0.5*z + 0.15*rng.normal(size=(80, 1))])
+X = X - X.mean(axis=0)
+U, S, Vt = np.linalg.svd(X, full_matrices=False)
+Z = X @ Vt[:1].T
+X_recon = Z @ Vt[:1]
+print("singular values =", np.round(S, 3))
+print("variance captured by first representation =", round(float(S[0]**2 / np.sum(S**2)), 3))
+fig, ax = plt.subplots(figsize=(5, 4))
+ax.scatter(X[:,0], X[:,1], s=14, label="data")
+ax.scatter(X_recon[:,0], X_recon[:,1], s=14, label="1D representation")
+ax.set_title("Representation learning as compression")
+ax.legend()
+plt.show()
+''',
     ("machine-learning", "12-unsupervised-learning"): r'''
 import numpy as np
 import matplotlib.pyplot as plt
@@ -838,6 +952,120 @@ ax.scatter(centers[:,0], centers[:,1], marker="x", s=120, color="black")
 ax.set_title("Unsupervised clustering by k-means")
 plt.show()
 ''',
+    ("machine-learning", "13-generative-models"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(9)
+mu = np.array([0.0, 1.0])
+cov = np.array([[1.0, 0.75], [0.75, 1.2]])
+samples = rng.multivariate_normal(mu, cov, size=400)
+print("sample mean =", np.round(samples.mean(axis=0), 3))
+print("sample covariance")
+print(np.round(np.cov(samples.T), 3))
+fig, ax = plt.subplots(figsize=(5, 4))
+ax.scatter(samples[:,0], samples[:,1], s=8, alpha=0.5)
+ax.set_title("Generative model: sampling from a fitted distribution")
+plt.show()
+''',
+    ("machine-learning", "14-evaluation"): r'''
+import numpy as np
+
+scores = np.array([0.95, 0.8, 0.7, 0.55, 0.45, 0.3, 0.2, 0.1])
+y = np.array([1, 1, 0, 1, 0, 0, 1, 0])
+for threshold in [0.25, 0.5, 0.75]:
+    pred = scores >= threshold
+    tp = int(((pred == 1) & (y == 1)).sum())
+    fp = int(((pred == 1) & (y == 0)).sum())
+    fn = int(((pred == 0) & (y == 1)).sum())
+    precision = tp / max(tp + fp, 1)
+    recall = tp / max(tp + fn, 1)
+    print(threshold, {"precision": round(precision, 3), "recall": round(recall, 3)})
+''',
+    ("probability-statistics", "03-random-variables"): r'''
+import numpy as np
+
+rng = np.random.default_rng(10)
+rolls = rng.integers(1, 7, size=6000)
+indicator = (rolls >= 5).astype(int)
+print("E[die roll] approx =", round(float(rolls.mean()), 3))
+print("P(roll >= 5) approx =", round(float(indicator.mean()), 3))
+assert abs(rolls.mean() - 3.5) < 0.1
+''',
+    ("probability-statistics", "05-common-distributions"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(11)
+samples = rng.binomial(n=20, p=0.35, size=5000)
+print("sample mean =", round(float(samples.mean()), 3), "theory =", 20*0.35)
+print("sample variance =", round(float(samples.var()), 3), "theory =", 20*0.35*0.65)
+plt.hist(samples, bins=np.arange(-0.5, 21.5), density=True, alpha=0.7)
+plt.title("Binomial distribution by simulation")
+plt.show()
+''',
+    ("probability-statistics", "06-joint-distributions"): r'''
+import numpy as np
+
+joint = np.array([[0.10, 0.20], [0.30, 0.40]])
+px = joint.sum(axis=1)
+py = joint.sum(axis=0)
+independent_table = px[:, None] * py[None, :]
+print("P_X =", px)
+print("P_Y =", py)
+print("joint equals product marginals:", np.allclose(joint, independent_table))
+assert abs(joint.sum() - 1) < 1e-12
+''',
+    ("probability-statistics", "07-limit-theorems"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(12)
+n = 50
+means = rng.exponential(scale=1.0, size=(6000, n)).mean(axis=1)
+z = np.sqrt(n) * (means - 1)
+print("standardized mean approx mean/std =", round(float(z.mean()), 3), round(float(z.std()), 3))
+plt.hist(z, bins=50, density=True, alpha=0.7)
+plt.title("Limit theorem: standardized sample means")
+plt.show()
+''',
+    ("probability-statistics", "13-bayesian-updating"): r'''
+alpha, beta = 2, 3
+successes, failures = 7, 3
+posterior_alpha = alpha + successes
+posterior_beta = beta + failures
+posterior_mean = posterior_alpha / (posterior_alpha + posterior_beta)
+print("prior Beta parameters =", (alpha, beta))
+print("posterior Beta parameters =", (posterior_alpha, posterior_beta))
+print("posterior mean =", round(posterior_mean, 3))
+assert (posterior_alpha, posterior_beta) == (9, 6)
+''',
+    ("signal-processing", "05-z-transform"): r'''
+import sympy as sp
+
+z = sp.symbols("z")
+partial = sum(sp.Rational(1, 2)**n * z**(-n) for n in range(8))
+closed = 1 / (1 - sp.Rational(1, 2) * z**-1)
+print("partial Z-transform =", sp.simplify(partial))
+print("closed form =", closed)
+print("ROC: |z| > 1/2 for right-sided geometric sequence")
+''',
+    ("signal-processing", "07-fir-and-iir-filter-design"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+h = np.array([1/3, 1/3, 1/3])
+omega = np.linspace(0, np.pi, 400)
+H = sum(h[k] * np.exp(-1j * omega * k) for k in range(len(h)))
+print("DC gain =", abs(H[0]))
+print("gain at pi =", abs(H[-1]))
+fig, ax = plt.subplots(figsize=(7, 3.5))
+ax.plot(omega, np.abs(H))
+ax.set_title("Three-tap moving-average FIR response")
+ax.set_xlabel("omega")
+ax.set_ylabel("|H(e^{j omega})|")
+plt.show()
+''',
 }
 
 
@@ -853,6 +1081,53 @@ TEMPLATE_VARY_PROMPTS: dict[str, list[str]] = {
     "geometry_topology": ["Change the parametrized object or rotation.", "Check which geometric quantities stay invariant."],
     "numerical_image": ["Change alpha, boundary condition, or iteration count.", "Check stability and boundary artifacts."],
     "logic_finite_model": ["Change proposition formulas or finite domain.", "Check which rows witness failure."],
+}
+
+
+GENERIC_TEMPLATE_ALLOWED_TOKENS: dict[str, tuple[str, ...]] = {
+    "linear_algebra": ("linear", "matrix", "matrices", "eigen", "rank", "spectral", "tensor", "operator"),
+    "calculus": (
+        "limit",
+        "limits",
+        "change-and-limits",
+        "continuity",
+        "derivative",
+        "derivatives",
+        "differentiation",
+        "integral",
+        "integrals",
+        "integration",
+        "series",
+        "power-series",
+        "riemann",
+        "numerical-differentiation",
+    ),
+    "ode_pde": ("ode", "odes", "differential-equations", "ordinary-differential-equations", "modeling-with-odes"),
+    "probability": (
+        "random-variables",
+        "common-distributions",
+        "distributions",
+        "sampling",
+        "simulation",
+        "limit-theorems",
+        "bayesian",
+    ),
+    "signal_complex": ("signal", "fourier", "fft", "spectral", "z-transform", "complex"),
+    "machine_learning": ("regression", "supervised-learning", "linear-models", "loss-and-risk"),
+    "graph_combinatorics": ("graph", "graphs", "tree", "trees", "automata", "combinatorics"),
+    "algebra_number_crypto": (
+        "group",
+        "groups",
+        "ring",
+        "field",
+        "polynomial",
+        "modular",
+        "number-theory",
+        "cryptography",
+    ),
+    "geometry_topology": ("topology", "topological", "geometry", "metric-topology", "homotopy"),
+    "numerical_image": ("image", "imaging", "finite-difference", "diffusion", "heat", "numerical-pde"),
+    "logic_finite_model": ("logic", "sets", "relations", "truth", "finite"),
 }
 
 
@@ -1037,7 +1312,13 @@ def classify(book_slug: str, chapter: dict[str, Any], chapter_dir: Path) -> tupl
         for template, label, rationale, _ in TOPIC_RULES:
             if template == default_template:
                 return template, label, rationale
-    bits = [chapter_id, title]
+    examples = load_examples(chapter_dir / "examples.json")
+    example_text = " ".join(
+        " ".join(example.get(key, "") for key in ("id", "problem", "setup", "answer", "check"))
+        for example in examples[:3]
+    )
+    question = section_text((chapter_dir / "chapter.md").read_text(encoding="utf-8"), "Question") if (chapter_dir / "chapter.md").exists() else ""
+    bits = [chapter_id, title, example_text, question]
     text = slug_text(*bits)
     raw_signal = max(keyword_score(text, keywords) for _, _, _, keywords in TOPIC_RULES)
     if keyword_score(text, SKIP_PROOF_ONLY_KEYWORDS) and raw_signal == 0:
@@ -1053,6 +1334,10 @@ def classify(book_slug: str, chapter: dict[str, Any], chapter_dir: Path) -> tupl
         if score and (best is None or score > best[3]):
             best = (template, label, rationale, score)
     if best:
+        allowed = GENERIC_TEMPLATE_ALLOWED_TOKENS.get(best[0], ())
+        path_text = slug_text(book_slug, chapter_id, title)
+        if allowed and not any(token in path_text for token in allowed):
+            return None, "skip-proof-only", "Generic fallback demo did not fit this chapter closely enough."
         return best[0], best[1], best[2]
     return None, "skip-proof-only", "No strong computational keyword matched."
 

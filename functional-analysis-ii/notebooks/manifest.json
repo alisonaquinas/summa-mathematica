@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:sobolev-spaces-routing",
         "ex:sobolev-spaces-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-unbounded-operators",
       "title": "Unbounded Operators",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "functional-analysis-ii/notebooks/built/05-unbounded-operators.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:unbounded-operators-routing",
         "ex:unbounded-operators-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:self-adjoint-extensions-routing",
         "ex:self-adjoint-extensions-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:semigroups-routing",
         "ex:semigroups-calculation"

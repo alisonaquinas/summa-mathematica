@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:normal-and-separable-extensions-routing",
         "ex:normal-and-separable-extensions-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:fundamental-correspondence-routing",
         "ex:fundamental-correspondence-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:solvability-by-radicals-routing",
         "ex:solvability-by-radicals-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:cyclotomic-extensions-routing",
         "ex:cyclotomic-extensions-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-infinite-and-profinite-galois-theory",
       "title": "Infinite And Profinite Galois Theory",
-      "notebook": "galois-theory/notebooks/built/08-infinite-and-profinite-galois-theory.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:infinite-and-profinite-galois-theory-routing",
         "ex:infinite-and-profinite-galois-theory-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-computational-galois-theory",
       "title": "Computational Galois Theory",
-      "notebook": "galois-theory/notebooks/built/09-computational-galois-theory.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:computational-galois-theory-routing",
         "ex:computational-galois-theory-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-galois-cohomology-preview",
       "title": "Galois Cohomology Preview",
-      "notebook": "galois-theory/notebooks/built/10-galois-cohomology-preview.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:galois-cohomology-preview-routing",
         "ex:galois-cohomology-preview-calculation"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-galois-theory-synthesis",
       "title": "Galois Theory Synthesis",
-      "notebook": "galois-theory/notebooks/built/11-galois-theory-synthesis.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:galois-theory-synthesis-routing",
         "ex:galois-theory-synthesis-calculation"

@@ -6,10 +6,10 @@
     {
       "chapter": "01-multi-armed-bandits",
       "title": "Multi Armed Bandits",
-      "notebook": "reinforcement-learning-ii/notebooks/built/01-multi-armed-bandits.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:multi-armed-bandits-routing",
         "ex:multi-armed-bandits-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-contextual-bandits",
       "title": "Contextual Bandits",
-      "notebook": "reinforcement-learning-ii/notebooks/built/02-contextual-bandits.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:contextual-bandits-routing",
         "ex:contextual-bandits-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:pomdps-routing",
         "ex:pomdps-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:belief-state-planning-routing",
         "ex:belief-state-planning-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:hierarchical-rl-routing",
         "ex:hierarchical-rl-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:multi-agent-rl-routing",
         "ex:multi-agent-rl-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:deep-q-networks-routing",
         "ex:deep-q-networks-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-policy-optimization-at-depth",
       "title": "Policy Optimization At Depth",
-      "notebook": "reinforcement-learning-ii/notebooks/built/08-policy-optimization-at-depth.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:policy-optimization-at-depth-routing",
         "ex:policy-optimization-at-depth-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:model-based-and-offline-rl-routing",
         "ex:model-based-and-offline-rl-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-reinforcement-learning-ii-synthesis",
       "title": "Reinforcement Learning Ii Synthesis",
-      "notebook": "reinforcement-learning-ii/notebooks/built/10-reinforcement-learning-ii-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-ii-synthesis-routing",
         "ex:reinforcement-learning-ii-synthesis-calculation"

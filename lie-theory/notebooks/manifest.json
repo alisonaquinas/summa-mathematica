@@ -6,10 +6,10 @@
     {
       "chapter": "01-matrix-lie-groups",
       "title": "Matrix Lie Groups",
-      "notebook": "lie-theory/notebooks/built/01-matrix-lie-groups.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-matrix-lie-groups"
       ]
@@ -20,7 +20,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-exponential-map-and-bch"
       ]
@@ -28,10 +28,10 @@
     {
       "chapter": "03-lie-algebras",
       "title": "Lie Algebras",
-      "notebook": "lie-theory/notebooks/built/03-lie-algebras.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-lie-algebras"
       ]
@@ -42,7 +42,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-solvable-nilpotent-semisimple"
       ]
@@ -50,10 +50,10 @@
     {
       "chapter": "05-representations",
       "title": "Representations",
-      "notebook": "lie-theory/notebooks/built/05-representations.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-representations"
       ]
@@ -64,7 +64,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-sl2-and-highest-weights"
       ]
@@ -75,7 +75,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-root-systems"
       ]
@@ -86,7 +86,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-dynkin-classification"
       ]
@@ -94,10 +94,10 @@
     {
       "chapter": "09-compact-lie-groups",
       "title": "Compact Lie Groups",
-      "notebook": "lie-theory/notebooks/built/09-compact-lie-groups.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-compact-lie-groups"
       ]
@@ -108,7 +108,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-characters-and-weyl-formulas"
       ]
@@ -119,7 +119,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-noncompact-and-advanced-routes"
       ]
@@ -127,10 +127,10 @@
     {
       "chapter": "12-lie-theory-synthesis",
       "title": "Lie Theory Synthesis",
-      "notebook": "lie-theory/notebooks/built/12-lie-theory-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lie-theory-lie-theory-synthesis"
       ]

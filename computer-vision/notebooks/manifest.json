@@ -23,7 +23,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:02-filtering-median-impulse",
         "ex:02-filtering-pyramid-step",
@@ -37,7 +37,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:03-edges-and-corners-nms-hysteresis",
         "ex:03-edges-and-corners-harris-window",
@@ -51,7 +51,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:04-feature-descriptors-descriptor-histogram",
         "ex:04-feature-descriptors-ratio-test",
@@ -62,10 +62,10 @@
     {
       "chapter": "05-geometry-and-calibration",
       "title": "Geometry And Calibration",
-      "notebook": "computer-vision/notebooks/built/05-geometry-and-calibration.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:05-geometry-and-calibration-homography-map",
         "ex:05-geometry-and-calibration-dlt-assembly",
@@ -79,7 +79,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:06-stereo-disparity-depth",
         "ex:06-stereo-cost-table",
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:07-motion-lk-residual",
         "ex:07-motion-aperture-conditioning",
@@ -107,7 +107,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:08-segmentation-mask-iou",
         "ex:08-segmentation-graph-cut-energy",
@@ -121,7 +121,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:09-object-recognition-bof-nearest",
         "ex:09-object-recognition-visual-word",
@@ -132,10 +132,10 @@
     {
       "chapter": "10-deep-vision",
       "title": "Deep Vision",
-      "notebook": "computer-vision/notebooks/built/10-deep-vision.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:10-deep-vision-cross-entropy",
         "ex:10-deep-vision-shape-flow",
@@ -149,7 +149,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:11-detection-box-iou",
         "ex:11-detection-ap-table",
@@ -163,7 +163,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:12-tracking-association-matrix",
         "ex:12-tracking-kalman-update",
@@ -177,7 +177,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:13-reconstruction-triangulation-rays",
         "ex:13-reconstruction-pose-estimation",
@@ -188,10 +188,10 @@
     {
       "chapter": "14-computer-vision-synthesis",
       "title": "Computer Vision Synthesis",
-      "notebook": "computer-vision/notebooks/built/14-computer-vision-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:14-computer-vision-synthesis-crack-inspection",
         "ex:14-computer-vision-synthesis-lane-routing",

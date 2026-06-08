@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-classical-to-quantum-models",
         "ex:mathematical-physics-classical-to-quantum-models-routing"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-hilbert-space-quantum-mechanics",
         "ex:mathematical-physics-hilbert-space-quantum-mechanics-routing"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-unbounded-operators",
         "ex:mathematical-physics-unbounded-operators-routing"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-schrodinger-evolution",
         "ex:mathematical-physics-schrodinger-evolution-routing"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-fourier-and-spectral-methods",
       "title": "Fourier And Spectral Methods",
-      "notebook": "mathematical-physics/notebooks/built/05-fourier-and-spectral-methods.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-fourier-and-spectral-methods",
         "ex:mathematical-physics-fourier-and-spectral-methods-routing"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-canonical-commutation-and-spin",
         "ex:mathematical-physics-canonical-commutation-and-spin-routing"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-oscillator-and-hydrogen",
         "ex:mathematical-physics-oscillator-and-hydrogen-routing"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-spacetime-manifolds",
       "title": "Spacetime Manifolds",
-      "notebook": "mathematical-physics/notebooks/built/08-spacetime-manifolds.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-spacetime-manifolds",
         "ex:mathematical-physics-spacetime-manifolds-routing"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-einstein-equations",
         "ex:mathematical-physics-einstein-equations-routing"
@@ -117,7 +117,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-black-holes-and-cosmology",
         "ex:mathematical-physics-black-holes-and-cosmology-routing"
@@ -129,7 +129,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-qft-and-scattering-preview",
         "ex:mathematical-physics-qft-and-scattering-preview-routing"
@@ -141,7 +141,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:mathematical-physics-mathematical-physics-synthesis",
         "ex:mathematical-physics-mathematical-physics-synthesis-routing"

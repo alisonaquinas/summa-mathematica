@@ -6,10 +6,10 @@
     {
       "chapter": "01-quaternion-algebra",
       "title": "Quaternion Algebra",
-      "notebook": "quaternion-math/notebooks/built/01-quaternion-algebra.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:quaternion-algebra-routing",
         "ex:quaternion-algebra-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-rotations-and-su2-so3",
       "title": "Rotations And Su2 So3",
-      "notebook": "quaternion-math/notebooks/built/03-rotations-and-su2-so3.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:rotations-and-su2-so3-routing",
         "ex:rotations-and-su2-so3-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:rigid-body-kinematics-routing",
         "ex:rigid-body-kinematics-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-quaternionic-linear-algebra",
       "title": "Quaternionic Linear Algebra",
-      "notebook": "quaternion-math/notebooks/built/05-quaternionic-linear-algebra.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:quaternionic-linear-algebra-routing",
         "ex:quaternionic-linear-algebra-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:fueter-analysis-routing",
         "ex:fueter-analysis-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-quaternion-algebras-and-orders",
       "title": "Quaternion Algebras And Orders",
-      "notebook": "quaternion-math/notebooks/built/07-quaternion-algebras-and-orders.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:quaternion-algebras-and-orders-routing",
         "ex:quaternion-algebras-and-orders-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:arithmetic-and-norm-forms-routing",
         "ex:arithmetic-and-norm-forms-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:applications-and-synthesis-routing",
         "ex:applications-and-synthesis-calculation"

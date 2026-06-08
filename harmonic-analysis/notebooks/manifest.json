@@ -7,9 +7,9 @@
       "chapter": "01-fourier-series",
       "title": "Fourier Series",
       "notebook": "harmonic-analysis/notebooks/built/01-fourier-series.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
       "example_ids": [
         "ex:01-fourier-series-coefficients",
         "ex:01-fourier-series-fejer",
@@ -34,10 +34,10 @@
     {
       "chapter": "03-distributions",
       "title": "Distributions",
-      "notebook": "harmonic-analysis/notebooks/built/03-distributions.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:03-distributions-heaviside",
         "ex:03-distributions-delta",
@@ -65,7 +65,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:05-l2-methods-projection",
         "ex:05-l2-methods-parseval",
@@ -90,10 +90,10 @@
     {
       "chapter": "07-singular-integrals",
       "title": "Singular Integrals",
-      "notebook": "harmonic-analysis/notebooks/built/07-singular-integrals.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:07-singular-integrals-riesz",
         "ex:07-singular-integrals-littlewood-paley",
@@ -107,7 +107,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:08-hilbert-transform-cosine",
         "ex:08-hilbert-transform-interval",
@@ -121,7 +121,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:09-sobolev-spaces-embedding",
         "ex:09-sobolev-spaces-jump",
@@ -132,10 +132,10 @@
     {
       "chapter": "10-pde-applications",
       "title": "Pde Applications",
-      "notebook": "harmonic-analysis/notebooks/built/10-pde-applications.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:10-pde-applications-heat",
         "ex:10-pde-applications-poisson",
@@ -146,10 +146,10 @@
     {
       "chapter": "11-abstract-harmonic-analysis",
       "title": "Abstract Harmonic Analysis",
-      "notebook": "harmonic-analysis/notebooks/built/11-abstract-harmonic-analysis.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:11-abstract-harmonic-analysis-c3",
         "ex:11-abstract-harmonic-analysis-duals",
@@ -160,10 +160,10 @@
     {
       "chapter": "12-harmonic-analysis-synthesis",
       "title": "Harmonic Analysis Synthesis",
-      "notebook": "harmonic-analysis/notebooks/built/12-harmonic-analysis-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:12-harmonic-analysis-synthesis-decision",
         "ex:12-harmonic-analysis-synthesis-integrated",

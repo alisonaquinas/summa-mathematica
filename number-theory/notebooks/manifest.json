@@ -46,10 +46,10 @@
     {
       "chapter": "04-multiplicative-functions",
       "title": "Multiplicative Functions",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "number-theory/notebooks/built/04-multiplicative-functions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:04-multiplicative-functions-routine",
         "ex:04-multiplicative-functions-diagnostic",
@@ -60,10 +60,10 @@
     {
       "chapter": "05-quadratic-reciprocity",
       "title": "Quadratic Reciprocity",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "number-theory/notebooks/built/05-quadratic-reciprocity.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:05-quadratic-reciprocity-routine",
         "ex:05-quadratic-reciprocity-diagnostic",
@@ -74,10 +74,10 @@
     {
       "chapter": "06-diophantine-equations",
       "title": "Diophantine Equations",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "number-theory/notebooks/built/06-diophantine-equations.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:06-diophantine-equations-routine",
         "ex:06-diophantine-equations-diagnostic",
@@ -91,7 +91,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:07-continued-fractions-routine",
         "ex:07-continued-fractions-diagnostic",
@@ -119,7 +119,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:09-p-adic-numbers-routine",
         "ex:09-p-adic-numbers-boundary",

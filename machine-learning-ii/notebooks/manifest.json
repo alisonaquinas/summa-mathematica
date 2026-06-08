@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:structured-prediction-routing",
         "ex:structured-prediction-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:sequence-labeling-routing",
         "ex:sequence-labeling-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:graphical-models-for-structure-routing",
         "ex:graphical-models-for-structure-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ranking-and-recommendation-routing",
         "ex:ranking-and-recommendation-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:causal-inference-for-ml-routing",
         "ex:causal-inference-for-ml-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-decision-focused-learning",
       "title": "Decision Focused Learning",
-      "notebook": "machine-learning-ii/notebooks/built/06-decision-focused-learning.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:decision-focused-learning-routing",
         "ex:decision-focused-learning-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-offline-policy-evaluation",
       "title": "Offline Policy Evaluation",
-      "notebook": "machine-learning-ii/notebooks/built/07-offline-policy-evaluation.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:offline-policy-evaluation-routing",
         "ex:offline-policy-evaluation-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:deployment-boundary-routing-routing",
         "ex:deployment-boundary-routing-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-machine-learning-ii-synthesis",
       "title": "Machine Learning Ii Synthesis",
-      "notebook": "machine-learning-ii/notebooks/built/09-machine-learning-ii-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:machine-learning-ii-synthesis-routing",
         "ex:machine-learning-ii-synthesis-calculation"

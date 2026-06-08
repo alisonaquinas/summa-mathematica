@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-agent-environment-loop"
       ]
@@ -17,10 +17,10 @@
     {
       "chapter": "02-markov-decision-processes",
       "title": "Markov Decision Processes",
-      "notebook": "reinforcement-learning/notebooks/built/02-markov-decision-processes.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-markov-decision-processes"
       ]
@@ -31,7 +31,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-bellman-equations"
       ]
@@ -42,7 +42,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-dynamic-programming"
       ]
@@ -53,7 +53,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-monte-carlo-and-td-prediction"
       ]
@@ -61,10 +61,10 @@
     {
       "chapter": "06-q-learning-and-sarsa",
       "title": "Q Learning And SARSA",
-      "notebook": "reinforcement-learning/notebooks/built/06-q-learning-and-sarsa.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-q-learning-and-sarsa"
       ]
@@ -75,7 +75,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-function-approximation"
       ]
@@ -83,10 +83,10 @@
     {
       "chapter": "08-actor-critic-and-policy-gradient",
       "title": "Actor Critic And Policy Gradient",
-      "notebook": "reinforcement-learning/notebooks/built/08-actor-critic-and-policy-gradient.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-actor-critic-and-policy-gradient"
       ]
@@ -97,7 +97,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-exploration-and-regret"
       ]
@@ -108,7 +108,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-batch-offline-and-deep-rl-preview"
       ]
@@ -116,10 +116,10 @@
     {
       "chapter": "11-reinforcement-learning-synthesis",
       "title": "Reinforcement Learning Synthesis",
-      "notebook": "reinforcement-learning/notebooks/built/11-reinforcement-learning-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reinforcement-learning-reinforcement-learning-synthesis"
       ]

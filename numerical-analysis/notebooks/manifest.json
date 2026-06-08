@@ -35,7 +35,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:numerical-analysis-bisection-newton",
         "ex:numerical-analysis-secant-update",
@@ -48,7 +48,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:numerical-analysis-three-point-lagrange",
         "ex:numerical-analysis-divided-difference",
@@ -74,7 +74,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:numerical-analysis-simpson-quadratic",
         "ex:numerical-analysis-trapezoid-refinement",
@@ -87,7 +87,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:numerical-analysis-pivoting-warning",
         "ex:numerical-analysis-residual-conditioning",
@@ -99,10 +99,10 @@
     {
       "chapter": "08-eigenvalue-computation",
       "title": "Eigenvalue Computation",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "numerical-analysis/notebooks/built/08-eigenvalue-computation.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:numerical-analysis-power-diagonal",
         "ex:numerical-analysis-eigen-residual-check",
@@ -117,7 +117,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:numerical-analysis-line-fit",
         "ex:numerical-analysis-normal-warning",
@@ -143,7 +143,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:numerical-analysis-observed-rate",
         "ex:numerical-analysis-error-budget",
@@ -155,10 +155,10 @@
     {
       "chapter": "12-numerical-analysis-synthesis",
       "title": "Numerical Analysis Synthesis",
-      "notebook": "numerical-analysis/notebooks/built/12-numerical-analysis-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:numerical-analysis-root-selection",
         "ex:numerical-analysis-least-squares-selection",

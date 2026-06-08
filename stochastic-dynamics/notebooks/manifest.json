@@ -6,10 +6,10 @@
     {
       "chapter": "01-markov-processes",
       "title": "Markov Processes",
-      "notebook": "stochastic-dynamics/notebooks/built/01-markov-processes.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:markov-processes-routing",
         "ex:markov-processes-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:chapman-kolmogorov-and-master-equations-routing",
         "ex:chapman-kolmogorov-and-master-equations-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:brownian-motion-and-gaussian-processes-routing",
         "ex:brownian-motion-and-gaussian-processes-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-ito-calculus",
       "title": "Ito Calculus",
-      "notebook": "stochastic-dynamics/notebooks/built/04-ito-calculus.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ito-calculus-routing",
         "ex:ito-calculus-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:fokker-planck-equations-routing",
         "ex:fokker-planck-equations-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:langevin-dynamics-routing",
         "ex:langevin-dynamics-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:first-passage-and-renewal-routing",
         "ex:first-passage-and-renewal-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:filtering-and-smoothing-routing",
         "ex:filtering-and-smoothing-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-sde-simulation-and-estimation",
       "title": "Sde Simulation And Estimation",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "stochastic-dynamics/notebooks/built/10-sde-simulation-and-estimation.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
       "example_ids": [
         "ex:sde-simulation-and-estimation-routing",
         "ex:sde-simulation-and-estimation-calculation"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-stochastic-dynamics-synthesis",
       "title": "Stochastic Dynamics Synthesis",
-      "notebook": "stochastic-dynamics/notebooks/built/11-stochastic-dynamics-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:stochastic-dynamics-synthesis-routing",
         "ex:stochastic-dynamics-synthesis-calculation"

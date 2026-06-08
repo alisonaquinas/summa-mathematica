@@ -18,10 +18,10 @@
     {
       "chapter": "02-systems-and-elimination",
       "title": "Systems And Elimination",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "linear-algebra/notebooks/built/02-systems-and-elimination.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:systems-and-elimination-rref-free-variable",
         "ex:systems-and-elimination-inconsistent-row"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-linear-transformations",
       "title": "Linear Transformations",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "linear-algebra/notebooks/built/04-linear-transformations.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:linear-transformations-standard-matrix",
         "ex:linear-transformations-kernel-image",
@@ -55,10 +55,10 @@
     {
       "chapter": "05-subspaces",
       "title": "Subspaces",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "linear-algebra/notebooks/built/05-subspaces.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:subspaces-homogeneous-plane",
         "ex:subspaces-shifted-line-failure"
@@ -67,10 +67,10 @@
     {
       "chapter": "06-bases-and-dimension",
       "title": "Bases And Dimension",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "linear-algebra/notebooks/built/06-bases-and-dimension.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:bases-and-dimension-basis-test-r3",
         "ex:bases-and-dimension-coordinates"
@@ -106,10 +106,10 @@
     {
       "chapter": "09-eigenvalues",
       "title": "Eigenvalues",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "linear-algebra/notebooks/built/09-eigenvalues.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:eigenvalues-characteristic-polynomial",
         "ex:eigenvalues-eigenspace-computation",
@@ -119,10 +119,10 @@
     {
       "chapter": "10-diagonalization",
       "title": "Diagonalization",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "linear-algebra/notebooks/built/10-diagonalization.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:diagonalization-full-workflow",
         "ex:diagonalization-repeated-failure",
@@ -146,10 +146,10 @@
     {
       "chapter": "12-orthogonality",
       "title": "Orthogonality",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "linear-algebra/notebooks/built/12-orthogonality.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:orthogonality-gram-schmidt",
         "ex:orthogonality-projection-subspace",
@@ -160,10 +160,10 @@
     {
       "chapter": "13-spectral-ideas",
       "title": "Spectral Ideas",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "linear-algebra/notebooks/built/13-spectral-ideas.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:spectral-ideas-orthogonal-diagonalization",
         "ex:spectral-ideas-quadratic-form",

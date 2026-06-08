@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ag-affine-parabola-ring",
         "ex:ag-affine-two-lines",
@@ -19,10 +19,10 @@
     {
       "chapter": "02-projective-varieties",
       "title": "Projective Varieties",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "algebraic-geometry/notebooks/built/02-projective-varieties.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:ag-projective-line-chart",
         "ex:ag-projective-closure-parabola",
@@ -35,7 +35,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ag-morphism-parabola-param",
         "ex:ag-rational-inverse-line",
@@ -45,10 +45,10 @@
     {
       "chapter": "04-dimension-and-smoothness",
       "title": "Dimension And Smoothness",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "algebraic-geometry/notebooks/built/04-dimension-and-smoothness.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:ag-smooth-parabola-jacobian",
         "ex:ag-node-singularity",
@@ -61,7 +61,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ag-spec-field",
         "ex:ag-spec-z-basic-open",
@@ -74,7 +74,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ag-fiber-product-affine",
         "ex:ag-fiber-over-point",
@@ -87,7 +87,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ag-divisor-rational-function-p1",
         "ex:ag-cartier-local-equation",
@@ -100,7 +100,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ag-cech-p1-cover",
         "ex:ag-affine-vanishing",
@@ -126,7 +126,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ag-toric-affine-line-cone",
         "ex:ag-toric-p1-fan",
@@ -139,7 +139,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ag-chow-p1-points",
         "ex:ag-hilbert-points-p2",

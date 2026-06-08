@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:photogrammetry-workflow-routing",
         "ex:photogrammetry-workflow-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:bundle-adjustment-at-depth-routing",
         "ex:bundle-adjustment-at-depth-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:multi-view-stereo-routing",
         "ex:multi-view-stereo-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-neural-rendering",
       "title": "Neural Rendering",
-      "notebook": "computer-vision-ii/notebooks/built/05-neural-rendering.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:neural-rendering-routing",
         "ex:neural-rendering-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-radiance-fields",
       "title": "Radiance Fields",
-      "notebook": "computer-vision-ii/notebooks/built/06-radiance-fields.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:radiance-fields-routing",
         "ex:radiance-fields-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-view-synthesis-evaluation",
       "title": "View Synthesis Evaluation",
-      "notebook": "computer-vision-ii/notebooks/built/07-view-synthesis-evaluation.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:view-synthesis-evaluation-routing",
         "ex:view-synthesis-evaluation-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:3d-reconstruction-systems-routing",
         "ex:3d-reconstruction-systems-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-computer-vision-ii-synthesis",
       "title": "Computer Vision Ii Synthesis",
-      "notebook": "computer-vision-ii/notebooks/built/09-computer-vision-ii-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:computer-vision-ii-synthesis-routing",
         "ex:computer-vision-ii-synthesis-calculation"

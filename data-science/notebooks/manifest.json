@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:data-cleaning-and-missingness-routing",
         "ex:data-cleaning-and-missingness-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:exploratory-data-analysis-routing",
         "ex:exploratory-data-analysis-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:visualization-workflows-routing",
         "ex:visualization-workflows-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-resampling-and-experiments",
       "title": "Resampling And Experiments",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "data-science/notebooks/built/06-resampling-and-experiments.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
       "example_ids": [
         "ex:resampling-and-experiments-routing",
         "ex:resampling-and-experiments-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:classification-clustering-and-recommendation-routing",
         "ex:classification-clustering-and-recommendation-calculation"
@@ -117,7 +117,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:reporting-ethics-and-synthesis-routing",
         "ex:reporting-ethics-and-synthesis-calculation"

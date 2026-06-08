@@ -30,10 +30,10 @@
     {
       "chapter": "03-cohomology-and-cup-products",
       "title": "Cohomology And Cup Products",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "notebook": "topology-ii/notebooks/built/03-cohomology-and-cup-products.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:cohomology-and-cup-products-routing",
         "ex:cohomology-and-cup-products-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-poincare-duality",
       "title": "Poincare Duality",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "topology-ii/notebooks/built/04-poincare-duality.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:poincare-duality-routing",
         "ex:poincare-duality-calculation"
@@ -55,9 +55,9 @@
       "chapter": "05-higher-homotopy-groups",
       "title": "Higher Homotopy Groups",
       "notebook": "topology-ii/notebooks/built/05-higher-homotopy-groups.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:higher-homotopy-groups-routing",
         "ex:higher-homotopy-groups-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-hurewicz-and-whitehead",
       "title": "Hurewicz And Whitehead",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "topology-ii/notebooks/built/06-hurewicz-and-whitehead.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:hurewicz-and-whitehead-routing",
         "ex:hurewicz-and-whitehead-calculation"

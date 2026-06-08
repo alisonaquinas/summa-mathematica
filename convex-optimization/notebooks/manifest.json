@@ -6,10 +6,10 @@
     {
       "chapter": "01-convex-sets",
       "title": "Convex Sets",
-      "notebook": "convex-optimization/notebooks/built/01-convex-sets.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:convex-optimization-convex-sets-hull",
         "ex:convex-optimization-convex-sets-cone-nonexample"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:convex-optimization-convex-functions-epigraph",
         "ex:convex-optimization-convex-functions-subgradient"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-gradient-and-subgradient-methods",
       "title": "Gradient And Subgradient Methods",
-      "notebook": "convex-optimization/notebooks/built/06-gradient-and-subgradient-methods.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:convex-optimization-gradient-step-failure",
         "ex:convex-optimization-subgradient-iterate"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:convex-optimization-proximal-box-projection",
         "ex:convex-optimization-proximal-soft-threshold"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:convex-optimization-newton-step",
         "ex:convex-optimization-barrier-central-path"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:convex-optimization-applications-least-squares",
         "ex:convex-optimization-applications-gp"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-online-and-stochastic-optimization",
       "title": "Online And Stochastic Optimization",
-      "notebook": "convex-optimization/notebooks/built/10-online-and-stochastic-optimization.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:convex-optimization-online-regret",
         "ex:convex-optimization-online-ogd"
@@ -129,7 +129,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:convex-optimization-synthesis-route",
         "ex:convex-optimization-synthesis-sdp"

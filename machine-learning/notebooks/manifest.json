@@ -30,10 +30,10 @@
     {
       "chapter": "03-linear-models",
       "title": "Linear Models",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "machine-learning/notebooks/built/03-linear-models.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:03-linear-models-routine",
         "ex:03-linear-models-diagnostic",
@@ -46,7 +46,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:04-optimization-routine",
         "ex:04-optimization-diagnostic",
@@ -94,9 +94,9 @@
       "chapter": "08-trees-and-ensembles",
       "title": "Trees And Ensembles",
       "notebook": "machine-learning/notebooks/built/08-trees-and-ensembles.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:08-trees-and-ensembles-routine",
         "ex:08-trees-and-ensembles-diagnostic",
@@ -135,7 +135,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:11-probabilistic-models-routine",
         "ex:11-probabilistic-models-diagnostic",
@@ -188,7 +188,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:15-responsible-ml-routine",
         "ex:15-responsible-ml-diagnostic",
@@ -199,10 +199,10 @@
     {
       "chapter": "16-machine-learning-synthesis",
       "title": "Machine Learning Synthesis",
-      "notebook": "machine-learning/notebooks/built/16-machine-learning-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:16-machine-learning-synthesis-routine",
         "ex:16-machine-learning-synthesis-diagnostic",

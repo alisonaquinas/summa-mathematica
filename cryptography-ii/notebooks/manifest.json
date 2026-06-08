@@ -7,9 +7,9 @@
       "chapter": "01-side-channels-and-leakage",
       "title": "Side Channels And Leakage",
       "notebook": "cryptography-ii/notebooks/built/01-side-channels-and-leakage.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:side-channels-and-leakage-routing",
         "ex:side-channels-and-leakage-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-implementation-hardening",
       "title": "Implementation Hardening",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "cryptography-ii/notebooks/built/02-implementation-hardening.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:implementation-hardening-routing",
         "ex:implementation-hardening-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-interactive-proofs",
       "title": "Interactive Proofs",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "notebook": "cryptography-ii/notebooks/built/03-interactive-proofs.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:interactive-proofs-routing",
         "ex:interactive-proofs-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-zero-knowledge-proofs",
       "title": "Zero Knowledge Proofs",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "notebook": "cryptography-ii/notebooks/built/04-zero-knowledge-proofs.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:zero-knowledge-proofs-routing",
         "ex:zero-knowledge-proofs-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-commitments-and-sigma-protocols",
       "title": "Commitments And Sigma Protocols",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "cryptography-ii/notebooks/built/05-commitments-and-sigma-protocols.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:commitments-and-sigma-protocols-routing",
         "ex:commitments-and-sigma-protocols-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-post-quantum-protocols",
       "title": "Post Quantum Protocols",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "cryptography-ii/notebooks/built/08-post-quantum-protocols.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:post-quantum-protocols-routing",
         "ex:post-quantum-protocols-calculation"

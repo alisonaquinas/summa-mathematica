@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:quadratic-forms-and-clifford-algebras-routing",
         "ex:quadratic-forms-and-clifford-algebras-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-vectors-bivectors-and-multivectors",
       "title": "Vectors Bivectors And Multivectors",
-      "notebook": "geometric-algebra/notebooks/built/02-vectors-bivectors-and-multivectors.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:vectors-bivectors-and-multivectors-routing",
         "ex:vectors-bivectors-and-multivectors-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:geometric-product-routing",
         "ex:geometric-product-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:outer-product-and-duality-routing",
         "ex:outer-product-and-duality-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:rotors-and-reflections-routing",
         "ex:rotors-and-reflections-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-pin-and-spin-groups",
       "title": "Pin And Spin Groups",
-      "notebook": "geometric-algebra/notebooks/built/06-pin-and-spin-groups.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:pin-and-spin-groups-routing",
         "ex:pin-and-spin-groups-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:conformal-geometric-algebra-routing",
         "ex:conformal-geometric-algebra-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-geometric-calculus",
       "title": "Geometric Calculus",
-      "notebook": "geometric-algebra/notebooks/built/08-geometric-calculus.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:geometric-calculus-routing",
         "ex:geometric-calculus-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:spacetime-algebra-routing",
         "ex:spacetime-algebra-calculation"

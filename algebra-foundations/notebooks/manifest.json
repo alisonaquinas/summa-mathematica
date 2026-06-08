@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:numbers-and-expressions-check",
         "ex:exponent-radical-rewrite",
@@ -37,7 +37,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:linear-inequality-sign-reversal",
         "ex:interval-translation",
@@ -50,10 +50,10 @@
     {
       "chapter": "04-functions-and-graphs",
       "title": "Functions And Graphs",
-      "notebook": "algebra-foundations/notebooks/built/04-functions-and-graphs.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:function-table-domain-range",
         "ex:function-notation-transform",
@@ -68,7 +68,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:linear-model-two-points",
         "ex:linear-model-context-units",
@@ -83,7 +83,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:quadratic-factoring-check",
         "ex:quadratic-completing-square",
@@ -128,7 +128,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:exponent-law-rewrite",
         "ex:principal-root-absolute-value",
@@ -160,7 +160,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:exponential-logarithmic-conversion",
         "ex:log-domain-asymptote",
@@ -176,7 +176,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:graph-interpretation-system",
         "ex:solution-type-classification",
@@ -189,9 +189,9 @@
       "chapter": "13-sequences-and-series",
       "title": "Sequences And Series",
       "notebook": "algebra-foundations/notebooks/built/13-sequences-and-series.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:arithmetic-common-difference",
         "ex:recursive-to-explicit-arithmetic",
@@ -206,10 +206,10 @@
     {
       "chapter": "14-algebraic-synthesis",
       "title": "Algebraic Synthesis",
-      "notebook": "algebra-foundations/notebooks/built/14-algebraic-synthesis.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:same-form-different-object",
         "ex:inequality-routing-with-restrictions",

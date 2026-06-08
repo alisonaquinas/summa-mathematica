@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:01-real-numbers-1",
         "ex:01-real-numbers-2",
@@ -23,7 +23,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:02-sequences-1",
         "ex:02-sequences-2",
@@ -51,7 +51,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:04-metric-spaces-1",
         "ex:04-metric-spaces-2",
@@ -62,10 +62,10 @@
     {
       "chapter": "05-differentiation",
       "title": "Differentiation",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "real-analysis/notebooks/built/05-differentiation.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
       "example_ids": [
         "ex:05-differentiation-1",
         "ex:05-differentiation-2",
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:07-sequences-of-functions-1",
         "ex:07-sequences-of-functions-2",
@@ -107,7 +107,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:08-uniform-convergence-1",
         "ex:08-uniform-convergence-2",
@@ -135,7 +135,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:10-measure-motivation-1",
         "ex:10-measure-motivation-2",
@@ -149,7 +149,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:11-lebesgue-measure-1",
         "ex:11-lebesgue-measure-2",
@@ -163,7 +163,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:12-measurable-functions-1",
         "ex:12-measurable-functions-2",
@@ -174,10 +174,10 @@
     {
       "chapter": "13-lebesgue-integration",
       "title": "Lebesgue Integration",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "real-analysis/notebooks/built/13-lebesgue-integration.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
       "example_ids": [
         "ex:13-lebesgue-integration-1",
         "ex:13-lebesgue-integration-2",
@@ -191,7 +191,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:14-lp-spaces-1",
         "ex:14-lp-spaces-2",
@@ -205,7 +205,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:15-convergence-theorems-1",
         "ex:15-convergence-theorems-2",
@@ -219,7 +219,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:16-real-analysis-synthesis-1",
         "ex:16-real-analysis-synthesis-2",

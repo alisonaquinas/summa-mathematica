@@ -6,10 +6,10 @@
     {
       "chapter": "01-first-order-pdes",
       "title": "First Order Pdes",
-      "notebook": "partial-differential-equations/notebooks/built/01-first-order-pdes.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:lagrange-two-integrals",
         "ex:cauchy-curve-characteristics",
@@ -23,7 +23,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:heat-separated-bar",
         "ex:heat-multimode-coefficients",
@@ -38,7 +38,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:wave-dalembert",
         "ex:wave-energy",
@@ -48,10 +48,10 @@
     {
       "chapter": "04-laplace-equation",
       "title": "Laplace Equation",
-      "notebook": "partial-differential-equations/notebooks/built/04-laplace-equation.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:laplace-rectangle",
         "ex:laplace-disk-poisson-mode",
@@ -65,7 +65,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:weak-poisson",
         "ex:weak-transport-jump",
@@ -78,7 +78,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:sobolev-weak-derivative",
         "ex:lax-milgram-poisson",
@@ -92,7 +92,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:green-interval-dirichlet",
         "ex:green-half-line-image",
@@ -118,8 +118,8 @@
       "title": "Fourier Methods",
       "notebook": "partial-differential-equations/notebooks/built/09-fourier-methods.ipynb",
       "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
       "example_ids": [
         "ex:fourier-sine-coefficients",
         "ex:fourier-transform-heat",
@@ -131,10 +131,10 @@
     {
       "chapter": "10-elliptic-equations",
       "title": "Elliptic Equations",
-      "notebook": "partial-differential-equations/notebooks/built/10-elliptic-equations.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:elliptic-weak-poisson",
         "ex:elliptic-maximum-uniqueness",
@@ -148,7 +148,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:burgers-characteristics",
         "ex:rankine-hugoniot",

@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ml-system-lifecycle-routing",
         "ex:ml-system-lifecycle-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:data-pipelines-and-feature-stores-routing",
         "ex:data-pipelines-and-feature-stores-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-frameworks-and-computation-graphs",
       "title": "Frameworks And Computation Graphs",
-      "notebook": "machine-learning-systems/notebooks/built/03-frameworks-and-computation-graphs.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:frameworks-and-computation-graphs-routing",
         "ex:frameworks-and-computation-graphs-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:distributed-training-routing",
         "ex:distributed-training-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:model-compression-and-acceleration-routing",
         "ex:model-compression-and-acceleration-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-benchmarking-and-evaluation-ops",
       "title": "Benchmarking And Evaluation Ops",
-      "notebook": "machine-learning-systems/notebooks/built/06-benchmarking-and-evaluation-ops.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:benchmarking-and-evaluation-ops-routing",
         "ex:benchmarking-and-evaluation-ops-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:deployment-and-serving-routing",
         "ex:deployment-and-serving-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:monitoring-drift-and-rollbacks-routing",
         "ex:monitoring-drift-and-rollbacks-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:privacy-security-and-robustness-routing",
         "ex:privacy-security-and-robustness-calculation"
@@ -117,7 +117,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:sustainable-and-governed-ml-systems-routing",
         "ex:sustainable-and-governed-ml-systems-calculation"
@@ -129,7 +129,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:ml-systems-synthesis-routing",
         "ex:ml-systems-synthesis-calculation"

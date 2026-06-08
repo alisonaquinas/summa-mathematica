@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:02-asymptotic-analysis-worked-1",
         "ex:02-asymptotic-analysis-worked-2"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:04-stacks-and-queues-worked-1",
         "ex:04-stacks-and-queues-worked-2"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:05-hash-tables-worked-1",
         "ex:05-hash-tables-worked-2"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-heaps",
       "title": "Heaps",
-      "notebook": "data-structures-algorithms/notebooks/built/08-heaps.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:08-heaps-worked-1",
         "ex:08-heaps-worked-2"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-graphs",
       "title": "Graphs",
-      "notebook": "data-structures-algorithms/notebooks/built/09-graphs.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:09-graphs-worked-1",
         "ex:09-graphs-worked-2"
@@ -129,7 +129,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:11-shortest-paths-worked-1",
         "ex:11-shortest-paths-worked-2"
@@ -153,7 +153,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:13-selection-worked-1",
         "ex:13-selection-worked-2"
@@ -165,7 +165,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:14-divide-and-conquer-worked-1",
         "ex:14-divide-and-conquer-worked-2"
@@ -177,7 +177,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:15-dynamic-programming-worked-1",
         "ex:15-dynamic-programming-worked-2"
@@ -186,10 +186,10 @@
     {
       "chapter": "16-greedy-algorithms",
       "title": "Greedy Algorithms",
-      "notebook": "data-structures-algorithms/notebooks/built/16-greedy-algorithms.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:16-greedy-algorithms-worked-1",
         "ex:16-greedy-algorithms-worked-2"
@@ -201,7 +201,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:17-intractability-worked-1",
         "ex:17-intractability-worked-2"
@@ -210,10 +210,10 @@
     {
       "chapter": "18-data-structures-algorithms-synthesis",
       "title": "Data Structures Algorithms Synthesis",
-      "notebook": "data-structures-algorithms/notebooks/built/18-data-structures-algorithms-synthesis.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
       "example_ids": [
         "ex:18-data-structures-algorithms-synthesis-worked-1",
         "ex:18-data-structures-algorithms-synthesis-worked-2"

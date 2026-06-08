@@ -18,9 +18,9 @@
       "chapter": "02-submanifolds-and-regular-values",
       "title": "Submanifolds And Regular Values",
       "notebook": "differential-geometry/notebooks/built/02-submanifolds-and-regular-values.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:differential-geometry-submanifolds-and-regular-values"
       ]
@@ -28,10 +28,10 @@
     {
       "chapter": "03-tangent-spaces",
       "title": "Tangent Spaces",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "differential-geometry/notebooks/built/03-tangent-spaces.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:differential-geometry-tangent-spaces"
       ]
@@ -40,9 +40,9 @@
       "chapter": "04-vector-fields-and-flows",
       "title": "Vector Fields And Flows",
       "notebook": "differential-geometry/notebooks/built/04-vector-fields-and-flows.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:differential-geometry-vector-fields-and-flows"
       ]
@@ -61,10 +61,10 @@
     {
       "chapter": "06-differential-forms",
       "title": "Differential Forms",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "differential-geometry/notebooks/built/06-differential-forms.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:differential-geometry-differential-forms"
       ]
@@ -72,10 +72,10 @@
     {
       "chapter": "07-integration-and-de-rham",
       "title": "Integration And De Rham",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "differential-geometry/notebooks/built/07-integration-and-de-rham.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:differential-geometry-integration-and-de-rham"
       ]
@@ -83,10 +83,10 @@
     {
       "chapter": "08-riemannian-metrics",
       "title": "Riemannian Metrics",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "differential-geometry/notebooks/built/08-riemannian-metrics.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:differential-geometry-riemannian-metrics"
       ]
@@ -94,10 +94,10 @@
     {
       "chapter": "09-connections-and-geodesics",
       "title": "Connections And Geodesics",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "differential-geometry/notebooks/built/09-connections-and-geodesics.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:differential-geometry-connections-and-geodesics"
       ]
@@ -105,10 +105,10 @@
     {
       "chapter": "10-curvature",
       "title": "Curvature",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "differential-geometry/notebooks/built/10-curvature.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:differential-geometry-curvature"
       ]

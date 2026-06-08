@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:01-real-numbers-1",
         "ex:01-real-numbers-2",
@@ -23,7 +23,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:02-sequences-1",
         "ex:02-sequences-2",
@@ -34,10 +34,10 @@
     {
       "chapter": "03-limits-and-continuity",
       "title": "Limits And Continuity",
-      "notebook": "real-analysis/notebooks/built/03-limits-and-continuity.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:03-limits-and-continuity-1",
         "ex:03-limits-and-continuity-2",
@@ -51,7 +51,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:04-metric-spaces-1",
         "ex:04-metric-spaces-2",
@@ -62,10 +62,10 @@
     {
       "chapter": "05-differentiation",
       "title": "Differentiation",
-      "notebook": "real-analysis/notebooks/built/05-differentiation.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:05-differentiation-1",
         "ex:05-differentiation-2",
@@ -76,10 +76,10 @@
     {
       "chapter": "06-riemann-integration",
       "title": "Riemann Integration",
-      "notebook": "real-analysis/notebooks/built/06-riemann-integration.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:06-riemann-integration-1",
         "ex:06-riemann-integration-2",
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:07-sequences-of-functions-1",
         "ex:07-sequences-of-functions-2",
@@ -107,7 +107,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:08-uniform-convergence-1",
         "ex:08-uniform-convergence-2",
@@ -118,10 +118,10 @@
     {
       "chapter": "09-power-series",
       "title": "Power Series",
-      "notebook": "real-analysis/notebooks/built/09-power-series.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:09-power-series-1",
         "ex:09-power-series-2",
@@ -135,7 +135,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:10-measure-motivation-1",
         "ex:10-measure-motivation-2",
@@ -149,7 +149,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:11-lebesgue-measure-1",
         "ex:11-lebesgue-measure-2",
@@ -163,7 +163,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:12-measurable-functions-1",
         "ex:12-measurable-functions-2",
@@ -174,10 +174,10 @@
     {
       "chapter": "13-lebesgue-integration",
       "title": "Lebesgue Integration",
-      "notebook": "real-analysis/notebooks/built/13-lebesgue-integration.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:13-lebesgue-integration-1",
         "ex:13-lebesgue-integration-2",
@@ -191,7 +191,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:14-lp-spaces-1",
         "ex:14-lp-spaces-2",
@@ -205,7 +205,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:15-convergence-theorems-1",
         "ex:15-convergence-theorems-2",
@@ -219,7 +219,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:16-real-analysis-synthesis-1",
         "ex:16-real-analysis-synthesis-2",

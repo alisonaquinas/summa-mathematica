@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-06-08T02:38:02+00:00",
+  "generated_at": "2026-06-08T02:49:25+00:00",
   "generator": "scripts/generate_chapter_notebooks.py",
   "books": [
     {
@@ -992,7 +992,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-affine-parabola-ring",
             "ex:ag-affine-two-lines",
@@ -1002,10 +1002,10 @@
         {
           "chapter": "02-projective-varieties",
           "title": "Projective Varieties",
-          "notebook": "algebraic-geometry/notebooks/built/02-projective-varieties.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-projective-line-chart",
             "ex:ag-projective-closure-parabola",
@@ -1018,7 +1018,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-morphism-parabola-param",
             "ex:ag-rational-inverse-line",
@@ -1044,7 +1044,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-spec-field",
             "ex:ag-spec-z-basic-open",
@@ -1057,7 +1057,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-fiber-product-affine",
             "ex:ag-fiber-over-point",
@@ -1070,7 +1070,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-divisor-rational-function-p1",
             "ex:ag-cartier-local-equation",
@@ -1083,7 +1083,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-cech-p1-cover",
             "ex:ag-affine-vanishing",
@@ -1093,10 +1093,10 @@
         {
           "chapter": "09-curves-and-riemann-roch",
           "title": "Curves And Riemann Roch",
-          "notebook": "algebraic-geometry/notebooks/built/09-curves-and-riemann-roch.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-rr-p1-d-point",
             "ex:ag-canonical-p1",
@@ -1109,7 +1109,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-toric-affine-line-cone",
             "ex:ag-toric-p1-fan",
@@ -1122,7 +1122,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-chow-p1-points",
             "ex:ag-hilbert-points-p2",
@@ -1132,10 +1132,10 @@
         {
           "chapter": "12-algebraic-geometry-synthesis",
           "title": "Algebraic Geometry Synthesis",
-          "notebook": "algebraic-geometry/notebooks/built/12-algebraic-geometry-synthesis.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:ag-synthesis-nilpotent-route",
             "ex:ag-synthesis-curve-divisor-route",
@@ -1152,10 +1152,10 @@
         {
           "chapter": "01-intersection-theory",
           "title": "Intersection Theory",
-          "notebook": "algebraic-geometry-ii/notebooks/built/01-intersection-theory.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:intersection-theory-routing",
             "ex:intersection-theory-calculation"
@@ -1164,10 +1164,10 @@
         {
           "chapter": "02-chow-rings",
           "title": "Chow Rings",
-          "notebook": "algebraic-geometry-ii/notebooks/built/02-chow-rings.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:chow-rings-routing",
             "ex:chow-rings-calculation"
@@ -1179,7 +1179,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:moduli-spaces-routing",
             "ex:moduli-spaces-calculation"
@@ -1191,7 +1191,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:hilbert-and-quot-schemes-routing",
             "ex:hilbert-and-quot-schemes-calculation"
@@ -1200,10 +1200,10 @@
         {
           "chapter": "05-etale-cohomology",
           "title": "Etale Cohomology",
-          "notebook": "algebraic-geometry-ii/notebooks/built/05-etale-cohomology.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:etale-cohomology-routing",
             "ex:etale-cohomology-calculation"
@@ -1215,7 +1215,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:weil-conjectures-orientation-routing",
             "ex:weil-conjectures-orientation-calculation"
@@ -1224,10 +1224,10 @@
         {
           "chapter": "07-derived-categories-in-ag",
           "title": "Derived Categories In Ag",
-          "notebook": "algebraic-geometry-ii/notebooks/built/07-derived-categories-in-ag.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:derived-categories-in-ag-routing",
             "ex:derived-categories-in-ag-calculation"
@@ -1239,7 +1239,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:hodge-theory-and-gaga-routing",
             "ex:hodge-theory-and-gaga-calculation"
@@ -1248,10 +1248,10 @@
         {
           "chapter": "09-algebraic-geometry-ii-synthesis",
           "title": "Algebraic Geometry Ii Synthesis",
-          "notebook": "algebraic-geometry-ii/notebooks/built/09-algebraic-geometry-ii-synthesis.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:algebraic-geometry-ii-synthesis-routing",
             "ex:algebraic-geometry-ii-synthesis-calculation"
@@ -2228,8 +2228,8 @@
           "title": "Image Formation",
           "notebook": "computer-vision/notebooks/built/01-image-formation.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:01-image-formation-projection-ladder",
             "ex:01-image-formation-distortion-pattern",
@@ -2240,10 +2240,10 @@
         {
           "chapter": "02-filtering",
           "title": "Filtering",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/02-filtering.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:02-filtering-median-impulse",
             "ex:02-filtering-pyramid-step",
@@ -2254,10 +2254,10 @@
         {
           "chapter": "03-edges-and-corners",
           "title": "Edges And Corners",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/03-edges-and-corners.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:03-edges-and-corners-nms-hysteresis",
             "ex:03-edges-and-corners-harris-window",
@@ -2268,10 +2268,10 @@
         {
           "chapter": "04-feature-descriptors",
           "title": "Feature Descriptors",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/04-feature-descriptors.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:04-feature-descriptors-descriptor-histogram",
             "ex:04-feature-descriptors-ratio-test",
@@ -2282,10 +2282,10 @@
         {
           "chapter": "05-geometry-and-calibration",
           "title": "Geometry And Calibration",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/05-geometry-and-calibration.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:05-geometry-and-calibration-homography-map",
             "ex:05-geometry-and-calibration-dlt-assembly",
@@ -2296,10 +2296,10 @@
         {
           "chapter": "06-stereo",
           "title": "Stereo",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/06-stereo.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:06-stereo-disparity-depth",
             "ex:06-stereo-cost-table",
@@ -2310,10 +2310,10 @@
         {
           "chapter": "07-motion",
           "title": "Motion",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/07-motion.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:07-motion-lk-residual",
             "ex:07-motion-aperture-conditioning",
@@ -2324,10 +2324,10 @@
         {
           "chapter": "08-segmentation",
           "title": "Segmentation",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/08-segmentation.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:08-segmentation-mask-iou",
             "ex:08-segmentation-graph-cut-energy",
@@ -2338,10 +2338,10 @@
         {
           "chapter": "09-object-recognition",
           "title": "Object Recognition",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/09-object-recognition.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:09-object-recognition-bof-nearest",
             "ex:09-object-recognition-visual-word",
@@ -2352,10 +2352,10 @@
         {
           "chapter": "10-deep-vision",
           "title": "Deep Vision",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/10-deep-vision.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:10-deep-vision-cross-entropy",
             "ex:10-deep-vision-shape-flow",
@@ -2366,10 +2366,10 @@
         {
           "chapter": "11-detection",
           "title": "Detection",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/11-detection.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:11-detection-box-iou",
             "ex:11-detection-ap-table",
@@ -2380,10 +2380,10 @@
         {
           "chapter": "12-tracking",
           "title": "Tracking",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/12-tracking.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:12-tracking-association-matrix",
             "ex:12-tracking-kalman-update",
@@ -2394,10 +2394,10 @@
         {
           "chapter": "13-reconstruction",
           "title": "Reconstruction",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/13-reconstruction.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:13-reconstruction-triangulation-rays",
             "ex:13-reconstruction-pose-estimation",
@@ -2408,10 +2408,10 @@
         {
           "chapter": "14-computer-vision-synthesis",
           "title": "Computer Vision Synthesis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision/notebooks/built/14-computer-vision-synthesis.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:14-computer-vision-synthesis-crack-inspection",
             "ex:14-computer-vision-synthesis-lane-routing",
@@ -2429,10 +2429,10 @@
         {
           "chapter": "01-photogrammetry-workflow",
           "title": "Photogrammetry Workflow",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision-ii/notebooks/built/01-photogrammetry-workflow.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:photogrammetry-workflow-routing",
             "ex:photogrammetry-workflow-calculation"
@@ -2441,10 +2441,10 @@
         {
           "chapter": "02-bundle-adjustment-at-depth",
           "title": "Bundle Adjustment At Depth",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision-ii/notebooks/built/02-bundle-adjustment-at-depth.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:bundle-adjustment-at-depth-routing",
             "ex:bundle-adjustment-at-depth-calculation"
@@ -2453,10 +2453,10 @@
         {
           "chapter": "03-multi-view-stereo",
           "title": "Multi View Stereo",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision-ii/notebooks/built/03-multi-view-stereo.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:multi-view-stereo-routing",
             "ex:multi-view-stereo-calculation"
@@ -2467,8 +2467,8 @@
           "title": "Image Based Rendering",
           "notebook": "computer-vision-ii/notebooks/built/04-image-based-rendering.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:image-based-rendering-routing",
             "ex:image-based-rendering-calculation"
@@ -2477,10 +2477,10 @@
         {
           "chapter": "05-neural-rendering",
           "title": "Neural Rendering",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision-ii/notebooks/built/05-neural-rendering.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:neural-rendering-routing",
             "ex:neural-rendering-calculation"
@@ -2489,10 +2489,10 @@
         {
           "chapter": "06-radiance-fields",
           "title": "Radiance Fields",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision-ii/notebooks/built/06-radiance-fields.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:radiance-fields-routing",
             "ex:radiance-fields-calculation"
@@ -2501,10 +2501,10 @@
         {
           "chapter": "07-view-synthesis-evaluation",
           "title": "View Synthesis Evaluation",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision-ii/notebooks/built/07-view-synthesis-evaluation.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:view-synthesis-evaluation-routing",
             "ex:view-synthesis-evaluation-calculation"
@@ -2513,10 +2513,10 @@
         {
           "chapter": "08-3d-reconstruction-systems",
           "title": "3d Reconstruction Systems",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision-ii/notebooks/built/08-3d-reconstruction-systems.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:3d-reconstruction-systems-routing",
             "ex:3d-reconstruction-systems-calculation"
@@ -2525,10 +2525,10 @@
         {
           "chapter": "09-computer-vision-ii-synthesis",
           "title": "Computer Vision Ii Synthesis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "computer-vision-ii/notebooks/built/09-computer-vision-ii-synthesis.ipynb",
+          "label": "notebook-required",
+          "template": "computer_vision",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:computer-vision-ii-synthesis-routing",
             "ex:computer-vision-ii-synthesis-calculation"
@@ -2544,10 +2544,10 @@
         {
           "chapter": "01-convex-sets",
           "title": "Convex Sets",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization/notebooks/built/01-convex-sets.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-convex-sets-hull",
             "ex:convex-optimization-convex-sets-cone-nonexample"
@@ -2556,10 +2556,10 @@
         {
           "chapter": "02-convex-functions",
           "title": "Convex Functions",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization/notebooks/built/02-convex-functions.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-convex-functions-epigraph",
             "ex:convex-optimization-convex-functions-subgradient"
@@ -2568,10 +2568,10 @@
         {
           "chapter": "03-convex-problems",
           "title": "Convex Problems",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "notebook": "convex-optimization/notebooks/built/03-convex-problems.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-convex-problems-epigraph",
             "ex:convex-optimization-convex-problems-existence"
@@ -2580,10 +2580,10 @@
         {
           "chapter": "04-duality",
           "title": "Duality",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "notebook": "convex-optimization/notebooks/built/04-duality.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-duality-weak",
             "ex:convex-optimization-duality-sign"
@@ -2592,10 +2592,10 @@
         {
           "chapter": "05-kkt-conditions",
           "title": "KKT Conditions",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "notebook": "convex-optimization/notebooks/built/05-kkt-conditions.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-kkt-active-set",
             "ex:convex-optimization-kkt-complementarity"
@@ -2604,10 +2604,10 @@
         {
           "chapter": "06-gradient-and-subgradient-methods",
           "title": "Gradient And Subgradient Methods",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization/notebooks/built/06-gradient-and-subgradient-methods.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-gradient-step-failure",
             "ex:convex-optimization-subgradient-iterate"
@@ -2616,10 +2616,10 @@
         {
           "chapter": "07-proximal-and-splitting-methods",
           "title": "Proximal And Splitting Methods",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization/notebooks/built/07-proximal-and-splitting-methods.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-proximal-box-projection",
             "ex:convex-optimization-proximal-soft-threshold"
@@ -2628,10 +2628,10 @@
         {
           "chapter": "08-newton-and-interior-point-methods",
           "title": "Newton And Interior Point Methods",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization/notebooks/built/08-newton-and-interior-point-methods.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-newton-step",
             "ex:convex-optimization-barrier-central-path"
@@ -2640,10 +2640,10 @@
         {
           "chapter": "09-applications",
           "title": "Applications",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization/notebooks/built/09-applications.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-applications-least-squares",
             "ex:convex-optimization-applications-gp"
@@ -2652,10 +2652,10 @@
         {
           "chapter": "10-online-and-stochastic-optimization",
           "title": "Online And Stochastic Optimization",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization/notebooks/built/10-online-and-stochastic-optimization.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-online-regret",
             "ex:convex-optimization-online-ogd"
@@ -2664,10 +2664,10 @@
         {
           "chapter": "11-convex-optimization-synthesis",
           "title": "Convex Optimization Synthesis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization/notebooks/built/11-convex-optimization-synthesis.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-synthesis-route",
             "ex:convex-optimization-synthesis-sdp"
@@ -2683,10 +2683,10 @@
         {
           "chapter": "01-monotone-operators",
           "title": "Monotone Operators",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "notebook": "convex-optimization-ii/notebooks/built/01-monotone-operators.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:monotone-operators-routing",
             "ex:monotone-operators-calculation"
@@ -2695,10 +2695,10 @@
         {
           "chapter": "02-admm-and-operator-splitting",
           "title": "Admm And Operator Splitting",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "notebook": "convex-optimization-ii/notebooks/built/02-admm-and-operator-splitting.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:admm-and-operator-splitting-routing",
             "ex:admm-and-operator-splitting-calculation"
@@ -2707,10 +2707,10 @@
         {
           "chapter": "03-conic-optimization",
           "title": "Conic Optimization",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization-ii/notebooks/built/03-conic-optimization.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:conic-optimization-routing",
             "ex:conic-optimization-calculation"
@@ -2719,10 +2719,10 @@
         {
           "chapter": "04-semidefinite-programming",
           "title": "Semidefinite Programming",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization-ii/notebooks/built/04-semidefinite-programming.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:semidefinite-programming-routing",
             "ex:semidefinite-programming-calculation"
@@ -2731,10 +2731,10 @@
         {
           "chapter": "05-variational-inequalities",
           "title": "Variational Inequalities",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization-ii/notebooks/built/05-variational-inequalities.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:variational-inequalities-routing",
             "ex:variational-inequalities-calculation"
@@ -2743,10 +2743,10 @@
         {
           "chapter": "06-complementarity-problems",
           "title": "Complementarity Problems",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization-ii/notebooks/built/06-complementarity-problems.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:complementarity-problems-routing",
             "ex:complementarity-problems-calculation"
@@ -2755,10 +2755,10 @@
         {
           "chapter": "07-fixed-point-methods",
           "title": "Fixed Point Methods",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "notebook": "convex-optimization-ii/notebooks/built/07-fixed-point-methods.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:fixed-point-methods-routing",
             "ex:fixed-point-methods-calculation"
@@ -2767,10 +2767,10 @@
         {
           "chapter": "08-robust-optimization",
           "title": "Robust Optimization",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization-ii/notebooks/built/08-robust-optimization.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:robust-optimization-routing",
             "ex:robust-optimization-calculation"
@@ -2779,10 +2779,10 @@
         {
           "chapter": "09-chance-constrained-optimization",
           "title": "Chance Constrained Optimization",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "convex-optimization-ii/notebooks/built/09-chance-constrained-optimization.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:chance-constrained-optimization-routing",
             "ex:chance-constrained-optimization-calculation"
@@ -2791,10 +2791,10 @@
         {
           "chapter": "10-convex-optimization-ii-synthesis",
           "title": "Convex Optimization Ii Synthesis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "notebook": "convex-optimization-ii/notebooks/built/10-convex-optimization-ii-synthesis.ipynb",
+          "label": "notebook-required",
+          "template": "convex_optimization",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-ii-synthesis-routing",
             "ex:convex-optimization-ii-synthesis-calculation"
@@ -5510,10 +5510,10 @@
         {
           "chapter": "01-chain-complexes",
           "title": "Chain Complexes",
-          "notebook": "homological-algebra/notebooks/built/01-chain-complexes.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:chain-complexes-routing",
             "ex:chain-complexes-calculation"
@@ -5525,7 +5525,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:homology-and-cohomology-routing",
             "ex:homology-and-cohomology-calculation"
@@ -5534,10 +5534,10 @@
         {
           "chapter": "03-exact-sequences-and-diagram-lemmas",
           "title": "Exact Sequences And Diagram Lemmas",
-          "notebook": "homological-algebra/notebooks/built/03-exact-sequences-and-diagram-lemmas.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:exact-sequences-and-diagram-lemmas-routing",
             "ex:exact-sequences-and-diagram-lemmas-calculation"
@@ -5546,10 +5546,10 @@
         {
           "chapter": "04-projective-and-injective-objects",
           "title": "Projective And Injective Objects",
-          "notebook": "homological-algebra/notebooks/built/04-projective-and-injective-objects.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:projective-and-injective-objects-routing",
             "ex:projective-and-injective-objects-calculation"
@@ -5558,10 +5558,10 @@
         {
           "chapter": "05-derived-functors",
           "title": "Derived Functors",
-          "notebook": "homological-algebra/notebooks/built/05-derived-functors.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:derived-functors-routing",
             "ex:derived-functors-calculation"
@@ -5582,10 +5582,10 @@
         {
           "chapter": "07-resolutions",
           "title": "Resolutions",
-          "notebook": "homological-algebra/notebooks/built/07-resolutions.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:resolutions-routing",
             "ex:resolutions-calculation"
@@ -5594,10 +5594,10 @@
         {
           "chapter": "08-spectral-sequence-orientation",
           "title": "Spectral Sequence Orientation",
-          "notebook": "homological-algebra/notebooks/built/08-spectral-sequence-orientation.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:spectral-sequence-orientation-routing",
             "ex:spectral-sequence-orientation-calculation"
@@ -5606,10 +5606,10 @@
         {
           "chapter": "09-derived-categories-preview",
           "title": "Derived Categories Preview",
-          "notebook": "homological-algebra/notebooks/built/09-derived-categories-preview.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:derived-categories-preview-routing",
             "ex:derived-categories-preview-calculation"
@@ -5618,10 +5618,10 @@
         {
           "chapter": "10-applications-to-algebra-and-geometry",
           "title": "Applications To Algebra And Geometry",
-          "notebook": "homological-algebra/notebooks/built/10-applications-to-algebra-and-geometry.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:applications-to-algebra-and-geometry-routing",
             "ex:applications-to-algebra-and-geometry-calculation"
@@ -5630,10 +5630,10 @@
         {
           "chapter": "11-homological-algebra-synthesis",
           "title": "Homological Algebra Synthesis",
-          "notebook": "homological-algebra/notebooks/built/11-homological-algebra-synthesis.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:homological-algebra-synthesis-routing",
             "ex:homological-algebra-synthesis-calculation"
@@ -5649,10 +5649,10 @@
         {
           "chapter": "01-entropy",
           "title": "Entropy",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/01-entropy.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:01-entropy-loaded-die",
             "ex:01-entropy-markov-rate"
@@ -5661,10 +5661,10 @@
         {
           "chapter": "02-source-coding",
           "title": "Source Coding",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "notebook": "information-theory/notebooks/built/02-source-coding.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:02-source-coding-huffman",
             "ex:02-source-coding-kraft"
@@ -5673,10 +5673,10 @@
         {
           "chapter": "03-channel-models",
           "title": "Channel Models",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/03-channel-models.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:03-channel-models-bsc-output",
             "ex:03-channel-models-bec-posterior"
@@ -5685,10 +5685,10 @@
         {
           "chapter": "04-channel-capacity",
           "title": "Channel Capacity",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/04-channel-capacity.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:04-channel-capacity-bsc-mi",
             "ex:04-channel-capacity-z-channel"
@@ -5697,10 +5697,10 @@
         {
           "chapter": "05-mutual-information",
           "title": "Mutual Information",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/05-mutual-information.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:05-mutual-information-joint-table",
             "ex:05-mutual-information-data-processing"
@@ -5709,10 +5709,10 @@
         {
           "chapter": "06-typicality",
           "title": "Typicality",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/06-typicality.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:06-typicality-bernoulli-frequency",
             "ex:06-typicality-size"
@@ -5721,10 +5721,10 @@
         {
           "chapter": "07-error-correcting-codes",
           "title": "Error Correcting Codes",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "notebook": "information-theory/notebooks/built/07-error-correcting-codes.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:07-error-correcting-codes-syndrome",
             "ex:07-error-correcting-codes-distance"
@@ -5733,10 +5733,10 @@
         {
           "chapter": "08-rate-distortion",
           "title": "Rate Distortion",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/08-rate-distortion.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:08-rate-distortion-binary",
             "ex:08-rate-distortion-test-channel"
@@ -5745,10 +5745,10 @@
         {
           "chapter": "09-information-geometry",
           "title": "Information Geometry",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/09-information-geometry.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:09-information-geometry-binary-kl",
             "ex:09-information-geometry-projection"
@@ -5757,10 +5757,10 @@
         {
           "chapter": "10-network-information",
           "title": "Network Information",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/10-network-information.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:10-network-information-sw-region",
             "ex:10-network-information-mac-region"
@@ -5769,10 +5769,10 @@
         {
           "chapter": "11-statistical-learning-links",
           "title": "Statistical Learning Links",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/11-statistical-learning-links.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:11-statistical-learning-links-log-loss",
             "ex:11-statistical-learning-links-mdl"
@@ -5781,10 +5781,10 @@
         {
           "chapter": "12-information-theory-synthesis",
           "title": "Information Theory Synthesis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "information-theory/notebooks/built/12-information-theory-synthesis.ipynb",
+          "label": "notebook-required",
+          "template": "information_theory",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:12-information-theory-synthesis-lossless",
             "ex:12-information-theory-synthesis-lossy"
@@ -6459,10 +6459,10 @@
         {
           "chapter": "01-ml-system-lifecycle",
           "title": "Ml System Lifecycle",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/01-ml-system-lifecycle.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:ml-system-lifecycle-routing",
             "ex:ml-system-lifecycle-calculation"
@@ -6471,10 +6471,10 @@
         {
           "chapter": "02-data-pipelines-and-feature-stores",
           "title": "Data Pipelines And Feature Stores",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/02-data-pipelines-and-feature-stores.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:data-pipelines-and-feature-stores-routing",
             "ex:data-pipelines-and-feature-stores-calculation"
@@ -6483,10 +6483,10 @@
         {
           "chapter": "03-frameworks-and-computation-graphs",
           "title": "Frameworks And Computation Graphs",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/03-frameworks-and-computation-graphs.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:frameworks-and-computation-graphs-routing",
             "ex:frameworks-and-computation-graphs-calculation"
@@ -6495,10 +6495,10 @@
         {
           "chapter": "04-distributed-training",
           "title": "Distributed Training",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/04-distributed-training.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:distributed-training-routing",
             "ex:distributed-training-calculation"
@@ -6507,10 +6507,10 @@
         {
           "chapter": "05-model-compression-and-acceleration",
           "title": "Model Compression And Acceleration",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/05-model-compression-and-acceleration.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:model-compression-and-acceleration-routing",
             "ex:model-compression-and-acceleration-calculation"
@@ -6519,10 +6519,10 @@
         {
           "chapter": "06-benchmarking-and-evaluation-ops",
           "title": "Benchmarking And Evaluation Ops",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/06-benchmarking-and-evaluation-ops.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:benchmarking-and-evaluation-ops-routing",
             "ex:benchmarking-and-evaluation-ops-calculation"
@@ -6531,10 +6531,10 @@
         {
           "chapter": "07-deployment-and-serving",
           "title": "Deployment And Serving",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/07-deployment-and-serving.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:deployment-and-serving-routing",
             "ex:deployment-and-serving-calculation"
@@ -6543,10 +6543,10 @@
         {
           "chapter": "08-monitoring-drift-and-rollbacks",
           "title": "Monitoring Drift And Rollbacks",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/08-monitoring-drift-and-rollbacks.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:monitoring-drift-and-rollbacks-routing",
             "ex:monitoring-drift-and-rollbacks-calculation"
@@ -6555,10 +6555,10 @@
         {
           "chapter": "09-privacy-security-and-robustness",
           "title": "Privacy Security And Robustness",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/09-privacy-security-and-robustness.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:privacy-security-and-robustness-routing",
             "ex:privacy-security-and-robustness-calculation"
@@ -6567,10 +6567,10 @@
         {
           "chapter": "10-sustainable-and-governed-ml-systems",
           "title": "Sustainable And Governed Ml Systems",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/10-sustainable-and-governed-ml-systems.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:sustainable-and-governed-ml-systems-routing",
             "ex:sustainable-and-governed-ml-systems-calculation"
@@ -6579,10 +6579,10 @@
         {
           "chapter": "11-ml-systems-synthesis",
           "title": "Ml Systems Synthesis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "machine-learning-systems/notebooks/built/11-ml-systems-synthesis.ipynb",
+          "label": "notebook-required",
+          "template": "ml_systems",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:ml-systems-synthesis-routing",
             "ex:ml-systems-synthesis-calculation"
@@ -6598,10 +6598,10 @@
         {
           "chapter": "01-syntax-and-semantics",
           "title": "Syntax And Semantics",
-          "notebook": "mathematical-logic/notebooks/built/01-syntax-and-semantics.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:syntax-and-semantics-routing",
             "ex:syntax-and-semantics-calculation"
@@ -6610,10 +6610,10 @@
         {
           "chapter": "02-first-order-logic",
           "title": "First Order Logic",
-          "notebook": "mathematical-logic/notebooks/built/02-first-order-logic.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:first-order-logic-routing",
             "ex:first-order-logic-calculation"
@@ -6622,10 +6622,10 @@
         {
           "chapter": "03-deduction-and-soundness",
           "title": "Deduction And Soundness",
-          "notebook": "mathematical-logic/notebooks/built/03-deduction-and-soundness.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:deduction-and-soundness-routing",
             "ex:deduction-and-soundness-calculation"
@@ -6634,10 +6634,10 @@
         {
           "chapter": "04-completeness-and-compactness",
           "title": "Completeness And Compactness",
-          "notebook": "mathematical-logic/notebooks/built/04-completeness-and-compactness.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:completeness-and-compactness-routing",
             "ex:completeness-and-compactness-calculation"
@@ -6646,10 +6646,10 @@
         {
           "chapter": "05-lowenheim-skolem-and-models",
           "title": "Lowenheim Skolem And Models",
-          "notebook": "mathematical-logic/notebooks/built/05-lowenheim-skolem-and-models.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:lowenheim-skolem-and-models-routing",
             "ex:lowenheim-skolem-and-models-calculation"
@@ -6658,10 +6658,10 @@
         {
           "chapter": "06-computability-and-decidability",
           "title": "Computability And Decidability",
-          "notebook": "mathematical-logic/notebooks/built/06-computability-and-decidability.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:computability-and-decidability-routing",
             "ex:computability-and-decidability-calculation"
@@ -6670,10 +6670,10 @@
         {
           "chapter": "07-incompleteness-orientation",
           "title": "Incompleteness Orientation",
-          "notebook": "mathematical-logic/notebooks/built/07-incompleteness-orientation.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:incompleteness-orientation-routing",
             "ex:incompleteness-orientation-calculation"
@@ -6682,10 +6682,10 @@
         {
           "chapter": "08-model-theoretic-types",
           "title": "Model Theoretic Types",
-          "notebook": "mathematical-logic/notebooks/built/08-model-theoretic-types.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:model-theoretic-types-routing",
             "ex:model-theoretic-types-calculation"
@@ -6694,10 +6694,10 @@
         {
           "chapter": "09-modal-and-fuzzy-logic",
           "title": "Modal And Fuzzy Logic",
-          "notebook": "mathematical-logic/notebooks/built/09-modal-and-fuzzy-logic.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:modal-and-fuzzy-logic-routing",
             "ex:modal-and-fuzzy-logic-calculation"
@@ -6706,10 +6706,10 @@
         {
           "chapter": "10-logic-for-ml-boundaries",
           "title": "Logic For Ml Boundaries",
-          "notebook": "mathematical-logic/notebooks/built/10-logic-for-ml-boundaries.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:logic-for-ml-boundaries-routing",
             "ex:logic-for-ml-boundaries-calculation"
@@ -6718,10 +6718,10 @@
         {
           "chapter": "11-mathematical-logic-synthesis",
           "title": "Mathematical Logic Synthesis",
-          "notebook": "mathematical-logic/notebooks/built/11-mathematical-logic-synthesis.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:mathematical-logic-synthesis-routing",
             "ex:mathematical-logic-synthesis-calculation"
@@ -6888,10 +6888,10 @@
         {
           "chapter": "01-corpora-and-lexical-resources",
           "title": "Corpora And Lexical Resources",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/01-corpora-and-lexical-resources.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:corpora-and-lexical-resources-routing",
             "ex:corpora-and-lexical-resources-calculation"
@@ -6900,10 +6900,10 @@
         {
           "chapter": "02-tokenization-and-normalization",
           "title": "Tokenization And Normalization",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/02-tokenization-and-normalization.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:tokenization-and-normalization-routing",
             "ex:tokenization-and-normalization-calculation"
@@ -6912,10 +6912,10 @@
         {
           "chapter": "03-regular-expressions-and-text-cleaning",
           "title": "Regular Expressions And Text Cleaning",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/03-regular-expressions-and-text-cleaning.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:regular-expressions-and-text-cleaning-routing",
             "ex:regular-expressions-and-text-cleaning-calculation"
@@ -6924,10 +6924,10 @@
         {
           "chapter": "04-feature-extraction",
           "title": "Feature Extraction",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/04-feature-extraction.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:feature-extraction-routing",
             "ex:feature-extraction-calculation"
@@ -6936,10 +6936,10 @@
         {
           "chapter": "05-tagging",
           "title": "Tagging",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/05-tagging.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:tagging-routing",
             "ex:tagging-calculation"
@@ -6948,10 +6948,10 @@
         {
           "chapter": "06-text-classification",
           "title": "Text Classification",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/06-text-classification.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:text-classification-routing",
             "ex:text-classification-calculation"
@@ -6960,10 +6960,10 @@
         {
           "chapter": "07-information-extraction",
           "title": "Information Extraction",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/07-information-extraction.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:information-extraction-routing",
             "ex:information-extraction-calculation"
@@ -6972,10 +6972,10 @@
         {
           "chapter": "08-chunking-and-named-entities",
           "title": "Chunking And Named Entities",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/08-chunking-and-named-entities.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:chunking-and-named-entities-routing",
             "ex:chunking-and-named-entities-calculation"
@@ -6984,10 +6984,10 @@
         {
           "chapter": "09-context-free-parsing",
           "title": "Context Free Parsing",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/09-context-free-parsing.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:context-free-parsing-routing",
             "ex:context-free-parsing-calculation"
@@ -6996,10 +6996,10 @@
         {
           "chapter": "10-feature-grammars-and-semantics",
           "title": "Feature Grammars And Semantics",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/10-feature-grammars-and-semantics.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:feature-grammars-and-semantics-routing",
             "ex:feature-grammars-and-semantics-calculation"
@@ -7008,10 +7008,10 @@
         {
           "chapter": "11-nlp-synthesis",
           "title": "Nlp Synthesis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "natural-language-processing/notebooks/built/11-nlp-synthesis.ipynb",
+          "label": "notebook-required",
+          "template": "natural_language_processing",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:nlp-synthesis-routing",
             "ex:nlp-synthesis-calculation"
@@ -8062,7 +8062,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:speech-classify",
             "ex:truth-table-implication",
@@ -8102,7 +8102,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:direct-proof-divisibility",
             "ex:direct-proof-subset"
@@ -8111,10 +8111,10 @@
         {
           "chapter": "05-contrapositive-and-contradiction",
           "title": "Contrapositive And Contradiction",
-          "notebook": "proof-and-sets/notebooks/built/05-contrapositive-and-contradiction.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:contrapositive-parity",
             "ex:contradiction-membership",
@@ -8130,7 +8130,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:induction-sum",
             "ex:strong-induction-setup",
@@ -8142,10 +8142,10 @@
         {
           "chapter": "07-set-operations",
           "title": "Set Operations",
-          "notebook": "proof-and-sets/notebooks/built/07-set-operations.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:set-distributive-law",
             "ex:de-morgan-complement",
@@ -8159,7 +8159,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "No chapter-specific computational keyword matched.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:equivalence-mod-three",
             "ex:equivalence-class-equality",
@@ -8171,10 +8171,10 @@
         {
           "chapter": "09-orders",
           "title": "Orders",
-          "notebook": "proof-and-sets/notebooks/built/09-orders.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:divisibility-order",
             "ex:minimal-not-least",
@@ -8186,10 +8186,10 @@
         {
           "chapter": "10-counting-and-cardinality",
           "title": "Counting And Cardinality",
-          "notebook": "proof-and-sets/notebooks/built/10-counting-and-cardinality.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:even-integers-countable",
             "ex:diagonal-template",
@@ -8206,7 +8206,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:direct-or-contrapositive",
             "ex:set-equality-routing",
@@ -8218,10 +8218,10 @@
         {
           "chapter": "12-proof-and-sets-synthesis",
           "title": "Proof And Sets Synthesis",
-          "notebook": "proof-and-sets/notebooks/built/12-proof-and-sets-synthesis.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:sets-functions-relations-cardinality-thread",
             "ex:order-set-proof-thread",
@@ -8358,7 +8358,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:01-real-numbers-1",
             "ex:01-real-numbers-2",
@@ -8372,7 +8372,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:02-sequences-1",
             "ex:02-sequences-2",
@@ -8383,10 +8383,10 @@
         {
           "chapter": "03-limits-and-continuity",
           "title": "Limits And Continuity",
-          "notebook": "real-analysis/notebooks/built/03-limits-and-continuity.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "calculus",
-          "rationale": "Function graph, derivative, integral, or series computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:03-limits-and-continuity-1",
             "ex:03-limits-and-continuity-2",
@@ -8400,7 +8400,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:04-metric-spaces-1",
             "ex:04-metric-spaces-2",
@@ -8411,10 +8411,10 @@
         {
           "chapter": "05-differentiation",
           "title": "Differentiation",
-          "notebook": "real-analysis/notebooks/built/05-differentiation.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "calculus",
-          "rationale": "Function graph, derivative, integral, or series computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:05-differentiation-1",
             "ex:05-differentiation-2",
@@ -8425,10 +8425,10 @@
         {
           "chapter": "06-riemann-integration",
           "title": "Riemann Integration",
-          "notebook": "real-analysis/notebooks/built/06-riemann-integration.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "calculus",
-          "rationale": "Function graph, derivative, integral, or series computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:06-riemann-integration-1",
             "ex:06-riemann-integration-2",
@@ -8442,7 +8442,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:07-sequences-of-functions-1",
             "ex:07-sequences-of-functions-2",
@@ -8456,7 +8456,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:08-uniform-convergence-1",
             "ex:08-uniform-convergence-2",
@@ -8467,10 +8467,10 @@
         {
           "chapter": "09-power-series",
           "title": "Power Series",
-          "notebook": "real-analysis/notebooks/built/09-power-series.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "calculus",
-          "rationale": "Function graph, derivative, integral, or series computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:09-power-series-1",
             "ex:09-power-series-2",
@@ -8484,7 +8484,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:10-measure-motivation-1",
             "ex:10-measure-motivation-2",
@@ -8498,7 +8498,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:11-lebesgue-measure-1",
             "ex:11-lebesgue-measure-2",
@@ -8512,7 +8512,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:12-measurable-functions-1",
             "ex:12-measurable-functions-2",
@@ -8523,10 +8523,10 @@
         {
           "chapter": "13-lebesgue-integration",
           "title": "Lebesgue Integration",
-          "notebook": "real-analysis/notebooks/built/13-lebesgue-integration.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "calculus",
-          "rationale": "Function graph, derivative, integral, or series computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:13-lebesgue-integration-1",
             "ex:13-lebesgue-integration-2",
@@ -8540,7 +8540,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:14-lp-spaces-1",
             "ex:14-lp-spaces-2",
@@ -8554,7 +8554,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:15-convergence-theorems-1",
             "ex:15-convergence-theorems-2",
@@ -8568,7 +8568,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:16-real-analysis-synthesis-1",
             "ex:16-real-analysis-synthesis-2",
@@ -8586,10 +8586,10 @@
         {
           "chapter": "01-agent-environment-loop",
           "title": "Agent Environment Loop",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/01-agent-environment-loop.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-agent-environment-loop"
           ]
@@ -8597,10 +8597,10 @@
         {
           "chapter": "02-markov-decision-processes",
           "title": "Markov Decision Processes",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/02-markov-decision-processes.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-markov-decision-processes"
           ]
@@ -8608,10 +8608,10 @@
         {
           "chapter": "03-bellman-equations",
           "title": "Bellman Equations",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/03-bellman-equations.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-bellman-equations"
           ]
@@ -8619,10 +8619,10 @@
         {
           "chapter": "04-dynamic-programming",
           "title": "Dynamic Programming",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/04-dynamic-programming.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-dynamic-programming"
           ]
@@ -8630,10 +8630,10 @@
         {
           "chapter": "05-monte-carlo-and-td-prediction",
           "title": "Monte Carlo And TD Prediction",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/05-monte-carlo-and-td-prediction.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-monte-carlo-and-td-prediction"
           ]
@@ -8641,10 +8641,10 @@
         {
           "chapter": "06-q-learning-and-sarsa",
           "title": "Q Learning And SARSA",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/06-q-learning-and-sarsa.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-q-learning-and-sarsa"
           ]
@@ -8652,10 +8652,10 @@
         {
           "chapter": "07-function-approximation",
           "title": "Function Approximation",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/07-function-approximation.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-function-approximation"
           ]
@@ -8663,10 +8663,10 @@
         {
           "chapter": "08-actor-critic-and-policy-gradient",
           "title": "Actor Critic And Policy Gradient",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/08-actor-critic-and-policy-gradient.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-actor-critic-and-policy-gradient"
           ]
@@ -8674,10 +8674,10 @@
         {
           "chapter": "09-exploration-and-regret",
           "title": "Exploration And Regret",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/09-exploration-and-regret.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-exploration-and-regret"
           ]
@@ -8685,10 +8685,10 @@
         {
           "chapter": "10-batch-offline-and-deep-rl-preview",
           "title": "Batch Offline And Deep RL Preview",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/10-batch-offline-and-deep-rl-preview.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-batch-offline-and-deep-rl-preview"
           ]
@@ -8696,10 +8696,10 @@
         {
           "chapter": "11-reinforcement-learning-synthesis",
           "title": "Reinforcement Learning Synthesis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning/notebooks/built/11-reinforcement-learning-synthesis.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-reinforcement-learning-synthesis"
           ]
@@ -8714,10 +8714,10 @@
         {
           "chapter": "01-multi-armed-bandits",
           "title": "Multi Armed Bandits",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/01-multi-armed-bandits.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:multi-armed-bandits-routing",
             "ex:multi-armed-bandits-calculation"
@@ -8726,10 +8726,10 @@
         {
           "chapter": "02-contextual-bandits",
           "title": "Contextual Bandits",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/02-contextual-bandits.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:contextual-bandits-routing",
             "ex:contextual-bandits-calculation"
@@ -8738,10 +8738,10 @@
         {
           "chapter": "03-pomdps",
           "title": "Pomdps",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/03-pomdps.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:pomdps-routing",
             "ex:pomdps-calculation"
@@ -8750,10 +8750,10 @@
         {
           "chapter": "04-belief-state-planning",
           "title": "Belief State Planning",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/04-belief-state-planning.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:belief-state-planning-routing",
             "ex:belief-state-planning-calculation"
@@ -8762,10 +8762,10 @@
         {
           "chapter": "05-hierarchical-rl",
           "title": "Hierarchical Rl",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/05-hierarchical-rl.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:hierarchical-rl-routing",
             "ex:hierarchical-rl-calculation"
@@ -8774,10 +8774,10 @@
         {
           "chapter": "06-multi-agent-rl",
           "title": "Multi Agent Rl",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/06-multi-agent-rl.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:multi-agent-rl-routing",
             "ex:multi-agent-rl-calculation"
@@ -8786,10 +8786,10 @@
         {
           "chapter": "07-deep-q-networks",
           "title": "Deep Q Networks",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/07-deep-q-networks.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:deep-q-networks-routing",
             "ex:deep-q-networks-calculation"
@@ -8798,10 +8798,10 @@
         {
           "chapter": "08-policy-optimization-at-depth",
           "title": "Policy Optimization At Depth",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/08-policy-optimization-at-depth.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:policy-optimization-at-depth-routing",
             "ex:policy-optimization-at-depth-calculation"
@@ -8810,10 +8810,10 @@
         {
           "chapter": "09-model-based-and-offline-rl",
           "title": "Model Based And Offline Rl",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/09-model-based-and-offline-rl.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:model-based-and-offline-rl-routing",
             "ex:model-based-and-offline-rl-calculation"
@@ -8822,10 +8822,10 @@
         {
           "chapter": "10-reinforcement-learning-ii-synthesis",
           "title": "Reinforcement Learning Ii Synthesis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "reinforcement-learning-ii/notebooks/built/10-reinforcement-learning-ii-synthesis.ipynb",
+          "label": "notebook-required",
+          "template": "reinforcement_learning",
+          "rationale": "Applied-domain computational demonstration.",
           "example_ids": [
             "ex:reinforcement-learning-ii-synthesis-routing",
             "ex:reinforcement-learning-ii-synthesis-calculation"
@@ -9718,10 +9718,10 @@
         {
           "chapter": "02-bases-and-subbases",
           "title": "Bases And Subbases",
-          "notebook": "topology/notebooks/built/02-bases-and-subbases.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:basis-rational-intervals",
             "ex:subbasis-sierpinski",
@@ -9734,7 +9734,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:continuity-sierpinski",
             "ex:continuous-bijection-not-homeomorphism",
@@ -9744,10 +9744,10 @@
         {
           "chapter": "04-product-spaces",
           "title": "Product Spaces",
-          "notebook": "topology/notebooks/built/04-product-spaces.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:product-basic-cylinder",
             "ex:box-not-product-open",
@@ -9770,10 +9770,10 @@
         {
           "chapter": "06-connectedness",
           "title": "Connectedness",
-          "notebook": "topology/notebooks/built/06-connectedness.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:connected-image",
             "ex:interval-connected-test",
@@ -9783,10 +9783,10 @@
         {
           "chapter": "07-compactness",
           "title": "Compactness",
-          "notebook": "topology/notebooks/built/07-compactness.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:closed-subset-compact",
             "ex:compact-hausdorff-homeomorphism",
@@ -9796,10 +9796,10 @@
         {
           "chapter": "08-separation-axioms",
           "title": "Separation Axioms",
-          "notebook": "topology/notebooks/built/08-separation-axioms.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:sierpinski-tzero",
             "ex:cofinite-t-one-not-hausdorff",
@@ -9809,10 +9809,10 @@
         {
           "chapter": "09-metric-topology",
           "title": "Metric Topology",
-          "notebook": "topology/notebooks/built/09-metric-topology.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:balls-basis",
             "ex:bounded-equivalent-metric",
@@ -9822,10 +9822,10 @@
         {
           "chapter": "10-homotopy",
           "title": "Homotopy",
-          "notebook": "topology/notebooks/built/10-homotopy.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:straight-line-convex",
             "ex:punctured-plane-retract",
@@ -9835,10 +9835,10 @@
         {
           "chapter": "11-fundamental-group",
           "title": "Fundamental Group",
-          "notebook": "topology/notebooks/built/11-fundamental-group.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:circle-pi-one",
             "ex:punctured-plane-pi-one",
@@ -9848,10 +9848,10 @@
         {
           "chapter": "12-topology-synthesis",
           "title": "Topology Synthesis",
-          "notebook": "topology/notebooks/built/12-topology-synthesis.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:synthesis-circle-quotient",
             "ex:synthesis-torus",
@@ -9868,10 +9868,10 @@
         {
           "chapter": "01-simplicial-and-singular-homology",
           "title": "Simplicial And Singular Homology",
-          "notebook": "topology-ii/notebooks/built/01-simplicial-and-singular-homology.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:simplicial-and-singular-homology-routing",
             "ex:simplicial-and-singular-homology-calculation"
@@ -9880,10 +9880,10 @@
         {
           "chapter": "02-exact-sequences-in-homology",
           "title": "Exact Sequences In Homology",
-          "notebook": "topology-ii/notebooks/built/02-exact-sequences-in-homology.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:exact-sequences-in-homology-routing",
             "ex:exact-sequences-in-homology-calculation"
@@ -9892,10 +9892,10 @@
         {
           "chapter": "03-cohomology-and-cup-products",
           "title": "Cohomology And Cup Products",
-          "notebook": "topology-ii/notebooks/built/03-cohomology-and-cup-products.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:cohomology-and-cup-products-routing",
             "ex:cohomology-and-cup-products-calculation"
@@ -9904,10 +9904,10 @@
         {
           "chapter": "04-poincare-duality",
           "title": "Poincare Duality",
-          "notebook": "topology-ii/notebooks/built/04-poincare-duality.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:poincare-duality-routing",
             "ex:poincare-duality-calculation"
@@ -9916,10 +9916,10 @@
         {
           "chapter": "05-higher-homotopy-groups",
           "title": "Higher Homotopy Groups",
-          "notebook": "topology-ii/notebooks/built/05-higher-homotopy-groups.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:higher-homotopy-groups-routing",
             "ex:higher-homotopy-groups-calculation"
@@ -9928,10 +9928,10 @@
         {
           "chapter": "06-hurewicz-and-whitehead",
           "title": "Hurewicz And Whitehead",
-          "notebook": "topology-ii/notebooks/built/06-hurewicz-and-whitehead.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:hurewicz-and-whitehead-routing",
             "ex:hurewicz-and-whitehead-calculation"
@@ -9940,10 +9940,10 @@
         {
           "chapter": "07-surface-classification",
           "title": "Surface Classification",
-          "notebook": "topology-ii/notebooks/built/07-surface-classification.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:surface-classification-routing",
             "ex:surface-classification-calculation"
@@ -9952,10 +9952,10 @@
         {
           "chapter": "08-knot-invariants",
           "title": "Knot Invariants",
-          "notebook": "topology-ii/notebooks/built/08-knot-invariants.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:knot-invariants-routing",
             "ex:knot-invariants-calculation"
@@ -9964,10 +9964,10 @@
         {
           "chapter": "09-topology-ii-synthesis",
           "title": "Topology Ii Synthesis",
-          "notebook": "topology-ii/notebooks/built/09-topology-ii-synthesis.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
           "example_ids": [
             "ex:topology-ii-synthesis-routing",
             "ex:topology-ii-synthesis-calculation"
@@ -9979,7 +9979,7 @@
   "totals": {
     "books": 66,
     "chapters": 750,
-    "notebooks": 354,
-    "skipped": 396
+    "notebooks": 395,
+    "skipped": 355
   }
 }

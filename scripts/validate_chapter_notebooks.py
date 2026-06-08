@@ -45,6 +45,24 @@ GENERIC_MARKERS = {
         "unbounded-operators",
         "bundles-and-tensors",
     },
+    "Convex optimization: descent path": {"convex-optimization", "optimization"},
+    "Q-table after one update": {"reinforcement-learning", "q-learning", "bellman", "bandit", "policy"},
+    "query scores": {"natural-language-processing", "nlp", "text", "token", "parsing"},
+    "I(X;Y)": {"information-theory", "entropy", "channel", "mutual"},
+    "rollback triggered": {"machine-learning-systems", "deployment", "serving", "monitoring", "systems"},
+    "gradient magnitude": {"computer-vision", "vision", "image", "edges", "feature"},
+}
+
+MIN_APPLIED_COVERAGE = {
+    "computer-vision": 0.70,
+    "computer-vision-ii": 0.70,
+    "convex-optimization": 0.90,
+    "convex-optimization-ii": 0.90,
+    "information-theory": 0.90,
+    "machine-learning-systems": 0.90,
+    "natural-language-processing": 0.90,
+    "reinforcement-learning": 0.90,
+    "reinforcement-learning-ii": 0.90,
 }
 
 
@@ -58,6 +76,13 @@ def main() -> None:
     failures: list[str] = []
     paths = []
     for book in manifest["books"]:
+        chapter_count = len(book["chapters"])
+        notebook_count = sum(1 for chapter in book["chapters"] if chapter.get("notebook"))
+        minimum = MIN_APPLIED_COVERAGE.get(book["slug"])
+        if minimum is not None and notebook_count / max(chapter_count, 1) < minimum:
+            failures.append(
+                f"low applied coverage: {book['slug']}: {notebook_count}/{chapter_count} below {minimum:.0%}"
+            )
         for chapter in book["chapters"]:
             notebook = chapter.get("notebook")
             if notebook:

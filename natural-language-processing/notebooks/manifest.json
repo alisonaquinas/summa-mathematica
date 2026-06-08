@@ -6,10 +6,10 @@
     {
       "chapter": "01-corpora-and-lexical-resources",
       "title": "Corpora And Lexical Resources",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/01-corpora-and-lexical-resources.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:corpora-and-lexical-resources-routing",
         "ex:corpora-and-lexical-resources-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-tokenization-and-normalization",
       "title": "Tokenization And Normalization",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/02-tokenization-and-normalization.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:tokenization-and-normalization-routing",
         "ex:tokenization-and-normalization-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-regular-expressions-and-text-cleaning",
       "title": "Regular Expressions And Text Cleaning",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/03-regular-expressions-and-text-cleaning.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:regular-expressions-and-text-cleaning-routing",
         "ex:regular-expressions-and-text-cleaning-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-feature-extraction",
       "title": "Feature Extraction",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/04-feature-extraction.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:feature-extraction-routing",
         "ex:feature-extraction-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-tagging",
       "title": "Tagging",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/05-tagging.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:tagging-routing",
         "ex:tagging-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-text-classification",
       "title": "Text Classification",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/06-text-classification.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:text-classification-routing",
         "ex:text-classification-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-information-extraction",
       "title": "Information Extraction",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/07-information-extraction.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:information-extraction-routing",
         "ex:information-extraction-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-chunking-and-named-entities",
       "title": "Chunking And Named Entities",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/08-chunking-and-named-entities.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:chunking-and-named-entities-routing",
         "ex:chunking-and-named-entities-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-context-free-parsing",
       "title": "Context Free Parsing",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/09-context-free-parsing.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:context-free-parsing-routing",
         "ex:context-free-parsing-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-feature-grammars-and-semantics",
       "title": "Feature Grammars And Semantics",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/10-feature-grammars-and-semantics.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:feature-grammars-and-semantics-routing",
         "ex:feature-grammars-and-semantics-calculation"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-nlp-synthesis",
       "title": "Nlp Synthesis",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "natural-language-processing/notebooks/built/11-nlp-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "natural_language_processing",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:nlp-synthesis-routing",
         "ex:nlp-synthesis-calculation"

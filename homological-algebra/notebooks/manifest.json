@@ -6,10 +6,10 @@
     {
       "chapter": "01-chain-complexes",
       "title": "Chain Complexes",
-      "notebook": "homological-algebra/notebooks/built/01-chain-complexes.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:chain-complexes-routing",
         "ex:chain-complexes-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:homology-and-cohomology-routing",
         "ex:homology-and-cohomology-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-exact-sequences-and-diagram-lemmas",
       "title": "Exact Sequences And Diagram Lemmas",
-      "notebook": "homological-algebra/notebooks/built/03-exact-sequences-and-diagram-lemmas.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:exact-sequences-and-diagram-lemmas-routing",
         "ex:exact-sequences-and-diagram-lemmas-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-projective-and-injective-objects",
       "title": "Projective And Injective Objects",
-      "notebook": "homological-algebra/notebooks/built/04-projective-and-injective-objects.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:projective-and-injective-objects-routing",
         "ex:projective-and-injective-objects-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-derived-functors",
       "title": "Derived Functors",
-      "notebook": "homological-algebra/notebooks/built/05-derived-functors.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:derived-functors-routing",
         "ex:derived-functors-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-resolutions",
       "title": "Resolutions",
-      "notebook": "homological-algebra/notebooks/built/07-resolutions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:resolutions-routing",
         "ex:resolutions-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-spectral-sequence-orientation",
       "title": "Spectral Sequence Orientation",
-      "notebook": "homological-algebra/notebooks/built/08-spectral-sequence-orientation.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:spectral-sequence-orientation-routing",
         "ex:spectral-sequence-orientation-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-derived-categories-preview",
       "title": "Derived Categories Preview",
-      "notebook": "homological-algebra/notebooks/built/09-derived-categories-preview.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:derived-categories-preview-routing",
         "ex:derived-categories-preview-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-applications-to-algebra-and-geometry",
       "title": "Applications To Algebra And Geometry",
-      "notebook": "homological-algebra/notebooks/built/10-applications-to-algebra-and-geometry.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:applications-to-algebra-and-geometry-routing",
         "ex:applications-to-algebra-and-geometry-calculation"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-homological-algebra-synthesis",
       "title": "Homological Algebra Synthesis",
-      "notebook": "homological-algebra/notebooks/built/11-homological-algebra-synthesis.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:homological-algebra-synthesis-routing",
         "ex:homological-algebra-synthesis-calculation"

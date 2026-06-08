@@ -271,10 +271,10 @@ BOOK_DEFAULT_TEMPLATE = {
     "complex-analysis-ii": "signal_complex",
     "computational-imaging": "numerical_image",
     "computational-imaging-ii": "numerical_image",
-    "computer-vision": "numerical_image",
-    "computer-vision-ii": "numerical_image",
-    "convex-optimization": "machine_learning",
-    "convex-optimization-ii": "machine_learning",
+    "computer-vision": "computer_vision",
+    "computer-vision-ii": "computer_vision",
+    "convex-optimization": "convex_optimization",
+    "convex-optimization-ii": "convex_optimization",
     "cryptography": "algebra_number_crypto",
     "cryptography-ii": "algebra_number_crypto",
     "data-science": "machine_learning",
@@ -294,15 +294,15 @@ BOOK_DEFAULT_TEMPLATE = {
     "harmonic-analysis": "signal_complex",
     "harmonic-analysis-ii": "signal_complex",
     "homological-algebra": "logic_finite_model",
-    "information-theory": "probability",
+    "information-theory": "information_theory",
     "lie-theory": "geometry_topology",
     "linear-algebra": "linear_algebra",
     "machine-learning": "machine_learning",
     "machine-learning-ii": "machine_learning",
-    "machine-learning-systems": "machine_learning",
+    "machine-learning-systems": "ml_systems",
     "mathematical-logic": "logic_finite_model",
     "mathematical-physics": "ode_pde",
-    "natural-language-processing": "machine_learning",
+    "natural-language-processing": "natural_language_processing",
     "number-theory": "algebra_number_crypto",
     "number-theory-ii": "algebra_number_crypto",
     "numerical-analysis": "numerical_image",
@@ -312,8 +312,8 @@ BOOK_DEFAULT_TEMPLATE = {
     "proof-and-sets": "logic_finite_model",
     "quaternion-math": "geometry_topology",
     "real-analysis": "calculus",
-    "reinforcement-learning": "machine_learning",
-    "reinforcement-learning-ii": "machine_learning",
+    "reinforcement-learning": "reinforcement_learning",
+    "reinforcement-learning-ii": "reinforcement_learning",
     "representation-theory": "algebra_number_crypto",
     "seminumerical-algorithms": "numerical_image",
     "set-theory-foundations": "logic_finite_model",
@@ -323,6 +323,31 @@ BOOK_DEFAULT_TEMPLATE = {
     "tensor-math": "linear_algebra",
     "topology": "geometry_topology",
     "topology-ii": "geometry_topology",
+}
+
+
+APPLIED_DEFAULT_BOOKS = {
+    "computer-vision",
+    "computer-vision-ii",
+    "convex-optimization",
+    "convex-optimization-ii",
+    "information-theory",
+    "machine-learning-systems",
+    "natural-language-processing",
+    "reinforcement-learning",
+    "reinforcement-learning-ii",
+}
+
+
+EXACT_ONLY_BOOKS = {
+    "algebraic-geometry",
+    "algebraic-geometry-ii",
+    "homological-algebra",
+    "mathematical-logic",
+    "proof-and-sets",
+    "real-analysis",
+    "topology",
+    "topology-ii",
 }
 
 
@@ -611,6 +636,123 @@ for row in rows:
     print("{:<6} {:<6} {:<6} {:<6}".format(*map(str, row)))
 print("The columns match in every finite truth assignment:", all(r[2] == r[3] for r in rows))
 ''',
+    "convex_optimization": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+def f(point):
+    x, y = point
+    return (x - 1)**2 + 4*(y + 0.5)**2
+
+def grad(point):
+    x, y = point
+    return np.array([2*(x - 1), 8*(y + 0.5)])
+
+x = np.array([-2.0, 1.5])
+path = [x.copy()]
+for _ in range(30):
+    x = x - 0.12 * grad(x)
+    path.append(x.copy())
+path = np.array(path)
+print("final point =", np.round(path[-1], 4))
+print("final objective =", round(float(f(path[-1])), 6))
+fig, ax = plt.subplots(figsize=(5, 4))
+xx, yy = np.meshgrid(np.linspace(-2.2, 2.2, 80), np.linspace(-1.8, 1.8, 80))
+zz = (xx - 1)**2 + 4*(yy + 0.5)**2
+ax.contour(xx, yy, zz, levels=18)
+ax.plot(path[:,0], path[:,1], marker="o", ms=2)
+ax.set_title("Convex optimization: descent path")
+plt.show()
+''',
+    "reinforcement_learning": r'''
+import numpy as np
+
+states = ["s0", "s1"]
+actions = ["left", "right"]
+Q = np.zeros((2, 2))
+alpha, gamma = 0.5, 0.9
+transition = (0, 1, 1.0, 1)  # s, a, reward, next_s
+s, a, reward, next_s = transition
+target = reward + gamma * Q[next_s].max()
+Q[s, a] += alpha * (target - Q[s, a])
+print("Q-table after one update")
+print(Q)
+print("Bellman target =", target)
+assert Q[0, 1] == 0.5
+''',
+    "natural_language_processing": r'''
+import math
+from collections import Counter
+
+docs = [
+    "proof search parses syntax",
+    "syntax trees support parsing",
+    "search ranks parsed documents",
+]
+tokens = [doc.split() for doc in docs]
+df = Counter(term for doc in tokens for term in set(doc))
+query = "syntax search".split()
+scores = []
+for doc_tokens in tokens:
+    tf = Counter(doc_tokens)
+    score = sum(tf[q] * math.log((1 + len(docs)) / (1 + df[q])) for q in query)
+    scores.append(score)
+print("document frequencies:", dict(df))
+print("query scores:", [round(s, 3) for s in scores])
+print("best document:", docs[max(range(len(scores)), key=scores.__getitem__)])
+''',
+    "information_theory": r'''
+import math
+
+def entropy(probs):
+    return -sum(p * math.log2(p) for p in probs if p)
+
+px = [0.5, 0.5]
+channel = [[0.9, 0.1], [0.2, 0.8]]
+py = [sum(px[x] * channel[x][y] for x in range(2)) for y in range(2)]
+hy = entropy(py)
+hy_given_x = sum(px[x] * entropy(channel[x]) for x in range(2))
+mutual_info = hy - hy_given_x
+print("H(Y) =", round(hy, 4))
+print("H(Y|X) =", round(hy_given_x, 4))
+print("I(X;Y) =", round(mutual_info, 4))
+assert mutual_info >= 0
+''',
+    "ml_systems": r'''
+import numpy as np
+
+rng = np.random.default_rng(23)
+baseline_latency = rng.normal(80, 8, size=200)
+candidate_latency = rng.normal(95, 15, size=200)
+baseline_p95 = np.percentile(baseline_latency, 95)
+candidate_p95 = np.percentile(candidate_latency, 95)
+rollback = candidate_p95 > 120
+print("baseline p95 latency =", round(float(baseline_p95), 2))
+print("candidate p95 latency =", round(float(candidate_p95), 2))
+print("rollback triggered:", rollback)
+''',
+    "computer_vision": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+n = 64
+image = np.zeros((n, n))
+image[18:46, 24:40] = 1.0
+gx = np.zeros_like(image)
+gy = np.zeros_like(image)
+gx[:, 1:-1] = (image[:, 2:] - image[:, :-2]) / 2
+gy[1:-1, :] = (image[2:, :] - image[:-2, :]) / 2
+edges = np.hypot(gx, gy)
+print("edge pixels above threshold =", int((edges > 0.2).sum()))
+fig, axes = plt.subplots(1, 2, figsize=(7, 3.4))
+axes[0].imshow(image, cmap="gray")
+axes[0].set_title("synthetic image")
+axes[1].imshow(edges, cmap="magma")
+axes[1].set_title("gradient magnitude")
+for ax in axes:
+    ax.axis("off")
+plt.show()
+''',
 }
 
 
@@ -837,6 +979,75 @@ closure_ok = all(value in units for row in table for value in row)
 print("U(12) =", units)
 print("closure:", closure_ok, "identity:", identity_ok, "inverses:", inverse_ok)
 assert closure_ok and identity_ok and inverse_ok
+''',
+    ("proof-and-sets", "02-sets-and-membership"): r'''
+A = {1, 2, 3}
+B = {2, 3, 4}
+print("A union B =", A | B)
+print("A intersection B =", A & B)
+print("A subset B:", A <= B)
+assert A & B == {2, 3}
+''',
+    ("proof-and-sets", "03-functions-and-relations"): r'''
+relation = {(1, "a"), (2, "b"), (3, "b")}
+domain = {x for x, _ in relation}
+is_function = len(domain) == len(relation)
+image = {y for _, y in relation}
+print("relation =", relation)
+print("is function:", is_function)
+print("image =", image)
+assert is_function
+''',
+    ("topology", "01-topological-spaces"): r'''
+X = {"a", "b", "c"}
+tau = [set(), {"a"}, {"a", "b"}, X]
+
+def is_topology(open_sets, universe):
+    opens = [frozenset(s) for s in open_sets]
+    open_set = set(opens)
+    return (
+        frozenset() in open_set
+        and frozenset(universe) in open_set
+        and all((u | v) in open_set and (u & v) in open_set for u in opens for v in opens)
+    )
+
+print("finite topology:", tau)
+print("valid topology:", is_topology(tau, X))
+assert is_topology(tau, X)
+''',
+    ("topology", "05-quotient-spaces"): r'''
+points = {"a", "b", "c"}
+blocks = [{"a", "b"}, {"c"}]
+quotient_points = {frozenset(block) for block in blocks}
+preimage = {frozenset({"a", "b"}): {"a", "b"}, frozenset({"c"}): {"c"}}
+print("quotient points:", quotient_points)
+print("preimage of collapsed point:", preimage[frozenset({"a", "b"})])
+assert len(quotient_points) == 2
+''',
+    ("algebraic-geometry", "04-dimension-and-smoothness"): r'''
+import sympy as sp
+
+x, y = sp.symbols("x y")
+f = y**2 - x**3
+grad = [sp.diff(f, x), sp.diff(f, y)]
+singular_at_origin = all(g.subs({x: 0, y: 0}) == 0 for g in grad)
+print("curve equation:", f)
+print("gradient:", grad)
+print("singular at origin:", singular_at_origin)
+assert singular_at_origin
+''',
+    ("homological-algebra", "06-tor-and-ext"): r'''
+import sympy as sp
+
+d1 = sp.Matrix([[2]])  # Z --2--> Z, then tensor with Z/2 makes map zero mod 2.
+modulus = 2
+kernel_mod2 = [v for v in range(modulus) if (2*v) % modulus == 0]
+image_mod2 = {0}
+homology_size = len(set(kernel_mod2) - image_mod2) + len(image_mod2)
+print("kernel of multiplication by 2 mod 2:", kernel_mod2)
+print("image:", image_mod2)
+print("toy Tor certificate: nonzero kernel after tensoring with Z/2")
+assert len(kernel_mod2) == 2
 ''',
     ("machine-learning", "05-regularization"): r'''
 import numpy as np
@@ -1081,6 +1292,12 @@ TEMPLATE_VARY_PROMPTS: dict[str, list[str]] = {
     "geometry_topology": ["Change the parametrized object or rotation.", "Check which geometric quantities stay invariant."],
     "numerical_image": ["Change alpha, boundary condition, or iteration count.", "Check stability and boundary artifacts."],
     "logic_finite_model": ["Change proposition formulas or finite domain.", "Check which rows witness failure."],
+    "convex_optimization": ["Change step size or objective curvature.", "Compare convergence speed and final objective."],
+    "reinforcement_learning": ["Change reward, discount, or learning rate.", "Track how the Bellman target changes."],
+    "natural_language_processing": ["Change documents, query terms, or tokenization.", "Compare rank changes."],
+    "information_theory": ["Change channel probabilities.", "Compare entropy and mutual information."],
+    "ml_systems": ["Change latency distribution or rollback threshold.", "Compare offline metric with operational guardrail."],
+    "computer_vision": ["Change image shape or edge threshold.", "Compare gradient magnitude response."],
 }
 
 
@@ -1128,6 +1345,12 @@ GENERIC_TEMPLATE_ALLOWED_TOKENS: dict[str, tuple[str, ...]] = {
     "geometry_topology": ("topology", "topological", "geometry", "metric-topology", "homotopy"),
     "numerical_image": ("image", "imaging", "finite-difference", "diffusion", "heat", "numerical-pde"),
     "logic_finite_model": ("logic", "sets", "relations", "truth", "finite"),
+    "convex_optimization": ("convex-optimization", "optimization", "gradient", "dual", "kkt", "newton"),
+    "reinforcement_learning": ("reinforcement-learning", "policy", "bellman", "q-learning", "bandit", "mdp"),
+    "natural_language_processing": ("natural-language-processing", "nlp", "token", "text", "parsing", "classification"),
+    "information_theory": ("information-theory", "entropy", "channel", "mutual", "coding", "capacity"),
+    "ml_systems": ("machine-learning-systems", "pipeline", "serving", "deployment", "monitoring", "systems"),
+    "computer_vision": ("computer-vision", "vision", "image", "stereo", "tracking", "feature"),
 }
 
 
@@ -1312,6 +1535,12 @@ def classify(book_slug: str, chapter: dict[str, Any], chapter_dir: Path) -> tupl
         for template, label, rationale, _ in TOPIC_RULES:
             if template == default_template:
                 return template, label, rationale
+        return default_template, "notebook-required", "Chapter-specific computational demonstration."
+    if book_slug in APPLIED_DEFAULT_BOOKS:
+        default_template = BOOK_DEFAULT_TEMPLATE[book_slug]
+        return default_template, "notebook-required", "Applied-domain computational demonstration."
+    if book_slug in EXACT_ONLY_BOOKS:
+        return None, "skip-proof-only", "No exact computational companion demo is registered for this proof-heavy chapter."
     examples = load_examples(chapter_dir / "examples.json")
     example_text = " ".join(
         " ".join(example.get(key, "") for key in ("id", "problem", "setup", "answer", "check"))
@@ -1477,6 +1706,58 @@ def write_json(path: Path, data: Any) -> None:
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+def refresh_totals(manifest: dict[str, Any]) -> None:
+    manifest["totals"] = {
+        "books": len(manifest["books"]),
+        "chapters": sum(len(book["chapters"]) for book in manifest["books"]),
+        "notebooks": sum(
+            1 for book in manifest["books"] for chapter in book["chapters"] if chapter["notebook"]
+        ),
+    }
+    manifest["totals"]["skipped"] = manifest["totals"]["chapters"] - manifest["totals"]["notebooks"]
+
+
+def merge_root_manifest(partial: dict[str, Any], selected: set[str]) -> dict[str, Any]:
+    root_path = ROOT / "notebook-manifest.json"
+    if root_path.exists():
+        merged = json.loads(root_path.read_text(encoding="utf-8"))
+    else:
+        merged = {
+            "version": partial["version"],
+            "generated_at": partial["generated_at"],
+            "generator": partial["generator"],
+            "books": [],
+            "totals": {},
+        }
+    kept = [book for book in merged.get("books", []) if book.get("slug") not in selected]
+    existing_slugs = {book.get("slug") for book in kept}
+    added = [book for book in partial["books"] if book["slug"] not in existing_slugs]
+    merged["version"] = partial["version"]
+    merged["generated_at"] = partial["generated_at"]
+    merged["generator"] = partial["generator"]
+    merged["books"] = sorted(kept + added, key=lambda book: book["slug"])
+    refresh_totals(merged)
+    return merged
+
+
+def write_root_manifest(manifest: dict[str, Any]) -> None:
+    write_json(ROOT / "notebook-manifest.json", manifest)
+    summary = [
+        "# Notebook Manifest",
+        "",
+        f"Generated by `{GENERATOR}` at `{manifest['generated_at']}`.",
+        "",
+        f"- Books: {manifest['totals']['books']}",
+        f"- Chapters: {manifest['totals']['chapters']}",
+        f"- Notebooks: {manifest['totals']['notebooks']}",
+        f"- Proof-only skipped: {manifest['totals']['skipped']}",
+        "",
+        "Each generated notebook lives at `<book>/notebooks/built/<chapter>.ipynb` and records its label/template in notebook metadata.",
+        "",
+    ]
+    (ROOT / "notebook-manifest.md").write_text("\n".join(summary), encoding="utf-8")
+
+
 def generate(selected: set[str] | None, dry_run: bool) -> dict[str, Any]:
     generated_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     manifest: dict[str, Any] = {
@@ -1529,31 +1810,12 @@ def generate(selected: set[str] | None, dry_run: bool) -> dict[str, Any]:
             )
         manifest["books"].append(book_entry)
 
-    manifest["totals"]["books"] = len(manifest["books"])
-    manifest["totals"]["chapters"] = sum(len(book["chapters"]) for book in manifest["books"])
-    manifest["totals"]["notebooks"] = sum(
-        1 for book in manifest["books"] for chapter in book["chapters"] if chapter["notebook"]
-    )
-    manifest["totals"]["skipped"] = manifest["totals"]["chapters"] - manifest["totals"]["notebooks"]
+    refresh_totals(manifest)
     if not dry_run:
         for book in manifest["books"]:
             write_json(ROOT / book["slug"] / "notebooks" / "manifest.json", book)
-    if not dry_run and selected is None:
-        write_json(ROOT / "notebook-manifest.json", manifest)
-        summary = [
-            "# Notebook Manifest",
-            "",
-            f"Generated by `{GENERATOR}` at `{generated_at}`.",
-            "",
-            f"- Books: {manifest['totals']['books']}",
-            f"- Chapters: {manifest['totals']['chapters']}",
-            f"- Notebooks: {manifest['totals']['notebooks']}",
-            f"- Proof-only skipped: {manifest['totals']['skipped']}",
-            "",
-            "Each generated notebook lives at `<book>/notebooks/built/<chapter>.ipynb` and records its label/template in notebook metadata.",
-            "",
-        ]
-        (ROOT / "notebook-manifest.md").write_text("\n".join(summary), encoding="utf-8")
+        root_manifest = manifest if selected is None else merge_root_manifest(manifest, selected)
+        write_root_manifest(root_manifest)
     return manifest
 
 

@@ -6,10 +6,10 @@
     {
       "chapter": "01-entropy",
       "title": "Entropy",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/01-entropy.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:01-entropy-loaded-die",
         "ex:01-entropy-markov-rate"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-source-coding",
       "title": "Source Coding",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "information-theory/notebooks/built/02-source-coding.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:02-source-coding-huffman",
         "ex:02-source-coding-kraft"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-channel-models",
       "title": "Channel Models",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/03-channel-models.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:03-channel-models-bsc-output",
         "ex:03-channel-models-bec-posterior"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-channel-capacity",
       "title": "Channel Capacity",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/04-channel-capacity.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:04-channel-capacity-bsc-mi",
         "ex:04-channel-capacity-z-channel"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-mutual-information",
       "title": "Mutual Information",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/05-mutual-information.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:05-mutual-information-joint-table",
         "ex:05-mutual-information-data-processing"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-typicality",
       "title": "Typicality",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/06-typicality.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:06-typicality-bernoulli-frequency",
         "ex:06-typicality-size"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-error-correcting-codes",
       "title": "Error Correcting Codes",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "information-theory/notebooks/built/07-error-correcting-codes.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:07-error-correcting-codes-syndrome",
         "ex:07-error-correcting-codes-distance"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-rate-distortion",
       "title": "Rate Distortion",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/08-rate-distortion.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:08-rate-distortion-binary",
         "ex:08-rate-distortion-test-channel"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-information-geometry",
       "title": "Information Geometry",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/09-information-geometry.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:09-information-geometry-binary-kl",
         "ex:09-information-geometry-projection"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-network-information",
       "title": "Network Information",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/10-network-information.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:10-network-information-sw-region",
         "ex:10-network-information-mac-region"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-statistical-learning-links",
       "title": "Statistical Learning Links",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/11-statistical-learning-links.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:11-statistical-learning-links-log-loss",
         "ex:11-statistical-learning-links-mdl"
@@ -138,10 +138,10 @@
     {
       "chapter": "12-information-theory-synthesis",
       "title": "Information Theory Synthesis",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "information-theory/notebooks/built/12-information-theory-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "information_theory",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:12-information-theory-synthesis-lossless",
         "ex:12-information-theory-synthesis-lossy"

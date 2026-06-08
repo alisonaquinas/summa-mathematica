@@ -6,10 +6,10 @@
     {
       "chapter": "01-syntax-and-semantics",
       "title": "Syntax And Semantics",
-      "notebook": "mathematical-logic/notebooks/built/01-syntax-and-semantics.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:syntax-and-semantics-routing",
         "ex:syntax-and-semantics-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-first-order-logic",
       "title": "First Order Logic",
-      "notebook": "mathematical-logic/notebooks/built/02-first-order-logic.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:first-order-logic-routing",
         "ex:first-order-logic-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-deduction-and-soundness",
       "title": "Deduction And Soundness",
-      "notebook": "mathematical-logic/notebooks/built/03-deduction-and-soundness.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:deduction-and-soundness-routing",
         "ex:deduction-and-soundness-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-completeness-and-compactness",
       "title": "Completeness And Compactness",
-      "notebook": "mathematical-logic/notebooks/built/04-completeness-and-compactness.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:completeness-and-compactness-routing",
         "ex:completeness-and-compactness-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-lowenheim-skolem-and-models",
       "title": "Lowenheim Skolem And Models",
-      "notebook": "mathematical-logic/notebooks/built/05-lowenheim-skolem-and-models.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:lowenheim-skolem-and-models-routing",
         "ex:lowenheim-skolem-and-models-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-computability-and-decidability",
       "title": "Computability And Decidability",
-      "notebook": "mathematical-logic/notebooks/built/06-computability-and-decidability.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:computability-and-decidability-routing",
         "ex:computability-and-decidability-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-incompleteness-orientation",
       "title": "Incompleteness Orientation",
-      "notebook": "mathematical-logic/notebooks/built/07-incompleteness-orientation.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:incompleteness-orientation-routing",
         "ex:incompleteness-orientation-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-model-theoretic-types",
       "title": "Model Theoretic Types",
-      "notebook": "mathematical-logic/notebooks/built/08-model-theoretic-types.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:model-theoretic-types-routing",
         "ex:model-theoretic-types-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-modal-and-fuzzy-logic",
       "title": "Modal And Fuzzy Logic",
-      "notebook": "mathematical-logic/notebooks/built/09-modal-and-fuzzy-logic.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:modal-and-fuzzy-logic-routing",
         "ex:modal-and-fuzzy-logic-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-logic-for-ml-boundaries",
       "title": "Logic For Ml Boundaries",
-      "notebook": "mathematical-logic/notebooks/built/10-logic-for-ml-boundaries.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:logic-for-ml-boundaries-routing",
         "ex:logic-for-ml-boundaries-calculation"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-mathematical-logic-synthesis",
       "title": "Mathematical Logic Synthesis",
-      "notebook": "mathematical-logic/notebooks/built/11-mathematical-logic-synthesis.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:mathematical-logic-synthesis-routing",
         "ex:mathematical-logic-synthesis-calculation"

@@ -6,10 +6,10 @@
     {
       "chapter": "01-convex-sets",
       "title": "Convex Sets",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "convex-optimization/notebooks/built/01-convex-sets.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-convex-sets-hull",
         "ex:convex-optimization-convex-sets-cone-nonexample"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-convex-functions",
       "title": "Convex Functions",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "convex-optimization/notebooks/built/02-convex-functions.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-convex-functions-epigraph",
         "ex:convex-optimization-convex-functions-subgradient"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-convex-problems",
       "title": "Convex Problems",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "convex-optimization/notebooks/built/03-convex-problems.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-convex-problems-epigraph",
         "ex:convex-optimization-convex-problems-existence"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-duality",
       "title": "Duality",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "convex-optimization/notebooks/built/04-duality.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-duality-weak",
         "ex:convex-optimization-duality-sign"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-kkt-conditions",
       "title": "KKT Conditions",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "No chapter-specific computational keyword matched.",
+      "notebook": "convex-optimization/notebooks/built/05-kkt-conditions.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-kkt-active-set",
         "ex:convex-optimization-kkt-complementarity"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-gradient-and-subgradient-methods",
       "title": "Gradient And Subgradient Methods",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "convex-optimization/notebooks/built/06-gradient-and-subgradient-methods.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-gradient-step-failure",
         "ex:convex-optimization-subgradient-iterate"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-proximal-and-splitting-methods",
       "title": "Proximal And Splitting Methods",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "convex-optimization/notebooks/built/07-proximal-and-splitting-methods.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-proximal-box-projection",
         "ex:convex-optimization-proximal-soft-threshold"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-newton-and-interior-point-methods",
       "title": "Newton And Interior Point Methods",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "convex-optimization/notebooks/built/08-newton-and-interior-point-methods.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-newton-step",
         "ex:convex-optimization-barrier-central-path"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-applications",
       "title": "Applications",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "convex-optimization/notebooks/built/09-applications.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-applications-least-squares",
         "ex:convex-optimization-applications-gp"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-online-and-stochastic-optimization",
       "title": "Online And Stochastic Optimization",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "convex-optimization/notebooks/built/10-online-and-stochastic-optimization.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-online-regret",
         "ex:convex-optimization-online-ogd"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-convex-optimization-synthesis",
       "title": "Convex Optimization Synthesis",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "convex-optimization/notebooks/built/11-convex-optimization-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "convex_optimization",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-synthesis-route",
         "ex:convex-optimization-synthesis-sdp"

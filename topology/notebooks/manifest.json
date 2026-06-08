@@ -19,10 +19,10 @@
     {
       "chapter": "02-bases-and-subbases",
       "title": "Bases And Subbases",
-      "notebook": "topology/notebooks/built/02-bases-and-subbases.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:basis-rational-intervals",
         "ex:subbasis-sierpinski",
@@ -35,7 +35,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:continuity-sierpinski",
         "ex:continuous-bijection-not-homeomorphism",
@@ -45,10 +45,10 @@
     {
       "chapter": "04-product-spaces",
       "title": "Product Spaces",
-      "notebook": "topology/notebooks/built/04-product-spaces.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:product-basic-cylinder",
         "ex:box-not-product-open",
@@ -71,10 +71,10 @@
     {
       "chapter": "06-connectedness",
       "title": "Connectedness",
-      "notebook": "topology/notebooks/built/06-connectedness.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:connected-image",
         "ex:interval-connected-test",
@@ -84,10 +84,10 @@
     {
       "chapter": "07-compactness",
       "title": "Compactness",
-      "notebook": "topology/notebooks/built/07-compactness.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:closed-subset-compact",
         "ex:compact-hausdorff-homeomorphism",
@@ -97,10 +97,10 @@
     {
       "chapter": "08-separation-axioms",
       "title": "Separation Axioms",
-      "notebook": "topology/notebooks/built/08-separation-axioms.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:sierpinski-tzero",
         "ex:cofinite-t-one-not-hausdorff",
@@ -110,10 +110,10 @@
     {
       "chapter": "09-metric-topology",
       "title": "Metric Topology",
-      "notebook": "topology/notebooks/built/09-metric-topology.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:balls-basis",
         "ex:bounded-equivalent-metric",
@@ -123,10 +123,10 @@
     {
       "chapter": "10-homotopy",
       "title": "Homotopy",
-      "notebook": "topology/notebooks/built/10-homotopy.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:straight-line-convex",
         "ex:punctured-plane-retract",
@@ -136,10 +136,10 @@
     {
       "chapter": "11-fundamental-group",
       "title": "Fundamental Group",
-      "notebook": "topology/notebooks/built/11-fundamental-group.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:circle-pi-one",
         "ex:punctured-plane-pi-one",
@@ -149,10 +149,10 @@
     {
       "chapter": "12-topology-synthesis",
       "title": "Topology Synthesis",
-      "notebook": "topology/notebooks/built/12-topology-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
       "example_ids": [
         "ex:synthesis-circle-quotient",
         "ex:synthesis-torus",

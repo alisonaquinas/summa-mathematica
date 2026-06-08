@@ -6,10 +6,10 @@
     {
       "chapter": "01-structured-prediction",
       "title": "Structured Prediction",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "machine-learning-ii/notebooks/built/01-structured-prediction.ipynb",
+      "label": "notebook-required",
+      "template": "structured_ml",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:structured-prediction-routing",
         "ex:structured-prediction-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-sequence-labeling",
       "title": "Sequence Labeling",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "machine-learning-ii/notebooks/built/02-sequence-labeling.ipynb",
+      "label": "notebook-required",
+      "template": "structured_ml",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:sequence-labeling-routing",
         "ex:sequence-labeling-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-graphical-models-for-structure",
       "title": "Graphical Models For Structure",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "machine-learning-ii/notebooks/built/03-graphical-models-for-structure.ipynb",
+      "label": "notebook-required",
+      "template": "structured_ml",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:graphical-models-for-structure-routing",
         "ex:graphical-models-for-structure-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-ranking-and-recommendation",
       "title": "Ranking And Recommendation",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "machine-learning-ii/notebooks/built/04-ranking-and-recommendation.ipynb",
+      "label": "notebook-required",
+      "template": "structured_ml",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:ranking-and-recommendation-routing",
         "ex:ranking-and-recommendation-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-causal-inference-for-ml",
       "title": "Causal Inference For Ml",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "machine-learning-ii/notebooks/built/05-causal-inference-for-ml.ipynb",
+      "label": "notebook-required",
+      "template": "structured_ml",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:causal-inference-for-ml-routing",
         "ex:causal-inference-for-ml-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-decision-focused-learning",
       "title": "Decision Focused Learning",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "machine-learning-ii/notebooks/built/06-decision-focused-learning.ipynb",
+      "label": "notebook-required",
+      "template": "structured_ml",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:decision-focused-learning-routing",
         "ex:decision-focused-learning-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-offline-policy-evaluation",
       "title": "Offline Policy Evaluation",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "machine-learning-ii/notebooks/built/07-offline-policy-evaluation.ipynb",
+      "label": "notebook-required",
+      "template": "structured_ml",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:offline-policy-evaluation-routing",
         "ex:offline-policy-evaluation-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-deployment-boundary-routing",
       "title": "Deployment Boundary Routing",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "machine-learning-ii/notebooks/built/08-deployment-boundary-routing.ipynb",
+      "label": "notebook-required",
+      "template": "structured_ml",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:deployment-boundary-routing-routing",
         "ex:deployment-boundary-routing-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-machine-learning-ii-synthesis",
       "title": "Machine Learning Ii Synthesis",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "machine-learning-ii/notebooks/built/09-machine-learning-ii-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "structured_ml",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:machine-learning-ii-synthesis-routing",
         "ex:machine-learning-ii-synthesis-calculation"

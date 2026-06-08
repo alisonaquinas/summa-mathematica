@@ -3,8 +3,13 @@
 
 from __future__ import annotations
 
+import argparse
+import contextlib
+import io
 import json
+import os
 from pathlib import Path
+import warnings
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,18 +56,45 @@ GENERIC_MARKERS = {
     "I(X;Y)": {"information-theory", "entropy", "channel", "mutual"},
     "rollback triggered": {"machine-learning-systems", "deployment", "serving", "monitoring", "systems"},
     "gradient magnitude": {"computer-vision", "vision", "image", "edges", "feature"},
+    "Brownian-style Gaussian increments": {"advanced-probability", "brownian", "martingale", "sde", "ito"},
+    "mixed equilibrium": {"game-theory", "equilibrium", "strategy", "game"},
+    "Viterbi tag sequence": {"machine-learning-ii", "natural-language-processing", "sequence", "tagging"},
+    "LCG sequence": {"seminumerical-algorithms", "random-number-generation", "arithmetic"},
 }
 
 MIN_APPLIED_COVERAGE = {
+    "advanced-probability": 0.90,
     "computer-vision": 0.70,
     "computer-vision-ii": 0.70,
     "convex-optimization": 0.90,
     "convex-optimization-ii": 0.90,
+    "game-theory": 0.90,
     "information-theory": 0.90,
+    "machine-learning-ii": 0.90,
     "machine-learning-systems": 0.90,
     "natural-language-processing": 0.90,
     "reinforcement-learning": 0.90,
     "reinforcement-learning-ii": 0.90,
+    "seminumerical-algorithms": 0.90,
+}
+
+REQUIRED_CHAPTER_MARKERS = {
+    "computer-vision/notebooks/built/01-image-formation.ipynb": ["distorted pixel", "radial distortion factor"],
+    "computer-vision/notebooks/built/05-geometry-and-calibration.ipynb": ["homography mapped point", "DLT rows"],
+    "computer-vision/notebooks/built/08-segmentation.ipynb": ["mask intersection", "minimum graph-cut energy"],
+    "computer-vision/notebooks/built/11-detection.ipynb": ["P3 best IoU", "mAP"],
+    "convex-optimization/notebooks/built/04-duality.ipynb": ["lower bound", "wrong sign"],
+    "convex-optimization/notebooks/built/07-proximal-and-splitting-methods.ipynb": ["box projection", "prox_{0.5 |.|}"],
+    "information-theory/notebooks/built/07-error-correcting-codes.ipynb": ["syndrome H r mod 2", "correctable errors"],
+    "information-theory/notebooks/built/08-rate-distortion.ipynb": ["R(D)", "test-channel expected distortion"],
+    "machine-learning-systems/notebooks/built/04-distributed-training.ipynb": ["all-reduce averaged gradient", "slowest worker"],
+    "machine-learning-systems/notebooks/built/09-privacy-security-and-robustness.ipynb": ["membership inference", "adversarial margin"],
+    "natural-language-processing/notebooks/built/05-tagging.ipynb": ["Viterbi tag sequence", "best path score"],
+    "natural-language-processing/notebooks/built/09-context-free-parsing.ipynb": ["top chart cell", "sentence parsed by CFG"],
+    "reinforcement-learning/notebooks/built/02-markov-decision-processes.ipynb": ["transition row valid", "one-step lookahead"],
+    "reinforcement-learning/notebooks/built/08-actor-critic-and-policy-gradient.ipynb": ["REINFORCE update", "baseline"],
+    "topology/notebooks/built/05-quotient-spaces.ipynb": ["saturated", "endpoint representatives"],
+    "proof-and-sets/notebooks/built/03-functions-and-relations.ipynb": ["declared function", "input failures"],
 }
 
 
@@ -71,11 +103,64 @@ def marker_allowed(marker: str, notebook_path: str) -> bool:
     return any(token in path_text for token in GENERIC_MARKERS[marker])
 
 
+def execute_notebook_smoke(paths: list[Path]) -> list[str]:
+    os.environ.setdefault("MPLBACKEND", "Agg")
+    failures: list[str] = []
+    for path in paths:
+        nb = json.loads(path.read_text(encoding="utf-8"))
+        namespace = {"__name__": "__notebook_validation__"}
+        for index, cell in enumerate(nb.get("cells", [])):
+            if cell.get("cell_type") != "code":
+                continue
+            source = "".join(cell.get("source", []))
+            try:
+                with warnings.catch_warnings(), contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                    warnings.simplefilter("ignore")
+                    exec(compile(source, f"{path.relative_to(ROOT)}#cell{index}", "exec"), namespace)
+            except Exception as exc:  # pragma: no cover - diagnostic path for generated notebooks
+                failures.append(f"execution failure: {path.relative_to(ROOT)} cell {index}: {type(exc).__name__}: {exc}")
+                break
+    return failures
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--skip-execution-smoke",
+        action="store_true",
+        help="Skip the bounded code-cell execution smoke test.",
+    )
+    args = parser.parse_args()
+
     manifest = json.loads((ROOT / "notebook-manifest.json").read_text(encoding="utf-8"))
     failures: list[str] = []
     paths = []
+    referenced: set[Path] = set()
+    smoke_paths: dict[str, Path] = {}
+    book_json_paths = sorted(path for path in ROOT.glob("*/book.json") if path.parent.name != "_template")
+    expected_book_slugs = [path.parent.name for path in book_json_paths]
+    manifest_book_slugs = [book["slug"] for book in manifest["books"]]
+    if manifest_book_slugs != expected_book_slugs:
+        failures.append(f"manifest book list mismatch: expected {len(expected_book_slugs)} books")
+
     for book in manifest["books"]:
+        book_dir = ROOT / book["slug"]
+        book_json = book_dir / "book.json"
+        if not book_json.exists():
+            failures.append(f"manifest references missing book: {book['slug']}")
+            continue
+        source_book = json.loads(book_json.read_text(encoding="utf-8"))
+        expected_chapters = [chapter["id"] for chapter in source_book.get("chapters", []) if isinstance(chapter, dict)]
+        manifest_chapters = [chapter["chapter"] for chapter in book["chapters"]]
+        if manifest_chapters != expected_chapters:
+            failures.append(f"chapter list mismatch: {book['slug']}")
+        local_manifest = book_dir / "notebooks" / "manifest.json"
+        if not local_manifest.exists():
+            failures.append(f"missing per-book manifest: {book['slug']}")
+        else:
+            local = json.loads(local_manifest.read_text(encoding="utf-8"))
+            if local != book:
+                failures.append(f"per-book manifest mismatch: {book['slug']}")
         chapter_count = len(book["chapters"])
         notebook_count = sum(1 for chapter in book["chapters"] if chapter.get("notebook"))
         minimum = MIN_APPLIED_COVERAGE.get(book["slug"])
@@ -86,11 +171,29 @@ def main() -> None:
         for chapter in book["chapters"]:
             notebook = chapter.get("notebook")
             if notebook:
-                paths.append(ROOT / notebook)
+                path = ROOT / notebook
+                paths.append(path)
+                referenced.add(path.resolve())
+                template = chapter.get("template")
+                if template and template not in smoke_paths:
+                    smoke_paths[template] = path
             else:
                 stale = ROOT / book["slug"] / "notebooks" / "built" / f"{chapter['chapter']}.ipynb"
                 if stale.exists():
                     failures.append(f"stale skipped notebook: {stale.relative_to(ROOT)}")
+
+    recomputed = {
+        "books": len(manifest["books"]),
+        "chapters": sum(len(book["chapters"]) for book in manifest["books"]),
+        "notebooks": len(paths),
+    }
+    recomputed["skipped"] = recomputed["chapters"] - recomputed["notebooks"]
+    if manifest.get("totals") != recomputed:
+        failures.append(f"manifest totals mismatch: expected {recomputed}, got {manifest.get('totals')}")
+
+    for built in ROOT.glob("*/notebooks/built/*.ipynb"):
+        if built.resolve() not in referenced:
+            failures.append(f"orphan notebook: {built.relative_to(ROOT)}")
 
     for path in paths:
         if not path.exists():
@@ -113,9 +216,22 @@ def main() -> None:
                 failures.append(f"saved code outputs: {path.relative_to(ROOT)}")
                 break
         rel = str(path.relative_to(ROOT)).replace("\\", "/")
+        for marker in REQUIRED_CHAPTER_MARKERS.get(rel, []):
+            if marker not in text:
+                failures.append(f"missing required chapter marker: {rel}: {marker}")
         for marker in GENERIC_MARKERS:
             if marker in text and not marker_allowed(marker, rel):
                 failures.append(f"generic demo marker mismatch: {rel}: {marker}")
+
+    executed_smoke = 0
+    if not args.skip_execution_smoke:
+        required_paths = [ROOT / rel for rel in REQUIRED_CHAPTER_MARKERS if (ROOT / rel).exists()]
+        smoke_list = []
+        for path in required_paths + [smoke_paths[key] for key in sorted(smoke_paths)]:
+            if path not in smoke_list:
+                smoke_list.append(path)
+        executed_smoke = len(smoke_list)
+        failures.extend(execute_notebook_smoke(smoke_list))
 
     print(
         {
@@ -124,6 +240,7 @@ def main() -> None:
             "notebooks": manifest["totals"]["notebooks"],
             "skipped": manifest["totals"]["skipped"],
             "checked_paths": len(paths),
+            "executed_smoke": executed_smoke,
             "failures": len(failures),
         }
     )

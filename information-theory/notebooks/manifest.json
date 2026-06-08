@@ -81,7 +81,7 @@
       "notebook": "information-theory/notebooks/built/07-error-correcting-codes.ipynb",
       "label": "notebook-required",
       "template": "information_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:07-error-correcting-codes-syndrome",
         "ex:07-error-correcting-codes-distance"
@@ -93,7 +93,7 @@
       "notebook": "information-theory/notebooks/built/08-rate-distortion.ipynb",
       "label": "notebook-required",
       "template": "information_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:08-rate-distortion-binary",
         "ex:08-rate-distortion-test-channel"

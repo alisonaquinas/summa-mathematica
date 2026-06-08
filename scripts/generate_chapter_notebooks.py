@@ -260,7 +260,7 @@ BOOK_DEFAULT_TEMPLATE = {
     "abstract-algebra": "algebra_number_crypto",
     "advanced-linear-algebra": "linear_algebra",
     "advanced-ode-special-functions": "ode_pde",
-    "advanced-probability": "probability",
+    "advanced-probability": "stochastic_process",
     "algebra-foundations": "algebra_number_crypto",
     "algebraic-automata-theory": "graph_combinatorics",
     "algebraic-geometry": "geometry_topology",
@@ -286,7 +286,7 @@ BOOK_DEFAULT_TEMPLATE = {
     "functional-analysis": "linear_algebra",
     "functional-analysis-ii": "linear_algebra",
     "galois-theory": "algebra_number_crypto",
-    "game-theory": "machine_learning",
+    "game-theory": "game_theory",
     "geometric-algebra": "geometry_topology",
     "geometry-trigonometry": "geometry_topology",
     "graph-theory-combinatorics": "graph_combinatorics",
@@ -298,7 +298,7 @@ BOOK_DEFAULT_TEMPLATE = {
     "lie-theory": "geometry_topology",
     "linear-algebra": "linear_algebra",
     "machine-learning": "machine_learning",
-    "machine-learning-ii": "machine_learning",
+    "machine-learning-ii": "structured_ml",
     "machine-learning-systems": "ml_systems",
     "mathematical-logic": "logic_finite_model",
     "mathematical-physics": "ode_pde",
@@ -315,7 +315,7 @@ BOOK_DEFAULT_TEMPLATE = {
     "reinforcement-learning": "reinforcement_learning",
     "reinforcement-learning-ii": "reinforcement_learning",
     "representation-theory": "algebra_number_crypto",
-    "seminumerical-algorithms": "numerical_image",
+    "seminumerical-algorithms": "seminumerical_algorithms",
     "set-theory-foundations": "logic_finite_model",
     "signal-processing": "signal_complex",
     "signal-processing-ii": "signal_complex",
@@ -331,11 +331,15 @@ APPLIED_DEFAULT_BOOKS = {
     "computer-vision-ii",
     "convex-optimization",
     "convex-optimization-ii",
+    "advanced-probability",
+    "game-theory",
     "information-theory",
+    "machine-learning-ii",
     "machine-learning-systems",
     "natural-language-processing",
     "reinforcement-learning",
     "reinforcement-learning-ii",
+    "seminumerical-algorithms",
 }
 
 
@@ -753,6 +757,74 @@ for ax in axes:
     ax.axis("off")
 plt.show()
 ''',
+    "stochastic_process": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(7)
+dt = 0.01
+increments = rng.normal(0.0, np.sqrt(dt), size=400)
+path = np.r_[0.0, np.cumsum(increments)]
+print("increment variance target =", dt)
+print("sample increment variance =", round(float(np.var(increments, ddof=1)), 5))
+print("B_4 - B_1 variance target in chapter units: 3")
+fig, ax = plt.subplots(figsize=(6, 3))
+ax.plot(np.arange(path.size) * dt, path)
+ax.set_title("Brownian-style Gaussian increments")
+ax.set_xlabel("time")
+plt.show()
+''',
+    "game_theory": r'''
+import numpy as np
+
+# Matching pennies: row payoff. Row is indifferent when column plays heads with q=1/2.
+payoff = np.array([[1, -1], [-1, 1]])
+q = 0.5
+row_expected = payoff @ np.array([q, 1-q])
+print("row expected payoff by action:", row_expected)
+print("mixed equilibrium q for column heads:", q)
+print("row indifferent:", np.isclose(row_expected[0], row_expected[1]))
+assert np.isclose(row_expected[0], row_expected[1])
+''',
+    "structured_ml": r'''
+import numpy as np
+
+tokens = ["can", "fish"]
+tags = ["N", "V"]
+emission = np.array([[0.7, 0.4], [0.3, 0.6]])  # rows tokens, cols tags
+transition = np.array([[0.4, 0.6], [0.7, 0.3]])
+score = np.zeros_like(emission)
+back = np.zeros_like(emission, dtype=int)
+score[0] = emission[0]
+for t in range(1, len(tokens)):
+    for j in range(len(tags)):
+        candidates = score[t-1] * transition[:, j] * emission[t, j]
+        back[t, j] = int(np.argmax(candidates))
+        score[t, j] = candidates[back[t, j]]
+last = int(np.argmax(score[-1]))
+sequence = [last]
+for t in range(len(tokens)-1, 0, -1):
+    sequence.append(int(back[t, sequence[-1]]))
+sequence = list(reversed(sequence))
+print("Viterbi tag sequence:", [tags[i] for i in sequence])
+print("best structured score =", round(float(score[-1, last]), 4))
+''',
+    "seminumerical_algorithms": r'''
+def lcg(seed, a=5, c=1, m=16, count=20):
+    x = seed
+    out = []
+    for _ in range(count):
+        x = (a*x + c) % m
+        out.append(x)
+    return out
+
+seq = lcg(0)
+first_repeat = seq.index(seq[0], 1) if seq[0] in seq[1:] else len(seq)
+print("LCG sequence:", seq[:16])
+print("observed period from seed 0:", first_repeat)
+print("full-period modulus:", 16)
+assert first_repeat == 16
+''',
 }
 
 
@@ -989,14 +1061,32 @@ print("A subset B:", A <= B)
 assert A & B == {2, 3}
 ''',
     ("proof-and-sets", "03-functions-and-relations"): r'''
-relation = {(1, "a"), (2, "b"), (3, "b")}
-domain = {x for x, _ in relation}
-is_function = len(domain) == len(relation)
-image = {y for _, y in relation}
-print("relation =", relation)
-print("is function:", is_function)
-print("image =", image)
-assert is_function
+A = {"red", "blue", "green"}
+B = {1, 2, 3}
+R = {("red", 2), ("blue", 2), ("green", 3)}
+bad_R = {(1, "a"), (1, "b"), (2, "b")}
+
+def function_report(domain, codomain, relation):
+    outputs = {a: [] for a in domain}
+    outside = []
+    for a, b in relation:
+        if a in outputs:
+            outputs[a].append(b)
+        else:
+            outside.append((a, b))
+    missing_or_repeated = {a: bs for a, bs in outputs.items() if len(bs) != 1}
+    outside_codomain = [(a, b) for a, b in relation if b not in codomain]
+    return not missing_or_repeated and not outside and not outside_codomain, missing_or_repeated, outside_codomain
+
+ok, input_failures, codomain_failures = function_report(A, B, R)
+bad_ok, bad_inputs, _ = function_report({1, 2}, {"a", "b"}, bad_R)
+image = {b for a, b in R if a in {"red", "green"}}
+preimage = {a for a, b in R if b in {2, 3}}
+print("declared function:", ok)
+print("input failures in bad relation:", bad_inputs)
+print("image of {red, green}:", image)
+print("preimage of {2, 3}:", preimage)
+assert ok and not bad_ok
 ''',
     ("topology", "01-topological-spaces"): r'''
 X = {"a", "b", "c"}
@@ -1016,13 +1106,25 @@ print("valid topology:", is_topology(tau, X))
 assert is_topology(tau, X)
 ''',
     ("topology", "05-quotient-spaces"): r'''
-points = {"a", "b", "c"}
-blocks = [{"a", "b"}, {"c"}]
-quotient_points = {frozenset(block) for block in blocks}
-preimage = {frozenset({"a", "b"}): {"a", "b"}, frozenset({"c"}): {"c"}}
-print("quotient points:", quotient_points)
-print("preimage of collapsed point:", preimage[frozenset({"a", "b"})])
-assert len(quotient_points) == 2
+import numpy as np
+
+def fiber(t):
+    return {0.0, 1.0} if t in {0.0, 1.0} else {t}
+
+def is_saturated(points):
+    return all(fiber(t) <= points for t in points)
+
+def circle_map(t):
+    return np.round([np.cos(2*np.pi*t), np.sin(2*np.pi*t)], 6)
+
+interval = {0.25, 0.4}
+bad_interval = {0.0, 0.25}
+same_endpoint_value = np.allclose(circle_map(0.0), circle_map(1.0))
+print("(0, 1/2)-style finite sample saturated:", is_saturated(interval))
+print("set containing 0 but not 1 saturated:", is_saturated(bad_interval))
+print("endpoint representatives have same circle image:", same_endpoint_value)
+print("quotient lesson: only saturated data descends cleanly through the quotient map")
+assert is_saturated(interval) and not is_saturated(bad_interval) and same_endpoint_value
 ''',
     ("algebraic-geometry", "04-dimension-and-smoothness"): r'''
 import sympy as sp
@@ -1048,6 +1150,230 @@ print("kernel of multiplication by 2 mod 2:", kernel_mod2)
 print("image:", image_mod2)
 print("toy Tor certificate: nonzero kernel after tensoring with Z/2")
 assert len(kernel_mod2) == 2
+''',
+    ("computer-vision", "01-image-formation"): r'''
+import numpy as np
+
+X = np.array([0.24, 0.12, 3.0])
+fx, fy, cx, cy = 900, 880, 320, 240
+k1 = -0.15
+x, y = X[:2] / X[2]
+r2 = x*x + y*y
+radial = 1 + k1*r2
+pixel = np.array([fx * x * radial + cx, fy * y * radial + cy])
+residuals = np.array([[1, -1], [-7, -4], [7, -4]])
+print("normalized coordinates:", np.round([x, y], 4))
+print("radial distortion factor:", round(float(radial), 4))
+print("distorted pixel:", np.round(pixel, 1))
+print("corner residual magnitudes:", np.round(np.linalg.norm(residuals, axis=1), 2))
+assert np.allclose(pixel, [391.9, 275.2], atol=0.1)
+''',
+    ("computer-vision", "05-geometry-and-calibration"): r'''
+import numpy as np
+
+H = np.array([[2, 0, 10], [0, 3, 20], [0, 0, 1]], dtype=float)
+p = np.array([4, 5, 1], dtype=float)
+mapped_h = H @ p
+mapped = mapped_h[:2] / mapped_h[2]
+source = np.array([1, 0, 1], dtype=float)
+u, v = 60, 22
+dlt_rows = np.array([
+    [0, 0, 0, -source[0], -source[1], -source[2], v*source[0], v*source[1], v*source[2]],
+    [source[0], source[1], source[2], 0, 0, 0, -u*source[0], -u*source[1], -u*source[2]],
+])
+print("homography mapped point:", mapped)
+print("DLT rows for one correspondence:")
+print(dlt_rows.astype(int))
+print("one pair contributes equations, not a full homography")
+assert np.allclose(mapped, [18, 35])
+''',
+    ("computer-vision", "08-segmentation"): r'''
+import numpy as np
+
+prediction = np.array([[1,1,0,0],[1,0,0,0],[0,0,1,0],[0,0,0,0]], dtype=bool)
+truth = np.array([[1,1,0,0],[1,1,0,0],[0,0,0,0],[0,0,0,0]], dtype=bool)
+intersection = int(np.logical_and(prediction, truth).sum())
+union = int(np.logical_or(prediction, truth).sum())
+iou = intersection / union
+labeling_costs = {"isolated pixels": 7, "center object": 5, "checkerboard": 10}
+winner = min(labeling_costs, key=labeling_costs.get)
+print("mask intersection:", intersection)
+print("mask union:", union)
+print("IoU:", round(iou, 2))
+print("minimum graph-cut energy labeling:", winner)
+assert intersection == 3 and union == 5 and winner == "center object"
+''',
+    ("computer-vision", "11-detection"): r'''
+p3_best_iou = 0.40
+threshold = 0.50
+is_true_positive = p3_best_iou >= threshold
+ap_by_class = {"car": 0.80, "cone": 0.40}
+map_score = sum(ap_by_class.values()) / len(ap_by_class)
+print("P3 best IoU:", p3_best_iou)
+print("true positive at threshold 0.5:", is_true_positive)
+print("mAP:", round(map_score, 2), "class AP:", ap_by_class)
+assert not is_true_positive and round(map_score, 2) == 0.60
+''',
+    ("convex-optimization", "04-duality"): r'''
+import sympy as sp
+
+x, lam = sp.symbols("x lam", nonnegative=True)
+g = 1 - x
+L = x**2 + lam*g
+dual_function = lam - lam**2 / 4
+dual_value = sp.simplify(dual_function.subs(lam, 1))
+tight_value = sp.simplify(dual_function.subs(lam, 2))
+wrong_L_at_feasible = (x**2 + lam*(x - 1)).subs({x: 2, lam: 1})
+print("L(x,1)=x^2+1-x lower bound:", dual_value)
+print("L(x,2) tight lower bound:", tight_value)
+print("wrong sign raises feasible objective at x=2:", wrong_L_at_feasible)
+assert dual_value == sp.Rational(3, 4) and tight_value == 1
+''',
+    ("convex-optimization", "07-proximal-and-splitting-methods"): r'''
+import numpy as np
+
+def project_box(v, lo=0, hi=1):
+    return np.clip(v, lo, hi)
+
+def soft_threshold(v, alpha):
+    return np.sign(v) * np.maximum(np.abs(v) - alpha, 0)
+
+v = np.array([-1.0, 0.3, 4.0])
+projected = project_box(v)
+prox_l1 = soft_threshold(np.array([1.2, -0.2, 0.0]), 0.5)
+print("box projection:", projected)
+print("prox_{0.5 |.|} examples:", prox_l1)
+print("proximal lesson: projection and shrinkage solve nearest penalized subproblems")
+assert np.allclose(projected, [0, 0.3, 1]) and np.allclose(prox_l1, [0.7, 0, 0])
+''',
+    ("information-theory", "07-error-correcting-codes"): r'''
+import numpy as np
+
+H = np.array([[1, 1, 0], [0, 1, 1]], dtype=int)
+r = np.array([1, 0, 1], dtype=int)
+syndrome = H @ r % 2
+d_min = 5
+detect = d_min - 1
+correct = (d_min - 1) // 2
+print("syndrome H r mod 2:", "".join(map(str, syndrome)))
+print("detectable errors:", detect)
+print("correctable errors:", correct)
+assert syndrome.tolist() == [1, 1] and detect == 4 and correct == 2
+''',
+    ("information-theory", "08-rate-distortion"): r'''
+import math
+
+def h2(p):
+    return 0 if p in (0, 1) else -p*math.log2(p) - (1-p)*math.log2(1-p)
+
+D = 0.1
+R = 1 - h2(D)
+expected_distortion = D
+print("binary entropy H2(D):", round(h2(D), 3))
+print("R(D) for fair bit with Hamming distortion:", round(R, 3))
+print("test-channel expected distortion:", expected_distortion)
+assert round(R, 3) == 0.531
+''',
+    ("machine-learning-systems", "04-distributed-training"): r'''
+import numpy as np
+
+workers = 4
+gradients = np.array([[1.0, -0.2], [0.9, -0.1], [1.1, -0.3], [1.0, -0.2]])
+global_gradient = gradients.mean(axis=0)
+straggler_seconds = np.array([1.2, 1.1, 2.4, 1.3])
+sync_step_time = straggler_seconds.max()
+print("workers:", workers)
+print("all-reduce averaged gradient:", global_gradient)
+print("synchronous step waits for slowest worker:", sync_step_time)
+assert np.allclose(global_gradient, [1.0, -0.2])
+''',
+    ("machine-learning-systems", "09-privacy-security-and-robustness"): r'''
+import numpy as np
+
+train_confidence = np.array([0.98, 0.95, 0.91, 0.88])
+holdout_confidence = np.array([0.72, 0.68, 0.63, 0.59])
+risk_gap = train_confidence.mean() - holdout_confidence.mean()
+adversarial_margin = np.array([0.30, 0.08, 0.12])
+needs_review = risk_gap > 0.2 or adversarial_margin.min() < 0.1
+print("membership inference confidence gap:", round(float(risk_gap), 3))
+print("minimum adversarial margin:", adversarial_margin.min())
+print("release needs privacy/robustness review:", needs_review)
+assert needs_review
+''',
+    ("natural-language-processing", "05-tagging"): r'''
+import numpy as np
+
+tokens = ["time", "flies"]
+tags = ["N", "V"]
+emission = np.array([[0.65, 0.35], [0.25, 0.75]])
+transition = np.array([[0.2, 0.8], [0.5, 0.5]])
+score = np.zeros_like(emission)
+back = np.zeros_like(emission, dtype=int)
+score[0] = emission[0]
+for t in range(1, len(tokens)):
+    for j in range(len(tags)):
+        candidates = score[t-1] * transition[:, j] * emission[t, j]
+        back[t, j] = int(np.argmax(candidates))
+        score[t, j] = candidates[back[t, j]]
+last = int(np.argmax(score[-1]))
+sequence = [last, int(back[1, last])]
+sequence = list(reversed(sequence))
+print("Viterbi tag sequence:", list(zip(tokens, [tags[i] for i in sequence])))
+print("best path score:", round(float(score[-1, last]), 4))
+assert [tags[i] for i in sequence] == ["N", "V"]
+''',
+    ("natural-language-processing", "09-context-free-parsing"): r'''
+grammar = {
+    "S": [("NP", "VP")],
+    "NP": [("Det", "N")],
+    "VP": [("V", "NP")],
+    "Det": [("the",)],
+    "N": [("fish",)],
+    "V": [("saw",)],
+}
+sentence = ["the", "fish", "saw", "the", "fish"]
+chart = [[set() for _ in sentence] for _ in sentence]
+for i, word in enumerate(sentence):
+    for lhs, rhss in grammar.items():
+        if (word,) in rhss:
+            chart[i][i].add(lhs)
+for width in range(2, len(sentence) + 1):
+    for i in range(len(sentence) - width + 1):
+        j = i + width - 1
+        for k in range(i, j):
+            pairs = {(a, b) for a in chart[i][k] for b in chart[k+1][j]}
+            for lhs, rhss in grammar.items():
+                if any(rhs in pairs for rhs in rhss):
+                    chart[i][j].add(lhs)
+print("top chart cell:", chart[0][-1])
+print("sentence parsed by CFG:", "S" in chart[0][-1])
+assert "S" in chart[0][-1]
+''',
+    ("reinforcement-learning", "02-markov-decision-processes"): r'''
+import numpy as np
+
+P = {"warm": 0.8, "cold": 0.2}
+V = {"warm": 5.0, "cold": 0.0}
+reward = -1.0
+gamma = 0.9
+valid = all(p >= 0 for p in P.values()) and np.isclose(sum(P.values()), 1)
+lookahead = reward + gamma * sum(P[s] * V[s] for s in P)
+print("transition row valid:", valid)
+print("one-step lookahead value:", round(lookahead, 1))
+assert valid and round(lookahead, 1) == 2.6
+''',
+    ("reinforcement-learning", "08-actor-critic-and-policy-gradient"): r'''
+prob_action = 0.6
+score = 1 - prob_action
+G = 5
+baseline = 3
+alpha = 0.1
+without_baseline = alpha * G * score
+with_baseline = alpha * (G - baseline) * score
+print("score-function term:", score)
+print("REINFORCE update without baseline:", without_baseline)
+print("REINFORCE update with baseline:", with_baseline)
+assert without_baseline == 0.2 and round(with_baseline, 2) == 0.08
 ''',
     ("machine-learning", "05-regularization"): r'''
 import numpy as np
@@ -1298,6 +1624,10 @@ TEMPLATE_VARY_PROMPTS: dict[str, list[str]] = {
     "information_theory": ["Change channel probabilities.", "Compare entropy and mutual information."],
     "ml_systems": ["Change latency distribution or rollback threshold.", "Compare offline metric with operational guardrail."],
     "computer_vision": ["Change image shape or edge threshold.", "Compare gradient magnitude response."],
+    "stochastic_process": ["Change time step, horizon, or random seed.", "Compare increment variance with the model statement."],
+    "game_theory": ["Change payoff entries.", "Recompute best responses or indifference equations."],
+    "structured_ml": ["Change emission or transition scores.", "Compare local labels with structured decoding."],
+    "seminumerical_algorithms": ["Change recurrence parameters.", "Check period, residue behavior, or numerical error."],
 }
 
 
@@ -1351,6 +1681,10 @@ GENERIC_TEMPLATE_ALLOWED_TOKENS: dict[str, tuple[str, ...]] = {
     "information_theory": ("information-theory", "entropy", "channel", "mutual", "coding", "capacity"),
     "ml_systems": ("machine-learning-systems", "pipeline", "serving", "deployment", "monitoring", "systems"),
     "computer_vision": ("computer-vision", "vision", "image", "stereo", "tracking", "feature"),
+    "stochastic_process": ("advanced-probability", "martingale", "brownian", "stopping", "levy", "sde", "ito", "filtering"),
+    "game_theory": ("game-theory", "game", "games", "equilibrium", "strategy", "auction", "bargaining"),
+    "structured_ml": ("machine-learning-ii", "structured", "sequence", "ranking", "causal", "policy", "decision"),
+    "seminumerical_algorithms": ("seminumerical", "random", "arithmetic", "floating", "polynomial", "modular", "residue"),
 }
 
 
@@ -1687,10 +2021,12 @@ def notebook_for(
 
 def discover_books(selected: set[str] | None = None) -> list[tuple[Path, dict[str, Any]]]:
     books: list[tuple[Path, dict[str, Any]]] = []
+    seen: set[str] = set()
     for book_json in sorted(ROOT.glob("*/book.json")):
         book_dir = book_json.parent
         if book_dir.name == "_template":
             continue
+        seen.add(book_dir.name)
         if selected and book_dir.name not in selected:
             continue
         try:
@@ -1698,6 +2034,10 @@ def discover_books(selected: set[str] | None = None) -> list[tuple[Path, dict[st
         except json.JSONDecodeError as exc:
             raise SystemExit(f"Invalid JSON in {book_json}: {exc}") from exc
         books.append((book_dir, data))
+    if selected:
+        missing = sorted(selected - seen)
+        if missing:
+            raise SystemExit(f"Unknown book slug(s): {', '.join(missing)}")
     return books
 
 

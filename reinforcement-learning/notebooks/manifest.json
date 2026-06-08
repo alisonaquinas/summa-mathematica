@@ -20,7 +20,7 @@
       "notebook": "reinforcement-learning/notebooks/built/02-markov-decision-processes.ipynb",
       "label": "notebook-required",
       "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:reinforcement-learning-markov-decision-processes"
       ]
@@ -86,7 +86,7 @@
       "notebook": "reinforcement-learning/notebooks/built/08-actor-critic-and-policy-gradient.ipynb",
       "label": "notebook-required",
       "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:reinforcement-learning-actor-critic-and-policy-gradient"
       ]

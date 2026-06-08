@@ -6,10 +6,10 @@
     {
       "chapter": "01-conditional-expectation",
       "title": "Conditional Expectation",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/01-conditional-expectation.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:conditional-expectation-routing",
         "ex:conditional-expectation-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-martingales",
       "title": "Martingales",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/02-martingales.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:martingales-routing",
         "ex:martingales-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-stopping-times",
       "title": "Stopping Times",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/03-stopping-times.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:stopping-times-routing",
         "ex:stopping-times-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-brownian-motion",
       "title": "Brownian Motion",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/04-brownian-motion.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:brownian-motion-routing",
         "ex:brownian-motion-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-levy-processes",
       "title": "Levy Processes",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/05-levy-processes.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:levy-processes-routing",
         "ex:levy-processes-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-weak-convergence",
       "title": "Weak Convergence",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/06-weak-convergence.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:weak-convergence-routing",
         "ex:weak-convergence-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-ito-calculus-introduction",
       "title": "Ito Calculus Introduction",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/07-ito-calculus-introduction.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:ito-calculus-introduction-routing",
         "ex:ito-calculus-introduction-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-sdes-and-fokker-planck",
       "title": "Sdes And Fokker Planck",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/08-sdes-and-fokker-planck.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:sdes-and-fokker-planck-routing",
         "ex:sdes-and-fokker-planck-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-filtering-and-smoothing",
       "title": "Filtering And Smoothing",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/09-filtering-and-smoothing.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:filtering-and-smoothing-routing",
         "ex:filtering-and-smoothing-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-advanced-probability-synthesis",
       "title": "Advanced Probability Synthesis",
-      "notebook": null,
-      "label": "skip-proof-only",
-      "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "notebook": "advanced-probability/notebooks/built/10-advanced-probability-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "stochastic_process",
+      "rationale": "Applied-domain computational demonstration.",
       "example_ids": [
         "ex:advanced-probability-synthesis-routing",
         "ex:advanced-probability-synthesis-calculation"

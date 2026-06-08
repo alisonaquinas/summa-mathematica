@@ -45,7 +45,7 @@
       "notebook": "convex-optimization/notebooks/built/04-duality.ipynb",
       "label": "notebook-required",
       "template": "convex_optimization",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-duality-weak",
         "ex:convex-optimization-duality-sign"
@@ -81,7 +81,7 @@
       "notebook": "convex-optimization/notebooks/built/07-proximal-and-splitting-methods.ipynb",
       "label": "notebook-required",
       "template": "convex_optimization",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:convex-optimization-proximal-box-projection",
         "ex:convex-optimization-proximal-soft-threshold"

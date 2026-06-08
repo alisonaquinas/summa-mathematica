@@ -9,7 +9,7 @@
       "notebook": "computer-vision/notebooks/built/01-image-formation.ipynb",
       "label": "notebook-required",
       "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:01-image-formation-projection-ladder",
         "ex:01-image-formation-distortion-pattern",
@@ -65,7 +65,7 @@
       "notebook": "computer-vision/notebooks/built/05-geometry-and-calibration.ipynb",
       "label": "notebook-required",
       "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:05-geometry-and-calibration-homography-map",
         "ex:05-geometry-and-calibration-dlt-assembly",
@@ -107,7 +107,7 @@
       "notebook": "computer-vision/notebooks/built/08-segmentation.ipynb",
       "label": "notebook-required",
       "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:08-segmentation-mask-iou",
         "ex:08-segmentation-graph-cut-energy",
@@ -149,7 +149,7 @@
       "notebook": "computer-vision/notebooks/built/11-detection.ipynb",
       "label": "notebook-required",
       "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:11-detection-box-iou",
         "ex:11-detection-ap-table",

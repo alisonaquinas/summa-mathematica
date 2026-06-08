@@ -45,7 +45,7 @@
       "notebook": "machine-learning-systems/notebooks/built/04-distributed-training.ipynb",
       "label": "notebook-required",
       "template": "ml_systems",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:distributed-training-routing",
         "ex:distributed-training-calculation"
@@ -105,7 +105,7 @@
       "notebook": "machine-learning-systems/notebooks/built/09-privacy-security-and-robustness.ipynb",
       "label": "notebook-required",
       "template": "ml_systems",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:privacy-security-and-robustness-routing",
         "ex:privacy-security-and-robustness-calculation"

@@ -119,6 +119,8 @@ REQUIRED_CHAPTER_MARKERS = {
     "machine-learning/notebooks/built/09-neural-networks.ipynb": ["ReLU prediction", "dead ReLU"],
     "machine-learning/notebooks/built/13-generative-models.ipynb": ["VAE ELBO", "mode collapse"],
     "machine-learning/notebooks/built/14-evaluation.ipynb": ["rough two-SE interval", "leakage features"],
+    "stochastic-dynamics/notebooks/built/05-stochastic-differential-equations.ipynb": ["master-equation derivative", "generator row sums"],
+    "stochastic-dynamics/notebooks/built/10-sde-simulation-and-estimation.ipynb": ["Euler-Maruyama update", "estimated increment variance rate"],
 }
 
 

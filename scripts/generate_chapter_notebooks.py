@@ -1676,6 +1676,40 @@ print("constant-time implementation:", uses_constant_time)
 print("crypto boundary check passes:", toy_is_secure)
 assert not toy_is_secure
 ''',
+    ("stochastic-dynamics", "05-stochastic-differential-equations"): r'''
+import numpy as np
+
+# Two-state continuous-time chain: 0 --a--> 1 and 1 --b--> 0.
+a, b = 0.4, 0.7
+p = np.array([0.6, 0.4])
+Q = np.array([[-a, a], [b, -b]])
+dpdt = p @ Q
+print("generator row sums:", Q.sum(axis=1))
+print("master-equation derivative:", np.round(dpdt, 4))
+print("total probability derivative:", round(float(dpdt.sum()), 12))
+print("stochastic object includes rates/law, not just a noisy deterministic path")
+assert np.allclose(Q.sum(axis=1), 0) and np.isclose(dpdt.sum(), 0)
+''',
+    ("stochastic-dynamics", "10-sde-simulation-and-estimation"): r'''
+import numpy as np
+
+rng = np.random.default_rng(21)
+theta, sigma, h = 0.6, 0.4, 0.02
+x = 1.0
+increments = []
+for _ in range(500):
+    z = rng.normal()
+    dx = -theta*x*h + sigma*np.sqrt(h)*z
+    x = x + dx
+    increments.append(dx)
+increments = np.array(increments)
+estimated_variance_rate = increments.var(ddof=1) / h
+print("Euler-Maruyama update: X_{n+1}=X_n+b(X_n)h+sigma sqrt(h) Z_n")
+print("estimated increment variance rate:", round(float(estimated_variance_rate), 3))
+print("model sigma^2:", sigma**2)
+print("moment check beats visual path matching")
+assert estimated_variance_rate > 0
+''',
     ("convex-optimization", "01-convex-sets"): r'''
 import numpy as np
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-06-08T03:36:30+00:00",
+  "generated_at": "2026-06-08T03:44:44+00:00",
   "generator": "scripts/generate_chapter_notebooks.py",
   "books": [
     {
@@ -9489,8 +9489,8 @@
           "title": "Stochastic Differential Equations",
           "notebook": "stochastic-dynamics/notebooks/built/05-stochastic-differential-equations.ipynb",
           "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "template": "probability",
+          "rationale": "Simulation of random variables, distributions, or information.",
           "example_ids": [
             "ex:stochastic-differential-equations-routing",
             "ex:stochastic-differential-equations-calculation"

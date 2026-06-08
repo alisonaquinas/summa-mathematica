@@ -56,8 +56,8 @@
       "title": "Stochastic Differential Equations",
       "notebook": "stochastic-dynamics/notebooks/built/05-stochastic-differential-equations.ipynb",
       "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
       "example_ids": [
         "ex:stochastic-differential-equations-routing",
         "ex:stochastic-differential-equations-calculation"

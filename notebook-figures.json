@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "generator": "scripts/export_notebook_figures.py",
+  "books": [
+    {
+      "slug": "computational-imaging",
+      "figure_dir": "computational-imaging/figures/src",
+      "figures": [
+        {
+          "id": "notebook-02-radon-transform-and-sinograms-01",
+          "engine": "matplotlib",
+          "src": "notebook-02-radon-transform-and-sinograms-01.png",
+          "alt": "phantom; sinogram",
+          "chapter": "02-radon-transform-and-sinograms",
+          "notebook": "computational-imaging/notebooks/built/02-radon-transform-and-sinograms.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        },
+        {
+          "id": "notebook-07-regularization-01",
+          "engine": "matplotlib",
+          "src": "notebook-07-regularization-01.png",
+          "alt": "Tikhonov deblurring: data fit vs smoothness",
+          "chapter": "07-regularization",
+          "notebook": "computational-imaging/notebooks/built/07-regularization.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        }
+      ]
+    },
+    {
+      "slug": "data-science",
+      "figure_dir": "data-science/figures/src",
+      "figures": [
+        {
+          "id": "notebook-04-exploratory-data-analysis-01",
+          "engine": "matplotlib",
+          "src": "notebook-04-exploratory-data-analysis-01.png",
+          "alt": "Score distribution; Hours vs score",
+          "chapter": "04-exploratory-data-analysis",
+          "notebook": "data-science/notebooks/built/04-exploratory-data-analysis.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        },
+        {
+          "id": "notebook-05-visualization-workflows-01",
+          "engine": "matplotlib",
+          "src": "notebook-05-visualization-workflows-01.png",
+          "alt": "Contextual scale; Truncated scale: needs warning",
+          "chapter": "05-visualization-workflows",
+          "notebook": "data-science/notebooks/built/05-visualization-workflows.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        },
+        {
+          "id": "notebook-07-regression-workflow-01",
+          "engine": "matplotlib",
+          "src": "notebook-07-regression-workflow-01.png",
+          "alt": "Regression workflow; Residual check",
+          "chapter": "07-regression-workflow",
+          "notebook": "data-science/notebooks/built/07-regression-workflow.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        },
+        {
+          "id": "notebook-09-time-series-workflow-01",
+          "engine": "matplotlib",
+          "src": "notebook-09-time-series-workflow-01.png",
+          "alt": "Time-series workflow: trend, seasonality, and differencing",
+          "chapter": "09-time-series-workflow",
+          "notebook": "data-science/notebooks/built/09-time-series-workflow.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        }
+      ]
+    },
+    {
+      "slug": "machine-learning",
+      "figure_dir": "machine-learning/figures/src",
+      "figures": [
+        {
+          "id": "notebook-05-regularization-01",
+          "engine": "matplotlib",
+          "src": "notebook-05-regularization-01.png",
+          "alt": "Regularization shrinks flexible fits",
+          "chapter": "05-regularization",
+          "notebook": "machine-learning/notebooks/built/05-regularization.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        },
+        {
+          "id": "notebook-07-kernels-01",
+          "engine": "matplotlib",
+          "src": "notebook-07-kernels-01.png",
+          "alt": "RBF kernel similarity matrix",
+          "chapter": "07-kernels",
+          "notebook": "machine-learning/notebooks/built/07-kernels.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        },
+        {
+          "id": "notebook-10-representation-learning-01",
+          "engine": "matplotlib",
+          "src": "notebook-10-representation-learning-01.png",
+          "alt": "Representation learning as compression",
+          "chapter": "10-representation-learning",
+          "notebook": "machine-learning/notebooks/built/10-representation-learning.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        },
+        {
+          "id": "notebook-12-unsupervised-learning-01",
+          "engine": "matplotlib",
+          "src": "notebook-12-unsupervised-learning-01.png",
+          "alt": "Unsupervised clustering by k-means",
+          "chapter": "12-unsupervised-learning",
+          "notebook": "machine-learning/notebooks/built/12-unsupervised-learning.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        }
+      ]
+    },
+    {
+      "slug": "probability-statistics",
+      "figure_dir": "probability-statistics/figures/src",
+      "figures": [
+        {
+          "id": "notebook-05-common-distributions-01",
+          "engine": "matplotlib",
+          "src": "notebook-05-common-distributions-01.png",
+          "alt": "Binomial distribution by simulation",
+          "chapter": "05-common-distributions",
+          "notebook": "probability-statistics/notebooks/built/05-common-distributions.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        },
+        {
+          "id": "notebook-07-limit-theorems-01",
+          "engine": "matplotlib",
+          "src": "notebook-07-limit-theorems-01.png",
+          "alt": "Limit theorem: standardized sample means",
+          "chapter": "07-limit-theorems",
+          "notebook": "probability-statistics/notebooks/built/07-limit-theorems.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        }
+      ]
+    },
+    {
+      "slug": "signal-processing",
+      "figure_dir": "signal-processing/figures/src",
+      "figures": [
+        {
+          "id": "notebook-07-fir-and-iir-filter-design-01",
+          "engine": "matplotlib",
+          "src": "notebook-07-fir-and-iir-filter-design-01.png",
+          "alt": "Three-tap moving-average FIR response",
+          "chapter": "07-fir-and-iir-filter-design",
+          "notebook": "signal-processing/notebooks/built/07-fir-and-iir-filter-design.ipynb",
+          "generator": "scripts/export_notebook_figures.py"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "books": 5,
+    "figures": 13
+  }
+}

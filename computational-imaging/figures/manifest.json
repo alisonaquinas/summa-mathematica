@@ -1,3 +1,22 @@
 {
-  "figures": []
+  "figures": [
+    {
+      "id": "notebook-02-radon-transform-and-sinograms-01",
+      "engine": "matplotlib",
+      "src": "notebook-02-radon-transform-and-sinograms-01.png",
+      "alt": "phantom; sinogram",
+      "chapter": "02-radon-transform-and-sinograms",
+      "notebook": "computational-imaging/notebooks/built/02-radon-transform-and-sinograms.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    },
+    {
+      "id": "notebook-07-regularization-01",
+      "engine": "matplotlib",
+      "src": "notebook-07-regularization-01.png",
+      "alt": "Tikhonov deblurring: data fit vs smoothness",
+      "chapter": "07-regularization",
+      "notebook": "computational-imaging/notebooks/built/07-regularization.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    }
+  ]
 }

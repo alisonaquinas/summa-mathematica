@@ -1,3 +1,40 @@
 {
-  "figures": []
+  "figures": [
+    {
+      "id": "notebook-04-exploratory-data-analysis-01",
+      "engine": "matplotlib",
+      "src": "notebook-04-exploratory-data-analysis-01.png",
+      "alt": "Score distribution; Hours vs score",
+      "chapter": "04-exploratory-data-analysis",
+      "notebook": "data-science/notebooks/built/04-exploratory-data-analysis.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    },
+    {
+      "id": "notebook-05-visualization-workflows-01",
+      "engine": "matplotlib",
+      "src": "notebook-05-visualization-workflows-01.png",
+      "alt": "Contextual scale; Truncated scale: needs warning",
+      "chapter": "05-visualization-workflows",
+      "notebook": "data-science/notebooks/built/05-visualization-workflows.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    },
+    {
+      "id": "notebook-07-regression-workflow-01",
+      "engine": "matplotlib",
+      "src": "notebook-07-regression-workflow-01.png",
+      "alt": "Regression workflow; Residual check",
+      "chapter": "07-regression-workflow",
+      "notebook": "data-science/notebooks/built/07-regression-workflow.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    },
+    {
+      "id": "notebook-09-time-series-workflow-01",
+      "engine": "matplotlib",
+      "src": "notebook-09-time-series-workflow-01.png",
+      "alt": "Time-series workflow: trend, seasonality, and differencing",
+      "chapter": "09-time-series-workflow",
+      "notebook": "data-science/notebooks/built/09-time-series-workflow.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    }
+  ]
 }

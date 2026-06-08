@@ -1,3 +1,13 @@
 {
-  "figures": []
+  "figures": [
+    {
+      "id": "notebook-07-fir-and-iir-filter-design-01",
+      "engine": "matplotlib",
+      "src": "notebook-07-fir-and-iir-filter-design-01.png",
+      "alt": "Three-tap moving-average FIR response",
+      "chapter": "07-fir-and-iir-filter-design",
+      "notebook": "signal-processing/notebooks/built/07-fir-and-iir-filter-design.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    }
+  ]
 }

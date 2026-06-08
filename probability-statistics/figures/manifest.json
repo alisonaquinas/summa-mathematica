@@ -17,6 +17,24 @@
       "engine": "svg",
       "src": "bayesian-updating-flow.svg",
       "alt": "Bayesian prior likelihood posterior and predictive workflow"
+    },
+    {
+      "id": "notebook-05-common-distributions-01",
+      "engine": "matplotlib",
+      "src": "notebook-05-common-distributions-01.png",
+      "alt": "Binomial distribution by simulation",
+      "chapter": "05-common-distributions",
+      "notebook": "probability-statistics/notebooks/built/05-common-distributions.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    },
+    {
+      "id": "notebook-07-limit-theorems-01",
+      "engine": "matplotlib",
+      "src": "notebook-07-limit-theorems-01.png",
+      "alt": "Limit theorem: standardized sample means",
+      "chapter": "07-limit-theorems",
+      "notebook": "probability-statistics/notebooks/built/07-limit-theorems.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
     }
   ]
 }

@@ -1,3 +1,40 @@
 {
-  "figures": []
+  "figures": [
+    {
+      "id": "notebook-05-regularization-01",
+      "engine": "matplotlib",
+      "src": "notebook-05-regularization-01.png",
+      "alt": "Regularization shrinks flexible fits",
+      "chapter": "05-regularization",
+      "notebook": "machine-learning/notebooks/built/05-regularization.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    },
+    {
+      "id": "notebook-07-kernels-01",
+      "engine": "matplotlib",
+      "src": "notebook-07-kernels-01.png",
+      "alt": "RBF kernel similarity matrix",
+      "chapter": "07-kernels",
+      "notebook": "machine-learning/notebooks/built/07-kernels.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    },
+    {
+      "id": "notebook-10-representation-learning-01",
+      "engine": "matplotlib",
+      "src": "notebook-10-representation-learning-01.png",
+      "alt": "Representation learning as compression",
+      "chapter": "10-representation-learning",
+      "notebook": "machine-learning/notebooks/built/10-representation-learning.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    },
+    {
+      "id": "notebook-12-unsupervised-learning-01",
+      "engine": "matplotlib",
+      "src": "notebook-12-unsupervised-learning-01.png",
+      "alt": "Unsupervised clustering by k-means",
+      "chapter": "12-unsupervised-learning",
+      "notebook": "machine-learning/notebooks/built/12-unsupervised-learning.ipynb",
+      "generator": "scripts/export_notebook_figures.py"
+    }
+  ]
 }

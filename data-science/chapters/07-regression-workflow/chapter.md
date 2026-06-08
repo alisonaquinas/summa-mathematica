@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Regression Workflow Working Object {#def:data-science-regression-workflow}
-> The working object for this chapter is a dataset, analysis question, model, and reporting constraint. The chapter method is to
-> reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is a response, predictors, fitted regression model, validation split, and diagnostic report. The chapter method is to
+> fit the model on admissible predictors, inspect residuals, interpret coefficients in context, validate predictions, and check for leakage or extrapolation. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,22 @@ source prose.
 
 ## Worked Example
 
-A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.
+A study-hours table fits a least-squares line from `study_hours` to `score`.
+The workflow records the fitted intercept and slope, computes residuals, checks
+that residuals center at zero, and separates coefficient interpretation from
+prediction quality.
 
 Use the example in three visible passes:
 
-1. Name the object: a dataset, analysis question, model, and reporting constraint.
-2. Execute the method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.
-3. Compare with the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+1. Name the object: response, predictors, fitted model, validation rule, and residual diagnostic.
+2. Execute the method: fit the line, compute residuals, interpret the slope, and validate on held-out or boundary cases.
+3. Compare with the near-miss: reporting coefficients without residual diagnostics, validation, or leakage checks.
 
 ## Failure Modes
 
 - Treating `regression-workflow` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+- Omitting the near-miss: reporting coefficients without residual diagnostics, validation, or leakage checks.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

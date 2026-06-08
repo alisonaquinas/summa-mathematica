@@ -365,6 +365,7 @@ EXACT_ONLY_BOOKS = {
     "cryptography",
     "cryptography-ii",
     "data-structures-algorithms",
+    "differential-equations",
     "differential-geometry",
     "differential-geometry-ii",
     "ergodic-theory",
@@ -380,12 +381,14 @@ EXACT_ONLY_BOOKS = {
     "homological-algebra",
     "information-theory",
     "linear-algebra",
+    "machine-learning",
     "machine-learning-ii",
     "machine-learning-systems",
     "mathematical-logic",
     "natural-language-processing",
     "number-theory",
     "number-theory-ii",
+    "numerical-analysis",
     "numerical-pde-hpc",
     "partial-differential-equations",
     "proof-and-sets",
@@ -940,25 +943,94 @@ print(missing_by_course)
 assert set(tidy.columns) == {"student", "course", "score"}
 assert len(tidy) == 6
 ''',
+    ("data-science", "06-resampling-and-experiments"): r'''
+import numpy as np
+
+rng = np.random.default_rng(6)
+treatment = np.array([9, 11, 10, 13, 12, 14, 15, 10])
+control = np.array([7, 8, 9, 8, 10, 9, 7, 8])
+observed_lift = treatment.mean() - control.mean()
+
+combined = np.r_[treatment, control]
+permutation_lifts = []
+for _ in range(5000):
+    shuffled = rng.permutation(combined)
+    permutation_lifts.append(shuffled[:len(treatment)].mean() - shuffled[len(treatment):].mean())
+permutation_lifts = np.array(permutation_lifts)
+p_value = np.mean(np.abs(permutation_lifts) >= abs(observed_lift))
+
+bootstrap_lifts = []
+for _ in range(5000):
+    t_resample = rng.choice(treatment, len(treatment), replace=True)
+    c_resample = rng.choice(control, len(control), replace=True)
+    bootstrap_lifts.append(t_resample.mean() - c_resample.mean())
+ci = np.quantile(bootstrap_lifts, [0.025, 0.975])
+
+print("observed treatment-control lift =", round(observed_lift, 3))
+print("randomization p-value =", round(float(p_value), 4))
+print("bootstrap 95% interval =", np.round(ci, 3))
+print("experiment check: resampling keeps group sizes fixed under the null")
+assert observed_lift > 0
+assert ci[0] > 0
+''',
+    ("data-science", "07-regression-workflow"): r'''
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = pd.DataFrame({
+    "study_hours": [1, 2, 3, 4, 5, 6],
+    "score": [52, 57, 63, 67, 72, 78],
+})
+X = np.c_[np.ones(len(data)), data["study_hours"]]
+beta = np.linalg.lstsq(X, data["score"], rcond=None)[0]
+data["fitted"] = X @ beta
+data["residual"] = data["score"] - data["fitted"]
+
+print("regression coefficients intercept/slope =", np.round(beta, 3))
+print(data)
+print("residual sum =", round(float(data["residual"].sum()), 10))
+
+fig, axes = plt.subplots(1, 2, figsize=(8, 3.4))
+axes[0].scatter(data["study_hours"], data["score"], label="observed")
+axes[0].plot(data["study_hours"], data["fitted"], color="black", label="least-squares fit")
+axes[0].set_title("Regression workflow")
+axes[0].legend()
+axes[1].axhline(0, color="black", linewidth=1)
+axes[1].scatter(data["study_hours"], data["residual"], color="tab:red")
+axes[1].set_title("Residual check")
+plt.tight_layout()
+plt.show()
+assert abs(float(data["residual"].sum())) < 1e-10
+assert beta[1] > 0
+''',
     ("data-science", "09-time-series-workflow"): r'''
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-dates = pd.date_range("2026-01-01", periods=48, freq="W")
+dates = pd.date_range("2026-01-01", periods=36, freq="ME")
 t = np.arange(len(dates))
-trend = 0.08 * t
-season = 1.5 * np.sin(2 * np.pi * t / 12)
-series = pd.Series(10 + trend + season, index=dates)
-rolling = series.rolling(4).mean()
-print("first differences")
-print(series.diff().dropna().head())
+trend = 0.18 * t
+season = 2.0 * np.sin(2 * np.pi * t / 12)
+series = pd.Series(50 + trend + season, index=dates, name="monthly_metric")
+features = pd.DataFrame({
+    "observed": series,
+    "first_difference": series.diff(),
+    "seasonal_difference": series.diff(12),
+    "six_month_mean": series.rolling(6).mean(),
+})
+
+print("first-difference check")
+print(features[["observed", "first_difference", "seasonal_difference"]].dropna().head())
+print("workflow warning: trend, seasonality, and time order are not interchangeable rows")
 fig, ax = plt.subplots(figsize=(8, 3.6))
-series.plot(ax=ax, label="observed")
-rolling.plot(ax=ax, label="4-week rolling mean")
-ax.set_title("Time-series workflow: trend plus seasonality")
+features["observed"].plot(ax=ax, label="observed")
+features["six_month_mean"].plot(ax=ax, label="6-month rolling mean")
+ax.set_title("Time-series workflow: trend, seasonality, and differencing")
 ax.legend()
 plt.show()
+assert features["seasonal_difference"].dropna().mean() > 0
 ''',
     ("numerical-analysis", "01-floating-point-arithmetic"): r'''
 import numpy as np
@@ -998,6 +1070,27 @@ for h in [1e-1, 1e-2, 1e-3, 1e-4]:
     central = (f(x0 + h) - f(x0 - h)) / (2*h)
     print(h, "forward err", abs(forward - truth), "central err", abs(central - truth))
 assert abs((f(x0+1e-3)-f(x0-1e-3))/(2e-3) - truth) < 1e-6
+''',
+    ("numerical-analysis", "08-eigenvalue-computation"): r'''
+import numpy as np
+
+A = np.array([[2.0, 1.0], [1.0, 2.0]])
+v = np.array([1.0, 0.0])
+for step in range(4):
+    w = A @ v
+    v = w / np.linalg.norm(w)
+    rayleigh = float(v @ A @ v)
+    residual = np.linalg.norm(A @ v - rayleigh * v)
+    print(f"power step {step + 1}: v={np.round(v, 4)}, Rayleigh={rayleigh:.6f}, residual={residual:.6f}")
+
+diagonal = np.diag([3.0, 1.0])
+u = np.array([1.0, 1.0])
+u = diagonal @ u
+u = u / u[0]
+print("diag(3,1) one-step direction =", u)
+print("eigen residual certifies approximate eigenpair:", residual < 0.1)
+assert rayleigh > 2.9
+assert residual < 0.1
 ''',
     ("computational-imaging", "02-radon-transform-and-sinograms"): r'''
 import numpy as np
@@ -1061,6 +1154,72 @@ print("P(disease | positive) =", round(posterior, 4))
 print("Base-rate warning: high sensitivity need not imply high posterior when prior is small.")
 assert posterior < 0.25
 ''',
+    ("probability-statistics", "08-sampling"): r'''
+import pandas as pd
+
+design = pd.DataFrame({
+    "stratum": ["first_year", "senior"],
+    "population": [600, 400],
+    "sampled": [100, 100],
+    "responded": [40, 90],
+    "support_rate": [0.55, 0.70],
+})
+design["design_weight"] = design["population"] / design["sampled"]
+design["response_rate"] = design["responded"] / design["sampled"]
+design["respondent_weight"] = design["population"] / design["responded"]
+
+naive = (design["responded"] * design["support_rate"]).sum() / design["responded"].sum()
+weighted = (design["population"] * design["support_rate"]).sum() / design["population"].sum()
+
+print(design)
+print("naive respondent estimate =", round(float(naive), 3))
+print("stratified population-weighted estimate =", round(float(weighted), 3))
+print("sampling warning: low first-year response creates a nonresponse caveat")
+assert design.loc[0, "response_rate"] < design.loc[1, "response_rate"]
+assert naive != weighted
+''',
+    ("probability-statistics", "12-regression"): r'''
+import numpy as np
+import pandas as pd
+
+data = pd.DataFrame({"x": [1, 2, 3, 4], "y": [55, 60, 65, 75]})
+X = np.c_[np.ones(len(data)), data["x"]]
+beta = np.linalg.lstsq(X, data["y"], rcond=None)[0]
+data["fitted"] = X @ beta
+data["residual"] = data["y"] - data["fitted"]
+sse = float(np.sum(data["residual"] ** 2))
+sst = float(np.sum((data["y"] - data["y"].mean()) ** 2))
+ssr = sst - sse
+
+print("least-squares line: yhat =", round(beta[0], 3), "+", round(beta[1], 3), "x")
+print(data)
+print("SSE =", round(sse, 3), "SSR =", round(ssr, 3))
+print("extrapolation check at x=10 is a model output, not automatic evidence")
+assert np.allclose(beta, [47.5, 6.5])
+assert np.allclose(data["residual"], [1.0, -0.5, -2.0, 1.5])
+''',
+    ("probability-statistics", "14-simulation"): r'''
+import numpy as np
+
+rng = np.random.default_rng(14)
+rolls = rng.integers(1, 7, size=(10000, 2))
+success = rolls.sum(axis=1) == 7
+phat = success.mean()
+mcse = np.sqrt(phat * (1 - phat) / len(success))
+
+sample = np.array([4, 5, 8, 10, 20])
+boot_medians = []
+for _ in range(5000):
+    boot_medians.append(np.median(rng.choice(sample, len(sample), replace=True)))
+boot_medians = np.array(boot_medians)
+
+print("dice P(sum=7) estimate =", round(float(phat), 4))
+print("Monte Carlo SE =", round(float(mcse), 4))
+print("bootstrap median SE =", round(float(boot_medians.std(ddof=1)), 3))
+print("simulation check: report both estimate and simulation uncertainty")
+assert abs(phat - 1/6) < 0.02
+assert 0.002 < mcse < 0.005
+''',
     ("differential-equations", "10-laplace-transform"): r'''
 import sympy as sp
 
@@ -1087,6 +1246,25 @@ series = sum(a[k] * x**k for k in range(terms))
 print("series approximation for y'' + y = 0, y(0)=1, y'(0)=0")
 print(series)
 print("residual through computed order =", sp.series(sp.diff(series, x, 2) + series, x, 0, terms-2))
+''',
+    ("differential-equations", "12-differential-equations-synthesis"): r'''
+import sympy as sp
+
+x = sp.symbols("x", positive=True)
+y = sp.Function("y")
+solution = sp.dsolve(sp.diff(y(x), x) + 2*y(x) - sp.exp(-2*x), ics={y(0): 0})
+print("route: first-order linear integrating factor")
+print("solution =", solution)
+print("check y = x*exp(-2x):", sp.simplify(solution.rhs - x*sp.exp(-2*x)) == 0)
+
+ode = x**2 * sp.diff(y(x), x, 2) + x * sp.diff(y(x), x) + (x**2 - 1) * y(x)
+print("route: x^2 y'' + x y' + (x^2-1)y = 0 has a regular singular point at x=0")
+print("method choice: Frobenius/Bessel route, not constant-coefficient guessing")
+
+t, s = sp.symbols("t s", positive=True)
+forcing_route = "Laplace or piecewise convolution for y'' + y = u(t-3) with zero data"
+print("route:", forcing_route)
+assert sp.simplify(solution.rhs - x*sp.exp(-2*x)) == 0
 ''',
     ("abstract-algebra", "01-groups"): r'''
 import math

@@ -161,8 +161,8 @@
       "title": "Regression",
       "notebook": "probability-statistics/notebooks/built/12-regression.ipynb",
       "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
       "example_ids": [
         "ex:12-regression-routine",
         "ex:12-regression-inference",

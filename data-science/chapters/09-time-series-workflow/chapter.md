@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Time Series Workflow Working Object {#def:data-science-time-series-workflow}
-> The working object for this chapter is a dataset, analysis question, model, and reporting constraint. The chapter method is to
-> reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is an ordered timestamp index, observed series, temporal split, feature window, and forecast check. The chapter method is to
+> preserve time order, build lag or rolling features only from the past, inspect trend and seasonality, compare a baseline forecast, and check residual structure. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,22 @@ source prose.
 
 ## Worked Example
 
-A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.
+A monthly series has trend and seasonality. First differences reveal local
+changes, seasonal differences compare each month with the same month one year
+earlier, and rolling means summarize recent history without peeking into the
+future.
 
 Use the example in three visible passes:
 
-1. Name the object: a dataset, analysis question, model, and reporting constraint.
-2. Execute the method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.
-3. Compare with the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+1. Name the object: timestamp index, ordered series, temporal split, lag window, and forecast target.
+2. Execute the method: compute first differences, seasonal differences, and rolling summaries using only past observations.
+3. Compare with the near-miss: forecasting after a shuffled train/test split or ignoring temporal order.
 
 ## Failure Modes
 
 - Treating `time-series-workflow` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+- Omitting the near-miss: forecasting after a shuffled train/test split or ignoring temporal order.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

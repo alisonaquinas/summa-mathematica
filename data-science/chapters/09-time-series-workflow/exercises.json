@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:time-series-workflow-concept",
-      "prompt": "State the Time Series Workflow object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "prompt": "State the Time Series Workflow object in this form: timestamp index, ordered series, temporal split, feature window, and forecast target. Then give a variant that leaks future data.",
       "difficulty": "routine",
       "originality_signature": "time-series-workflow-concept-repo-authored",
       "solution_anchor": "sol:time-series-workflow-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:time-series-workflow-method",
-      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "prompt": "For a monthly series, compute a first difference, describe a seasonal difference, and explain why rolling features must use only past observations.",
       "difficulty": "medium",
       "originality_signature": "time-series-workflow-method-repo-authored",
       "solution_anchor": "sol:time-series-workflow-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:time-series-workflow-boundary",
-      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "prompt": "Explain why this case is outside the chapter: forecasting after a shuffled train/test split or ignoring temporal order.",
       "difficulty": "medium",
       "originality_signature": "time-series-workflow-boundary-repo-authored",
       "solution_anchor": "sol:time-series-workflow-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:time-series-workflow-concept",
       "exercise_anchor": "exr:time-series-workflow-concept",
-      "solution": "A complete Time Series Workflow solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "A complete Time Series Workflow solution names the timestamp index, ordered series, temporal split, feature window, and forecast target. A rolling mean that includes future rows leaks future data."
     },
     {
       "anchor": "sol:time-series-workflow-method",
       "exercise_anchor": "exr:time-series-workflow-method",
-      "solution": "A complete Time Series Workflow solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "A first difference subtracts the previous observation, a seasonal difference subtracts the comparable earlier season, and rolling features are valid for forecasting only when computed from observations available at prediction time."
     },
     {
       "anchor": "sol:time-series-workflow-boundary",
       "exercise_anchor": "exr:time-series-workflow-boundary",
-      "solution": "A complete Time Series Workflow solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "Shuffled validation destroys the forecast chronology and can leak future information. A time-series workflow uses temporal validation and feature windows that respect order."
     }
   ]
 }

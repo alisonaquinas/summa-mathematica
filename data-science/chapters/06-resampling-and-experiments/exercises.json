@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:resampling-and-experiments-concept",
-      "prompt": "State the Resampling And Experiments object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "prompt": "State the Resampling And Experiments object in this form: treatment group, control group, response variable, assignment mechanism, and uncertainty report. Then give a variant that breaks random assignment.",
       "difficulty": "routine",
       "originality_signature": "resampling-and-experiments-concept-repo-authored",
       "solution_anchor": "sol:resampling-and-experiments-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:resampling-and-experiments-method",
-      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "prompt": "Use a small treatment/control data set to compute an observed lift, describe a permutation test that preserves group sizes, and state what a bootstrap interval reports.",
       "difficulty": "medium",
       "originality_signature": "resampling-and-experiments-method-repo-authored",
       "solution_anchor": "sol:resampling-and-experiments-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:resampling-and-experiments-boundary",
-      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "prompt": "Explain why this case is outside the chapter: comparing post-treatment means without randomization, assignment checks, or uncertainty.",
       "difficulty": "medium",
       "originality_signature": "resampling-and-experiments-boundary-repo-authored",
       "solution_anchor": "sol:resampling-and-experiments-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:resampling-and-experiments-concept",
       "exercise_anchor": "exr:resampling-and-experiments-concept",
-      "solution": "A complete Resampling And Experiments solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "A complete Resampling And Experiments solution starts with treatment group, control group, response variable, assignment mechanism, and uncertainty report. A self-selected group breaks the assignment condition."
     },
     {
       "anchor": "sol:resampling-and-experiments-method",
       "exercise_anchor": "exr:resampling-and-experiments-method",
-      "solution": "A complete Resampling And Experiments solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "Compute treatment mean minus control mean, permute labels while preserving group sizes to get a null comparison, and bootstrap within groups to describe sampling uncertainty for the lift."
     },
     {
       "anchor": "sol:resampling-and-experiments-boundary",
       "exercise_anchor": "exr:resampling-and-experiments-boundary",
-      "solution": "A complete Resampling And Experiments solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "The case lacks the assignment and uncertainty certificates needed for an experiment-style claim. It may describe a difference, but it does not validate a causal treatment effect."
     }
   ]
 }

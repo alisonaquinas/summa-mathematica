@@ -2,27 +2,28 @@
   "examples": [
     {
       "id": "ex:time-series-workflow-routing",
-      "problem": "Route a Time Series Workflow task by naming the object and certificate.",
-      "setup": "Object: a dataset, analysis question, model, and reporting constraint. Method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.",
+      "problem": "Route a time-series workflow by naming the ordered index, temporal split, and forecast check.",
+      "setup": "A monthly metric is observed for three years with trend and seasonality.",
       "steps": [
-        "Write the chapter object explicitly: a dataset, analysis question, model, and reporting constraint.",
-        "Carry out the chapter method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.",
-        "Compare against the boundary case: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+        "Keep observations ordered by timestamp.",
+        "Compute first differences and seasonal differences.",
+        "Build rolling summaries only from past observations.",
+        "Compare a forecast baseline on a later temporal holdout."
       ],
-      "answer": "A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.",
-      "check": "A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "answer": "The workflow treats time order as part of the data object, so lag, rolling, and seasonal features cannot use future rows.",
+      "check": "Forecasting after a shuffled train/test split or ignoring temporal order is outside the chapter method."
     },
     {
-      "id": "ex:time-series-workflow-calculation",
-      "problem": "Compute or prove the core Time Series Workflow certificate on a small case.",
-      "setup": "A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.",
+      "id": "ex:time-series-workflow-boundary",
+      "problem": "Identify a time-series validation failure.",
+      "setup": "A model randomly shuffles monthly rows before splitting into train and test sets, then reports a small test error.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Check whether the split preserves temporal order.",
+        "Ask whether lag and rolling features use future observations.",
+        "Compare against a baseline forecast on later data."
       ],
-      "answer": "The certificate is valid because the solution uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.",
-      "check": "The boundary check is: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "answer": "The reported test error is not a valid forecast certificate because the validation design can leak future information.",
+      "check": "Forecasting after shuffled validation or after feature leakage is outside the chapter method."
     }
   ]
 }

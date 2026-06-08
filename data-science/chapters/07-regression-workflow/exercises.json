@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:regression-workflow-concept",
-      "prompt": "State the Regression Workflow object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "prompt": "State the Regression Workflow object in this form: response, predictors, fitted model, validation rule, and residual diagnostic. Then give a variant with leakage.",
       "difficulty": "routine",
       "originality_signature": "regression-workflow-concept-repo-authored",
       "solution_anchor": "sol:regression-workflow-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:regression-workflow-method",
-      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "prompt": "Fit a small least-squares line, compute residuals, interpret the slope in context, and state what validation check remains.",
       "difficulty": "medium",
       "originality_signature": "regression-workflow-method-repo-authored",
       "solution_anchor": "sol:regression-workflow-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:regression-workflow-boundary",
-      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "prompt": "Explain why this case is outside the chapter: reporting coefficients without residual diagnostics, validation, or leakage checks.",
       "difficulty": "medium",
       "originality_signature": "regression-workflow-boundary-repo-authored",
       "solution_anchor": "sol:regression-workflow-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:regression-workflow-concept",
       "exercise_anchor": "exr:regression-workflow-concept",
-      "solution": "A complete Regression Workflow solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "A complete Regression Workflow solution names the response, predictors, fitted model, validation rule, and residual diagnostic. A predictor measured after the response is a leakage variant."
     },
     {
       "anchor": "sol:regression-workflow-method",
       "exercise_anchor": "exr:regression-workflow-method",
-      "solution": "A complete Regression Workflow solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "Fit the line by least squares, subtract fitted values from observed responses to get residuals, interpret the slope in the units of the predictor and response, and validate prediction quality on admissible held-out data."
     },
     {
       "anchor": "sol:regression-workflow-boundary",
       "exercise_anchor": "exr:regression-workflow-boundary",
-      "solution": "A complete Regression Workflow solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "Coefficients alone do not certify a regression workflow. Residual structure, validation behavior, leakage, and extrapolation boundaries can change the conclusion."
     }
   ]
 }

@@ -2,27 +2,28 @@
   "examples": [
     {
       "id": "ex:regression-workflow-routing",
-      "problem": "Route a Regression Workflow task by naming the object and certificate.",
-      "setup": "Object: a dataset, analysis question, model, and reporting constraint. Method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.",
+      "problem": "Route a regression workflow by naming the response, predictors, model, and diagnostics.",
+      "setup": "A small table records study_hours = 1, 2, 3, 4, 5, 6 and score = 52, 57, 63, 67, 72, 78.",
       "steps": [
-        "Write the chapter object explicitly: a dataset, analysis question, model, and reporting constraint.",
-        "Carry out the chapter method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.",
-        "Compare against the boundary case: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+        "Name score as the response and study_hours as the predictor.",
+        "Fit a least-squares line and record the intercept and slope.",
+        "Compute residuals and check whether they center near zero.",
+        "State what validation, leakage, and extrapolation checks are still required."
       ],
-      "answer": "A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.",
-      "check": "A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "answer": "The fitted line has a positive slope, so the model estimates higher score for larger study_hours on this small data set.",
+      "check": "A regression workflow is incomplete if it reports coefficients without residual diagnostics, validation, or leakage checks."
     },
     {
-      "id": "ex:regression-workflow-calculation",
-      "problem": "Compute or prove the core Regression Workflow certificate on a small case.",
-      "setup": "A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.",
+      "id": "ex:regression-workflow-boundary",
+      "problem": "Explain why a coefficient-only report is not a full workflow.",
+      "setup": "A report gives a regression slope but does not say which variables were available at prediction time, whether residuals were checked, or whether the model was validated.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Check the predictor timing for leakage.",
+        "Inspect residuals for systematic structure.",
+        "Validate prediction quality on data not used to fit the line."
       ],
-      "answer": "The certificate is valid because the solution uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.",
-      "check": "The boundary check is: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "answer": "The slope is a model coefficient, not a complete analysis certificate.",
+      "check": "Reporting coefficients without residual diagnostics, validation, or leakage checks is outside the chapter method."
     }
   ]
 }

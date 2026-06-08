@@ -68,11 +68,11 @@
       "title": "Resampling And Experiments",
       "notebook": "data-science/notebooks/built/06-resampling-and-experiments.ipynb",
       "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:resampling-and-experiments-routing",
-        "ex:resampling-and-experiments-calculation"
+        "ex:resampling-and-experiments-boundary"
       ]
     },
     {
@@ -84,7 +84,7 @@
       "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:regression-workflow-routing",
-        "ex:regression-workflow-calculation"
+        "ex:regression-workflow-boundary"
       ]
     },
     {
@@ -108,7 +108,7 @@
       "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:time-series-workflow-routing",
-        "ex:time-series-workflow-calculation"
+        "ex:time-series-workflow-boundary"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-06-08T03:44:44+00:00",
+  "generated_at": "2026-06-08T03:57:48+00:00",
   "generator": "scripts/generate_chapter_notebooks.py",
   "books": [
     {
@@ -3126,11 +3126,11 @@
           "title": "Resampling And Experiments",
           "notebook": "data-science/notebooks/built/06-resampling-and-experiments.ipynb",
           "label": "notebook-required",
-          "template": "probability",
-          "rationale": "Simulation of random variables, distributions, or information.",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:resampling-and-experiments-routing",
-            "ex:resampling-and-experiments-calculation"
+            "ex:resampling-and-experiments-boundary"
           ]
         },
         {
@@ -3142,7 +3142,7 @@
           "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:regression-workflow-routing",
-            "ex:regression-workflow-calculation"
+            "ex:regression-workflow-boundary"
           ]
         },
         {
@@ -3166,7 +3166,7 @@
           "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:time-series-workflow-routing",
-            "ex:time-series-workflow-calculation"
+            "ex:time-series-workflow-boundary"
           ]
         },
         {
@@ -3414,10 +3414,10 @@
         {
           "chapter": "01-modeling-with-odes",
           "title": "Modeling With Odes",
-          "notebook": "differential-equations/notebooks/built/01-modeling-with-odes.ipynb",
-          "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:01-modeling-with-odes-1",
             "ex:01-modeling-with-odes-2",
@@ -3431,7 +3431,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:02-separable-equations-1",
             "ex:02-separable-equations-2",
@@ -3445,7 +3445,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:03-linear-first-order-equations-1",
             "ex:03-linear-first-order-equations-2",
@@ -3459,7 +3459,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:04-qualitative-behavior-1",
             "ex:04-qualitative-behavior-2",
@@ -3473,7 +3473,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:05-second-order-equations-1",
             "ex:05-second-order-equations-2",
@@ -3487,7 +3487,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:06-forcing-and-resonance-1",
             "ex:06-forcing-and-resonance-2",
@@ -3501,7 +3501,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:07-systems-of-equations-1",
             "ex:07-systems-of-equations-2",
@@ -3515,7 +3515,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:08-phase-plane-1",
             "ex:08-phase-plane-2",
@@ -3557,7 +3557,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:11-boundary-value-problems-1",
             "ex:11-boundary-value-problems-2",
@@ -6131,10 +6131,10 @@
         {
           "chapter": "01-supervised-learning",
           "title": "Supervised Learning",
-          "notebook": "machine-learning/notebooks/built/01-supervised-learning.ipynb",
-          "label": "notebook-required",
-          "template": "machine_learning",
-          "rationale": "Computational ML/data demo with a small synthetic data set.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:01-supervised-learning-routine",
             "ex:01-supervised-learning-diagnostic"
@@ -6143,10 +6143,10 @@
         {
           "chapter": "02-loss-and-risk",
           "title": "Loss And Risk",
-          "notebook": "machine-learning/notebooks/built/02-loss-and-risk.ipynb",
-          "label": "notebook-required",
-          "template": "machine_learning",
-          "rationale": "Computational ML/data demo with a small synthetic data set.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:02-loss-and-risk-routine",
             "ex:02-loss-and-risk-diagnostic"
@@ -6155,10 +6155,10 @@
         {
           "chapter": "03-linear-models",
           "title": "Linear Models",
-          "notebook": "machine-learning/notebooks/built/03-linear-models.ipynb",
-          "label": "notebook-required",
-          "template": "machine_learning",
-          "rationale": "Computational ML/data demo with a small synthetic data set.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:03-linear-models-routine",
             "ex:03-linear-models-diagnostic",
@@ -6171,7 +6171,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:04-optimization-routine",
             "ex:04-optimization-diagnostic",
@@ -6260,7 +6260,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:11-probabilistic-models-routine",
             "ex:11-probabilistic-models-diagnostic",
@@ -6313,7 +6313,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:15-responsible-ml-routine",
             "ex:15-responsible-ml-diagnostic",
@@ -6327,7 +6327,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:16-machine-learning-synthesis-routine",
             "ex:16-machine-learning-synthesis-diagnostic",
@@ -7385,7 +7385,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:numerical-analysis-bisection-newton",
             "ex:numerical-analysis-secant-update",
@@ -7398,7 +7398,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:numerical-analysis-three-point-lagrange",
             "ex:numerical-analysis-divided-difference",
@@ -7424,7 +7424,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:numerical-analysis-simpson-quadratic",
             "ex:numerical-analysis-trapezoid-refinement",
@@ -7437,7 +7437,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:numerical-analysis-pivoting-warning",
             "ex:numerical-analysis-residual-conditioning",
@@ -7450,9 +7450,9 @@
           "chapter": "08-eigenvalue-computation",
           "title": "Eigenvalue Computation",
           "notebook": "numerical-analysis/notebooks/built/08-eigenvalue-computation.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "linear_algebra",
-          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+          "label": "notebook-required",
+          "template": "numerical_image",
+          "rationale": "Array, finite-difference, or image-style computation.",
           "example_ids": [
             "ex:numerical-analysis-power-diagonal",
             "ex:numerical-analysis-eigen-residual-check",
@@ -7467,7 +7467,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:numerical-analysis-line-fit",
             "ex:numerical-analysis-normal-warning",
@@ -7477,10 +7477,10 @@
         {
           "chapter": "10-ordinary-differential-equations",
           "title": "Ordinary Differential Equations",
-          "notebook": "numerical-analysis/notebooks/built/10-ordinary-differential-equations.ipynb",
-          "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:numerical-analysis-euler-step",
             "ex:numerical-analysis-stability-decay",
@@ -7493,7 +7493,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:numerical-analysis-observed-rate",
             "ex:numerical-analysis-error-budget",
@@ -7508,7 +7508,7 @@
           "notebook": null,
           "label": "skip-proof-only",
           "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "rationale": "No exact computational companion demo is registered for this chapter.",
           "example_ids": [
             "ex:numerical-analysis-root-selection",
             "ex:numerical-analysis-least-squares-selection",
@@ -7984,8 +7984,8 @@
           "title": "Regression",
           "notebook": "probability-statistics/notebooks/built/12-regression.ipynb",
           "label": "notebook-required",
-          "template": "machine_learning",
-          "rationale": "Computational ML/data demo with a small synthetic data set.",
+          "template": "probability",
+          "rationale": "Simulation of random variables, distributions, or information.",
           "example_ids": [
             "ex:12-regression-routine",
             "ex:12-regression-inference",
@@ -9979,7 +9979,7 @@
   "totals": {
     "books": 66,
     "chapters": 750,
-    "notebooks": 97,
-    "skipped": 653
+    "notebooks": 92,
+    "skipped": 658
   }
 }

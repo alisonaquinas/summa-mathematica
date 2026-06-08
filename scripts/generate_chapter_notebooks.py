@@ -1538,6 +1538,7 @@ def generate(selected: set[str] | None, dry_run: bool) -> dict[str, Any]:
     if not dry_run:
         for book in manifest["books"]:
             write_json(ROOT / book["slug"] / "notebooks" / "manifest.json", book)
+    if not dry_run and selected is None:
         write_json(ROOT / "notebook-manifest.json", manifest)
         summary = [
             "# Notebook Manifest",

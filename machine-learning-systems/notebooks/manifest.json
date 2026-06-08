@@ -33,7 +33,7 @@
       "notebook": "machine-learning-systems/notebooks/built/03-frameworks-and-computation-graphs.ipynb",
       "label": "notebook-required",
       "template": "ml_systems",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:frameworks-and-computation-graphs-routing",
         "ex:frameworks-and-computation-graphs-calculation"
@@ -117,7 +117,7 @@
       "notebook": "machine-learning-systems/notebooks/built/10-sustainable-and-governed-ml-systems.ipynb",
       "label": "notebook-required",
       "template": "ml_systems",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:sustainable-and-governed-ml-systems-routing",
         "ex:sustainable-and-governed-ml-systems-calculation"

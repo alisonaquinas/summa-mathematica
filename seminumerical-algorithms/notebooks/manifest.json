@@ -45,7 +45,7 @@
       "notebook": "seminumerical-algorithms/notebooks/built/04-floating-point-algorithms.ipynb",
       "label": "notebook-required",
       "template": "seminumerical_algorithms",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:floating-point-algorithms-routing",
         "ex:floating-point-algorithms-calculation"
@@ -57,7 +57,7 @@
       "notebook": "seminumerical-algorithms/notebooks/built/05-polynomial-arithmetic.ipynb",
       "label": "notebook-required",
       "template": "seminumerical_algorithms",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:polynomial-arithmetic-routing",
         "ex:polynomial-arithmetic-calculation"
@@ -81,7 +81,7 @@
       "notebook": "seminumerical-algorithms/notebooks/built/07-cryptographic-computation-boundaries.ipynb",
       "label": "notebook-required",
       "template": "seminumerical_algorithms",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:cryptographic-computation-boundaries-routing",
         "ex:cryptographic-computation-boundaries-calculation"

@@ -21,7 +21,7 @@
       "notebook": "information-theory/notebooks/built/02-source-coding.ipynb",
       "label": "notebook-required",
       "template": "information_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:02-source-coding-huffman",
         "ex:02-source-coding-kraft"
@@ -69,7 +69,7 @@
       "notebook": "information-theory/notebooks/built/06-typicality.ipynb",
       "label": "notebook-required",
       "template": "information_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:06-typicality-bernoulli-frequency",
         "ex:06-typicality-size"
@@ -105,7 +105,7 @@
       "notebook": "information-theory/notebooks/built/09-information-geometry.ipynb",
       "label": "notebook-required",
       "template": "information_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:09-information-geometry-binary-kl",
         "ex:09-information-geometry-projection"

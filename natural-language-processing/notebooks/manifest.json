@@ -93,7 +93,7 @@
       "notebook": "natural-language-processing/notebooks/built/08-chunking-and-named-entities.ipynb",
       "label": "notebook-required",
       "template": "natural_language_processing",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:chunking-and-named-entities-routing",
         "ex:chunking-and-named-entities-calculation"
@@ -117,7 +117,7 @@
       "notebook": "natural-language-processing/notebooks/built/10-feature-grammars-and-semantics.ipynb",
       "label": "notebook-required",
       "template": "natural_language_processing",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:feature-grammars-and-semantics-routing",
         "ex:feature-grammars-and-semantics-calculation"

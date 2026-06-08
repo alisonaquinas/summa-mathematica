@@ -79,7 +79,7 @@
       "notebook": "computer-vision/notebooks/built/06-stereo.ipynb",
       "label": "notebook-required",
       "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:06-stereo-disparity-depth",
         "ex:06-stereo-cost-table",
@@ -163,7 +163,7 @@
       "notebook": "computer-vision/notebooks/built/12-tracking.ipynb",
       "label": "notebook-required",
       "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:12-tracking-association-matrix",
         "ex:12-tracking-kalman-update",
@@ -177,7 +177,7 @@
       "notebook": "computer-vision/notebooks/built/13-reconstruction.ipynb",
       "label": "notebook-required",
       "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:13-reconstruction-triangulation-rays",
         "ex:13-reconstruction-pose-estimation",

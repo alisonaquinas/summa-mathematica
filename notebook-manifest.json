@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-06-08T03:04:58+00:00",
+  "generated_at": "2026-06-08T03:15:26+00:00",
   "generator": "scripts/generate_chapter_notebooks.py",
   "books": [
     {
@@ -516,7 +516,7 @@
           "notebook": "advanced-probability/notebooks/built/01-conditional-expectation.ipynb",
           "label": "notebook-required",
           "template": "stochastic_process",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:conditional-expectation-routing",
             "ex:conditional-expectation-calculation"
@@ -528,7 +528,7 @@
           "notebook": "advanced-probability/notebooks/built/02-martingales.ipynb",
           "label": "notebook-required",
           "template": "stochastic_process",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:martingales-routing",
             "ex:martingales-calculation"
@@ -540,7 +540,7 @@
           "notebook": "advanced-probability/notebooks/built/03-stopping-times.ipynb",
           "label": "notebook-required",
           "template": "stochastic_process",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:stopping-times-routing",
             "ex:stopping-times-calculation"
@@ -564,7 +564,7 @@
           "notebook": "advanced-probability/notebooks/built/05-levy-processes.ipynb",
           "label": "notebook-required",
           "template": "stochastic_process",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:levy-processes-routing",
             "ex:levy-processes-calculation"
@@ -576,7 +576,7 @@
           "notebook": "advanced-probability/notebooks/built/06-weak-convergence.ipynb",
           "label": "notebook-required",
           "template": "stochastic_process",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:weak-convergence-routing",
             "ex:weak-convergence-calculation"
@@ -588,7 +588,7 @@
           "notebook": "advanced-probability/notebooks/built/07-ito-calculus-introduction.ipynb",
           "label": "notebook-required",
           "template": "stochastic_process",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:ito-calculus-introduction-routing",
             "ex:ito-calculus-introduction-calculation"
@@ -600,7 +600,7 @@
           "notebook": "advanced-probability/notebooks/built/08-sdes-and-fokker-planck.ipynb",
           "label": "notebook-required",
           "template": "stochastic_process",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:sdes-and-fokker-planck-routing",
             "ex:sdes-and-fokker-planck-calculation"
@@ -612,7 +612,7 @@
           "notebook": "advanced-probability/notebooks/built/09-filtering-and-smoothing.ipynb",
           "label": "notebook-required",
           "template": "stochastic_process",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:filtering-and-smoothing-routing",
             "ex:filtering-and-smoothing-calculation"
@@ -624,7 +624,7 @@
           "notebook": "advanced-probability/notebooks/built/10-advanced-probability-synthesis.ipynb",
           "label": "notebook-required",
           "template": "stochastic_process",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:advanced-probability-synthesis-routing",
             "ex:advanced-probability-synthesis-calculation"
@@ -2299,7 +2299,7 @@
           "notebook": "computer-vision/notebooks/built/06-stereo.ipynb",
           "label": "notebook-required",
           "template": "computer_vision",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:06-stereo-disparity-depth",
             "ex:06-stereo-cost-table",
@@ -2383,7 +2383,7 @@
           "notebook": "computer-vision/notebooks/built/12-tracking.ipynb",
           "label": "notebook-required",
           "template": "computer_vision",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:12-tracking-association-matrix",
             "ex:12-tracking-kalman-update",
@@ -2397,7 +2397,7 @@
           "notebook": "computer-vision/notebooks/built/13-reconstruction.ipynb",
           "label": "notebook-required",
           "template": "computer_vision",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:13-reconstruction-triangulation-rays",
             "ex:13-reconstruction-pose-estimation",
@@ -2547,7 +2547,7 @@
           "notebook": "convex-optimization/notebooks/built/01-convex-sets.ipynb",
           "label": "notebook-required",
           "template": "convex_optimization",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-convex-sets-hull",
             "ex:convex-optimization-convex-sets-cone-nonexample"
@@ -2595,7 +2595,7 @@
           "notebook": "convex-optimization/notebooks/built/05-kkt-conditions.ipynb",
           "label": "notebook-required",
           "template": "convex_optimization",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-kkt-active-set",
             "ex:convex-optimization-kkt-complementarity"
@@ -2631,7 +2631,7 @@
           "notebook": "convex-optimization/notebooks/built/08-newton-and-interior-point-methods.ipynb",
           "label": "notebook-required",
           "template": "convex_optimization",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:convex-optimization-newton-step",
             "ex:convex-optimization-barrier-central-path"
@@ -4508,7 +4508,7 @@
           "notebook": "game-theory/notebooks/built/06-shapley-value.ipynb",
           "label": "notebook-required",
           "template": "game_theory",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:shapley-value-routing",
             "ex:shapley-value-calculation"
@@ -4520,7 +4520,7 @@
           "notebook": "game-theory/notebooks/built/07-bayesian-games.ipynb",
           "label": "notebook-required",
           "template": "game_theory",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:bayesian-games-routing",
             "ex:bayesian-games-calculation"
@@ -4532,7 +4532,7 @@
           "notebook": "game-theory/notebooks/built/08-auctions-and-mechanism-design.ipynb",
           "label": "notebook-required",
           "template": "game_theory",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:auctions-and-mechanism-design-routing",
             "ex:auctions-and-mechanism-design-calculation"
@@ -4544,7 +4544,7 @@
           "notebook": "game-theory/notebooks/built/09-repeated-and-evolutionary-games.ipynb",
           "label": "notebook-required",
           "template": "game_theory",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:repeated-and-evolutionary-games-routing",
             "ex:repeated-and-evolutionary-games-calculation"
@@ -5664,7 +5664,7 @@
           "notebook": "information-theory/notebooks/built/02-source-coding.ipynb",
           "label": "notebook-required",
           "template": "information_theory",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:02-source-coding-huffman",
             "ex:02-source-coding-kraft"
@@ -5712,7 +5712,7 @@
           "notebook": "information-theory/notebooks/built/06-typicality.ipynb",
           "label": "notebook-required",
           "template": "information_theory",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:06-typicality-bernoulli-frequency",
             "ex:06-typicality-size"
@@ -5748,7 +5748,7 @@
           "notebook": "information-theory/notebooks/built/09-information-geometry.ipynb",
           "label": "notebook-required",
           "template": "information_theory",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:09-information-geometry-binary-kl",
             "ex:09-information-geometry-projection"
@@ -6383,7 +6383,7 @@
           "notebook": "machine-learning-ii/notebooks/built/04-ranking-and-recommendation.ipynb",
           "label": "notebook-required",
           "template": "structured_ml",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:ranking-and-recommendation-routing",
             "ex:ranking-and-recommendation-calculation"
@@ -6395,7 +6395,7 @@
           "notebook": "machine-learning-ii/notebooks/built/05-causal-inference-for-ml.ipynb",
           "label": "notebook-required",
           "template": "structured_ml",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:causal-inference-for-ml-routing",
             "ex:causal-inference-for-ml-calculation"
@@ -6407,7 +6407,7 @@
           "notebook": "machine-learning-ii/notebooks/built/06-decision-focused-learning.ipynb",
           "label": "notebook-required",
           "template": "structured_ml",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:decision-focused-learning-routing",
             "ex:decision-focused-learning-calculation"
@@ -6419,7 +6419,7 @@
           "notebook": "machine-learning-ii/notebooks/built/07-offline-policy-evaluation.ipynb",
           "label": "notebook-required",
           "template": "structured_ml",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:offline-policy-evaluation-routing",
             "ex:offline-policy-evaluation-calculation"
@@ -6431,7 +6431,7 @@
           "notebook": "machine-learning-ii/notebooks/built/08-deployment-boundary-routing.ipynb",
           "label": "notebook-required",
           "template": "structured_ml",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:deployment-boundary-routing-routing",
             "ex:deployment-boundary-routing-calculation"
@@ -6486,7 +6486,7 @@
           "notebook": "machine-learning-systems/notebooks/built/03-frameworks-and-computation-graphs.ipynb",
           "label": "notebook-required",
           "template": "ml_systems",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:frameworks-and-computation-graphs-routing",
             "ex:frameworks-and-computation-graphs-calculation"
@@ -6570,7 +6570,7 @@
           "notebook": "machine-learning-systems/notebooks/built/10-sustainable-and-governed-ml-systems.ipynb",
           "label": "notebook-required",
           "template": "ml_systems",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:sustainable-and-governed-ml-systems-routing",
             "ex:sustainable-and-governed-ml-systems-calculation"
@@ -6975,7 +6975,7 @@
           "notebook": "natural-language-processing/notebooks/built/08-chunking-and-named-entities.ipynb",
           "label": "notebook-required",
           "template": "natural_language_processing",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:chunking-and-named-entities-routing",
             "ex:chunking-and-named-entities-calculation"
@@ -6999,7 +6999,7 @@
           "notebook": "natural-language-processing/notebooks/built/10-feature-grammars-and-semantics.ipynb",
           "label": "notebook-required",
           "template": "natural_language_processing",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:feature-grammars-and-semantics-routing",
             "ex:feature-grammars-and-semantics-calculation"
@@ -8995,7 +8995,7 @@
           "notebook": "seminumerical-algorithms/notebooks/built/04-floating-point-algorithms.ipynb",
           "label": "notebook-required",
           "template": "seminumerical_algorithms",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:floating-point-algorithms-routing",
             "ex:floating-point-algorithms-calculation"
@@ -9007,7 +9007,7 @@
           "notebook": "seminumerical-algorithms/notebooks/built/05-polynomial-arithmetic.ipynb",
           "label": "notebook-required",
           "template": "seminumerical_algorithms",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:polynomial-arithmetic-routing",
             "ex:polynomial-arithmetic-calculation"
@@ -9031,7 +9031,7 @@
           "notebook": "seminumerical-algorithms/notebooks/built/07-cryptographic-computation-boundaries.ipynb",
           "label": "notebook-required",
           "template": "seminumerical_algorithms",
-          "rationale": "Applied-domain computational demonstration.",
+          "rationale": "Chapter-specific computational demonstration.",
           "example_ids": [
             "ex:cryptographic-computation-boundaries-routing",
             "ex:cryptographic-computation-boundaries-calculation"

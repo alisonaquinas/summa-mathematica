@@ -1375,6 +1375,429 @@ print("REINFORCE update without baseline:", without_baseline)
 print("REINFORCE update with baseline:", with_baseline)
 assert without_baseline == 0.2 and round(with_baseline, 2) == 0.08
 ''',
+    ("advanced-probability", "01-conditional-expectation"): r'''
+import numpy as np
+
+omega = np.array(["HH", "HT", "TH", "TT"])
+payoff = np.array([2, 0, 0, -1], dtype=float)
+first_coin = np.array([w[0] for w in omega])
+conditional = {coin: payoff[first_coin == coin].mean() for coin in sorted(set(first_coin))}
+projected = np.array([conditional[c] for c in first_coin])
+print("E[X | first coin]:", conditional)
+print("tower property E(E[X|G]) =", projected.mean(), "E[X] =", payoff.mean())
+assert np.isclose(projected.mean(), payoff.mean())
+''',
+    ("advanced-probability", "02-martingales"): r'''
+import numpy as np
+
+capital = 10
+increments = np.array([1, -1, 1, -1])
+process = capital + np.r_[0, np.cumsum(increments)]
+conditional_increment_mean = np.mean([1, -1])
+print("fair-game path:", process)
+print("conditional expected increment:", conditional_increment_mean)
+print("martingale check E[M_{n+1}|F_n]=M_n:", conditional_increment_mean == 0)
+assert conditional_increment_mean == 0
+''',
+    ("advanced-probability", "03-stopping-times"): r'''
+path = [0, 1, 2, 1, 3]
+threshold = 2
+tau = next(i for i, value in enumerate(path) if value >= threshold)
+decisions = [max(path[:i+1]) >= threshold for i in range(len(path))]
+print("first hitting time tau:", tau)
+print("event {tau <= n} from observed prefix:", decisions)
+print("stopping-time lesson: no future values were used")
+assert tau == 2 and decisions[:2] == [False, False]
+''',
+    ("advanced-probability", "05-levy-processes"): r'''
+import numpy as np
+
+rng = np.random.default_rng(5)
+rate = 2.0
+dt = 0.5
+increments = rng.poisson(rate * dt, size=8)
+path = np.r_[0, np.cumsum(increments)]
+print("Poisson-process increments:", increments.tolist())
+print("independent stationary increment mean target:", rate * dt)
+print("path:", path.tolist())
+assert np.all(increments >= 0)
+''',
+    ("advanced-probability", "06-weak-convergence"): r'''
+import math
+
+def cdf_standardized_binomial(n, x):
+    cutoff = math.floor(n/2 + x*math.sqrt(n/4))
+    return sum(math.comb(n, k) for k in range(cutoff + 1)) / 2**n
+
+for n in [20, 100, 400]:
+    approx = cdf_standardized_binomial(n, 0.0)
+    print("P((S_n-n/2)/sqrt(n/4) <= 0), n=", n, ":", round(approx, 4))
+print("normal CDF at 0:", 0.5)
+assert abs(cdf_standardized_binomial(400, 0.0) - 0.5) < 0.03
+''',
+    ("advanced-probability", "07-ito-calculus-introduction"): r'''
+dt = 0.01
+sample_dB = 0.08
+ito_increment = 2 * 1.5 * sample_dB + dt  # d(B_t^2)=2B_t dB_t + dt at B_t=1.5
+ordinary_chain_rule = 2 * 1.5 * sample_dB
+print("Ito increment for B_t^2:", round(ito_increment, 4))
+print("ordinary chain-rule term only:", round(ordinary_chain_rule, 4))
+print("quadratic-variation correction:", dt)
+assert round(ito_increment - ordinary_chain_rule, 4) == dt
+''',
+    ("advanced-probability", "08-sdes-and-fokker-planck"): r'''
+import numpy as np
+
+rng = np.random.default_rng(8)
+theta, sigma, dt = 0.7, 0.3, 0.05
+x = 1.0
+path = [x]
+for _ in range(40):
+    x = x + (-theta*x)*dt + sigma*np.sqrt(dt)*rng.normal()
+    path.append(x)
+print("Euler-Maruyama final value:", round(path[-1], 4))
+print("drift pulls toward equilibrium 0; diffusion adds noise")
+assert len(path) == 41
+''',
+    ("advanced-probability", "09-filtering-and-smoothing"): r'''
+import numpy as np
+
+prior = np.array([0.6, 0.4])  # hidden state: dry, wet
+transition = np.array([[0.8, 0.2], [0.3, 0.7]])
+likelihood_rain_seen = np.array([0.2, 0.9])
+predicted = prior @ transition
+posterior = predicted * likelihood_rain_seen
+posterior = posterior / posterior.sum()
+print("predicted state distribution:", np.round(predicted, 3))
+print("filtered posterior after observation:", np.round(posterior, 3))
+assert np.isclose(posterior.sum(), 1)
+''',
+    ("advanced-probability", "10-advanced-probability-synthesis"): r'''
+import numpy as np
+
+martingale_increments = np.array([1, -1, 1, -1])
+poisson_increments = np.array([0, 2, 1, 0])
+print("martingale mean increment:", martingale_increments.mean())
+print("Levy-style nonnegative increments:", poisson_increments.tolist())
+print("synthesis check: name the process before choosing the certificate")
+assert martingale_increments.mean() == 0 and np.all(poisson_increments >= 0)
+''',
+    ("game-theory", "06-shapley-value"): r'''
+import itertools
+
+players = ["A", "B", "C"]
+values = {frozenset(): 0, frozenset({"A"}): 1, frozenset({"B"}): 1, frozenset({"C"}): 0,
+          frozenset({"A", "B"}): 4, frozenset({"A", "C"}): 2, frozenset({"B", "C"}): 2,
+          frozenset(players): 6}
+shapley = {p: 0.0 for p in players}
+for order in itertools.permutations(players):
+    coalition = frozenset()
+    for p in order:
+        shapley[p] += values[coalition | {p}] - values[coalition]
+        coalition = coalition | {p}
+for p in players:
+    shapley[p] /= 6
+print("Shapley values:", shapley)
+print("efficiency sum:", sum(shapley.values()), "grand value:", values[frozenset(players)])
+assert sum(shapley.values()) == values[frozenset(players)]
+''',
+    ("game-theory", "07-bayesian-games"): r'''
+types = ["high", "low"]
+prior = {"high": 0.3, "low": 0.7}
+payoff_enter = {"high": 5, "low": -1}
+expected_enter = sum(prior[t] * payoff_enter[t] for t in types)
+best_response = "enter" if expected_enter > 0 else "stay out"
+print("expected payoff from enter:", round(expected_enter, 2))
+print("Bayesian best response before observing type:", best_response)
+assert best_response == "enter"
+''',
+    ("game-theory", "08-auctions-and-mechanism-design"): r'''
+values = {"A": 10, "B": 7, "C": 4}
+winner = max(values, key=values.get)
+second_price = sorted(values.values(), reverse=True)[1]
+truthful_surplus = values[winner] - second_price
+print("Vickrey auction winner:", winner)
+print("payment:", second_price)
+print("winner surplus under truthful bid:", truthful_surplus)
+assert winner == "A" and second_price == 7
+''',
+    ("game-theory", "09-repeated-and-evolutionary-games"): r'''
+T, R, P, S = 5, 3, 1, 0
+delta = 0.75
+cooperate_value = R / (1 - delta)
+deviate_value = T + delta * P / (1 - delta)
+grim_supports_cooperation = cooperate_value >= deviate_value
+print("cooperate forever value:", cooperate_value)
+print("deviate then punishment value:", deviate_value)
+print("grim trigger supports cooperation:", grim_supports_cooperation)
+assert grim_supports_cooperation
+''',
+    ("machine-learning-ii", "04-ranking-and-recommendation"): r'''
+import math
+
+relevance = [3, 2, 0, 1]
+dcg = sum((2**rel - 1) / math.log2(rank + 2) for rank, rel in enumerate(relevance))
+ideal = sorted(relevance, reverse=True)
+idcg = sum((2**rel - 1) / math.log2(rank + 2) for rank, rel in enumerate(ideal))
+print("DCG:", round(dcg, 3))
+print("NDCG:", round(dcg / idcg, 3))
+assert 0 <= dcg / idcg <= 1
+''',
+    ("machine-learning-ii", "05-causal-inference-for-ml"): r'''
+treated = [8, 9, 7]
+control = [5, 4, 6]
+ate = sum(treated)/len(treated) - sum(control)/len(control)
+print("estimated treatment mean:", sum(treated)/len(treated))
+print("estimated control mean:", sum(control)/len(control))
+print("ATE estimate:", ate)
+assert ate == 3
+''',
+    ("machine-learning-ii", "06-decision-focused-learning"): r'''
+import numpy as np
+
+predicted_cost = np.array([2.0, 1.0, 3.0])
+true_cost = np.array([4.0, 1.5, 2.0])
+chosen = int(np.argmin(predicted_cost))
+oracle = int(np.argmin(true_cost))
+regret = true_cost[chosen] - true_cost[oracle]
+print("chosen action from prediction:", chosen)
+print("decision regret:", regret)
+assert regret >= 0
+''',
+    ("machine-learning-ii", "07-offline-policy-evaluation"): r'''
+logs = [
+    {"reward": 1.0, "behavior_p": 0.5, "target_p": 0.8},
+    {"reward": 0.0, "behavior_p": 0.5, "target_p": 0.2},
+    {"reward": 1.0, "behavior_p": 0.25, "target_p": 0.5},
+]
+ips = sum(row["reward"] * row["target_p"] / row["behavior_p"] for row in logs) / len(logs)
+print("importance-sampling OPE estimate:", round(ips, 3))
+print("uses logged behavior probabilities")
+assert ips > 0
+''',
+    ("machine-learning-ii", "08-deployment-boundary-routing"): r'''
+offline_auc = 0.91
+online_latency_p95 = 145
+latency_budget = 120
+promote = offline_auc > 0.9 and online_latency_p95 <= latency_budget
+print("offline metric passes:", offline_auc > 0.9)
+print("serving latency passes:", online_latency_p95 <= latency_budget)
+print("deployment decision:", "promote" if promote else "hold")
+assert not promote
+''',
+    ("seminumerical-algorithms", "04-floating-point-algorithms"): r'''
+import math
+
+x = 1e16
+naive = (x + 1.0) - x
+stable = math.fsum([x, 1.0, -x])
+print("naive floating result:", naive)
+print("compensated summation result:", stable)
+print("rounding lesson: operation order matters")
+assert naive == 0.0 and stable == 1.0
+''',
+    ("seminumerical-algorithms", "05-polynomial-arithmetic"): r'''
+def convolve(a, b):
+    out = [0] * (len(a) + len(b) - 1)
+    for i, ai in enumerate(a):
+        for j, bj in enumerate(b):
+            out[i+j] += ai * bj
+    return out
+
+p = [1, 2, 1]   # 1 + 2x + x^2
+q = [1, -1]     # 1 - x
+product = convolve(p, q)
+print("polynomial product coefficients:", product)
+assert product == [1, 1, -1, -1]
+''',
+    ("seminumerical-algorithms", "07-cryptographic-computation-boundaries"): r'''
+public_modulus_bits = 2048
+toy_modulus_bits = 32
+uses_constant_time = False
+toy_is_secure = toy_modulus_bits >= public_modulus_bits and uses_constant_time
+print("toy modulus bits:", toy_modulus_bits)
+print("constant-time implementation:", uses_constant_time)
+print("crypto boundary check passes:", toy_is_secure)
+assert not toy_is_secure
+''',
+    ("convex-optimization", "01-convex-sets"): r'''
+import numpy as np
+
+vertices = np.array([[0, 0], [2, 0], [0, 2]], dtype=float)
+weights = np.array([0.0, 0.5, 0.5])
+point = weights @ vertices
+in_hull = np.all(weights >= 0) and np.isclose(weights.sum(), 1)
+cone_segment = np.array([[1, 0], [0, 1]], dtype=float)
+scaled_point = 2 * cone_segment[0]
+print("convex combination point:", point)
+print("(1,1) in hull:", in_hull and np.allclose(point, [1, 1]))
+print("cone test: scaled endpoint", scaled_point, "is outside the original segment")
+assert in_hull and np.allclose(point, [1, 1])
+''',
+    ("convex-optimization", "05-kkt-conditions"): r'''
+x_star = 1.0
+lambda_star = 2.0
+stationarity = 2*x_star - lambda_star
+primal_feasible = x_star >= 1
+dual_feasible = lambda_star >= 0
+complementarity = lambda_star * (1 - x_star)
+print("stationarity residual:", stationarity)
+print("primal feasible:", primal_feasible, "dual feasible:", dual_feasible)
+print("complementarity:", complementarity)
+assert stationarity == 0 and primal_feasible and dual_feasible and complementarity == 0
+''',
+    ("convex-optimization", "08-newton-and-interior-point-methods"): r'''
+import math
+
+def barrier_grad_hess(x, t):
+    grad = 2*x - t / (x - 1)
+    hess = 2 + t / (x - 1)**2
+    return grad, hess
+
+x, t = 2.0, 0.2
+grad, hess = barrier_grad_hess(x, t)
+newton_step = -grad / hess
+print("barrier gradient:", round(grad, 3))
+print("barrier Hessian:", round(hess, 3))
+print("damped Newton candidate:", round(x + 0.5*newton_step, 3))
+assert x + 0.5*newton_step > 1
+''',
+    ("information-theory", "02-source-coding"): r'''
+import heapq
+
+probs = [0.5, 0.25, 0.125, 0.125]
+heap = probs[:]
+heapq.heapify(heap)
+length = 0.0
+while len(heap) > 1:
+    a = heapq.heappop(heap)
+    b = heapq.heappop(heap)
+    merged = a + b
+    length += merged
+    heapq.heappush(heap, merged)
+kraft = sum(2**(-l) for l in [1, 2, 3, 3])
+print("Huffman average length:", length)
+print("Kraft sum for lengths [1,2,3,3]:", kraft)
+assert kraft == 1.0
+''',
+    ("information-theory", "06-typicality"): r'''
+import math
+
+p = 0.5
+sequence = "01001101"
+freq_ones = sequence.count("1") / len(sequence)
+self_information_rate = -math.log2((p**sequence.count("1")) * ((1-p)**sequence.count("0"))) / len(sequence)
+typical = abs(freq_ones - p) <= 0.25
+print("empirical one frequency:", freq_ones)
+print("self-information rate:", self_information_rate)
+print("typical under fair-bit tolerance:", typical)
+assert typical and self_information_rate == 1.0
+''',
+    ("information-theory", "09-information-geometry"): r'''
+import math
+
+p = [0.7, 0.3]
+q = [0.5, 0.5]
+kl = sum(pi * math.log2(pi/qi) for pi, qi in zip(p, q))
+cross_entropy = -sum(pi * math.log2(qi) for pi, qi in zip(p, q))
+entropy = -sum(pi * math.log2(pi) for pi in p)
+print("KL(P||Q):", round(kl, 4))
+print("cross entropy minus entropy:", round(cross_entropy - entropy, 4))
+assert round(kl, 4) == round(cross_entropy - entropy, 4)
+''',
+    ("computer-vision", "06-stereo"): r'''
+focal_px = 800
+baseline_m = 0.12
+disparity_px = 16
+depth_m = focal_px * baseline_m / disparity_px
+left_x, right_x = 120, 104
+measured_disparity = left_x - right_x
+print("measured disparity:", measured_disparity)
+print("triangulated depth:", depth_m)
+assert measured_disparity == disparity_px and depth_m == 6.0
+''',
+    ("computer-vision", "12-tracking"): r'''
+import numpy as np
+
+tracks = np.array([[10, 10], [30, 10]])
+detections = np.array([[12, 11], [28, 9]])
+cost = np.linalg.norm(tracks[:, None, :] - detections[None, :, :], axis=2)
+assignment = [(0, int(np.argmin(cost[0]))), (1, int(np.argmin(cost[1])))]
+print("assignment cost matrix:")
+print(np.round(cost, 2))
+print("nearest-neighbor assignment:", assignment)
+assert assignment == [(0, 0), (1, 1)]
+''',
+    ("computer-vision", "13-reconstruction"): r'''
+import numpy as np
+
+f, baseline, disparity = 800, 0.1, 20
+Z = f * baseline / disparity
+X = (140 - 120) * Z / f
+Y = (100 - 100) * Z / f
+point = np.array([X, Y, Z])
+print("triangulated 3D point:", np.round(point, 3))
+print("larger disparity means smaller depth")
+assert np.allclose(point, [0.1, 0.0, 4.0])
+''',
+    ("machine-learning-systems", "03-frameworks-and-computation-graphs"): r'''
+x, w, b, y = 2.0, 3.0, 1.0, 10.0
+prediction = w*x + b
+loss = (prediction - y)**2
+d_loss_d_pred = 2 * (prediction - y)
+d_loss_d_w = d_loss_d_pred * x
+d_loss_d_b = d_loss_d_pred
+print("forward prediction:", prediction)
+print("loss:", loss)
+print("reverse-mode gradients:", {"w": d_loss_d_w, "b": d_loss_d_b})
+assert d_loss_d_w == -12.0 and d_loss_d_b == -6.0
+''',
+    ("machine-learning-systems", "10-sustainable-and-governed-ml-systems"): r'''
+energy_kwh = 12.5
+carbon_intensity = 0.4
+documented_dataset = True
+rollback_owner = False
+co2e = energy_kwh * carbon_intensity
+governance_ready = documented_dataset and rollback_owner
+print("training CO2e estimate kg:", co2e)
+print("dataset documented:", documented_dataset)
+print("rollback owner assigned:", rollback_owner)
+print("governance release ready:", governance_ready)
+assert co2e == 5.0 and not governance_ready
+''',
+    ("natural-language-processing", "08-chunking-and-named-entities"): r'''
+tokens = ["New", "York", "hosts", "OpenAI"]
+tags = ["B-LOC", "I-LOC", "O", "B-ORG"]
+chunks = []
+current = []
+label = None
+for token, tag in zip(tokens, tags):
+    if tag == "O":
+        if current:
+            chunks.append((label, " ".join(current)))
+            current = []
+        label = None
+    elif tag.startswith("B-"):
+        if current:
+            chunks.append((label, " ".join(current)))
+        label = tag[2:]
+        current = [token]
+    elif tag.startswith("I-") and label == tag[2:]:
+        current.append(token)
+if current:
+    chunks.append((label, " ".join(current)))
+print("BIO chunks:", chunks)
+assert chunks == [("LOC", "New York"), ("ORG", "OpenAI")]
+''',
+    ("natural-language-processing", "10-feature-grammars-and-semantics"): r'''
+lexicon = {"dog": {"num": "sg"}, "dogs": {"num": "pl"}, "runs": {"num": "sg"}, "run": {"num": "pl"}}
+sentences = [("dog", "runs"), ("dogs", "runs"), ("dogs", "run")]
+def agrees(noun, verb):
+    return lexicon[noun]["num"] == lexicon[verb]["num"]
+results = {sentence: agrees(*sentence) for sentence in sentences}
+print("feature-unification agreement checks:", results)
+assert results[("dog", "runs")] and not results[("dogs", "runs")] and results[("dogs", "run")]
+''',
     ("machine-learning", "05-regularization"): r'''
 import numpy as np
 import matplotlib.pyplot as plt
@@ -1628,6 +2051,26 @@ TEMPLATE_VARY_PROMPTS: dict[str, list[str]] = {
     "game_theory": ["Change payoff entries.", "Recompute best responses or indifference equations."],
     "structured_ml": ["Change emission or transition scores.", "Compare local labels with structured decoding."],
     "seminumerical_algorithms": ["Change recurrence parameters.", "Check period, residue behavior, or numerical error."],
+}
+
+
+EXACT_DEMO_VARY_PROMPTS: dict[tuple[str, str], list[str]] = {
+    ("proof-and-sets", "02-sets-and-membership"): [
+        "Change the modulus and residue class in the membership test.",
+        "Compare set-builder membership with explicit set operations.",
+    ],
+    ("proof-and-sets", "03-functions-and-relations"): [
+        "Remove one declared-domain input or repeat one input with two outputs.",
+        "Change the codomain and check whether outputs still land inside it.",
+    ],
+    ("topology", "01-topological-spaces"): [
+        "Add or remove a proposed open set.",
+        "Check finite unions and finite intersections again.",
+    ],
+    ("topology", "05-quotient-spaces"): [
+        "Change which points are identified.",
+        "Check saturation and representative independence before using quotient data.",
+    ],
 }
 
 
@@ -1909,8 +2352,15 @@ def demo_code_for(book_slug: str, chapter_id: str, template: str) -> str:
     return CHAPTER_DEMO_CODE.get((book_slug, chapter_id), TEMPLATE_CODE[template])
 
 
-def vary_prompt_for(template: str) -> str:
-    prompts = TEMPLATE_VARY_PROMPTS.get(template, ["Change parameters.", "Compare with the chapter text."])
+def vary_prompt_for(book_slug: str, chapter_id: str, template: str) -> str:
+    prompts = EXACT_DEMO_VARY_PROMPTS.get((book_slug, chapter_id))
+    if prompts is None and (book_slug, chapter_id) in CHAPTER_DEMO_CODE:
+        prompts = [
+            "Change one numeric value or finite object in the demonstration.",
+            "Re-run the chapter's check and compare it with the sidecar example.",
+        ]
+    if prompts is None:
+        prompts = TEMPLATE_VARY_PROMPTS.get(template, ["Change parameters.", "Compare with the chapter text."])
     return "\n".join(f"- {prompt}" for prompt in prompts)
 
 
@@ -1984,7 +2434,7 @@ def notebook_for(
         code_cell(demo_code_for(book_slug, chapter_id, template)),
         markdown_cell(
             "## What to vary\n\n"
-            f"{vary_prompt_for(template)}\n"
+            f"{vary_prompt_for(book_slug, chapter_id, template)}\n"
             "- Check which qualitative facts stay stable.\n"
             "- Compare the computation with the chapter's definitions and examples.\n"
             "- Write one sentence naming what the code verifies and what it does not prove."

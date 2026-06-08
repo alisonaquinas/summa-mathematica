@@ -45,7 +45,7 @@
       "notebook": "machine-learning-ii/notebooks/built/04-ranking-and-recommendation.ipynb",
       "label": "notebook-required",
       "template": "structured_ml",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:ranking-and-recommendation-routing",
         "ex:ranking-and-recommendation-calculation"
@@ -57,7 +57,7 @@
       "notebook": "machine-learning-ii/notebooks/built/05-causal-inference-for-ml.ipynb",
       "label": "notebook-required",
       "template": "structured_ml",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:causal-inference-for-ml-routing",
         "ex:causal-inference-for-ml-calculation"
@@ -69,7 +69,7 @@
       "notebook": "machine-learning-ii/notebooks/built/06-decision-focused-learning.ipynb",
       "label": "notebook-required",
       "template": "structured_ml",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:decision-focused-learning-routing",
         "ex:decision-focused-learning-calculation"
@@ -81,7 +81,7 @@
       "notebook": "machine-learning-ii/notebooks/built/07-offline-policy-evaluation.ipynb",
       "label": "notebook-required",
       "template": "structured_ml",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:offline-policy-evaluation-routing",
         "ex:offline-policy-evaluation-calculation"
@@ -93,7 +93,7 @@
       "notebook": "machine-learning-ii/notebooks/built/08-deployment-boundary-routing.ipynb",
       "label": "notebook-required",
       "template": "structured_ml",
-      "rationale": "Applied-domain computational demonstration.",
+      "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:deployment-boundary-routing-routing",
         "ex:deployment-boundary-routing-calculation"

@@ -56,8 +56,8 @@
       "title": "Stability And Cfl",
       "notebook": "numerical-pde-hpc/notebooks/built/05-stability-and-cfl.ipynb",
       "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
       "example_ids": [
         "ex:stability-and-cfl-routing",
         "ex:stability-and-cfl-calculation"

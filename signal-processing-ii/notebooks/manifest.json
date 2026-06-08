@@ -20,8 +20,8 @@
       "title": "Filter Banks",
       "notebook": "signal-processing-ii/notebooks/built/02-filter-banks.ipynb",
       "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:filter-banks-routing",
         "ex:filter-banks-calculation"

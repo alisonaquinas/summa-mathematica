@@ -119,9 +119,9 @@
       "chapter": "09-series-solutions",
       "title": "Series Solutions",
       "notebook": "differential-equations/notebooks/built/09-series-solutions.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
       "example_ids": [
         "ex:09-series-solutions-1",
         "ex:09-series-solutions-2",

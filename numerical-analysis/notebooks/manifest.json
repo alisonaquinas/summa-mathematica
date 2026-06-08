@@ -21,8 +21,8 @@
       "title": "Conditioning And Stability",
       "notebook": "numerical-analysis/notebooks/built/02-conditioning-and-stability.ipynb",
       "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
       "example_ids": [
         "ex:numerical-analysis-ill-conditioned-difference",
         "ex:numerical-analysis-residual-condition",
@@ -115,9 +115,9 @@
       "chapter": "09-least-squares",
       "title": "Least Squares",
       "notebook": "numerical-analysis/notebooks/built/09-least-squares.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:numerical-analysis-line-fit",
         "ex:numerical-analysis-normal-warning",

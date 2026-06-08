@@ -7,9 +7,9 @@
       "chapter": "01-side-channels-and-leakage",
       "title": "Side Channels And Leakage",
       "notebook": "cryptography-ii/notebooks/built/01-side-channels-and-leakage.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
       "example_ids": [
         "ex:side-channels-and-leakage-routing",
         "ex:side-channels-and-leakage-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-interactive-proofs",
       "title": "Interactive Proofs",
-      "notebook": "cryptography-ii/notebooks/built/03-interactive-proofs.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:interactive-proofs-routing",
         "ex:interactive-proofs-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-zero-knowledge-proofs",
       "title": "Zero Knowledge Proofs",
-      "notebook": "cryptography-ii/notebooks/built/04-zero-knowledge-proofs.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:zero-knowledge-proofs-routing",
         "ex:zero-knowledge-proofs-calculation"

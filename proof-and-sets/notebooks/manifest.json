@@ -33,9 +33,9 @@
       "chapter": "03-functions-and-relations",
       "title": "Functions And Relations",
       "notebook": "proof-and-sets/notebooks/built/03-functions-and-relations.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
       "example_ids": [
         "ex:function-check",
         "ex:image-preimage",
@@ -46,10 +46,10 @@
     {
       "chapter": "04-direct-proof",
       "title": "Direct Proof",
-      "notebook": "proof-and-sets/notebooks/built/04-direct-proof.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:direct-proof-divisibility",
         "ex:direct-proof-subset"
@@ -150,10 +150,10 @@
     {
       "chapter": "11-proof-strategy",
       "title": "Proof Strategy",
-      "notebook": "proof-and-sets/notebooks/built/11-proof-strategy.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:direct-or-contrapositive",
         "ex:set-equality-routing",

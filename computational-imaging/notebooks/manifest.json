@@ -32,8 +32,8 @@
       "title": "Fourier Slice And FBP",
       "notebook": "computational-imaging/notebooks/built/03-fourier-slice-and-fbp.ipynb",
       "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
       "example_ids": [
         "ex:computational-imaging-fourier-slice-and-fbp",
         "ex:computational-imaging-fourier-slice-and-fbp-boundary"
@@ -80,8 +80,8 @@
       "title": "Regularization",
       "notebook": "computational-imaging/notebooks/built/07-regularization.ipynb",
       "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:computational-imaging-regularization",
         "ex:computational-imaging-regularization-boundary"
@@ -116,8 +116,8 @@
       "title": "MR And Fourier Sample Reconstruction",
       "notebook": "computational-imaging/notebooks/built/10-mr-and-fourier-sample-reconstruction.ipynb",
       "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
       "example_ids": [
         "ex:computational-imaging-mr-and-fourier-sample-reconstruction",
         "ex:computational-imaging-mr-and-fourier-sample-reconstruction-boundary"

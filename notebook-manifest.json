@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-06-08T02:12:36+00:00",
+  "generated_at": "2026-06-08T02:19:25+00:00",
   "generator": "scripts/generate_chapter_notebooks.py",
   "books": [
     {
@@ -209,8 +209,8 @@
           "title": "Universal Properties",
           "notebook": "abstract-algebra/notebooks/built/14-universal-properties.ipynb",
           "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "template": "logic_finite_model",
+          "rationale": "Finite truth-table, relation, or proof-boundary model.",
           "example_ids": [
             "ex:product-zmod-projections",
             "ex:module-coproduct-direct-sum",
@@ -272,9 +272,9 @@
           "chapter": "02-minimal-and-characteristic-polynomials",
           "title": "Minimal And Characteristic Polynomials",
           "notebook": "advanced-linear-algebra/notebooks/built/02-minimal-and-characteristic-polynomials.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "linear_algebra",
-          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:minimal-and-characteristic-polynomials-routing",
             "ex:minimal-and-characteristic-polynomials-calculation"
@@ -399,9 +399,9 @@
           "chapter": "02-linear-systems-and-fundamental-matrices",
           "title": "Linear Systems And Fundamental Matrices",
           "notebook": "advanced-ode-special-functions/notebooks/built/02-linear-systems-and-fundamental-matrices.ipynb",
-          "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "label": "notebook-recommended-visual",
+          "template": "linear_algebra",
+          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
           "example_ids": [
             "ex:linear-systems-and-fundamental-matrices-routing",
             "ex:linear-systems-and-fundamental-matrices-calculation"
@@ -459,9 +459,9 @@
           "chapter": "07-regular-singular-points",
           "title": "Regular Singular Points",
           "notebook": "advanced-ode-special-functions/notebooks/built/07-regular-singular-points.ipynb",
-          "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "label": "notebook-optional-symbolic",
+          "template": "graph_combinatorics",
+          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
           "example_ids": [
             "ex:regular-singular-points-routing",
             "ex:regular-singular-points-calculation"
@@ -586,9 +586,9 @@
           "chapter": "07-ito-calculus-introduction",
           "title": "Ito Calculus Introduction",
           "notebook": "advanced-probability/notebooks/built/07-ito-calculus-introduction.ipynb",
-          "label": "notebook-required",
-          "template": "probability",
-          "rationale": "Simulation of random variables, distributions, or information.",
+          "label": "notebook-recommended-visual",
+          "template": "calculus",
+          "rationale": "Function graph, derivative, integral, or series computation.",
           "example_ids": [
             "ex:ito-calculus-introduction-routing",
             "ex:ito-calculus-introduction-calculation"
@@ -716,8 +716,8 @@
           "title": "Quadratic Structure",
           "notebook": "algebra-foundations/notebooks/built/06-quadratic-structure.ipynb",
           "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:quadratic-factoring-check",
             "ex:quadratic-completing-square",
@@ -745,9 +745,9 @@
           "chapter": "08-rational-expressions",
           "title": "Rational Expressions",
           "notebook": "algebra-foundations/notebooks/built/08-rational-expressions.ipynb",
-          "label": "notebook-required",
-          "template": "signal_complex",
-          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:factor-cancel-domain",
             "ex:illegal-term-cancellation",
@@ -808,9 +808,9 @@
           "chapter": "12-systems-of-equations",
           "title": "Systems Of Equations",
           "notebook": "algebra-foundations/notebooks/built/12-systems-of-equations.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "linear_algebra",
-          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:graph-interpretation-system",
             "ex:solution-type-classification",
@@ -990,9 +990,9 @@
           "chapter": "01-affine-varieties",
           "title": "Affine Varieties",
           "notebook": "algebraic-geometry/notebooks/built/01-affine-varieties.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "label": "notebook-recommended-visual",
+          "template": "geometry_topology",
+          "rationale": "Geometric visualization or finite model of a topological idea.",
           "example_ids": [
             "ex:ag-affine-parabola-ring",
             "ex:ag-affine-two-lines",
@@ -1041,10 +1041,10 @@
         {
           "chapter": "05-schemes-and-spec",
           "title": "Schemes And Spec",
-          "notebook": "algebraic-geometry/notebooks/built/05-schemes-and-spec.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:ag-spec-field",
             "ex:ag-spec-z-basic-open",
@@ -1054,10 +1054,10 @@
         {
           "chapter": "06-scheme-morphisms",
           "title": "Scheme Morphisms",
-          "notebook": "algebraic-geometry/notebooks/built/06-scheme-morphisms.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:ag-fiber-product-affine",
             "ex:ag-fiber-over-point",
@@ -1080,10 +1080,10 @@
         {
           "chapter": "08-sheaf-cohomology",
           "title": "Sheaf Cohomology",
-          "notebook": "algebraic-geometry/notebooks/built/08-sheaf-cohomology.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:ag-cech-p1-cover",
             "ex:ag-affine-vanishing",
@@ -1188,10 +1188,10 @@
         {
           "chapter": "04-hilbert-and-quot-schemes",
           "title": "Hilbert And Quot Schemes",
-          "notebook": "algebraic-geometry-ii/notebooks/built/04-hilbert-and-quot-schemes.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:hilbert-and-quot-schemes-routing",
             "ex:hilbert-and-quot-schemes-calculation"
@@ -1200,10 +1200,10 @@
         {
           "chapter": "05-etale-cohomology",
           "title": "Etale Cohomology",
-          "notebook": "algebraic-geometry-ii/notebooks/built/05-etale-cohomology.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:etale-cohomology-routing",
             "ex:etale-cohomology-calculation"
@@ -1441,8 +1441,8 @@
           "title": "Vectors And Space",
           "notebook": "calculus-sequence/notebooks/built/12-vectors-and-space.ipynb",
           "label": "notebook-recommended-visual",
-          "template": "calculus",
-          "rationale": "Function graph, derivative, integral, or series computation.",
+          "template": "linear_algebra",
+          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
           "example_ids": [
             "ex:projection-check",
             "ex:cross-product-area",
@@ -1488,8 +1488,8 @@
           "title": "Vector Fields",
           "notebook": "calculus-sequence/notebooks/built/15-vector-fields.ipynb",
           "label": "notebook-recommended-visual",
-          "template": "calculus",
-          "rationale": "Function graph, derivative, integral, or series computation.",
+          "template": "linear_algebra",
+          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
           "example_ids": [
             "ex:radial-field-flow",
             "ex:flow-line-setup",
@@ -1593,9 +1593,9 @@
           "chapter": "04-tensor-products-and-flatness",
           "title": "Tensor Products And Flatness",
           "notebook": "commutative-algebra/notebooks/built/04-tensor-products-and-flatness.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "label": "notebook-recommended-visual",
+          "template": "linear_algebra",
+          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
           "example_ids": [
             "ex:commutative-algebra-tensor-products-and-flatness"
           ]
@@ -1615,9 +1615,9 @@
           "chapter": "06-integral-extensions",
           "title": "Integral Extensions",
           "notebook": "commutative-algebra/notebooks/built/06-integral-extensions.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "label": "notebook-recommended-visual",
+          "template": "calculus",
+          "rationale": "Function graph, derivative, integral, or series computation.",
           "example_ids": [
             "ex:commutative-algebra-integral-extensions"
           ]
@@ -1659,9 +1659,9 @@
           "chapter": "10-spec-and-zariski-topology",
           "title": "Spec And Zariski Topology",
           "notebook": "commutative-algebra/notebooks/built/10-spec-and-zariski-topology.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "label": "notebook-recommended-visual",
+          "template": "geometry_topology",
+          "rationale": "Geometric visualization or finite model of a topological idea.",
           "example_ids": [
             "ex:commutative-algebra-spec-and-zariski-topology"
           ]
@@ -1671,8 +1671,8 @@
           "title": "Homological Preview",
           "notebook": "commutative-algebra/notebooks/built/11-homological-preview.ipynb",
           "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "template": "logic_finite_model",
+          "rationale": "Finite truth-table, relation, or proof-boundary model.",
           "example_ids": [
             "ex:commutative-algebra-homological-preview"
           ]
@@ -1894,9 +1894,9 @@
           "chapter": "04-elliptic-functions",
           "title": "Elliptic Functions",
           "notebook": "complex-analysis-ii/notebooks/built/04-elliptic-functions.ipynb",
-          "label": "notebook-required",
-          "template": "signal_complex",
-          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:elliptic-functions-routing",
             "ex:elliptic-functions-calculation"
@@ -1998,8 +1998,8 @@
           "title": "Fourier Slice And FBP",
           "notebook": "computational-imaging/notebooks/built/03-fourier-slice-and-fbp.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "signal_complex",
+          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
           "example_ids": [
             "ex:computational-imaging-fourier-slice-and-fbp",
             "ex:computational-imaging-fourier-slice-and-fbp-boundary"
@@ -2046,8 +2046,8 @@
           "title": "Regularization",
           "notebook": "computational-imaging/notebooks/built/07-regularization.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:computational-imaging-regularization",
             "ex:computational-imaging-regularization-boundary"
@@ -2082,8 +2082,8 @@
           "title": "MR And Fourier Sample Reconstruction",
           "notebook": "computational-imaging/notebooks/built/10-mr-and-fourier-sample-reconstruction.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "signal_complex",
+          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
           "example_ids": [
             "ex:computational-imaging-mr-and-fourier-sample-reconstruction",
             "ex:computational-imaging-mr-and-fourier-sample-reconstruction-boundary"
@@ -2149,8 +2149,8 @@
           "title": "Deep Learning Reconstruction",
           "notebook": "computational-imaging-ii/notebooks/built/04-deep-learning-reconstruction.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:deep-learning-reconstruction-routing",
             "ex:deep-learning-reconstruction-calculation"
@@ -2283,9 +2283,9 @@
           "chapter": "05-geometry-and-calibration",
           "title": "Geometry And Calibration",
           "notebook": "computer-vision/notebooks/built/05-geometry-and-calibration.ipynb",
-          "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "label": "notebook-recommended-visual",
+          "template": "geometry_topology",
+          "rationale": "Geometric visualization or finite model of a topological idea.",
           "example_ids": [
             "ex:05-geometry-and-calibration-homography-map",
             "ex:05-geometry-and-calibration-dlt-assembly",
@@ -2479,8 +2479,8 @@
           "title": "Neural Rendering",
           "notebook": "computer-vision-ii/notebooks/built/05-neural-rendering.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:neural-rendering-routing",
             "ex:neural-rendering-calculation"
@@ -2490,9 +2490,9 @@
           "chapter": "06-radiance-fields",
           "title": "Radiance Fields",
           "notebook": "computer-vision-ii/notebooks/built/06-radiance-fields.ipynb",
-          "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:radiance-fields-routing",
             "ex:radiance-fields-calculation"
@@ -2503,8 +2503,8 @@
           "title": "View Synthesis Evaluation",
           "notebook": "computer-vision-ii/notebooks/built/07-view-synthesis-evaluation.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:view-synthesis-evaluation-routing",
             "ex:view-synthesis-evaluation-calculation"
@@ -2950,9 +2950,9 @@
           "chapter": "01-side-channels-and-leakage",
           "title": "Side Channels And Leakage",
           "notebook": "cryptography-ii/notebooks/built/01-side-channels-and-leakage.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "label": "notebook-required",
+          "template": "probability",
+          "rationale": "Simulation of random variables, distributions, or information.",
           "example_ids": [
             "ex:side-channels-and-leakage-routing",
             "ex:side-channels-and-leakage-calculation"
@@ -2973,10 +2973,10 @@
         {
           "chapter": "03-interactive-proofs",
           "title": "Interactive Proofs",
-          "notebook": "cryptography-ii/notebooks/built/03-interactive-proofs.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:interactive-proofs-routing",
             "ex:interactive-proofs-calculation"
@@ -2985,10 +2985,10 @@
         {
           "chapter": "04-zero-knowledge-proofs",
           "title": "Zero Knowledge Proofs",
-          "notebook": "cryptography-ii/notebooks/built/04-zero-knowledge-proofs.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:zero-knowledge-proofs-routing",
             "ex:zero-knowledge-proofs-calculation"
@@ -3161,9 +3161,9 @@
           "chapter": "09-time-series-workflow",
           "title": "Time Series Workflow",
           "notebook": "data-science/notebooks/built/09-time-series-workflow.ipynb",
-          "label": "notebook-required",
-          "template": "machine_learning",
-          "rationale": "Computational ML/data demo with a small synthetic data set.",
+          "label": "notebook-recommended-visual",
+          "template": "calculus",
+          "rationale": "Function graph, derivative, integral, or series computation.",
           "example_ids": [
             "ex:time-series-workflow-routing",
             "ex:time-series-workflow-calculation"
@@ -3527,9 +3527,9 @@
           "chapter": "09-series-solutions",
           "title": "Series Solutions",
           "notebook": "differential-equations/notebooks/built/09-series-solutions.ipynb",
-          "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "label": "notebook-recommended-visual",
+          "template": "calculus",
+          "rationale": "Function graph, derivative, integral, or series computation.",
           "example_ids": [
             "ex:09-series-solutions-1",
             "ex:09-series-solutions-2",
@@ -3601,9 +3601,9 @@
           "chapter": "02-submanifolds-and-regular-values",
           "title": "Submanifolds And Regular Values",
           "notebook": "differential-geometry/notebooks/built/02-submanifolds-and-regular-values.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "graph_combinatorics",
+          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
           "example_ids": [
             "ex:differential-geometry-submanifolds-and-regular-values"
           ]
@@ -3623,9 +3623,9 @@
           "chapter": "04-vector-fields-and-flows",
           "title": "Vector Fields And Flows",
           "notebook": "differential-geometry/notebooks/built/04-vector-fields-and-flows.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-required",
+          "template": "ode_pde",
+          "rationale": "Numerical evolution of a differential equation.",
           "example_ids": [
             "ex:differential-geometry-vector-fields-and-flows"
           ]
@@ -3635,8 +3635,8 @@
           "title": "Bundles And Tensors",
           "notebook": "differential-geometry/notebooks/built/05-bundles-and-tensors.ipynb",
           "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "template": "linear_algebra",
+          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
           "example_ids": [
             "ex:differential-geometry-bundles-and-tensors"
           ]
@@ -3765,9 +3765,9 @@
           "chapter": "04-harmonic-maps",
           "title": "Harmonic Maps",
           "notebook": "differential-geometry-ii/notebooks/built/04-harmonic-maps.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-required",
+          "template": "signal_complex",
+          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
           "example_ids": [
             "ex:harmonic-maps-routing",
             "ex:harmonic-maps-calculation"
@@ -3777,9 +3777,9 @@
           "chapter": "05-geometric-pde",
           "title": "Geometric Pde",
           "notebook": "differential-geometry-ii/notebooks/built/05-geometric-pde.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-required",
+          "template": "numerical_image",
+          "rationale": "Array, finite-difference, or image-style computation.",
           "example_ids": [
             "ex:geometric-pde-routing",
             "ex:geometric-pde-calculation"
@@ -3789,9 +3789,9 @@
           "chapter": "06-ricci-flow",
           "title": "Ricci Flow",
           "notebook": "differential-geometry-ii/notebooks/built/06-ricci-flow.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-required",
+          "template": "ode_pde",
+          "rationale": "Numerical evolution of a differential equation.",
           "example_ids": [
             "ex:ricci-flow-routing",
             "ex:ricci-flow-calculation"
@@ -3801,9 +3801,9 @@
           "chapter": "07-mean-curvature-flow",
           "title": "Mean Curvature Flow",
           "notebook": "differential-geometry-ii/notebooks/built/07-mean-curvature-flow.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-required",
+          "template": "ode_pde",
+          "rationale": "Numerical evolution of a differential equation.",
           "example_ids": [
             "ex:mean-curvature-flow-routing",
             "ex:mean-curvature-flow-calculation"
@@ -4784,9 +4784,9 @@
           "chapter": "08-trigonometric-graphs",
           "title": "Trigonometric Graphs",
           "notebook": "geometry-trigonometry/notebooks/built/08-trigonometric-graphs.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "graph_combinatorics",
+          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
           "example_ids": [
             "ex:trigonometric-graphs-routing",
             "ex:trigonometric-graphs-calculation"
@@ -4809,8 +4809,8 @@
           "title": "Vectors And Polar Form",
           "notebook": "geometry-trigonometry/notebooks/built/10-vectors-and-polar-form.ipynb",
           "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "template": "linear_algebra",
+          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
           "example_ids": [
             "ex:vectors-and-polar-form-routing",
             "ex:vectors-and-polar-form-calculation"
@@ -5082,9 +5082,9 @@
           "chapter": "02-laplacians-and-random-walks",
           "title": "Laplacians And Random Walks",
           "notebook": "graph-theory-combinatorics-ii/notebooks/built/02-laplacians-and-random-walks.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "probability",
+          "rationale": "Simulation of random variables, distributions, or information.",
           "example_ids": [
             "ex:laplacians-and-random-walks-routing",
             "ex:laplacians-and-random-walks-calculation"
@@ -5238,8 +5238,8 @@
           "title": "Distributions",
           "notebook": "harmonic-analysis/notebooks/built/03-distributions.ipynb",
           "label": "notebook-required",
-          "template": "signal_complex",
-          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+          "template": "probability",
+          "rationale": "Simulation of random variables, distributions, or information.",
           "example_ids": [
             "ex:03-distributions-heaviside",
             "ex:03-distributions-delta",
@@ -5293,9 +5293,9 @@
           "chapter": "07-singular-integrals",
           "title": "Singular Integrals",
           "notebook": "harmonic-analysis/notebooks/built/07-singular-integrals.ipynb",
-          "label": "notebook-required",
-          "template": "signal_complex",
-          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+          "label": "notebook-recommended-visual",
+          "template": "calculus",
+          "rationale": "Function graph, derivative, integral, or series computation.",
           "example_ids": [
             "ex:07-singular-integrals-riesz",
             "ex:07-singular-integrals-littlewood-paley",
@@ -5336,8 +5336,8 @@
           "title": "Pde Applications",
           "notebook": "harmonic-analysis/notebooks/built/10-pde-applications.ipynb",
           "label": "notebook-required",
-          "template": "signal_complex",
-          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+          "template": "numerical_image",
+          "rationale": "Array, finite-difference, or image-style computation.",
           "example_ids": [
             "ex:10-pde-applications-heat",
             "ex:10-pde-applications-poisson",
@@ -5570,10 +5570,10 @@
         {
           "chapter": "06-tor-and-ext",
           "title": "Tor And Ext",
-          "notebook": "homological-algebra/notebooks/built/06-tor-and-ext.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:tor-and-ext-routing",
             "ex:tor-and-ext-calculation"
@@ -5619,9 +5619,9 @@
           "chapter": "10-applications-to-algebra-and-geometry",
           "title": "Applications To Algebra And Geometry",
           "notebook": "homological-algebra/notebooks/built/10-applications-to-algebra-and-geometry.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "label": "notebook-recommended-visual",
+          "template": "geometry_topology",
+          "rationale": "Geometric visualization or finite model of a topological idea.",
           "example_ids": [
             "ex:applications-to-algebra-and-geometry-routing",
             "ex:applications-to-algebra-and-geometry-calculation"
@@ -5771,8 +5771,8 @@
           "title": "Statistical Learning Links",
           "notebook": "information-theory/notebooks/built/11-statistical-learning-links.ipynb",
           "label": "notebook-required",
-          "template": "probability",
-          "rationale": "Simulation of random variables, distributions, or information.",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:11-statistical-learning-links-log-loss",
             "ex:11-statistical-learning-links-mdl"
@@ -6219,9 +6219,9 @@
           "chapter": "08-trees-and-ensembles",
           "title": "Trees And Ensembles",
           "notebook": "machine-learning/notebooks/built/08-trees-and-ensembles.ipynb",
-          "label": "notebook-required",
-          "template": "machine_learning",
-          "rationale": "Computational ML/data demo with a small synthetic data set.",
+          "label": "notebook-optional-symbolic",
+          "template": "graph_combinatorics",
+          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
           "example_ids": [
             "ex:08-trees-and-ensembles-routine",
             "ex:08-trees-and-ensembles-diagnostic",
@@ -6484,9 +6484,9 @@
           "chapter": "03-frameworks-and-computation-graphs",
           "title": "Frameworks And Computation Graphs",
           "notebook": "machine-learning-systems/notebooks/built/03-frameworks-and-computation-graphs.ipynb",
-          "label": "notebook-required",
-          "template": "machine_learning",
-          "rationale": "Computational ML/data demo with a small synthetic data set.",
+          "label": "notebook-optional-symbolic",
+          "template": "graph_combinatorics",
+          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
           "example_ids": [
             "ex:frameworks-and-computation-graphs-routing",
             "ex:frameworks-and-computation-graphs-calculation"
@@ -6622,10 +6622,10 @@
         {
           "chapter": "03-deduction-and-soundness",
           "title": "Deduction And Soundness",
-          "notebook": "mathematical-logic/notebooks/built/03-deduction-and-soundness.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:deduction-and-soundness-routing",
             "ex:deduction-and-soundness-calculation"
@@ -6634,10 +6634,10 @@
         {
           "chapter": "04-completeness-and-compactness",
           "title": "Completeness And Compactness",
-          "notebook": "mathematical-logic/notebooks/built/04-completeness-and-compactness.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:completeness-and-compactness-routing",
             "ex:completeness-and-compactness-calculation"
@@ -6670,10 +6670,10 @@
         {
           "chapter": "07-incompleteness-orientation",
           "title": "Incompleteness Orientation",
-          "notebook": "mathematical-logic/notebooks/built/07-incompleteness-orientation.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:incompleteness-orientation-routing",
             "ex:incompleteness-orientation-calculation"
@@ -6889,9 +6889,9 @@
           "chapter": "01-corpora-and-lexical-resources",
           "title": "Corpora And Lexical Resources",
           "notebook": "natural-language-processing/notebooks/built/01-corpora-and-lexical-resources.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:corpora-and-lexical-resources-routing",
             "ex:corpora-and-lexical-resources-calculation"
@@ -6901,9 +6901,9 @@
           "chapter": "02-tokenization-and-normalization",
           "title": "Tokenization And Normalization",
           "notebook": "natural-language-processing/notebooks/built/02-tokenization-and-normalization.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:tokenization-and-normalization-routing",
             "ex:tokenization-and-normalization-calculation"
@@ -6925,9 +6925,9 @@
           "chapter": "04-feature-extraction",
           "title": "Feature Extraction",
           "notebook": "natural-language-processing/notebooks/built/04-feature-extraction.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:feature-extraction-routing",
             "ex:feature-extraction-calculation"
@@ -6937,9 +6937,9 @@
           "chapter": "05-tagging",
           "title": "Tagging",
           "notebook": "natural-language-processing/notebooks/built/05-tagging.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:tagging-routing",
             "ex:tagging-calculation"
@@ -6949,9 +6949,9 @@
           "chapter": "06-text-classification",
           "title": "Text Classification",
           "notebook": "natural-language-processing/notebooks/built/06-text-classification.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:text-classification-routing",
             "ex:text-classification-calculation"
@@ -6973,9 +6973,9 @@
           "chapter": "08-chunking-and-named-entities",
           "title": "Chunking And Named Entities",
           "notebook": "natural-language-processing/notebooks/built/08-chunking-and-named-entities.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:chunking-and-named-entities-routing",
             "ex:chunking-and-named-entities-calculation"
@@ -6997,9 +6997,9 @@
           "chapter": "10-feature-grammars-and-semantics",
           "title": "Feature Grammars And Semantics",
           "notebook": "natural-language-processing/notebooks/built/10-feature-grammars-and-semantics.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:feature-grammars-and-semantics-routing",
             "ex:feature-grammars-and-semantics-calculation"
@@ -7009,9 +7009,9 @@
           "chapter": "11-nlp-synthesis",
           "title": "Nlp Synthesis",
           "notebook": "natural-language-processing/notebooks/built/11-nlp-synthesis.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:nlp-synthesis-routing",
             "ex:nlp-synthesis-calculation"
@@ -7314,9 +7314,9 @@
           "chapter": "08-hyperelliptic-curves",
           "title": "Hyperelliptic Curves",
           "notebook": "number-theory-ii/notebooks/built/08-hyperelliptic-curves.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "algebra_number_crypto",
-          "rationale": "Finite algebraic or modular-arithmetic computation.",
+          "label": "notebook-recommended-visual",
+          "template": "geometry_topology",
+          "rationale": "Geometric visualization or finite model of a topological idea.",
           "example_ids": [
             "ex:hyperelliptic-curves-routing",
             "ex:hyperelliptic-curves-calculation"
@@ -7371,8 +7371,8 @@
           "title": "Conditioning And Stability",
           "notebook": "numerical-analysis/notebooks/built/02-conditioning-and-stability.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "ode_pde",
+          "rationale": "Numerical evolution of a differential equation.",
           "example_ids": [
             "ex:numerical-analysis-ill-conditioned-difference",
             "ex:numerical-analysis-residual-condition",
@@ -7465,9 +7465,9 @@
           "chapter": "09-least-squares",
           "title": "Least Squares",
           "notebook": "numerical-analysis/notebooks/built/09-least-squares.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "linear_algebra",
-          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+          "label": "notebook-required",
+          "template": "numerical_image",
+          "rationale": "Array, finite-difference, or image-style computation.",
           "example_ids": [
             "ex:numerical-analysis-line-fit",
             "ex:numerical-analysis-normal-warning",
@@ -7577,8 +7577,8 @@
           "title": "Stability And Cfl",
           "notebook": "numerical-pde-hpc/notebooks/built/05-stability-and-cfl.ipynb",
           "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "template": "ode_pde",
+          "rationale": "Numerical evolution of a differential equation.",
           "example_ids": [
             "ex:stability-and-cfl-routing",
             "ex:stability-and-cfl-calculation"
@@ -7698,8 +7698,8 @@
           "title": "Laplace Equation",
           "notebook": "partial-differential-equations/notebooks/built/04-laplace-equation.ipynb",
           "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "template": "signal_complex",
+          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
           "example_ids": [
             "ex:laplace-rectangle",
             "ex:laplace-disk-poisson-mode",
@@ -7753,8 +7753,8 @@
           "title": "Distributions",
           "notebook": "partial-differential-equations/notebooks/built/08-distributions.ipynb",
           "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "template": "probability",
+          "rationale": "Simulation of random variables, distributions, or information.",
           "example_ids": [
             "ex:distribution-heaviside",
             "ex:distribution-delta-source",
@@ -7766,8 +7766,8 @@
           "title": "Fourier Methods",
           "notebook": "partial-differential-equations/notebooks/built/09-fourier-methods.ipynb",
           "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "template": "signal_complex",
+          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
           "example_ids": [
             "ex:fourier-sine-coefficients",
             "ex:fourier-transform-heat",
@@ -7780,9 +7780,9 @@
           "chapter": "10-elliptic-equations",
           "title": "Elliptic Equations",
           "notebook": "partial-differential-equations/notebooks/built/10-elliptic-equations.ipynb",
-          "label": "notebook-required",
-          "template": "ode_pde",
-          "rationale": "Numerical evolution of a differential equation.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:elliptic-weak-poisson",
             "ex:elliptic-maximum-uniqueness",
@@ -7915,9 +7915,9 @@
           "chapter": "07-limit-theorems",
           "title": "Limit Theorems",
           "notebook": "probability-statistics/notebooks/built/07-limit-theorems.ipynb",
-          "label": "notebook-required",
-          "template": "probability",
-          "rationale": "Simulation of random variables, distributions, or information.",
+          "label": "notebook-recommended-visual",
+          "template": "calculus",
+          "rationale": "Function graph, derivative, integral, or series computation.",
           "example_ids": [
             "ex:07-limit-theorems-routine",
             "ex:07-limit-theorems-diagnostic",
@@ -7984,8 +7984,8 @@
           "title": "Regression",
           "notebook": "probability-statistics/notebooks/built/12-regression.ipynb",
           "label": "notebook-required",
-          "template": "probability",
-          "rationale": "Simulation of random variables, distributions, or information.",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:12-regression-routine",
             "ex:12-regression-inference",
@@ -8086,9 +8086,9 @@
           "chapter": "03-functions-and-relations",
           "title": "Functions And Relations",
           "notebook": "proof-and-sets/notebooks/built/03-functions-and-relations.ipynb",
-          "label": "notebook-required",
-          "template": "numerical_image",
-          "rationale": "Array, finite-difference, or image-style computation.",
+          "label": "notebook-optional-symbolic",
+          "template": "logic_finite_model",
+          "rationale": "Finite truth-table, relation, or proof-boundary model.",
           "example_ids": [
             "ex:function-check",
             "ex:image-preimage",
@@ -8099,10 +8099,10 @@
         {
           "chapter": "04-direct-proof",
           "title": "Direct Proof",
-          "notebook": "proof-and-sets/notebooks/built/04-direct-proof.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:direct-proof-divisibility",
             "ex:direct-proof-subset"
@@ -8203,10 +8203,10 @@
         {
           "chapter": "11-proof-strategy",
           "title": "Proof Strategy",
-          "notebook": "proof-and-sets/notebooks/built/11-proof-strategy.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:direct-or-contrapositive",
             "ex:set-equality-routing",
@@ -8290,8 +8290,8 @@
           "title": "Quaternionic Linear Algebra",
           "notebook": "quaternion-math/notebooks/built/05-quaternionic-linear-algebra.ipynb",
           "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "template": "linear_algebra",
+          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
           "example_ids": [
             "ex:quaternionic-linear-algebra-routing",
             "ex:quaternionic-linear-algebra-calculation"
@@ -8495,10 +8495,10 @@
         {
           "chapter": "11-lebesgue-measure",
           "title": "Lebesgue Measure",
-          "notebook": "real-analysis/notebooks/built/11-lebesgue-measure.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "calculus",
-          "rationale": "Function graph, derivative, integral, or series computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:11-lebesgue-measure-1",
             "ex:11-lebesgue-measure-2",
@@ -8509,10 +8509,10 @@
         {
           "chapter": "12-measurable-functions",
           "title": "Measurable Functions",
-          "notebook": "real-analysis/notebooks/built/12-measurable-functions.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "calculus",
-          "rationale": "Function graph, derivative, integral, or series computation.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:12-measurable-functions-1",
             "ex:12-measurable-functions-2",
@@ -8599,8 +8599,8 @@
           "title": "Markov Decision Processes",
           "notebook": "reinforcement-learning/notebooks/built/02-markov-decision-processes.ipynb",
           "label": "notebook-required",
-          "template": "machine_learning",
-          "rationale": "Computational ML/data demo with a small synthetic data set.",
+          "template": "probability",
+          "rationale": "Simulation of random variables, distributions, or information.",
           "example_ids": [
             "ex:reinforcement-learning-markov-decision-processes"
           ]
@@ -8854,9 +8854,9 @@
           "chapter": "02-characters",
           "title": "Characters",
           "notebook": "representation-theory/notebooks/built/02-characters.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:characters-routing",
             "ex:characters-calculation"
@@ -8866,9 +8866,9 @@
           "chapter": "03-orthogonality-relations",
           "title": "Orthogonality Relations",
           "notebook": "representation-theory/notebooks/built/03-orthogonality-relations.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:orthogonality-relations-routing",
             "ex:orthogonality-relations-calculation"
@@ -8878,9 +8878,9 @@
           "chapter": "04-maschke-and-semisimplicity",
           "title": "Maschke And Semisimplicity",
           "notebook": "representation-theory/notebooks/built/04-maschke-and-semisimplicity.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:maschke-and-semisimplicity-routing",
             "ex:maschke-and-semisimplicity-calculation"
@@ -8914,9 +8914,9 @@
           "chapter": "07-semisimple-algebras",
           "title": "Semisimple Algebras",
           "notebook": "representation-theory/notebooks/built/07-semisimple-algebras.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:semisimple-algebras-routing",
             "ex:semisimple-algebras-calculation"
@@ -8926,9 +8926,9 @@
           "chapter": "08-character-tables",
           "title": "Character Tables",
           "notebook": "representation-theory/notebooks/built/08-character-tables.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:character-tables-routing",
             "ex:character-tables-calculation"
@@ -8969,9 +8969,9 @@
           "chapter": "02-statistical-tests-for-randomness",
           "title": "Statistical Tests For Randomness",
           "notebook": "seminumerical-algorithms/notebooks/built/02-statistical-tests-for-randomness.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "numerical_image",
+          "rationale": "Array, finite-difference, or image-style computation.",
           "example_ids": [
             "ex:statistical-tests-for-randomness-routing",
             "ex:statistical-tests-for-randomness-calculation"
@@ -9006,8 +9006,8 @@
           "title": "Polynomial Arithmetic",
           "notebook": "seminumerical-algorithms/notebooks/built/05-polynomial-arithmetic.ipynb",
           "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:polynomial-arithmetic-routing",
             "ex:polynomial-arithmetic-calculation"
@@ -9029,9 +9029,9 @@
           "chapter": "07-cryptographic-computation-boundaries",
           "title": "Cryptographic Computation Boundaries",
           "notebook": "seminumerical-algorithms/notebooks/built/07-cryptographic-computation-boundaries.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "graph_combinatorics",
-          "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+          "label": "notebook-required",
+          "template": "numerical_image",
+          "rationale": "Array, finite-difference, or image-style computation.",
           "example_ids": [
             "ex:cryptographic-computation-boundaries-routing",
             "ex:cryptographic-computation-boundaries-calculation"
@@ -9132,9 +9132,9 @@
           "chapter": "07-replacement-and-rank",
           "title": "Replacement And Rank",
           "notebook": "set-theory-foundations/notebooks/built/07-replacement-and-rank.ipynb",
-          "label": "notebook-optional-symbolic",
-          "template": "logic_finite_model",
-          "rationale": "Finite truth-table, relation, or proof-boundary model.",
+          "label": "notebook-recommended-visual",
+          "template": "linear_algebra",
+          "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
           "example_ids": [
             "ex:replacement-and-rank-routing",
             "ex:replacement-and-rank-calculation"
@@ -9254,8 +9254,8 @@
           "title": "FIR And IIR Filter Design",
           "notebook": "signal-processing/notebooks/built/07-fir-and-iir-filter-design.ipynb",
           "label": "notebook-required",
-          "template": "signal_complex",
-          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+          "template": "numerical_image",
+          "rationale": "Array, finite-difference, or image-style computation.",
           "example_ids": [
             "ex:07-moving-average",
             "ex:07-choice",
@@ -9338,8 +9338,8 @@
           "title": "Filter Banks",
           "notebook": "signal-processing-ii/notebooks/built/02-filter-banks.ipynb",
           "label": "notebook-required",
-          "template": "signal_complex",
-          "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+          "template": "numerical_image",
+          "rationale": "Array, finite-difference, or image-style computation.",
           "example_ids": [
             "ex:filter-banks-routing",
             "ex:filter-banks-calculation"
@@ -9476,9 +9476,9 @@
           "chapter": "04-ito-calculus",
           "title": "Ito Calculus",
           "notebook": "stochastic-dynamics/notebooks/built/04-ito-calculus.ipynb",
-          "label": "notebook-required",
-          "template": "probability",
-          "rationale": "Simulation of random variables, distributions, or information.",
+          "label": "notebook-recommended-visual",
+          "template": "calculus",
+          "rationale": "Function graph, derivative, integral, or series computation.",
           "example_ids": [
             "ex:ito-calculus-routing",
             "ex:ito-calculus-calculation"
@@ -9758,9 +9758,9 @@
           "chapter": "05-quotient-spaces",
           "title": "Quotient Spaces",
           "notebook": "topology/notebooks/built/05-quotient-spaces.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:quotient-circle",
             "ex:saturated-interval",
@@ -9770,10 +9770,10 @@
         {
           "chapter": "06-connectedness",
           "title": "Connectedness",
-          "notebook": "topology/notebooks/built/06-connectedness.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:connected-image",
             "ex:interval-connected-test",
@@ -9783,10 +9783,10 @@
         {
           "chapter": "07-compactness",
           "title": "Compactness",
-          "notebook": "topology/notebooks/built/07-compactness.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:closed-subset-compact",
             "ex:compact-hausdorff-homeomorphism",
@@ -9796,10 +9796,10 @@
         {
           "chapter": "08-separation-axioms",
           "title": "Separation Axioms",
-          "notebook": "topology/notebooks/built/08-separation-axioms.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:sierpinski-tzero",
             "ex:cofinite-t-one-not-hausdorff",
@@ -9836,9 +9836,9 @@
           "chapter": "11-fundamental-group",
           "title": "Fundamental Group",
           "notebook": "topology/notebooks/built/11-fundamental-group.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:circle-pi-one",
             "ex:punctured-plane-pi-one",
@@ -9892,10 +9892,10 @@
         {
           "chapter": "03-cohomology-and-cup-products",
           "title": "Cohomology And Cup Products",
-          "notebook": "topology-ii/notebooks/built/03-cohomology-and-cup-products.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "notebook": null,
+          "label": "skip-proof-only",
+          "template": null,
+          "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
           "example_ids": [
             "ex:cohomology-and-cup-products-routing",
             "ex:cohomology-and-cup-products-calculation"
@@ -9917,9 +9917,9 @@
           "chapter": "05-higher-homotopy-groups",
           "title": "Higher Homotopy Groups",
           "notebook": "topology-ii/notebooks/built/05-higher-homotopy-groups.ipynb",
-          "label": "notebook-recommended-visual",
-          "template": "geometry_topology",
-          "rationale": "Geometric visualization or finite model of a topological idea.",
+          "label": "notebook-optional-symbolic",
+          "template": "algebra_number_crypto",
+          "rationale": "Finite algebraic or modular-arithmetic computation.",
           "example_ids": [
             "ex:higher-homotopy-groups-routing",
             "ex:higher-homotopy-groups-calculation"
@@ -9979,7 +9979,7 @@
   "totals": {
     "books": 66,
     "chapters": 750,
-    "notebooks": 750,
-    "skipped": 0
+    "notebooks": 731,
+    "skipped": 19
   }
 }

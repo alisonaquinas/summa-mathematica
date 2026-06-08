@@ -40,9 +40,9 @@
       "chapter": "04-tensor-products-and-flatness",
       "title": "Tensor Products And Flatness",
       "notebook": "commutative-algebra/notebooks/built/04-tensor-products-and-flatness.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:commutative-algebra-tensor-products-and-flatness"
       ]
@@ -62,9 +62,9 @@
       "chapter": "06-integral-extensions",
       "title": "Integral Extensions",
       "notebook": "commutative-algebra/notebooks/built/06-integral-extensions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
       "example_ids": [
         "ex:commutative-algebra-integral-extensions"
       ]
@@ -106,9 +106,9 @@
       "chapter": "10-spec-and-zariski-topology",
       "title": "Spec And Zariski Topology",
       "notebook": "commutative-algebra/notebooks/built/10-spec-and-zariski-topology.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:commutative-algebra-spec-and-zariski-topology"
       ]
@@ -118,8 +118,8 @@
       "title": "Homological Preview",
       "notebook": "commutative-algebra/notebooks/built/11-homological-preview.ipynb",
       "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
       "example_ids": [
         "ex:commutative-algebra-homological-preview"
       ]

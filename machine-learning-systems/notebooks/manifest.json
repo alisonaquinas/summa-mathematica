@@ -31,9 +31,9 @@
       "chapter": "03-frameworks-and-computation-graphs",
       "title": "Frameworks And Computation Graphs",
       "notebook": "machine-learning-systems/notebooks/built/03-frameworks-and-computation-graphs.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
       "example_ids": [
         "ex:frameworks-and-computation-graphs-routing",
         "ex:frameworks-and-computation-graphs-calculation"

@@ -43,9 +43,9 @@
       "chapter": "04-elliptic-functions",
       "title": "Elliptic Functions",
       "notebook": "complex-analysis-ii/notebooks/built/04-elliptic-functions.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:elliptic-functions-routing",
         "ex:elliptic-functions-calculation"

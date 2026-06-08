@@ -66,10 +66,10 @@
     {
       "chapter": "06-tor-and-ext",
       "title": "Tor And Ext",
-      "notebook": "homological-algebra/notebooks/built/06-tor-and-ext.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:tor-and-ext-routing",
         "ex:tor-and-ext-calculation"
@@ -115,9 +115,9 @@
       "chapter": "10-applications-to-algebra-and-geometry",
       "title": "Applications To Algebra And Geometry",
       "notebook": "homological-algebra/notebooks/built/10-applications-to-algebra-and-geometry.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:applications-to-algebra-and-geometry-routing",
         "ex:applications-to-algebra-and-geometry-calculation"

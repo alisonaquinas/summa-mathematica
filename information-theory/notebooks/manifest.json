@@ -128,8 +128,8 @@
       "title": "Statistical Learning Links",
       "notebook": "information-theory/notebooks/built/11-statistical-learning-links.ipynb",
       "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:11-statistical-learning-links-log-loss",
         "ex:11-statistical-learning-links-mdl"

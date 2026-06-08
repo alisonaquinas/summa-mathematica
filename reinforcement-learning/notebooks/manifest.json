@@ -19,8 +19,8 @@
       "title": "Markov Decision Processes",
       "notebook": "reinforcement-learning/notebooks/built/02-markov-decision-processes.ipynb",
       "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
       "example_ids": [
         "ex:reinforcement-learning-markov-decision-processes"
       ]

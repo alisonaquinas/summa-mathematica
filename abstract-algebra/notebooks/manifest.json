@@ -204,8 +204,8 @@
       "title": "Universal Properties",
       "notebook": "abstract-algebra/notebooks/built/14-universal-properties.ipynb",
       "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
       "example_ids": [
         "ex:product-zmod-projections",
         "ex:module-coproduct-direct-sum",

@@ -91,9 +91,9 @@
       "chapter": "08-hyperelliptic-curves",
       "title": "Hyperelliptic Curves",
       "notebook": "number-theory-ii/notebooks/built/08-hyperelliptic-curves.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:hyperelliptic-curves-routing",
         "ex:hyperelliptic-curves-calculation"

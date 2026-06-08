@@ -91,9 +91,9 @@
       "chapter": "08-trigonometric-graphs",
       "title": "Trigonometric Graphs",
       "notebook": "geometry-trigonometry/notebooks/built/08-trigonometric-graphs.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
       "example_ids": [
         "ex:trigonometric-graphs-routing",
         "ex:trigonometric-graphs-calculation"
@@ -116,8 +116,8 @@
       "title": "Vectors And Polar Form",
       "notebook": "geometry-trigonometry/notebooks/built/10-vectors-and-polar-form.ipynb",
       "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:vectors-and-polar-form-routing",
         "ex:vectors-and-polar-form-calculation"

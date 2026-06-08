@@ -30,10 +30,10 @@
     {
       "chapter": "03-cohomology-and-cup-products",
       "title": "Cohomology And Cup Products",
-      "notebook": "topology-ii/notebooks/built/03-cohomology-and-cup-products.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:cohomology-and-cup-products-routing",
         "ex:cohomology-and-cup-products-calculation"
@@ -55,9 +55,9 @@
       "chapter": "05-higher-homotopy-groups",
       "title": "Higher Homotopy Groups",
       "notebook": "topology-ii/notebooks/built/05-higher-homotopy-groups.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:higher-homotopy-groups-routing",
         "ex:higher-homotopy-groups-calculation"

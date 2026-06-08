@@ -103,9 +103,9 @@
       "chapter": "09-time-series-workflow",
       "title": "Time Series Workflow",
       "notebook": "data-science/notebooks/built/09-time-series-workflow.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
       "example_ids": [
         "ex:time-series-workflow-routing",
         "ex:time-series-workflow-calculation"

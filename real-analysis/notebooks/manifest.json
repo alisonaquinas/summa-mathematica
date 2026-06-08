@@ -146,10 +146,10 @@
     {
       "chapter": "11-lebesgue-measure",
       "title": "Lebesgue Measure",
-      "notebook": "real-analysis/notebooks/built/11-lebesgue-measure.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:11-lebesgue-measure-1",
         "ex:11-lebesgue-measure-2",
@@ -160,10 +160,10 @@
     {
       "chapter": "12-measurable-functions",
       "title": "Measurable Functions",
-      "notebook": "real-analysis/notebooks/built/12-measurable-functions.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:12-measurable-functions-1",
         "ex:12-measurable-functions-2",

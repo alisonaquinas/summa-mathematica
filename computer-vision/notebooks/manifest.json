@@ -63,9 +63,9 @@
       "chapter": "05-geometry-and-calibration",
       "title": "Geometry And Calibration",
       "notebook": "computer-vision/notebooks/built/05-geometry-and-calibration.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:05-geometry-and-calibration-homography-map",
         "ex:05-geometry-and-calibration-dlt-assembly",

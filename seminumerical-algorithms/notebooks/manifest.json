@@ -19,9 +19,9 @@
       "chapter": "02-statistical-tests-for-randomness",
       "title": "Statistical Tests For Randomness",
       "notebook": "seminumerical-algorithms/notebooks/built/02-statistical-tests-for-randomness.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:statistical-tests-for-randomness-routing",
         "ex:statistical-tests-for-randomness-calculation"
@@ -56,8 +56,8 @@
       "title": "Polynomial Arithmetic",
       "notebook": "seminumerical-algorithms/notebooks/built/05-polynomial-arithmetic.ipynb",
       "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:polynomial-arithmetic-routing",
         "ex:polynomial-arithmetic-calculation"
@@ -79,9 +79,9 @@
       "chapter": "07-cryptographic-computation-boundaries",
       "title": "Cryptographic Computation Boundaries",
       "notebook": "seminumerical-algorithms/notebooks/built/07-cryptographic-computation-boundaries.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:cryptographic-computation-boundaries-routing",
         "ex:cryptographic-computation-boundaries-calculation"

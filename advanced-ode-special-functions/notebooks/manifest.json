@@ -19,9 +19,9 @@
       "chapter": "02-linear-systems-and-fundamental-matrices",
       "title": "Linear Systems And Fundamental Matrices",
       "notebook": "advanced-ode-special-functions/notebooks/built/02-linear-systems-and-fundamental-matrices.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:linear-systems-and-fundamental-matrices-routing",
         "ex:linear-systems-and-fundamental-matrices-calculation"
@@ -79,9 +79,9 @@
       "chapter": "07-regular-singular-points",
       "title": "Regular Singular Points",
       "notebook": "advanced-ode-special-functions/notebooks/built/07-regular-singular-points.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
       "example_ids": [
         "ex:regular-singular-points-routing",
         "ex:regular-singular-points-calculation"

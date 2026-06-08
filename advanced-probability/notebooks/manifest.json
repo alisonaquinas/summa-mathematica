@@ -79,9 +79,9 @@
       "chapter": "07-ito-calculus-introduction",
       "title": "Ito Calculus Introduction",
       "notebook": "advanced-probability/notebooks/built/07-ito-calculus-introduction.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
       "example_ids": [
         "ex:ito-calculus-introduction-routing",
         "ex:ito-calculus-introduction-calculation"

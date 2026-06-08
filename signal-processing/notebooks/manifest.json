@@ -86,8 +86,8 @@
       "title": "FIR And IIR Filter Design",
       "notebook": "signal-processing/notebooks/built/07-fir-and-iir-filter-design.ipynb",
       "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:07-moving-average",
         "ex:07-choice",

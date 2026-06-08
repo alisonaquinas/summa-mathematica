@@ -44,8 +44,8 @@
       "title": "Deep Learning Reconstruction",
       "notebook": "computational-imaging-ii/notebooks/built/04-deep-learning-reconstruction.ipynb",
       "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:deep-learning-reconstruction-routing",
         "ex:deep-learning-reconstruction-calculation"

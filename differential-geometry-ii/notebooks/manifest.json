@@ -43,9 +43,9 @@
       "chapter": "04-harmonic-maps",
       "title": "Harmonic Maps",
       "notebook": "differential-geometry-ii/notebooks/built/04-harmonic-maps.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
       "example_ids": [
         "ex:harmonic-maps-routing",
         "ex:harmonic-maps-calculation"
@@ -55,9 +55,9 @@
       "chapter": "05-geometric-pde",
       "title": "Geometric Pde",
       "notebook": "differential-geometry-ii/notebooks/built/05-geometric-pde.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:geometric-pde-routing",
         "ex:geometric-pde-calculation"
@@ -67,9 +67,9 @@
       "chapter": "06-ricci-flow",
       "title": "Ricci Flow",
       "notebook": "differential-geometry-ii/notebooks/built/06-ricci-flow.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
       "example_ids": [
         "ex:ricci-flow-routing",
         "ex:ricci-flow-calculation"
@@ -79,9 +79,9 @@
       "chapter": "07-mean-curvature-flow",
       "title": "Mean Curvature Flow",
       "notebook": "differential-geometry-ii/notebooks/built/07-mean-curvature-flow.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
       "example_ids": [
         "ex:mean-curvature-flow-routing",
         "ex:mean-curvature-flow-calculation"

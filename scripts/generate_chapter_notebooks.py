@@ -215,7 +215,6 @@ TOPIC_RULES: list[tuple[str, str, str, tuple[str, ...]]] = [
             "differential-geometry",
             "knot",
             "homology",
-            "cohomology",
             "representation",
         ),
     ),
@@ -224,7 +223,6 @@ TOPIC_RULES: list[tuple[str, str, str, tuple[str, ...]]] = [
         "notebook-optional-symbolic",
         "Finite truth-table, relation, or proof-boundary model.",
         (
-            "proof",
             "sets",
             "set-theory",
             "logic",
@@ -254,6 +252,8 @@ SKIP_PROOF_ONLY_KEYWORDS = (
     "cohomology",
     "scheme",
     "sheaf",
+    "tor",
+    "ext",
 )
 
 
@@ -440,13 +440,16 @@ t = np.linspace(0, 1, 512, endpoint=False)
 signal = np.sin(2*np.pi*5*t) + 0.5*np.sin(2*np.pi*17*t)
 freq = np.fft.rfftfreq(t.size, d=t[1]-t[0])
 amp = np.abs(np.fft.rfft(signal)) / t.size
+amp[1:-1] *= 2
+print("bin spacing =", freq[1] - freq[0])
+print("Nyquist frequency =", freq[-1])
 
 fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(10, 3.6))
 ax0.plot(t, signal)
 ax0.set_title("Signal")
 ax0.set_xlabel("time")
 ax1.stem(freq[:40], amp[:40], basefmt=" ")
-ax1.set_title("Fourier amplitudes")
+ax1.set_title("Single-sided Fourier amplitudes")
 ax1.set_xlabel("frequency")
 plt.tight_layout()
 plt.show()
@@ -571,11 +574,15 @@ n = 40
 u = np.zeros((n, n))
 u[n//2-3:n//2+3, n//2-3:n//2+3] = 1.0
 alpha = 0.18
+assert alpha <= 0.25, "2D explicit heat update is unstable when alpha > 0.25"
 snapshots = [u.copy()]
 for _ in range(60):
+    # np.roll gives periodic boundary conditions.
     lap = np.roll(u, 1, 0) + np.roll(u, -1, 0) + np.roll(u, 1, 1) + np.roll(u, -1, 1) - 4*u
     u = u + alpha * lap
 snapshots.append(u.copy())
+print("boundary condition: periodic")
+print("stability condition alpha <= 0.25:", alpha <= 0.25)
 
 fig, axes = plt.subplots(1, 2, figsize=(7, 3.4))
 for ax, img, title in zip(axes, snapshots, ["initial array", "after diffusion"]):
@@ -600,6 +607,138 @@ for row in rows:
     print("{:<6} {:<6} {:<6} {:<6}".format(*map(str, row)))
 print("The columns match in every finite truth assignment:", all(r[2] == r[3] for r in rows))
 ''',
+}
+
+
+CHAPTER_DEMO_CODE: dict[tuple[str, str], str] = {
+    ("machine-learning", "06-classification"): r'''
+import numpy as np
+
+y_true = np.array([1, 1, 1, 0, 0, 0, 1, 0])
+y_pred = np.array([1, 1, 0, 0, 1, 0, 1, 0])
+tp = int(np.sum((y_true == 1) & (y_pred == 1)))
+tn = int(np.sum((y_true == 0) & (y_pred == 0)))
+fp = int(np.sum((y_true == 0) & (y_pred == 1)))
+fn = int(np.sum((y_true == 1) & (y_pred == 0)))
+accuracy = (tp + tn) / len(y_true)
+precision = tp / (tp + fp)
+recall = tp / (tp + fn)
+
+print({"TP": tp, "TN": tn, "FP": fp, "FN": fn})
+print("accuracy =", round(accuracy, 3))
+print("precision =", round(precision, 3))
+print("recall =", round(recall, 3))
+assert round(accuracy, 3) == 0.75
+''',
+    ("data-science", "02-data-import-and-tidy-data"): r'''
+import pandas as pd
+
+raw = pd.DataFrame({
+    "student": ["A", "B", "C"],
+    "algebra": [87, None, 91],
+    "calculus": [90, 82, None],
+})
+tidy = raw.melt(id_vars="student", var_name="course", value_name="score")
+missing_by_course = tidy.groupby("course")["score"].apply(lambda s: s.isna().mean())
+
+print(raw)
+print(tidy)
+print("missing fraction by course")
+print(missing_by_course)
+assert set(tidy.columns) == {"student", "course", "score"}
+assert len(tidy) == 6
+''',
+    ("numerical-analysis", "01-floating-point-arithmetic"): r'''
+import numpy as np
+
+eps = np.finfo(float).eps
+x = 1e8
+bad = np.sqrt(x + 1) - np.sqrt(x)
+stable = 1 / (np.sqrt(x + 1) + np.sqrt(x))
+print("machine epsilon =", eps)
+print("naive cancellation result =", bad)
+print("stable algebraic rewrite =", stable)
+print("relative error =", abs(bad - stable) / stable)
+assert abs(bad - stable) / stable > 1e-9
+''',
+    ("computational-imaging", "02-radon-transform-and-sinograms"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+n = 64
+y, x = np.mgrid[-1:1:complex(n), -1:1:complex(n)]
+phantom = ((x + 0.25)**2 + y**2 < 0.25**2).astype(float)
+phantom += 0.7 * (((x - 0.25)**2 / 0.18**2 + (y + 0.1)**2 / 0.35**2) < 1)
+angles = np.linspace(0, 180, 36, endpoint=False)
+sinogram = []
+for angle in angles:
+    theta = np.deg2rad(angle)
+    coord = x * np.cos(theta) + y * np.sin(theta)
+    bins = np.linspace(coord.min(), coord.max(), n + 1)
+    projection = np.array([phantom[(coord >= bins[i]) & (coord < bins[i + 1])].sum() for i in range(n)])
+    sinogram.append(projection)
+sinogram = np.array(sinogram)
+print("sinogram shape =", sinogram.shape)
+fig, axes = plt.subplots(1, 2, figsize=(8, 3.6))
+axes[0].imshow(phantom, cmap="gray")
+axes[0].set_title("phantom")
+axes[1].imshow(sinogram, aspect="auto", cmap="magma", extent=[-1, 1, angles[-1], angles[0]])
+axes[1].set_title("sinogram")
+for ax in axes:
+    ax.axis("off")
+plt.tight_layout()
+plt.show()
+''',
+    ("probability-statistics", "02-conditional-probability"): r'''
+prior = 0.02
+sensitivity = 0.95
+false_positive = 0.08
+evidence = sensitivity * prior + false_positive * (1 - prior)
+posterior = sensitivity * prior / evidence
+print("P(disease | positive) =", round(posterior, 4))
+print("Base-rate warning: high sensitivity need not imply high posterior when prior is small.")
+assert posterior < 0.25
+''',
+    ("differential-equations", "10-laplace-transform"): r'''
+import sympy as sp
+
+t, s = sp.symbols("t s", positive=True)
+f = sp.exp(-2*t) * sp.sin(3*t)
+F = sp.laplace_transform(f, t, s, noconds=True)
+back = sp.inverse_laplace_transform(F, s, t)
+print("f(t) =", f)
+print("Laplace transform =", F)
+print("inverse transform =", sp.simplify(back))
+assert sp.simplify(back - f) == 0
+''',
+    ("abstract-algebra", "01-groups"): r'''
+import math
+
+modulus = 12
+units = [a for a in range(modulus) if math.gcd(a, modulus) == 1]
+table = [[(a*b) % modulus for b in units] for a in units]
+identity_ok = all((1*a) % modulus == a and (a*1) % modulus == a for a in units)
+inverse_ok = all(any((a*b) % modulus == 1 for b in units) for a in units)
+closure_ok = all(value in units for row in table for value in row)
+print("U(12) =", units)
+print("closure:", closure_ok, "identity:", identity_ok, "inverses:", inverse_ok)
+assert closure_ok and identity_ok and inverse_ok
+''',
+}
+
+
+TEMPLATE_VARY_PROMPTS: dict[str, list[str]] = {
+    "linear_algebra": ["Change matrix entries.", "Compare rank, determinant, and geometric image."],
+    "calculus": ["Change the function or interval.", "Compare symbolic derivative/integral with the plot."],
+    "ode_pde": ["Change step size, initial value, or right-hand side.", "Check whether qualitative behavior persists."],
+    "probability": ["Change sample size or distribution.", "Watch convergence and variability."],
+    "signal_complex": ["Change sample rate and signal frequencies.", "Check bin spacing, Nyquist, and amplitude scaling."],
+    "machine_learning": ["Change labels/features or learning rate.", "Compare metric or loss changes."],
+    "graph_combinatorics": ["Change edges or start node.", "Check which graph invariants change."],
+    "algebra_number_crypto": ["Change modulus, operation, or polynomial.", "Check closure, inverses, roots, or congruences."],
+    "geometry_topology": ["Change the parametrized object or rotation.", "Check which geometric quantities stay invariant."],
+    "numerical_image": ["Change alpha, boundary condition, or iteration count.", "Check stability and boundary artifacts."],
+    "logic_finite_model": ["Change proposition formulas or finite domain.", "Check which rows witness failure."],
 }
 
 
@@ -688,19 +827,30 @@ def callout_titles(markdown: str, limit: int = 6) -> list[str]:
     return titles
 
 
-def load_examples(path: Path, limit: int = 2) -> list[dict[str, str]]:
+def example_items(data: Any) -> list[dict[str, Any]]:
+    if isinstance(data, list):
+        return [item for item in data if isinstance(item, dict)]
+    if isinstance(data, dict):
+        for key in ("examples", "worked_examples", "items"):
+            value = data.get(key)
+            if isinstance(value, list):
+                return [item for item in value if isinstance(item, dict)]
+        for value in data.values():
+            if isinstance(value, list) and all(isinstance(item, dict) for item in value):
+                return value
+    return []
+
+
+def load_examples(path: Path, limit: int | None = None) -> list[dict[str, str]]:
     if not path.exists():
         return []
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return []
-    if not isinstance(data, list):
-        return []
+    items = example_items(data)
     examples: list[dict[str, str]] = []
-    for item in data:
-        if not isinstance(item, dict):
-            continue
+    for item in items:
         examples.append(
             {
                 "id": str(item.get("id", "")),
@@ -710,7 +860,7 @@ def load_examples(path: Path, limit: int = 2) -> list[dict[str, str]]:
                 "check": strip_markdown(str(item.get("check", ""))),
             }
         )
-        if len(examples) >= limit:
+        if limit is not None and len(examples) >= limit:
             break
     return examples
 
@@ -718,10 +868,16 @@ def load_examples(path: Path, limit: int = 2) -> list[dict[str, str]]:
 def load_chapter_context(chapter_dir: Path) -> dict[str, Any]:
     chapter_md = chapter_dir / "chapter.md"
     markdown = chapter_md.read_text(encoding="utf-8") if chapter_md.exists() else ""
+    anchors = callout_titles(markdown)
+    concepts = bullet_section(markdown, "Load-Bearing Concepts")
+    if not concepts:
+        concepts = bullet_section(markdown, "Learning Targets")
+    if not concepts:
+        concepts = anchors[:6]
     return {
         "question": section_text(markdown, "Question"),
-        "concepts": bullet_section(markdown, "Load-Bearing Concepts"),
-        "anchors": callout_titles(markdown),
+        "concepts": concepts,
+        "anchors": anchors,
         "examples": load_examples(chapter_dir / "examples.json"),
     }
 
@@ -761,15 +917,17 @@ def examples_data_code(examples: list[dict[str, str]]) -> str:
 def classify(book_slug: str, chapter: dict[str, Any], chapter_dir: Path) -> tuple[str | None, str, str]:
     chapter_id = str(chapter.get("id", ""))
     title = str(chapter.get("title", chapter_id))
+    exact_demo = CHAPTER_DEMO_CODE.get((book_slug, chapter_id))
+    if exact_demo is not None:
+        default_template = BOOK_DEFAULT_TEMPLATE.get(book_slug) or "logic_finite_model"
+        for template, label, rationale, _ in TOPIC_RULES:
+            if template == default_template:
+                return template, label, rationale
     bits = [chapter_id, title]
-    knowledge = chapter_dir / "knowledge.json"
-    if knowledge.exists():
-        try:
-            data = json.loads(knowledge.read_text(encoding="utf-8"))
-            bits.append(" ".join(data.get("exports", [])))
-        except Exception:
-            pass
     text = slug_text(*bits)
+    raw_signal = max(keyword_score(text, keywords) for _, _, _, keywords in TOPIC_RULES)
+    if keyword_score(text, SKIP_PROOF_ONLY_KEYWORDS) and raw_signal == 0:
+        return None, "skip-proof-only", "No natural computational, visual, finite, or numerical demonstration was detected."
     default_template = BOOK_DEFAULT_TEMPLATE.get(book_slug)
     best: tuple[str, str, str, float] | None = None
     for template, label, rationale, keywords in TOPIC_RULES:
@@ -780,9 +938,16 @@ def classify(book_slug: str, chapter: dict[str, Any], chapter_dir: Path) -> tupl
             best = (template, label, rationale, score)
     if best:
         return best[0], best[1], best[2]
-    if keyword_score(text, SKIP_PROOF_ONLY_KEYWORDS):
-        return None, "skip-proof-only", "No natural computational, visual, finite, or numerical demonstration was detected."
     return None, "skip-proof-only", "No strong computational keyword matched."
+
+
+def demo_code_for(book_slug: str, chapter_id: str, template: str) -> str:
+    return CHAPTER_DEMO_CODE.get((book_slug, chapter_id), TEMPLATE_CODE[template])
+
+
+def vary_prompt_for(template: str) -> str:
+    prompts = TEMPLATE_VARY_PROMPTS.get(template, ["Change parameters.", "Compare with the chapter text."])
+    return "\n".join(f"- {prompt}" for prompt in prompts)
 
 
 def markdown_cell(source: str) -> dict[str, Any]:
@@ -852,10 +1017,10 @@ def notebook_for(
         ),
         code_cell(examples_data_code(context.get("examples", []))),
         markdown_cell("## Demonstration\n\nRun the cell and inspect how the computed object changes as parameters change."),
-        code_cell(TEMPLATE_CODE[template]),
+        code_cell(demo_code_for(book_slug, chapter_id, template)),
         markdown_cell(
             "## What to vary\n\n"
-            "- Change constants, matrix entries, sample sizes, or graph edges.\n"
+            f"{vary_prompt_for(template)}\n"
             "- Check which qualitative facts stay stable.\n"
             "- Compare the computation with the chapter's definitions and examples.\n"
             "- Write one sentence naming what the code verifies and what it does not prove."
@@ -925,6 +1090,11 @@ def generate(selected: set[str] | None, dry_run: bool) -> dict[str, Any]:
         book_slug = str(book.get("slug", book_dir.name))
         book_title = str(book.get("title", book_slug.replace("-", " ").title()))
         chapters = list(book.get("chapters", []))
+        if not dry_run:
+            built_dir = book_dir / "notebooks" / "built"
+            if built_dir.exists():
+                for old_notebook in built_dir.glob("*.ipynb"):
+                    old_notebook.unlink()
         book_entry = {
             "slug": book_slug,
             "title": book_title,

@@ -56,8 +56,8 @@
       "title": "Quaternionic Linear Algebra",
       "notebook": "quaternion-math/notebooks/built/05-quaternionic-linear-algebra.ipynb",
       "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:quaternionic-linear-algebra-routing",
         "ex:quaternionic-linear-algebra-calculation"

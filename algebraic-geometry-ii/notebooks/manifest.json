@@ -42,10 +42,10 @@
     {
       "chapter": "04-hilbert-and-quot-schemes",
       "title": "Hilbert And Quot Schemes",
-      "notebook": "algebraic-geometry-ii/notebooks/built/04-hilbert-and-quot-schemes.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:hilbert-and-quot-schemes-routing",
         "ex:hilbert-and-quot-schemes-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-etale-cohomology",
       "title": "Etale Cohomology",
-      "notebook": "algebraic-geometry-ii/notebooks/built/05-etale-cohomology.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:etale-cohomology-routing",
         "ex:etale-cohomology-calculation"

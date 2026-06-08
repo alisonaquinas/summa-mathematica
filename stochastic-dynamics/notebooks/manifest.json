@@ -43,9 +43,9 @@
       "chapter": "04-ito-calculus",
       "title": "Ito Calculus",
       "notebook": "stochastic-dynamics/notebooks/built/04-ito-calculus.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
       "example_ids": [
         "ex:ito-calculus-routing",
         "ex:ito-calculus-calculation"

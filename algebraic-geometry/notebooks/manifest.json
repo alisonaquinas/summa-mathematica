@@ -7,9 +7,9 @@
       "chapter": "01-affine-varieties",
       "title": "Affine Varieties",
       "notebook": "algebraic-geometry/notebooks/built/01-affine-varieties.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
       "example_ids": [
         "ex:ag-affine-parabola-ring",
         "ex:ag-affine-two-lines",
@@ -58,10 +58,10 @@
     {
       "chapter": "05-schemes-and-spec",
       "title": "Schemes And Spec",
-      "notebook": "algebraic-geometry/notebooks/built/05-schemes-and-spec.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:ag-spec-field",
         "ex:ag-spec-z-basic-open",
@@ -71,10 +71,10 @@
     {
       "chapter": "06-scheme-morphisms",
       "title": "Scheme Morphisms",
-      "notebook": "algebraic-geometry/notebooks/built/06-scheme-morphisms.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:ag-fiber-product-affine",
         "ex:ag-fiber-over-point",
@@ -97,10 +97,10 @@
     {
       "chapter": "08-sheaf-cohomology",
       "title": "Sheaf Cohomology",
-      "notebook": "algebraic-geometry/notebooks/built/08-sheaf-cohomology.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:ag-cech-p1-cover",
         "ex:ag-affine-vanishing",

@@ -79,9 +79,9 @@
       "chapter": "07-replacement-and-rank",
       "title": "Replacement And Rank",
       "notebook": "set-theory-foundations/notebooks/built/07-replacement-and-rank.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:replacement-and-rank-routing",
         "ex:replacement-and-rank-calculation"

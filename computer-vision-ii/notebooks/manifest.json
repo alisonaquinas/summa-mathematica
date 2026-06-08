@@ -56,8 +56,8 @@
       "title": "Neural Rendering",
       "notebook": "computer-vision-ii/notebooks/built/05-neural-rendering.ipynb",
       "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:neural-rendering-routing",
         "ex:neural-rendering-calculation"
@@ -67,9 +67,9 @@
       "chapter": "06-radiance-fields",
       "title": "Radiance Fields",
       "notebook": "computer-vision-ii/notebooks/built/06-radiance-fields.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:radiance-fields-routing",
         "ex:radiance-fields-calculation"
@@ -80,8 +80,8 @@
       "title": "View Synthesis Evaluation",
       "notebook": "computer-vision-ii/notebooks/built/07-view-synthesis-evaluation.ipynb",
       "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:view-synthesis-evaluation-routing",
         "ex:view-synthesis-evaluation-calculation"

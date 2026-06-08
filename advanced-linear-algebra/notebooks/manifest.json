@@ -19,9 +19,9 @@
       "chapter": "02-minimal-and-characteristic-polynomials",
       "title": "Minimal And Characteristic Polynomials",
       "notebook": "advanced-linear-algebra/notebooks/built/02-minimal-and-characteristic-polynomials.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
       "example_ids": [
         "ex:minimal-and-characteristic-polynomials-routing",
         "ex:minimal-and-characteristic-polynomials-calculation"

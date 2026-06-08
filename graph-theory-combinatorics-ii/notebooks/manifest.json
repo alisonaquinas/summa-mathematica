@@ -19,9 +19,9 @@
       "chapter": "02-laplacians-and-random-walks",
       "title": "Laplacians And Random Walks",
       "notebook": "graph-theory-combinatorics-ii/notebooks/built/02-laplacians-and-random-walks.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
       "example_ids": [
         "ex:laplacians-and-random-walks-routing",
         "ex:laplacians-and-random-walks-calculation"

@@ -180,8 +180,8 @@
       "title": "Vectors And Space",
       "notebook": "calculus-sequence/notebooks/built/12-vectors-and-space.ipynb",
       "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:projection-check",
         "ex:cross-product-area",
@@ -227,8 +227,8 @@
       "title": "Vector Fields",
       "notebook": "calculus-sequence/notebooks/built/15-vector-fields.ipynb",
       "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
       "example_ids": [
         "ex:radial-field-flow",
         "ex:flow-line-setup",

@@ -30,10 +30,10 @@
     {
       "chapter": "03-deduction-and-soundness",
       "title": "Deduction And Soundness",
-      "notebook": "mathematical-logic/notebooks/built/03-deduction-and-soundness.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:deduction-and-soundness-routing",
         "ex:deduction-and-soundness-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-completeness-and-compactness",
       "title": "Completeness And Compactness",
-      "notebook": "mathematical-logic/notebooks/built/04-completeness-and-compactness.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:completeness-and-compactness-routing",
         "ex:completeness-and-compactness-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-incompleteness-orientation",
       "title": "Incompleteness Orientation",
-      "notebook": "mathematical-logic/notebooks/built/07-incompleteness-orientation.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No natural computational, visual, finite, or numerical demonstration was detected.",
       "example_ids": [
         "ex:incompleteness-orientation-routing",
         "ex:incompleteness-orientation-calculation"

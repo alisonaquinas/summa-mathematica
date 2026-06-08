@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-radon-transform-and-sinograms-model",
       "exercise_anchor": "exr:computational-imaging-radon-transform-and-sinograms-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Radon Transform And Sinograms by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "A complete answer states the object being imaged, the x-ray/Radon measurement operator, the projection geometry, and the sinogram coordinates. The check explains which projection angle and detector offset each measurement represents."
     },
     {
       "anchor": "sol:computational-imaging-radon-transform-and-sinograms-computation",
       "exercise_anchor": "exr:computational-imaging-radon-transform-and-sinograms-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Radon Transform And Sinograms by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "Compute line integrals through the simple object, arrange those values by angle and detector offset, and interpret the resulting array as Radon data. The operator assumptions must stay visible throughout the calculation."
     },
     {
       "anchor": "sol:computational-imaging-radon-transform-and-sinograms-boundary",
       "exercise_anchor": "exr:computational-imaging-radon-transform-and-sinograms-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Radon Transform And Sinograms by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The in-scope example uses projection geometry and sinogram data as load-bearing structure. A similar-looking denoising or segmentation task should route elsewhere if it does not model Radon measurements."
     },
     {
       "anchor": "sol:computational-imaging-radon-transform-and-sinograms-source-map",
       "exercise_anchor": "exr:computational-imaging-radon-transform-and-sinograms-source-map",
-      "solution": "The supporting lane is analytical tomography and Radon-transform geometry; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Radon Transform And Sinograms by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The supporting lane is analytical tomography and Radon-transform geometry; the chapter is a clean-room synthesis of imaging operators, projection data, and reconstruction workflows."
     }
   ]
 }

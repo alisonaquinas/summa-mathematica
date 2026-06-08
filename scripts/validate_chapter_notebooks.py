@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import ast
 import contextlib
 import io
 import json
@@ -119,6 +120,33 @@ REQUIRED_CHAPTER_MARKERS = {
     "machine-learning/notebooks/built/09-neural-networks.ipynb": ["ReLU prediction", "dead ReLU"],
     "machine-learning/notebooks/built/13-generative-models.ipynb": ["VAE ELBO", "mode collapse"],
     "machine-learning/notebooks/built/14-evaluation.ipynb": ["rough two-SE interval", "leakage features"],
+    "abstract-algebra/notebooks/built/01-groups.ipynb": ["U(12)", "closure:"],
+    "algebra-foundations/notebooks/built/13-sequences-and-series.ipynb": ["arithmetic terms:", "geometric terms:"],
+    "algebraic-geometry/notebooks/built/04-dimension-and-smoothness.ipynb": ["curve equation:", "singular points"],
+    "complex-analysis/notebooks/built/03-cauchy-riemann-equations.ipynb": ["u_x =", "Cauchy-Riemann holds:"],
+    "computational-imaging/notebooks/built/02-radon-transform-and-sinograms.ipynb": ["sinogram shape =", "phantom"],
+    "computational-imaging/notebooks/built/07-regularization.ipynb": ["Tikhonov deblurring", "lambda={lam}"],
+    "differential-equations/notebooks/built/09-series-solutions.ipynb": ["series approximation", "residual through computed order"],
+    "differential-equations/notebooks/built/10-laplace-transform.ipynb": ["Laplace transform =", "inverse transform ="],
+    "homological-algebra/notebooks/built/06-tor-and-ext.ipynb": ["kernel of multiplication by 2 mod 2", "toy Tor certificate"],
+    "machine-learning/notebooks/built/05-regularization.ipynb": ["coefficient norms:", "Regularization shrinks flexible fits"],
+    "machine-learning/notebooks/built/06-classification.ipynb": ["accuracy =", "precision ="],
+    "machine-learning/notebooks/built/07-kernels.ipynb": ["kernel matrix shape =", "support-vector-prediction"],
+    "machine-learning/notebooks/built/08-trees-and-ensembles.ipynb": ["best tested threshold", "forest generalizes better"],
+    "machine-learning/notebooks/built/10-representation-learning.ipynb": ["singular values =", "variance captured by first representation"],
+    "machine-learning/notebooks/built/12-unsupervised-learning.ipynb": ["centers =", "Unsupervised clustering by k-means"],
+    "numerical-analysis/notebooks/built/01-floating-point-arithmetic.ipynb": ["machine epsilon =", "stable algebraic rewrite"],
+    "numerical-analysis/notebooks/built/02-conditioning-and-stability.ipynb": ["condition number =", "perturbed solution ="],
+    "numerical-analysis/notebooks/built/05-numerical-differentiation.ipynb": ["forward err", "central err"],
+    "probability-statistics/notebooks/built/02-conditional-probability.ipynb": ["P(disease | positive)", "Base-rate warning"],
+    "probability-statistics/notebooks/built/03-random-variables.ipynb": ["E[die roll] approx", "die roll"],
+    "probability-statistics/notebooks/built/05-common-distributions.ipynb": ["sample mean =", "Binomial distribution by simulation"],
+    "probability-statistics/notebooks/built/06-joint-distributions.ipynb": ["P_X =", "joint equals product marginals"],
+    "probability-statistics/notebooks/built/07-limit-theorems.ipynb": ["standardized mean approx mean/std", "Limit theorem: standardized sample means"],
+    "probability-statistics/notebooks/built/13-bayesian-updating.ipynb": ["posterior Beta parameters", "posterior mean"],
+    "signal-processing/notebooks/built/05-z-transform.ipynb": ["partial Z-transform =", "outside pole radius"],
+    "signal-processing/notebooks/built/07-fir-and-iir-filter-design.ipynb": ["DC gain =", "ex:07-poles"],
+    "topology/notebooks/built/01-topological-spaces.ipynb": ["finite topology:", "topology-closure-sierpinski"],
     "data-science/notebooks/built/02-data-import-and-tidy-data.ipynb": ["missing fraction by course", "tidy"],
     "data-science/notebooks/built/03-data-cleaning-and-missingness.ipynb": ["missing fraction by column", "cleaning certificate"],
     "data-science/notebooks/built/04-exploratory-data-analysis.ipynb": ["grouped EDA summary", "Score distribution"],
@@ -160,6 +188,29 @@ def execute_notebook_smoke(paths: list[Path]) -> list[str]:
                 failures.append(f"execution failure: {path.relative_to(ROOT)} cell {index}: {type(exc).__name__}: {exc}")
                 break
     return failures
+
+
+def exact_demo_notebook_rels() -> list[str]:
+    generator = ROOT / "scripts" / "generate_chapter_notebooks.py"
+    tree = ast.parse(generator.read_text(encoding="utf-8"))
+    rels: list[str] = []
+    for node in ast.walk(tree):
+        value = None
+        if isinstance(node, ast.Assign) and any(
+            isinstance(target, ast.Name) and target.id == "CHAPTER_DEMO_CODE" for target in node.targets
+        ):
+            value = node.value
+        elif isinstance(node, ast.AnnAssign) and isinstance(node.target, ast.Name) and node.target.id == "CHAPTER_DEMO_CODE":
+            value = node.value
+        if not isinstance(value, ast.Dict):
+            continue
+        for key in value.keys:
+            if not isinstance(key, ast.Tuple) or len(key.elts) != 2:
+                continue
+            book = ast.literal_eval(key.elts[0])
+            chapter = ast.literal_eval(key.elts[1])
+            rels.append(f"{book}/notebooks/built/{chapter}.ipynb")
+    return sorted(set(rels))
 
 
 def main() -> None:
@@ -233,6 +284,10 @@ def main() -> None:
     for built in ROOT.glob("*/notebooks/built/*.ipynb"):
         if built.resolve() not in referenced:
             failures.append(f"orphan notebook: {built.relative_to(ROOT)}")
+
+    for rel in exact_demo_notebook_rels():
+        if (ROOT / rel).exists() and rel not in REQUIRED_CHAPTER_MARKERS:
+            failures.append(f"exact-demo notebook lacks required markers: {rel}")
 
     for rel in REQUIRED_CHAPTER_MARKERS:
         required_path = ROOT / rel

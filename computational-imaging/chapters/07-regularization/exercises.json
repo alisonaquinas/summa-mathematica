@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-regularization-model",
       "exercise_anchor": "exr:computational-imaging-regularization-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Regularization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "A complete answer states the unknown image, measurement operator, data-fit term, penalty, and regularization parameter. The check explains how the penalty changes the reconstruction relative to pure data fitting."
     },
     {
       "anchor": "sol:computational-imaging-regularization-computation",
       "exercise_anchor": "exr:computational-imaging-regularization-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Regularization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "For quadratic Tikhonov regularization, differentiate the data-fit plus penalty objective and derive the normal equation (A^T A + lambda L^T L)x = A^T b. State the operator and penalty assumptions."
     },
     {
       "anchor": "sol:computational-imaging-regularization-boundary",
       "exercise_anchor": "exr:computational-imaging-regularization-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Regularization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The in-scope example uses a penalty or prior to trade data fit against smoothness, sparsity, or edge preservation. A task that only changes the measurement geometry or classifier objective should route elsewhere."
     },
     {
       "anchor": "sol:computational-imaging-regularization-source-map",
       "exercise_anchor": "exr:computational-imaging-regularization-source-map",
-      "solution": "The supporting lane is regularization design, priors, and image-quality tradeoffs; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Regularization by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The supporting lane is regularization design, priors, and image-quality tradeoffs; the chapter is a clean-room synthesis of operators, objectives, penalties, and reconstruction workflows."
     }
   ]
 }

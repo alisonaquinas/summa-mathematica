@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-A linear congruential generator uses x_{n+1}=a x_n+c mod m; Hull-Dobell conditions control full period.
+Multiplying 1+2x+x^2 by 1-x gives coefficients [1,1,-1,-1].
 
 Use the example in three visible passes:
 
-1. Name the object: a numerical representation, recurrence, arithmetic algorithm, or statistical test.
-2. Execute the method: state the recurrence or operation count, then test period, error, or residue behavior.
-3. Compare with the near-miss: A sequence that looks irregular in ten samples may still have a short period.
+1. Name the object: polynomial coefficient arrays and arithmetic operations.
+2. Execute the method: state the coefficient convention and compute convolution term by term.
+3. Compare with the near-miss: Pointwise multiplication of coefficient arrays is not polynomial multiplication.
 
 ## Failure Modes
 

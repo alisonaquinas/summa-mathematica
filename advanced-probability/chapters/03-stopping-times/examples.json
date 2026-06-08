@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:stopping-times-routing",
-      "problem": "Route a Stopping Times task by naming the object and certificate.",
-      "setup": "Object: adapted processes with E[M_{n+1}|F_n]=M_n. Method: condition on present information and verify integrability before using stopping.",
+      "id": "ex:03-stopping-times-routing",
+      "problem": "Route a 03 Stopping Times task by naming the object and certificate.",
+      "setup": "Object: a stopping time for an adapted process. Method: decide whether {tau <= n} can be checked from information available by time n, then record the boundedness or integrability condition before applying optional stopping.",
       "steps": [
-        "Write the chapter object explicitly: adapted processes with E[M_{n+1}|F_n]=M_n.",
-        "Carry out the chapter method: condition on present information and verify integrability before using stopping.",
-        "Compare against the boundary case: Optional stopping can fail without boundedness or integrability hypotheses."
+        "Write the chapter object explicitly: a stopping time for an adapted process.",
+        "Carry out the chapter method: decide whether {tau <= n} can be checked from information available by time n, then record the boundedness or integrability condition before applying optional stopping.",
+        "Compare against the boundary case: A rule that depends on the future maximum is not a stopping time."
       ],
-      "answer": "For fair coin increments X_i, M_n=sum_{i=1}^n X_i is a martingale because the next increment has conditional mean zero.",
-      "check": "Optional stopping can fail without boundedness or integrability hypotheses."
+      "answer": "For a path (0,1,2,1,3), the first hitting time of level 2 is tau=2, and each event {tau <= n} is determined by the prefix observed through time n.",
+      "check": "A rule that depends on the future maximum is not a stopping time."
     },
     {
-      "id": "ex:stopping-times-calculation",
-      "problem": "Compute or prove the core Stopping Times certificate on a small case.",
-      "setup": "For fair coin increments X_i, M_n=sum_{i=1}^n X_i is a martingale because the next increment has conditional mean zero.",
+      "id": "ex:03-stopping-times-calculation",
+      "problem": "Compute or prove the core 03 Stopping Times certificate on a small case.",
+      "setup": "For a path (0,1,2,1,3), the first hitting time of level 2 is tau=2, and each event {tau <= n} is determined by the prefix observed through time n.",
       "steps": [
         "Extract the object from the setup.",
         "Perform the method step with the condition written next to it.",
         "State why the near-miss fails."
       ],
-      "answer": "The certificate is valid because the solution uses condition on present information and verify integrability before using stopping.",
-      "check": "The boundary check is: Optional stopping can fail without boundedness or integrability hypotheses."
+      "answer": "The certificate is valid because the solution uses decide whether {tau <= n} can be checked from information available by time n, then record the boundedness or integrability condition before applying optional stopping.",
+      "check": "The boundary check is: A rule that depends on the future maximum is not a stopping time."
     }
   ]
 }

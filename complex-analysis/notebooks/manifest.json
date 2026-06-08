@@ -6,10 +6,10 @@
     {
       "chapter": "01-complex-numbers",
       "title": "Complex Numbers",
-      "notebook": "complex-analysis/notebooks/built/01-complex-numbers.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:complex-numbers-worked-check"
       ]
@@ -20,7 +20,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:holomorphic-functions-worked-check",
         "ex:holomorphic-functions-branch-domain"
@@ -40,10 +40,10 @@
     {
       "chapter": "04-power-series",
       "title": "Power Series",
-      "notebook": "complex-analysis/notebooks/built/04-power-series.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:power-series-worked-check",
         "ex:power-series-zero-order",
@@ -54,10 +54,10 @@
     {
       "chapter": "05-contour-integration",
       "title": "Contour Integration",
-      "notebook": "complex-analysis/notebooks/built/05-contour-integration.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:contour-integration-worked-check"
       ]
@@ -68,7 +68,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:cauchy-theorem-worked-check",
         "ex:cauchy-theorem-derivative-formula"
@@ -77,10 +77,10 @@
     {
       "chapter": "07-residues",
       "title": "Residues",
-      "notebook": "complex-analysis/notebooks/built/07-residues.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:residues-worked-check",
         "ex:residues-real-integral"
@@ -92,7 +92,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:conformal-maps-worked-check",
         "ex:conformal-maps-cayley",
@@ -103,10 +103,10 @@
     {
       "chapter": "09-harmonic-functions",
       "title": "Harmonic Functions",
-      "notebook": "complex-analysis/notebooks/built/09-harmonic-functions.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:harmonic-functions-worked-check",
         "ex:harmonic-functions-poisson-mode",
@@ -120,7 +120,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:analytic-continuation-worked-check",
         "ex:analytic-continuation-log-monodromy",
@@ -132,10 +132,10 @@
     {
       "chapter": "11-meromorphic-functions",
       "title": "Meromorphic Functions",
-      "notebook": "complex-analysis/notebooks/built/11-meromorphic-functions.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:meromorphic-functions-worked-check",
         "ex:meromorphic-functions-rouche"
@@ -144,10 +144,10 @@
     {
       "chapter": "12-complex-analysis-synthesis",
       "title": "Complex Analysis Synthesis",
-      "notebook": "complex-analysis/notebooks/built/12-complex-analysis-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:complex-analysis-synthesis-worked-check",
         "ex:complex-analysis-synthesis-cauchy-selection",

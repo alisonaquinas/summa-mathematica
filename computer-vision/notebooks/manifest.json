@@ -20,10 +20,10 @@
     {
       "chapter": "02-filtering",
       "title": "Filtering",
-      "notebook": "computer-vision/notebooks/built/02-filtering.ipynb",
-      "label": "notebook-required",
-      "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:02-filtering-median-impulse",
         "ex:02-filtering-pyramid-step",
@@ -34,10 +34,10 @@
     {
       "chapter": "03-edges-and-corners",
       "title": "Edges And Corners",
-      "notebook": "computer-vision/notebooks/built/03-edges-and-corners.ipynb",
-      "label": "notebook-required",
-      "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:03-edges-and-corners-nms-hysteresis",
         "ex:03-edges-and-corners-harris-window",
@@ -48,10 +48,10 @@
     {
       "chapter": "04-feature-descriptors",
       "title": "Feature Descriptors",
-      "notebook": "computer-vision/notebooks/built/04-feature-descriptors.ipynb",
-      "label": "notebook-required",
-      "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:04-feature-descriptors-descriptor-histogram",
         "ex:04-feature-descriptors-ratio-test",
@@ -90,10 +90,10 @@
     {
       "chapter": "07-motion",
       "title": "Motion",
-      "notebook": "computer-vision/notebooks/built/07-motion.ipynb",
-      "label": "notebook-required",
-      "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:07-motion-lk-residual",
         "ex:07-motion-aperture-conditioning",
@@ -118,10 +118,10 @@
     {
       "chapter": "09-object-recognition",
       "title": "Object Recognition",
-      "notebook": "computer-vision/notebooks/built/09-object-recognition.ipynb",
-      "label": "notebook-required",
-      "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:09-object-recognition-bof-nearest",
         "ex:09-object-recognition-visual-word",
@@ -132,10 +132,10 @@
     {
       "chapter": "10-deep-vision",
       "title": "Deep Vision",
-      "notebook": "computer-vision/notebooks/built/10-deep-vision.ipynb",
-      "label": "notebook-required",
-      "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:10-deep-vision-cross-entropy",
         "ex:10-deep-vision-shape-flow",
@@ -188,10 +188,10 @@
     {
       "chapter": "14-computer-vision-synthesis",
       "title": "Computer Vision Synthesis",
-      "notebook": "computer-vision/notebooks/built/14-computer-vision-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "computer_vision",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:14-computer-vision-synthesis-crack-inspection",
         "ex:14-computer-vision-synthesis-lane-routing",

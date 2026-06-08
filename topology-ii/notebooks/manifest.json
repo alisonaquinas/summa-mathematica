@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:simplicial-and-singular-homology-routing",
         "ex:simplicial-and-singular-homology-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:exact-sequences-in-homology-routing",
         "ex:exact-sequences-in-homology-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:cohomology-and-cup-products-routing",
         "ex:cohomology-and-cup-products-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:poincare-duality-routing",
         "ex:poincare-duality-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:higher-homotopy-groups-routing",
         "ex:higher-homotopy-groups-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:hurewicz-and-whitehead-routing",
         "ex:hurewicz-and-whitehead-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:surface-classification-routing",
         "ex:surface-classification-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:knot-invariants-routing",
         "ex:knot-invariants-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:topology-ii-synthesis-routing",
         "ex:topology-ii-synthesis-calculation"

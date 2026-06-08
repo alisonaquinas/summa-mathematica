@@ -18,10 +18,10 @@
     {
       "chapter": "02-convex-functions",
       "title": "Convex Functions",
-      "notebook": "convex-optimization/notebooks/built/02-convex-functions.ipynb",
-      "label": "notebook-required",
-      "template": "convex_optimization",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:convex-optimization-convex-functions-epigraph",
         "ex:convex-optimization-convex-functions-subgradient"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-convex-problems",
       "title": "Convex Problems",
-      "notebook": "convex-optimization/notebooks/built/03-convex-problems.ipynb",
-      "label": "notebook-required",
-      "template": "convex_optimization",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:convex-optimization-convex-problems-epigraph",
         "ex:convex-optimization-convex-problems-existence"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-gradient-and-subgradient-methods",
       "title": "Gradient And Subgradient Methods",
-      "notebook": "convex-optimization/notebooks/built/06-gradient-and-subgradient-methods.ipynb",
-      "label": "notebook-required",
-      "template": "convex_optimization",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:convex-optimization-gradient-step-failure",
         "ex:convex-optimization-subgradient-iterate"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-applications",
       "title": "Applications",
-      "notebook": "convex-optimization/notebooks/built/09-applications.ipynb",
-      "label": "notebook-required",
-      "template": "convex_optimization",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:convex-optimization-applications-least-squares",
         "ex:convex-optimization-applications-gp"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-online-and-stochastic-optimization",
       "title": "Online And Stochastic Optimization",
-      "notebook": "convex-optimization/notebooks/built/10-online-and-stochastic-optimization.ipynb",
-      "label": "notebook-required",
-      "template": "convex_optimization",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:convex-optimization-online-regret",
         "ex:convex-optimization-online-ogd"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-convex-optimization-synthesis",
       "title": "Convex Optimization Synthesis",
-      "notebook": "convex-optimization/notebooks/built/11-convex-optimization-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "convex_optimization",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:convex-optimization-synthesis-route",
         "ex:convex-optimization-synthesis-sdp"

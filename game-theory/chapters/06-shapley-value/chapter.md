@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.
+A Shapley calculation lists all player orders, adds each player marginal contribution when they enter, and averages those contributions.
 
 Use the example in three visible passes:
 
-1. Name the object: strategic interaction with information, timing, coalitions, or incentives.
-2. Execute the method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.
-3. Compare with the near-miss: Truthfulness in a second-price auction does not transfer to a first-price auction.
+1. Name the object: a cooperative game with coalition values.
+2. Execute the method: average each player marginal contribution over all player orders and check that the values sum to the grand coalition value.
+3. Compare with the near-miss: A payoff split that ignores marginal contributions is not a Shapley-value certificate.
 
 ## Failure Modes
 

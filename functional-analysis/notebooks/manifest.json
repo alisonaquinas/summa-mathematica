@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:01-normed-spaces-c0",
         "ex:01-normed-spaces-Ck",
@@ -22,7 +22,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:02-banach-spaces-c0",
         "ex:02-banach-spaces-polynomials",
@@ -35,7 +35,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:03-hilbert-spaces-canonical",
         "ex:03-hilbert-spaces-contrast",
@@ -46,10 +46,10 @@
     {
       "chapter": "04-bounded-linear-operators",
       "title": "Bounded Linear Operators",
-      "notebook": "functional-analysis/notebooks/built/04-bounded-linear-operators.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:04-bounded-linear-operators-canonical",
         "ex:04-bounded-linear-operators-contrast",
@@ -63,7 +63,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:05-duality-canonical",
         "ex:05-duality-contrast",
@@ -77,7 +77,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:06-hahn-banach-canonical",
         "ex:06-hahn-banach-contrast",
@@ -91,7 +91,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:07-uniform-boundedness-canonical",
         "ex:07-uniform-boundedness-contrast",
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:08-open-mapping-canonical",
         "ex:08-open-mapping-contrast",
@@ -116,10 +116,10 @@
     {
       "chapter": "09-compact-operators",
       "title": "Compact Operators",
-      "notebook": "functional-analysis/notebooks/built/09-compact-operators.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:09-compact-operators-canonical",
         "ex:09-compact-operators-contrast",
@@ -130,10 +130,10 @@
     {
       "chapter": "10-spectral-theory",
       "title": "Spectral Theory",
-      "notebook": "functional-analysis/notebooks/built/10-spectral-theory.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:10-spectral-theory-canonical",
         "ex:10-spectral-theory-contrast",
@@ -147,7 +147,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:11-weak-topologies-canonical",
         "ex:11-weak-topologies-contrast",
@@ -161,7 +161,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:12-functional-analysis-synthesis-canonical",
         "ex:12-functional-analysis-synthesis-contrast",

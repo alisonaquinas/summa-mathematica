@@ -6,10 +6,10 @@
     {
       "chapter": "01-weierstrass-products",
       "title": "Weierstrass Products",
-      "notebook": "complex-analysis-ii/notebooks/built/01-weierstrass-products.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:weierstrass-products-routing",
         "ex:weierstrass-products-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-mittag-leffler-theorem",
       "title": "Mittag Leffler Theorem",
-      "notebook": "complex-analysis-ii/notebooks/built/02-mittag-leffler-theorem.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:mittag-leffler-theorem-routing",
         "ex:mittag-leffler-theorem-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-picard-theorems",
       "title": "Picard Theorems",
-      "notebook": "complex-analysis-ii/notebooks/built/03-picard-theorems.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:picard-theorems-routing",
         "ex:picard-theorems-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-elliptic-functions",
       "title": "Elliptic Functions",
-      "notebook": "complex-analysis-ii/notebooks/built/04-elliptic-functions.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:elliptic-functions-routing",
         "ex:elliptic-functions-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-weierstrass-p-function",
       "title": "Weierstrass P Function",
-      "notebook": "complex-analysis-ii/notebooks/built/05-weierstrass-p-function.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:weierstrass-p-function-routing",
         "ex:weierstrass-p-function-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:riemann-surfaces-routing",
         "ex:riemann-surfaces-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-sheaves-of-germs",
       "title": "Sheaves Of Germs",
-      "notebook": "complex-analysis-ii/notebooks/built/07-sheaves-of-germs.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:sheaves-of-germs-routing",
         "ex:sheaves-of-germs-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-meromorphic-differentials",
       "title": "Meromorphic Differentials",
-      "notebook": "complex-analysis-ii/notebooks/built/08-meromorphic-differentials.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:meromorphic-differentials-routing",
         "ex:meromorphic-differentials-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-complex-analysis-ii-synthesis",
       "title": "Complex Analysis Ii Synthesis",
-      "notebook": "complex-analysis-ii/notebooks/built/09-complex-analysis-ii-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:complex-analysis-ii-synthesis-routing",
         "ex:complex-analysis-ii-synthesis-calculation"

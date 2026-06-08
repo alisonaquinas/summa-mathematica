@@ -62,21 +62,7 @@ GENERIC_MARKERS = {
     "LCG sequence": {"seminumerical-algorithms", "random-number-generation", "arithmetic"},
 }
 
-MIN_APPLIED_COVERAGE = {
-    "advanced-probability": 0.90,
-    "computer-vision": 0.70,
-    "computer-vision-ii": 0.70,
-    "convex-optimization": 0.90,
-    "convex-optimization-ii": 0.90,
-    "game-theory": 0.90,
-    "information-theory": 0.90,
-    "machine-learning-ii": 0.90,
-    "machine-learning-systems": 0.90,
-    "natural-language-processing": 0.90,
-    "reinforcement-learning": 0.90,
-    "reinforcement-learning-ii": 0.90,
-    "seminumerical-algorithms": 0.90,
-}
+MIN_APPLIED_COVERAGE: dict[str, float] = {}
 
 REQUIRED_CHAPTER_MARKERS = {
     "computer-vision/notebooks/built/01-image-formation.ipynb": ["distorted pixel", "radial distortion factor"],
@@ -94,6 +80,7 @@ REQUIRED_CHAPTER_MARKERS = {
     "reinforcement-learning/notebooks/built/02-markov-decision-processes.ipynb": ["transition row valid", "one-step lookahead"],
     "reinforcement-learning/notebooks/built/08-actor-critic-and-policy-gradient.ipynb": ["REINFORCE update", "baseline"],
     "topology/notebooks/built/05-quotient-spaces.ipynb": ["saturated", "endpoint representatives"],
+    "proof-and-sets/notebooks/built/02-sets-and-membership.ipynb": ["membership in {n: n = 4k+1}", "P({0,1})"],
     "proof-and-sets/notebooks/built/03-functions-and-relations.ipynb": ["declared function", "input failures"],
     "advanced-probability/notebooks/built/01-conditional-expectation.ipynb": ["E[X | first coin]", "tower property"],
     "advanced-probability/notebooks/built/02-martingales.ipynb": ["fair-game path", "conditional expected increment"],

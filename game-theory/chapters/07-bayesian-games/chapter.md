@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.
+If entering pays 5 for a high type and -1 for a low type with prior 0.3 on high, the expected payoff is 0.8, so enter is the ex-ante best response.
 
 Use the example in three visible passes:
 
-1. Name the object: strategic interaction with information, timing, coalitions, or incentives.
-2. Execute the method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.
-3. Compare with the near-miss: Truthfulness in a second-price auction does not transfer to a first-price auction.
+1. Name the object: players with types, priors, actions, and type-contingent payoffs.
+2. Execute the method: compute expected payoffs over the type distribution and choose best responses by information set.
+3. Compare with the near-miss: A best response after observing a type is not the same as an ex-ante Bayesian calculation.
 
 ## Failure Modes
 

@@ -6,10 +6,10 @@
     {
       "chapter": "01-side-channels-and-leakage",
       "title": "Side Channels And Leakage",
-      "notebook": "cryptography-ii/notebooks/built/01-side-channels-and-leakage.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:side-channels-and-leakage-routing",
         "ex:side-channels-and-leakage-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-implementation-hardening",
       "title": "Implementation Hardening",
-      "notebook": "cryptography-ii/notebooks/built/02-implementation-hardening.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:implementation-hardening-routing",
         "ex:implementation-hardening-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-interactive-proofs",
       "title": "Interactive Proofs",
-      "notebook": "cryptography-ii/notebooks/built/03-interactive-proofs.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:interactive-proofs-routing",
         "ex:interactive-proofs-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-zero-knowledge-proofs",
       "title": "Zero Knowledge Proofs",
-      "notebook": "cryptography-ii/notebooks/built/04-zero-knowledge-proofs.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:zero-knowledge-proofs-routing",
         "ex:zero-knowledge-proofs-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-commitments-and-sigma-protocols",
       "title": "Commitments And Sigma Protocols",
-      "notebook": "cryptography-ii/notebooks/built/05-commitments-and-sigma-protocols.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:commitments-and-sigma-protocols-routing",
         "ex:commitments-and-sigma-protocols-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-lattice-cryptography",
       "title": "Lattice Cryptography",
-      "notebook": "cryptography-ii/notebooks/built/06-lattice-cryptography.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:lattice-cryptography-routing",
         "ex:lattice-cryptography-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-code-and-hash-based-cryptography",
       "title": "Code And Hash Based Cryptography",
-      "notebook": "cryptography-ii/notebooks/built/07-code-and-hash-based-cryptography.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:code-and-hash-based-cryptography-routing",
         "ex:code-and-hash-based-cryptography-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-post-quantum-protocols",
       "title": "Post Quantum Protocols",
-      "notebook": "cryptography-ii/notebooks/built/08-post-quantum-protocols.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:post-quantum-protocols-routing",
         "ex:post-quantum-protocols-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-cryptography-ii-synthesis",
       "title": "Cryptography Ii Synthesis",
-      "notebook": "cryptography-ii/notebooks/built/09-cryptography-ii-synthesis.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:cryptography-ii-synthesis-routing",
         "ex:cryptography-ii-synthesis-calculation"

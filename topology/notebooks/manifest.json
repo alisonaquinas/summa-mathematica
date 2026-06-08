@@ -22,7 +22,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:basis-rational-intervals",
         "ex:subbasis-sierpinski",
@@ -35,7 +35,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:continuity-sierpinski",
         "ex:continuous-bijection-not-homeomorphism",
@@ -48,7 +48,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:product-basic-cylinder",
         "ex:box-not-product-open",
@@ -74,7 +74,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:connected-image",
         "ex:interval-connected-test",
@@ -87,7 +87,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:closed-subset-compact",
         "ex:compact-hausdorff-homeomorphism",
@@ -100,7 +100,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:sierpinski-tzero",
         "ex:cofinite-t-one-not-hausdorff",
@@ -113,7 +113,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:balls-basis",
         "ex:bounded-equivalent-metric",
@@ -126,7 +126,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:straight-line-convex",
         "ex:punctured-plane-retract",
@@ -139,7 +139,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:circle-pi-one",
         "ex:punctured-plane-pi-one",
@@ -152,7 +152,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:synthesis-circle-quotient",
         "ex:synthesis-torus",

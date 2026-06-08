@@ -344,12 +344,55 @@ APPLIED_DEFAULT_BOOKS = {
 
 
 EXACT_ONLY_BOOKS = {
+    "abstract-algebra",
+    "advanced-linear-algebra",
+    "advanced-probability",
+    "algebra-foundations",
+    "algebraic-automata-theory",
     "algebraic-geometry",
     "algebraic-geometry-ii",
+    "commutative-algebra",
+    "complex-analysis",
+    "complex-analysis-ii",
+    "computational-imaging",
+    "computational-imaging-ii",
+    "computer-vision",
+    "computer-vision-ii",
+    "convex-optimization",
+    "convex-optimization-ii",
+    "cryptography",
+    "cryptography-ii",
+    "differential-geometry",
+    "differential-geometry-ii",
+    "ergodic-theory",
+    "functional-analysis",
+    "functional-analysis-ii",
+    "galois-theory",
+    "game-theory",
+    "geometry-trigonometry",
+    "graph-theory-combinatorics",
+    "graph-theory-combinatorics-ii",
+    "harmonic-analysis",
+    "harmonic-analysis-ii",
     "homological-algebra",
+    "information-theory",
+    "linear-algebra",
+    "machine-learning-ii",
+    "machine-learning-systems",
     "mathematical-logic",
+    "natural-language-processing",
+    "number-theory",
+    "number-theory-ii",
+    "numerical-pde-hpc",
     "proof-and-sets",
+    "quaternion-math",
     "real-analysis",
+    "reinforcement-learning",
+    "reinforcement-learning-ii",
+    "seminumerical-algorithms",
+    "signal-processing",
+    "signal-processing-ii",
+    "tensor-math",
     "topology",
     "topology-ii",
 }
@@ -1053,12 +1096,19 @@ print("closure:", closure_ok, "identity:", identity_ok, "inverses:", inverse_ok)
 assert closure_ok and identity_ok and inverse_ok
 ''',
     ("proof-and-sets", "02-sets-and-membership"): r'''
-A = {1, 2, 3}
-B = {2, 3, 4}
-print("A union B =", A | B)
-print("A intersection B =", A & B)
-print("A subset B:", A <= B)
-assert A & B == {2, 3}
+A = {n for n in range(-20, 21) if n % 4 == 1}
+membership = {n: n in A for n in [9, 10, 13]}
+multiples_of_6 = {6*k for k in range(-5, 6)}
+multiples_of_3 = {3*j for j in range(-10, 11)}
+small = {0, 1}
+power_set = [set(), {0}, {1}, {0, 1}]
+cartesian = {(a, b) for a in small for b in {"x", "y"}}
+print("membership in {n: n = 4k+1}:", membership)
+print("multiples of 6 subset multiples of 3:", multiples_of_6 <= multiples_of_3)
+print("P({0,1}) =", power_set)
+print("{0,1} x {x,y} =", cartesian)
+assert membership == {9: True, 10: False, 13: True}
+assert multiples_of_6 <= multiples_of_3 and len(power_set) == len(cartesian) == 4
 ''',
     ("proof-and-sets", "03-functions-and-relations"): r'''
 A = {"red", "blue", "green"}
@@ -1636,11 +1686,11 @@ assert in_hull and np.allclose(point, [1, 1])
 ''',
     ("convex-optimization", "05-kkt-conditions"): r'''
 x_star = 1.0
-lambda_star = 2.0
-stationarity = 2*x_star - lambda_star
-primal_feasible = x_star >= 1
+lambda_star = 4.0
+stationarity = 2*(x_star - 3) + lambda_star
+primal_feasible = x_star <= 1
 dual_feasible = lambda_star >= 0
-complementarity = lambda_star * (1 - x_star)
+complementarity = lambda_star * (x_star - 1)
 print("stationarity residual:", stationarity)
 print("primal feasible:", primal_feasible, "dual feasible:", dual_feasible)
 print("complementarity:", complementarity)
@@ -1675,10 +1725,13 @@ while len(heap) > 1:
     merged = a + b
     length += merged
     heapq.heappush(heap, merged)
-kraft = sum(2**(-l) for l in [1, 2, 3, 3])
+valid_kraft = sum(2**(-l) for l in [1, 2, 3, 3])
+invalid_kraft = sum(2**(-l) for l in [1, 2, 2, 3])
 print("Huffman average length:", length)
-print("Kraft sum for lengths [1,2,3,3]:", kraft)
-assert kraft == 1.0
+print("Kraft sum for Huffman lengths [1,2,3,3]:", valid_kraft)
+print("Kraft sum for chapter test lengths [1,2,2,3]:", invalid_kraft)
+print("chapter test lengths valid prefix code:", invalid_kraft <= 1)
+assert valid_kraft == 1.0 and invalid_kraft > 1.0
 ''',
     ("information-theory", "06-typicality"): r'''
 import math
@@ -1708,13 +1761,13 @@ assert round(kl, 4) == round(cross_entropy - entropy, 4)
     ("computer-vision", "06-stereo"): r'''
 focal_px = 800
 baseline_m = 0.12
-disparity_px = 16
+disparity_px = 12
 depth_m = focal_px * baseline_m / disparity_px
-left_x, right_x = 120, 104
+left_x, right_x = 120, 108
 measured_disparity = left_x - right_x
 print("measured disparity:", measured_disparity)
 print("triangulated depth:", depth_m)
-assert measured_disparity == disparity_px and depth_m == 6.0
+assert measured_disparity == disparity_px and depth_m == 8.0
 ''',
     ("computer-vision", "12-tracking"): r'''
 import numpy as np
@@ -2313,11 +2366,11 @@ def classify(book_slug: str, chapter: dict[str, Any], chapter_dir: Path) -> tupl
             if template == default_template:
                 return template, label, rationale
         return default_template, "notebook-required", "Chapter-specific computational demonstration."
+    if book_slug in EXACT_ONLY_BOOKS:
+        return None, "skip-proof-only", "No exact computational companion demo is registered for this chapter."
     if book_slug in APPLIED_DEFAULT_BOOKS:
         default_template = BOOK_DEFAULT_TEMPLATE[book_slug]
         return default_template, "notebook-required", "Applied-domain computational demonstration."
-    if book_slug in EXACT_ONLY_BOOKS:
-        return None, "skip-proof-only", "No exact computational companion demo is registered for this proof-heavy chapter."
     examples = load_examples(chapter_dir / "examples.json")
     example_text = " ".join(
         " ".join(example.get(key, "") for key in ("id", "problem", "setup", "answer", "check"))

@@ -6,10 +6,10 @@
     {
       "chapter": "01-field-extensions-review",
       "title": "Field Extensions Review",
-      "notebook": "galois-theory/notebooks/built/01-field-extensions-review.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:field-extensions-review-routing",
         "ex:field-extensions-review-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:normal-and-separable-extensions-routing",
         "ex:normal-and-separable-extensions-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-galois-groups",
       "title": "Galois Groups",
-      "notebook": "galois-theory/notebooks/built/03-galois-groups.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:galois-groups-routing",
         "ex:galois-groups-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:fundamental-correspondence-routing",
         "ex:fundamental-correspondence-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:solvability-by-radicals-routing",
         "ex:solvability-by-radicals-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:cyclotomic-extensions-routing",
         "ex:cyclotomic-extensions-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-finite-fields-and-applications",
       "title": "Finite Fields And Applications",
-      "notebook": "galois-theory/notebooks/built/07-finite-fields-and-applications.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:finite-fields-and-applications-routing",
         "ex:finite-fields-and-applications-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:infinite-and-profinite-galois-theory-routing",
         "ex:infinite-and-profinite-galois-theory-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:computational-galois-theory-routing",
         "ex:computational-galois-theory-calculation"
@@ -117,7 +117,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:galois-cohomology-preview-routing",
         "ex:galois-cohomology-preview-calculation"
@@ -129,7 +129,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:galois-theory-synthesis-routing",
         "ex:galois-theory-synthesis-calculation"

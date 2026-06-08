@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-A linear congruential generator uses x_{n+1}=a x_n+c mod m; Hull-Dobell conditions control full period.
+For (1e16+1)-1e16, naive floating arithmetic returns 0, while compensated summation can recover the lost unit.
 
 Use the example in three visible passes:
 
-1. Name the object: a numerical representation, recurrence, arithmetic algorithm, or statistical test.
-2. Execute the method: state the recurrence or operation count, then test period, error, or residue behavior.
-3. Compare with the near-miss: A sequence that looks irregular in ten samples may still have a short period.
+1. Name the object: floating-point operations and rounding-sensitive algebra.
+2. Execute the method: compare naive arithmetic with a stable or compensated calculation and name the rounding failure.
+3. Compare with the near-miss: Exact real-number algebra does not predict every floating-point result.
 
 ## Failure Modes
 

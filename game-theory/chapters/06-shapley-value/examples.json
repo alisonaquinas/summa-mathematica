@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:shapley-value-routing",
-      "problem": "Route a Shapley Value task by naming the object and certificate.",
-      "setup": "Object: strategic interaction with information, timing, coalitions, or incentives. Method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
+      "id": "ex:06-shapley-value-routing",
+      "problem": "Route a 06 Shapley Value task by naming the object and certificate.",
+      "setup": "Object: a cooperative game with coalition values. Method: average each player marginal contribution over all player orders and check that the values sum to the grand coalition value.",
       "steps": [
-        "Write the chapter object explicitly: strategic interaction with information, timing, coalitions, or incentives.",
-        "Carry out the chapter method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
-        "Compare against the boundary case: Truthfulness in a second-price auction does not transfer to a first-price auction."
+        "Write the chapter object explicitly: a cooperative game with coalition values.",
+        "Carry out the chapter method: average each player marginal contribution over all player orders and check that the values sum to the grand coalition value.",
+        "Compare against the boundary case: A payoff split that ignores marginal contributions is not a Shapley-value certificate."
       ],
-      "answer": "A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.",
-      "check": "Truthfulness in a second-price auction does not transfer to a first-price auction."
+      "answer": "A Shapley calculation lists all player orders, adds each player marginal contribution when they enter, and averages those contributions.",
+      "check": "A payoff split that ignores marginal contributions is not a Shapley-value certificate."
     },
     {
-      "id": "ex:shapley-value-calculation",
-      "problem": "Compute or prove the core Shapley Value certificate on a small case.",
-      "setup": "A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.",
+      "id": "ex:06-shapley-value-calculation",
+      "problem": "Compute or prove the core 06 Shapley Value certificate on a small case.",
+      "setup": "A Shapley calculation lists all player orders, adds each player marginal contribution when they enter, and averages those contributions.",
       "steps": [
         "Extract the object from the setup.",
         "Perform the method step with the condition written next to it.",
         "State why the near-miss fails."
       ],
-      "answer": "The certificate is valid because the solution uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
-      "check": "The boundary check is: Truthfulness in a second-price auction does not transfer to a first-price auction."
+      "answer": "The certificate is valid because the solution uses average each player marginal contribution over all player orders and check that the values sum to the grand coalition value.",
+      "check": "The boundary check is: A payoff split that ignores marginal contributions is not a Shapley-value certificate."
     }
   ]
 }

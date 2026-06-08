@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-For fair coin increments X_i, M_n=sum_{i=1}^n X_i is a martingale because the next increment has conditional mean zero.
+For a path (0,1,2,1,3), the first hitting time of level 2 is tau=2, and each event {tau <= n} is determined by the prefix observed through time n.
 
 Use the example in three visible passes:
 
-1. Name the object: adapted processes with E[M_{n+1}|F_n]=M_n.
-2. Execute the method: condition on present information and verify integrability before using stopping.
-3. Compare with the near-miss: Optional stopping can fail without boundedness or integrability hypotheses.
+1. Name the object: a stopping time for an adapted process.
+2. Execute the method: decide whether {tau <= n} can be checked from information available by time n, then record the boundedness or integrability condition before applying optional stopping.
+3. Compare with the near-miss: A rule that depends on the future maximum is not a stopping time.
 
 ## Failure Modes
 

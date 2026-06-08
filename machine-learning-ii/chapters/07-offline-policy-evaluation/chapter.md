@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-A linear-chain CRF scores label sequences with transition and emission features, then uses Viterbi decoding for the best sequence.
+An IPS estimate uses logged behavior probabilities so target-policy value is not confused with logged-policy reward.
 
 Use the example in three visible passes:
 
-1. Name the object: outputs with structure, interventions, rankings, or decision losses.
-2. Execute the method: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.
-3. Compare with the near-miss: Independent token classification ignores transition constraints in sequence labeling.
+1. Name the object: logged actions, rewards, behavior propensities, and a target policy.
+2. Execute the method: weight observed rewards by target probability over behavior probability and average the result.
+3. Compare with the near-miss: A raw average of logged rewards evaluates the behavior policy, not the target policy.
 
 ## Failure Modes
 

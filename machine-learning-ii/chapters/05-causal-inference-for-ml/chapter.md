@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-A linear-chain CRF scores label sequences with transition and emission features, then uses Viterbi decoding for the best sequence.
+If treated outcomes average 8 and control outcomes average 5, the ATE estimate is 3 under the stated comparability assumption.
 
 Use the example in three visible passes:
 
-1. Name the object: outputs with structure, interventions, rankings, or decision losses.
-2. Execute the method: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.
-3. Compare with the near-miss: Independent token classification ignores transition constraints in sequence labeling.
+1. Name the object: interventions, outcomes, and a causal estimand.
+2. Execute the method: separate treated and control outcomes, compute the estimand, and state the identifying assumption.
+3. Compare with the near-miss: A predictive association is not a causal effect without an identification argument.
 
 ## Failure Modes
 

@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:speech-classify",
         "ex:truth-table-implication",
@@ -49,7 +49,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:direct-proof-divisibility",
         "ex:direct-proof-subset"
@@ -61,7 +61,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:contrapositive-parity",
         "ex:contradiction-membership",
@@ -77,7 +77,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:induction-sum",
         "ex:strong-induction-setup",
@@ -92,7 +92,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:set-distributive-law",
         "ex:de-morgan-complement",
@@ -106,7 +106,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:equivalence-mod-three",
         "ex:equivalence-class-equality",
@@ -121,7 +121,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:divisibility-order",
         "ex:minimal-not-least",
@@ -136,7 +136,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:even-integers-countable",
         "ex:diagonal-template",
@@ -153,7 +153,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:direct-or-contrapositive",
         "ex:set-equality-routing",
@@ -168,7 +168,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:sets-functions-relations-cardinality-thread",
         "ex:order-set-proof-thread",

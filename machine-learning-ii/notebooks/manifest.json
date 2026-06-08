@@ -6,10 +6,10 @@
     {
       "chapter": "01-structured-prediction",
       "title": "Structured Prediction",
-      "notebook": "machine-learning-ii/notebooks/built/01-structured-prediction.ipynb",
-      "label": "notebook-required",
-      "template": "structured_ml",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:structured-prediction-routing",
         "ex:structured-prediction-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-sequence-labeling",
       "title": "Sequence Labeling",
-      "notebook": "machine-learning-ii/notebooks/built/02-sequence-labeling.ipynb",
-      "label": "notebook-required",
-      "template": "structured_ml",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:sequence-labeling-routing",
         "ex:sequence-labeling-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-graphical-models-for-structure",
       "title": "Graphical Models For Structure",
-      "notebook": "machine-learning-ii/notebooks/built/03-graphical-models-for-structure.ipynb",
-      "label": "notebook-required",
-      "template": "structured_ml",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:graphical-models-for-structure-routing",
         "ex:graphical-models-for-structure-calculation"
@@ -59,8 +59,8 @@
       "template": "structured_ml",
       "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
-        "ex:causal-inference-for-ml-routing",
-        "ex:causal-inference-for-ml-calculation"
+        "ex:05-causal-inference-for-ml-routing",
+        "ex:05-causal-inference-for-ml-calculation"
       ]
     },
     {
@@ -71,8 +71,8 @@
       "template": "structured_ml",
       "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
-        "ex:decision-focused-learning-routing",
-        "ex:decision-focused-learning-calculation"
+        "ex:06-decision-focused-learning-routing",
+        "ex:06-decision-focused-learning-calculation"
       ]
     },
     {
@@ -83,8 +83,8 @@
       "template": "structured_ml",
       "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
-        "ex:offline-policy-evaluation-routing",
-        "ex:offline-policy-evaluation-calculation"
+        "ex:07-offline-policy-evaluation-routing",
+        "ex:07-offline-policy-evaluation-calculation"
       ]
     },
     {
@@ -102,10 +102,10 @@
     {
       "chapter": "09-machine-learning-ii-synthesis",
       "title": "Machine Learning Ii Synthesis",
-      "notebook": "machine-learning-ii/notebooks/built/09-machine-learning-ii-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "structured_ml",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:machine-learning-ii-synthesis-routing",
         "ex:machine-learning-ii-synthesis-calculation"

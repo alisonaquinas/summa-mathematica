@@ -6,10 +6,10 @@
     {
       "chapter": "01-points-lines-and-angles",
       "title": "Points Lines And Angles",
-      "notebook": "geometry-trigonometry/notebooks/built/01-points-lines-and-angles.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:points-lines-and-angles-routing",
         "ex:points-lines-and-angles-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-triangles-and-congruence",
       "title": "Triangles And Congruence",
-      "notebook": "geometry-trigonometry/notebooks/built/02-triangles-and-congruence.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:triangles-and-congruence-routing",
         "ex:triangles-and-congruence-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-similarity-and-right-triangles",
       "title": "Similarity And Right Triangles",
-      "notebook": "geometry-trigonometry/notebooks/built/03-similarity-and-right-triangles.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:similarity-and-right-triangles-routing",
         "ex:similarity-and-right-triangles-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-quadrilaterals-and-polygons",
       "title": "Quadrilaterals And Polygons",
-      "notebook": "geometry-trigonometry/notebooks/built/04-quadrilaterals-and-polygons.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:quadrilaterals-and-polygons-routing",
         "ex:quadrilaterals-and-polygons-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-circles",
       "title": "Circles",
-      "notebook": "geometry-trigonometry/notebooks/built/05-circles.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:circles-routing",
         "ex:circles-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-area-and-volume",
       "title": "Area And Volume",
-      "notebook": "geometry-trigonometry/notebooks/built/06-area-and-volume.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:area-and-volume-routing",
         "ex:area-and-volume-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-unit-circle-trigonometry",
       "title": "Unit Circle Trigonometry",
-      "notebook": "geometry-trigonometry/notebooks/built/07-unit-circle-trigonometry.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:unit-circle-trigonometry-routing",
         "ex:unit-circle-trigonometry-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-trigonometric-graphs",
       "title": "Trigonometric Graphs",
-      "notebook": "geometry-trigonometry/notebooks/built/08-trigonometric-graphs.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:trigonometric-graphs-routing",
         "ex:trigonometric-graphs-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-identities-and-equations",
       "title": "Identities And Equations",
-      "notebook": "geometry-trigonometry/notebooks/built/09-identities-and-equations.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:identities-and-equations-routing",
         "ex:identities-and-equations-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-vectors-and-polar-form",
       "title": "Vectors And Polar Form",
-      "notebook": "geometry-trigonometry/notebooks/built/10-vectors-and-polar-form.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:vectors-and-polar-form-routing",
         "ex:vectors-and-polar-form-calculation"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-geometry-trigonometry-synthesis",
       "title": "Geometry Trigonometry Synthesis",
-      "notebook": "geometry-trigonometry/notebooks/built/11-geometry-trigonometry-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:geometry-trigonometry-synthesis-routing",
         "ex:geometry-trigonometry-synthesis-calculation"

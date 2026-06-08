@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:polynomial-arithmetic-routing",
-      "problem": "Route a Polynomial Arithmetic task by naming the object and certificate.",
-      "setup": "Object: a numerical representation, recurrence, arithmetic algorithm, or statistical test. Method: state the recurrence or operation count, then test period, error, or residue behavior.",
+      "id": "ex:05-polynomial-arithmetic-routing",
+      "problem": "Route a 05 Polynomial Arithmetic task by naming the object and certificate.",
+      "setup": "Object: polynomial coefficient arrays and arithmetic operations. Method: state the coefficient convention and compute convolution term by term.",
       "steps": [
-        "Write the chapter object explicitly: a numerical representation, recurrence, arithmetic algorithm, or statistical test.",
-        "Carry out the chapter method: state the recurrence or operation count, then test period, error, or residue behavior.",
-        "Compare against the boundary case: A sequence that looks irregular in ten samples may still have a short period."
+        "Write the chapter object explicitly: polynomial coefficient arrays and arithmetic operations.",
+        "Carry out the chapter method: state the coefficient convention and compute convolution term by term.",
+        "Compare against the boundary case: Pointwise multiplication of coefficient arrays is not polynomial multiplication."
       ],
-      "answer": "A linear congruential generator uses x_{n+1}=a x_n+c mod m; Hull-Dobell conditions control full period.",
-      "check": "A sequence that looks irregular in ten samples may still have a short period."
+      "answer": "Multiplying 1+2x+x^2 by 1-x gives coefficients [1,1,-1,-1].",
+      "check": "Pointwise multiplication of coefficient arrays is not polynomial multiplication."
     },
     {
-      "id": "ex:polynomial-arithmetic-calculation",
-      "problem": "Compute or prove the core Polynomial Arithmetic certificate on a small case.",
-      "setup": "A linear congruential generator uses x_{n+1}=a x_n+c mod m; Hull-Dobell conditions control full period.",
+      "id": "ex:05-polynomial-arithmetic-calculation",
+      "problem": "Compute or prove the core 05 Polynomial Arithmetic certificate on a small case.",
+      "setup": "Multiplying 1+2x+x^2 by 1-x gives coefficients [1,1,-1,-1].",
       "steps": [
         "Extract the object from the setup.",
         "Perform the method step with the condition written next to it.",
         "State why the near-miss fails."
       ],
-      "answer": "The certificate is valid because the solution uses state the recurrence or operation count, then test period, error, or residue behavior.",
-      "check": "The boundary check is: A sequence that looks irregular in ten samples may still have a short period."
+      "answer": "The certificate is valid because the solution uses state the coefficient convention and compute convolution term by term.",
+      "check": "The boundary check is: Pointwise multiplication of coefficient arrays is not polynomial multiplication."
     }
   ]
 }

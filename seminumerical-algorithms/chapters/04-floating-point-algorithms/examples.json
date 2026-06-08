@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:floating-point-algorithms-routing",
-      "problem": "Route a Floating Point Algorithms task by naming the object and certificate.",
-      "setup": "Object: a numerical representation, recurrence, arithmetic algorithm, or statistical test. Method: state the recurrence or operation count, then test period, error, or residue behavior.",
+      "id": "ex:04-floating-point-algorithms-routing",
+      "problem": "Route a 04 Floating Point Algorithms task by naming the object and certificate.",
+      "setup": "Object: floating-point operations and rounding-sensitive algebra. Method: compare naive arithmetic with a stable or compensated calculation and name the rounding failure.",
       "steps": [
-        "Write the chapter object explicitly: a numerical representation, recurrence, arithmetic algorithm, or statistical test.",
-        "Carry out the chapter method: state the recurrence or operation count, then test period, error, or residue behavior.",
-        "Compare against the boundary case: A sequence that looks irregular in ten samples may still have a short period."
+        "Write the chapter object explicitly: floating-point operations and rounding-sensitive algebra.",
+        "Carry out the chapter method: compare naive arithmetic with a stable or compensated calculation and name the rounding failure.",
+        "Compare against the boundary case: Exact real-number algebra does not predict every floating-point result."
       ],
-      "answer": "A linear congruential generator uses x_{n+1}=a x_n+c mod m; Hull-Dobell conditions control full period.",
-      "check": "A sequence that looks irregular in ten samples may still have a short period."
+      "answer": "For (1e16+1)-1e16, naive floating arithmetic returns 0, while compensated summation can recover the lost unit.",
+      "check": "Exact real-number algebra does not predict every floating-point result."
     },
     {
-      "id": "ex:floating-point-algorithms-calculation",
-      "problem": "Compute or prove the core Floating Point Algorithms certificate on a small case.",
-      "setup": "A linear congruential generator uses x_{n+1}=a x_n+c mod m; Hull-Dobell conditions control full period.",
+      "id": "ex:04-floating-point-algorithms-calculation",
+      "problem": "Compute or prove the core 04 Floating Point Algorithms certificate on a small case.",
+      "setup": "For (1e16+1)-1e16, naive floating arithmetic returns 0, while compensated summation can recover the lost unit.",
       "steps": [
         "Extract the object from the setup.",
         "Perform the method step with the condition written next to it.",
         "State why the near-miss fails."
       ],
-      "answer": "The certificate is valid because the solution uses state the recurrence or operation count, then test period, error, or residue behavior.",
-      "check": "The boundary check is: A sequence that looks irregular in ten samples may still have a short period."
+      "answer": "The certificate is valid because the solution uses compare naive arithmetic with a stable or compensated calculation and name the rounding failure.",
+      "check": "The boundary check is: Exact real-number algebra does not predict every floating-point result."
     }
   ]
 }

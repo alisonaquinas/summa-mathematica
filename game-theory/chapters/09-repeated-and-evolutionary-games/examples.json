@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:repeated-and-evolutionary-games-routing",
-      "problem": "Route a Repeated And Evolutionary Games task by naming the object and certificate.",
-      "setup": "Object: strategic interaction with information, timing, coalitions, or incentives. Method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
+      "id": "ex:09-repeated-and-evolutionary-games-routing",
+      "problem": "Route a 09 Repeated And Evolutionary Games task by naming the object and certificate.",
+      "setup": "Object: a repeated game with continuation values and a proposed strategy profile. Method: compare cooperation value with one-shot deviation value plus discounted punishment.",
       "steps": [
-        "Write the chapter object explicitly: strategic interaction with information, timing, coalitions, or incentives.",
-        "Carry out the chapter method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
-        "Compare against the boundary case: Truthfulness in a second-price auction does not transfer to a first-price auction."
+        "Write the chapter object explicitly: a repeated game with continuation values and a proposed strategy profile.",
+        "Carry out the chapter method: compare cooperation value with one-shot deviation value plus discounted punishment.",
+        "Compare against the boundary case: A one-shot Nash calculation alone does not certify a repeated-game equilibrium."
       ],
-      "answer": "A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.",
-      "check": "Truthfulness in a second-price auction does not transfer to a first-price auction."
+      "answer": "With T=5, R=3, P=1, and delta=0.75, grim trigger supports cooperation because 3/(1-delta) is at least 5+delta/(1-delta).",
+      "check": "A one-shot Nash calculation alone does not certify a repeated-game equilibrium."
     },
     {
-      "id": "ex:repeated-and-evolutionary-games-calculation",
-      "problem": "Compute or prove the core Repeated And Evolutionary Games certificate on a small case.",
-      "setup": "A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.",
+      "id": "ex:09-repeated-and-evolutionary-games-calculation",
+      "problem": "Compute or prove the core 09 Repeated And Evolutionary Games certificate on a small case.",
+      "setup": "With T=5, R=3, P=1, and delta=0.75, grim trigger supports cooperation because 3/(1-delta) is at least 5+delta/(1-delta).",
       "steps": [
         "Extract the object from the setup.",
         "Perform the method step with the condition written next to it.",
         "State why the near-miss fails."
       ],
-      "answer": "The certificate is valid because the solution uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
-      "check": "The boundary check is: Truthfulness in a second-price auction does not transfer to a first-price auction."
+      "answer": "The certificate is valid because the solution uses compare cooperation value with one-shot deviation value plus discounted punishment.",
+      "check": "The boundary check is: A one-shot Nash calculation alone does not certify a repeated-game equilibrium."
     }
   ]
 }

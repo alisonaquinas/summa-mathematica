@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:intersection-theory-routing",
         "ex:intersection-theory-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:chow-rings-routing",
         "ex:chow-rings-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:moduli-spaces-routing",
         "ex:moduli-spaces-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:hilbert-and-quot-schemes-routing",
         "ex:hilbert-and-quot-schemes-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:etale-cohomology-routing",
         "ex:etale-cohomology-calculation"
@@ -69,7 +69,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:weil-conjectures-orientation-routing",
         "ex:weil-conjectures-orientation-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:derived-categories-in-ag-routing",
         "ex:derived-categories-in-ag-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:hodge-theory-and-gaga-routing",
         "ex:hodge-theory-and-gaga-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:algebraic-geometry-ii-synthesis-routing",
         "ex:algebraic-geometry-ii-synthesis-calculation"

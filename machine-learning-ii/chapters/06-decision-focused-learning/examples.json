@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:decision-focused-learning-routing",
-      "problem": "Route a Decision Focused Learning task by naming the object and certificate.",
-      "setup": "Object: outputs with structure, interventions, rankings, or decision losses. Method: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.",
+      "id": "ex:06-decision-focused-learning-routing",
+      "problem": "Route a 06 Decision Focused Learning task by naming the object and certificate.",
+      "setup": "Object: a prediction feeding a downstream decision loss. Method: choose the action induced by predicted costs and evaluate regret under true costs.",
       "steps": [
-        "Write the chapter object explicitly: outputs with structure, interventions, rankings, or decision losses.",
-        "Carry out the chapter method: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.",
-        "Compare against the boundary case: Independent token classification ignores transition constraints in sequence labeling."
+        "Write the chapter object explicitly: a prediction feeding a downstream decision loss.",
+        "Carry out the chapter method: choose the action induced by predicted costs and evaluate regret under true costs.",
+        "Compare against the boundary case: Optimizing prediction error alone need not optimize the decision objective."
       ],
-      "answer": "A linear-chain CRF scores label sequences with transition and emission features, then uses Viterbi decoding for the best sequence.",
-      "check": "Independent token classification ignores transition constraints in sequence labeling."
+      "answer": "A prediction can have small numeric error but still choose the wrong action; decision regret measures the downstream loss gap.",
+      "check": "Optimizing prediction error alone need not optimize the decision objective."
     },
     {
-      "id": "ex:decision-focused-learning-calculation",
-      "problem": "Compute or prove the core Decision Focused Learning certificate on a small case.",
-      "setup": "A linear-chain CRF scores label sequences with transition and emission features, then uses Viterbi decoding for the best sequence.",
+      "id": "ex:06-decision-focused-learning-calculation",
+      "problem": "Compute or prove the core 06 Decision Focused Learning certificate on a small case.",
+      "setup": "A prediction can have small numeric error but still choose the wrong action; decision regret measures the downstream loss gap.",
       "steps": [
         "Extract the object from the setup.",
         "Perform the method step with the condition written next to it.",
         "State why the near-miss fails."
       ],
-      "answer": "The certificate is valid because the solution uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.",
-      "check": "The boundary check is: Independent token classification ignores transition constraints in sequence labeling."
+      "answer": "The certificate is valid because the solution uses choose the action induced by predicted costs and evaluate regret under true costs.",
+      "check": "The boundary check is: Optimizing prediction error alone need not optimize the decision objective."
     }
   ]
 }

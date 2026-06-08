@@ -6,10 +6,10 @@
     {
       "chapter": "01-smooth-manifolds",
       "title": "Smooth Manifolds",
-      "notebook": "differential-geometry/notebooks/built/01-smooth-manifolds.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-smooth-manifolds"
       ]
@@ -17,10 +17,10 @@
     {
       "chapter": "02-submanifolds-and-regular-values",
       "title": "Submanifolds And Regular Values",
-      "notebook": "differential-geometry/notebooks/built/02-submanifolds-and-regular-values.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-submanifolds-and-regular-values"
       ]
@@ -28,10 +28,10 @@
     {
       "chapter": "03-tangent-spaces",
       "title": "Tangent Spaces",
-      "notebook": "differential-geometry/notebooks/built/03-tangent-spaces.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-tangent-spaces"
       ]
@@ -39,10 +39,10 @@
     {
       "chapter": "04-vector-fields-and-flows",
       "title": "Vector Fields And Flows",
-      "notebook": "differential-geometry/notebooks/built/04-vector-fields-and-flows.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-vector-fields-and-flows"
       ]
@@ -50,10 +50,10 @@
     {
       "chapter": "05-bundles-and-tensors",
       "title": "Bundles And Tensors",
-      "notebook": "differential-geometry/notebooks/built/05-bundles-and-tensors.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-bundles-and-tensors"
       ]
@@ -61,10 +61,10 @@
     {
       "chapter": "06-differential-forms",
       "title": "Differential Forms",
-      "notebook": "differential-geometry/notebooks/built/06-differential-forms.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-differential-forms"
       ]
@@ -72,10 +72,10 @@
     {
       "chapter": "07-integration-and-de-rham",
       "title": "Integration And De Rham",
-      "notebook": "differential-geometry/notebooks/built/07-integration-and-de-rham.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-integration-and-de-rham"
       ]
@@ -83,10 +83,10 @@
     {
       "chapter": "08-riemannian-metrics",
       "title": "Riemannian Metrics",
-      "notebook": "differential-geometry/notebooks/built/08-riemannian-metrics.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-riemannian-metrics"
       ]
@@ -94,10 +94,10 @@
     {
       "chapter": "09-connections-and-geodesics",
       "title": "Connections And Geodesics",
-      "notebook": "differential-geometry/notebooks/built/09-connections-and-geodesics.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-connections-and-geodesics"
       ]
@@ -105,10 +105,10 @@
     {
       "chapter": "10-curvature",
       "title": "Curvature",
-      "notebook": "differential-geometry/notebooks/built/10-curvature.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-curvature"
       ]
@@ -116,10 +116,10 @@
     {
       "chapter": "11-lie-groups-and-bundles",
       "title": "Lie Groups And Bundles",
-      "notebook": "differential-geometry/notebooks/built/11-lie-groups-and-bundles.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-lie-groups-and-bundles"
       ]
@@ -127,10 +127,10 @@
     {
       "chapter": "12-differential-geometry-synthesis",
       "title": "Differential Geometry Synthesis",
-      "notebook": "differential-geometry/notebooks/built/12-differential-geometry-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:differential-geometry-differential-geometry-synthesis"
       ]

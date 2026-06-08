@@ -6,10 +6,10 @@
     {
       "chapter": "01-multi-armed-bandits",
       "title": "Multi Armed Bandits",
-      "notebook": "reinforcement-learning-ii/notebooks/built/01-multi-armed-bandits.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:multi-armed-bandits-routing",
         "ex:multi-armed-bandits-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-contextual-bandits",
       "title": "Contextual Bandits",
-      "notebook": "reinforcement-learning-ii/notebooks/built/02-contextual-bandits.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:contextual-bandits-routing",
         "ex:contextual-bandits-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-pomdps",
       "title": "Pomdps",
-      "notebook": "reinforcement-learning-ii/notebooks/built/03-pomdps.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:pomdps-routing",
         "ex:pomdps-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-belief-state-planning",
       "title": "Belief State Planning",
-      "notebook": "reinforcement-learning-ii/notebooks/built/04-belief-state-planning.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:belief-state-planning-routing",
         "ex:belief-state-planning-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-hierarchical-rl",
       "title": "Hierarchical Rl",
-      "notebook": "reinforcement-learning-ii/notebooks/built/05-hierarchical-rl.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:hierarchical-rl-routing",
         "ex:hierarchical-rl-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-multi-agent-rl",
       "title": "Multi Agent Rl",
-      "notebook": "reinforcement-learning-ii/notebooks/built/06-multi-agent-rl.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:multi-agent-rl-routing",
         "ex:multi-agent-rl-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-deep-q-networks",
       "title": "Deep Q Networks",
-      "notebook": "reinforcement-learning-ii/notebooks/built/07-deep-q-networks.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:deep-q-networks-routing",
         "ex:deep-q-networks-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-policy-optimization-at-depth",
       "title": "Policy Optimization At Depth",
-      "notebook": "reinforcement-learning-ii/notebooks/built/08-policy-optimization-at-depth.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:policy-optimization-at-depth-routing",
         "ex:policy-optimization-at-depth-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-model-based-and-offline-rl",
       "title": "Model Based And Offline Rl",
-      "notebook": "reinforcement-learning-ii/notebooks/built/09-model-based-and-offline-rl.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:model-based-and-offline-rl-routing",
         "ex:model-based-and-offline-rl-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-reinforcement-learning-ii-synthesis",
       "title": "Reinforcement Learning Ii Synthesis",
-      "notebook": "reinforcement-learning-ii/notebooks/built/10-reinforcement-learning-ii-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "reinforcement_learning",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:reinforcement-learning-ii-synthesis-routing",
         "ex:reinforcement-learning-ii-synthesis-calculation"

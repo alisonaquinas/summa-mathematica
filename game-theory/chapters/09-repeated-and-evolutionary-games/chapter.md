@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.
+With T=5, R=3, P=1, and delta=0.75, grim trigger supports cooperation because 3/(1-delta) is at least 5+delta/(1-delta).
 
 Use the example in three visible passes:
 
-1. Name the object: strategic interaction with information, timing, coalitions, or incentives.
-2. Execute the method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.
-3. Compare with the near-miss: Truthfulness in a second-price auction does not transfer to a first-price auction.
+1. Name the object: a repeated game with continuation values and a proposed strategy profile.
+2. Execute the method: compare cooperation value with one-shot deviation value plus discounted punishment.
+3. Compare with the near-miss: A one-shot Nash calculation alone does not certify a repeated-game equilibrium.
 
 ## Failure Modes
 

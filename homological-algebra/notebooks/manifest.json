@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:chain-complexes-routing",
         "ex:chain-complexes-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:homology-and-cohomology-routing",
         "ex:homology-and-cohomology-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:exact-sequences-and-diagram-lemmas-routing",
         "ex:exact-sequences-and-diagram-lemmas-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:projective-and-injective-objects-routing",
         "ex:projective-and-injective-objects-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:derived-functors-routing",
         "ex:derived-functors-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:resolutions-routing",
         "ex:resolutions-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:spectral-sequence-orientation-routing",
         "ex:spectral-sequence-orientation-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:derived-categories-preview-routing",
         "ex:derived-categories-preview-calculation"
@@ -117,7 +117,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:applications-to-algebra-and-geometry-routing",
         "ex:applications-to-algebra-and-geometry-calculation"
@@ -129,7 +129,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "No exact computational companion demo is registered for this proof-heavy chapter.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:homological-algebra-synthesis-routing",
         "ex:homological-algebra-synthesis-calculation"

@@ -35,17 +35,17 @@
       "template": "stochastic_process",
       "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
-        "ex:stopping-times-routing",
-        "ex:stopping-times-calculation"
+        "ex:03-stopping-times-routing",
+        "ex:03-stopping-times-calculation"
       ]
     },
     {
       "chapter": "04-brownian-motion",
       "title": "Brownian Motion",
-      "notebook": "advanced-probability/notebooks/built/04-brownian-motion.ipynb",
-      "label": "notebook-required",
-      "template": "stochastic_process",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:brownian-motion-routing",
         "ex:brownian-motion-calculation"

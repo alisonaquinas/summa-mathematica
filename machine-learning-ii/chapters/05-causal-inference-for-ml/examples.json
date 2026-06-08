@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:causal-inference-for-ml-routing",
-      "problem": "Route a Causal Inference For Ml task by naming the object and certificate.",
-      "setup": "Object: outputs with structure, interventions, rankings, or decision losses. Method: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.",
+      "id": "ex:05-causal-inference-for-ml-routing",
+      "problem": "Route a 05 Causal Inference For Ml task by naming the object and certificate.",
+      "setup": "Object: interventions, outcomes, and a causal estimand. Method: separate treated and control outcomes, compute the estimand, and state the identifying assumption.",
       "steps": [
-        "Write the chapter object explicitly: outputs with structure, interventions, rankings, or decision losses.",
-        "Carry out the chapter method: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.",
-        "Compare against the boundary case: Independent token classification ignores transition constraints in sequence labeling."
+        "Write the chapter object explicitly: interventions, outcomes, and a causal estimand.",
+        "Carry out the chapter method: separate treated and control outcomes, compute the estimand, and state the identifying assumption.",
+        "Compare against the boundary case: A predictive association is not a causal effect without an identification argument."
       ],
-      "answer": "A linear-chain CRF scores label sequences with transition and emission features, then uses Viterbi decoding for the best sequence.",
-      "check": "Independent token classification ignores transition constraints in sequence labeling."
+      "answer": "If treated outcomes average 8 and control outcomes average 5, the ATE estimate is 3 under the stated comparability assumption.",
+      "check": "A predictive association is not a causal effect without an identification argument."
     },
     {
-      "id": "ex:causal-inference-for-ml-calculation",
-      "problem": "Compute or prove the core Causal Inference For Ml certificate on a small case.",
-      "setup": "A linear-chain CRF scores label sequences with transition and emission features, then uses Viterbi decoding for the best sequence.",
+      "id": "ex:05-causal-inference-for-ml-calculation",
+      "problem": "Compute or prove the core 05 Causal Inference For Ml certificate on a small case.",
+      "setup": "If treated outcomes average 8 and control outcomes average 5, the ATE estimate is 3 under the stated comparability assumption.",
       "steps": [
         "Extract the object from the setup.",
         "Perform the method step with the condition written next to it.",
         "State why the near-miss fails."
       ],
-      "answer": "The certificate is valid because the solution uses define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.",
-      "check": "The boundary check is: Independent token classification ignores transition constraints in sequence labeling."
+      "answer": "The certificate is valid because the solution uses separate treated and control outcomes, compute the estimand, and state the identifying assumption.",
+      "check": "The boundary check is: A predictive association is not a causal effect without an identification argument."
     }
   ]
 }

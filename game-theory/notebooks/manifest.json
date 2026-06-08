@@ -6,10 +6,10 @@
     {
       "chapter": "01-strategic-form-games",
       "title": "Strategic Form Games",
-      "notebook": "game-theory/notebooks/built/01-strategic-form-games.ipynb",
-      "label": "notebook-required",
-      "template": "game_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:strategic-form-games-routing",
         "ex:strategic-form-games-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-dominance-and-best-responses",
       "title": "Dominance And Best Responses",
-      "notebook": "game-theory/notebooks/built/02-dominance-and-best-responses.ipynb",
-      "label": "notebook-required",
-      "template": "game_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:dominance-and-best-responses-routing",
         "ex:dominance-and-best-responses-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-mixed-strategy-equilibrium",
       "title": "Mixed Strategy Equilibrium",
-      "notebook": "game-theory/notebooks/built/03-mixed-strategy-equilibrium.ipynb",
-      "label": "notebook-required",
-      "template": "game_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:mixed-strategy-equilibrium-routing",
         "ex:mixed-strategy-equilibrium-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-extensive-form-games",
       "title": "Extensive Form Games",
-      "notebook": "game-theory/notebooks/built/04-extensive-form-games.ipynb",
-      "label": "notebook-required",
-      "template": "game_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:extensive-form-games-routing",
         "ex:extensive-form-games-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-bargaining-and-cooperative-games",
       "title": "Bargaining And Cooperative Games",
-      "notebook": "game-theory/notebooks/built/05-bargaining-and-cooperative-games.ipynb",
-      "label": "notebook-required",
-      "template": "game_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:bargaining-and-cooperative-games-routing",
         "ex:bargaining-and-cooperative-games-calculation"
@@ -71,8 +71,8 @@
       "template": "game_theory",
       "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
-        "ex:shapley-value-routing",
-        "ex:shapley-value-calculation"
+        "ex:06-shapley-value-routing",
+        "ex:06-shapley-value-calculation"
       ]
     },
     {
@@ -83,8 +83,8 @@
       "template": "game_theory",
       "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
-        "ex:bayesian-games-routing",
-        "ex:bayesian-games-calculation"
+        "ex:07-bayesian-games-routing",
+        "ex:07-bayesian-games-calculation"
       ]
     },
     {
@@ -107,17 +107,17 @@
       "template": "game_theory",
       "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
-        "ex:repeated-and-evolutionary-games-routing",
-        "ex:repeated-and-evolutionary-games-calculation"
+        "ex:09-repeated-and-evolutionary-games-routing",
+        "ex:09-repeated-and-evolutionary-games-calculation"
       ]
     },
     {
       "chapter": "10-game-theory-synthesis",
       "title": "Game Theory Synthesis",
-      "notebook": "game-theory/notebooks/built/10-game-theory-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "game_theory",
-      "rationale": "Applied-domain computational demonstration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:game-theory-synthesis-routing",
         "ex:game-theory-synthesis-calculation"

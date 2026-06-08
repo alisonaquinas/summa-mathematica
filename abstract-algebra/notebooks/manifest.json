@@ -22,10 +22,10 @@
     {
       "chapter": "02-subgroups",
       "title": "Subgroups",
-      "notebook": "abstract-algebra/notebooks/built/02-subgroups.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:z12-generated-subgroups",
         "ex:s3-subgroup-lattice",
@@ -39,7 +39,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:cyclic-z18-to-z6",
         "ex:s3-sign-kernel",
@@ -50,10 +50,10 @@
     {
       "chapter": "04-quotient-groups",
       "title": "Quotient Groups",
-      "notebook": "abstract-algebra/notebooks/built/04-quotient-groups.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:z-mod-n-quotient",
         "ex:s3-mod-a3",
@@ -64,10 +64,10 @@
     {
       "chapter": "05-group-actions",
       "title": "Group Actions",
-      "notebook": "abstract-algebra/notebooks/built/05-group-actions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:d4-vertex-action",
         "ex:s3-conjugation-centralizer",
@@ -80,10 +80,10 @@
     {
       "chapter": "06-rings",
       "title": "Rings",
-      "notebook": "abstract-algebra/notebooks/built/06-rings.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:zmod-twelve-elements",
         "ex:polynomial-ring-check",
@@ -97,7 +97,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:ideal-vs-subring",
         "ex:integer-principal-quotient",
@@ -109,10 +109,10 @@
     {
       "chapter": "08-polynomial-rings",
       "title": "Polynomial Rings",
-      "notebook": "abstract-algebra/notebooks/built/08-polynomial-rings.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:polynomial-division-q",
         "ex:principal-ideal-fx",
@@ -128,7 +128,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:z-module-abelian-group",
         "ex:vector-space-as-module",
@@ -147,10 +147,10 @@
     {
       "chapter": "10-fields",
       "title": "Fields",
-      "notebook": "abstract-algebra/notebooks/built/10-fields.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:field-domain-classification",
         "ex:fraction-field-f3t",
@@ -161,10 +161,10 @@
     {
       "chapter": "11-field-extensions",
       "title": "Field Extensions",
-      "notebook": "abstract-algebra/notebooks/built/11-field-extensions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:q-sqrt-two-degree",
         "ex:tower-degree",
@@ -178,7 +178,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:quadratic-correspondence",
         "ex:biquadratic-correspondence",
@@ -191,7 +191,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:grp-category-check",
         "ex:unit-group-functor",
@@ -205,7 +205,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:product-zmod-projections",
         "ex:module-coproduct-direct-sum",
@@ -224,7 +224,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:inverse-mod-seventy-nine",
         "ex:factor-screen-f3",
@@ -237,7 +237,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:quotient-field-module-universal",
         "ex:galois-root-action-synthesis",

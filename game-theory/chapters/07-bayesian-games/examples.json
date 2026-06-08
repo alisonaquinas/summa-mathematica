@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:bayesian-games-routing",
-      "problem": "Route a Bayesian Games task by naming the object and certificate.",
-      "setup": "Object: strategic interaction with information, timing, coalitions, or incentives. Method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
+      "id": "ex:07-bayesian-games-routing",
+      "problem": "Route a 07 Bayesian Games task by naming the object and certificate.",
+      "setup": "Object: players with types, priors, actions, and type-contingent payoffs. Method: compute expected payoffs over the type distribution and choose best responses by information set.",
       "steps": [
-        "Write the chapter object explicitly: strategic interaction with information, timing, coalitions, or incentives.",
-        "Carry out the chapter method: state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
-        "Compare against the boundary case: Truthfulness in a second-price auction does not transfer to a first-price auction."
+        "Write the chapter object explicitly: players with types, priors, actions, and type-contingent payoffs.",
+        "Carry out the chapter method: compute expected payoffs over the type distribution and choose best responses by information set.",
+        "Compare against the boundary case: A best response after observing a type is not the same as an ex-ante Bayesian calculation."
       ],
-      "answer": "A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.",
-      "check": "Truthfulness in a second-price auction does not transfer to a first-price auction."
+      "answer": "If entering pays 5 for a high type and -1 for a low type with prior 0.3 on high, the expected payoff is 0.8, so enter is the ex-ante best response.",
+      "check": "A best response after observing a type is not the same as an ex-ante Bayesian calculation."
     },
     {
-      "id": "ex:bayesian-games-calculation",
-      "problem": "Compute or prove the core Bayesian Games certificate on a small case.",
-      "setup": "A second-price sealed-bid auction makes truthful bidding weakly dominant because the winner pays the highest rival bid rather than her own bid.",
+      "id": "ex:07-bayesian-games-calculation",
+      "problem": "Compute or prove the core 07 Bayesian Games certificate on a small case.",
+      "setup": "If entering pays 5 for a high type and -1 for a low type with prior 0.3 on high, the expected payoff is 0.8, so enter is the ex-ante best response.",
       "steps": [
         "Extract the object from the setup.",
         "Perform the method step with the condition written next to it.",
         "State why the near-miss fails."
       ],
-      "answer": "The certificate is valid because the solution uses state information sets or type spaces, compute continuation values, and test incentive or equilibrium constraints.",
-      "check": "The boundary check is: Truthfulness in a second-price auction does not transfer to a first-price auction."
+      "answer": "The certificate is valid because the solution uses compute expected payoffs over the type distribution and choose best responses by information set.",
+      "check": "The boundary check is: A best response after observing a type is not the same as an ex-ante Bayesian calculation."
     }
   ]
 }

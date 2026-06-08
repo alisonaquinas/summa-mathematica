@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-A linear-chain CRF scores label sequences with transition and emission features, then uses Viterbi decoding for the best sequence.
+A prediction can have small numeric error but still choose the wrong action; decision regret measures the downstream loss gap.
 
 Use the example in three visible passes:
 
-1. Name the object: outputs with structure, interventions, rankings, or decision losses.
-2. Execute the method: define the output space, inference procedure, loss, and evaluation counterfactual or ranking metric.
-3. Compare with the near-miss: Independent token classification ignores transition constraints in sequence labeling.
+1. Name the object: a prediction feeding a downstream decision loss.
+2. Execute the method: choose the action induced by predicted costs and evaluate regret under true costs.
+3. Compare with the near-miss: Optimizing prediction error alone need not optimize the decision objective.
 
 ## Failure Modes
 

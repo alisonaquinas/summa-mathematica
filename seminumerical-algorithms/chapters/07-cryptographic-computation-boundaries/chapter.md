@@ -53,13 +53,13 @@ source prose.
 
 ## Worked Example
 
-A linear congruential generator uses x_{n+1}=a x_n+c mod m; Hull-Dobell conditions control full period.
+A 32-bit toy modulus and non-constant-time implementation fail the crypto boundary check even when the arithmetic runs.
 
 Use the example in three visible passes:
 
-1. Name the object: a numerical representation, recurrence, arithmetic algorithm, or statistical test.
-2. Execute the method: state the recurrence or operation count, then test period, error, or residue behavior.
-3. Compare with the near-miss: A sequence that looks irregular in ten samples may still have a short period.
+1. Name the object: a computational routine at the boundary between toy arithmetic and cryptographic use.
+2. Execute the method: check parameter size, side-channel assumptions, and whether the routine is only illustrative.
+3. Compare with the near-miss: Correct toy arithmetic is not evidence of cryptographic security.
 
 ## Failure Modes
 

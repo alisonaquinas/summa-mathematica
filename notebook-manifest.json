@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-06-08T03:57:48+00:00",
+  "generated_at": "2026-06-08T04:02:59+00:00",
   "generator": "scripts/generate_chapter_notebooks.py",
   "books": [
     {
@@ -3082,43 +3082,43 @@
           "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:data-import-and-tidy-data-routing",
-            "ex:data-import-and-tidy-data-calculation"
+            "ex:data-import-and-tidy-data-boundary"
           ]
         },
         {
           "chapter": "03-data-cleaning-and-missingness",
           "title": "Data Cleaning And Missingness",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "data-science/notebooks/built/03-data-cleaning-and-missingness.ipynb",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:data-cleaning-and-missingness-routing",
-            "ex:data-cleaning-and-missingness-calculation"
+            "ex:data-cleaning-and-missingness-boundary"
           ]
         },
         {
           "chapter": "04-exploratory-data-analysis",
           "title": "Exploratory Data Analysis",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "data-science/notebooks/built/04-exploratory-data-analysis.ipynb",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:exploratory-data-analysis-routing",
-            "ex:exploratory-data-analysis-calculation"
+            "ex:exploratory-data-analysis-boundary"
           ]
         },
         {
           "chapter": "05-visualization-workflows",
           "title": "Visualization Workflows",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "data-science/notebooks/built/05-visualization-workflows.ipynb",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:visualization-workflows-routing",
-            "ex:visualization-workflows-calculation"
+            "ex:visualization-workflows-boundary"
           ]
         },
         {
@@ -3148,13 +3148,13 @@
         {
           "chapter": "08-classification-clustering-and-recommendation",
           "title": "Classification Clustering And Recommendation",
-          "notebook": null,
-          "label": "skip-proof-only",
-          "template": null,
-          "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+          "notebook": "data-science/notebooks/built/08-classification-clustering-and-recommendation.ipynb",
+          "label": "notebook-required",
+          "template": "machine_learning",
+          "rationale": "Computational ML/data demo with a small synthetic data set.",
           "example_ids": [
             "ex:classification-clustering-and-recommendation-routing",
-            "ex:classification-clustering-and-recommendation-calculation"
+            "ex:classification-clustering-and-recommendation-boundary"
           ]
         },
         {
@@ -9979,7 +9979,7 @@
   "totals": {
     "books": 66,
     "chapters": 750,
-    "notebooks": 92,
-    "skipped": 658
+    "notebooks": 96,
+    "skipped": 654
   }
 }

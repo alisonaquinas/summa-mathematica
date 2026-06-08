@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Exploratory Data Analysis Working Object {#def:data-science-exploratory-data-analysis}
-> The working object for this chapter is a dataset, analysis question, model, and reporting constraint. The chapter method is to
-> reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is an analysis table, variable roles, grouped summaries, distribution views, and anomaly notes. The chapter method is to
+> summarize variables, compare groups, visualize distributions and relationships, flag anomalies, and separate exploration from confirmation. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.
+A score data set is explored by grouping scores by cohort, computing the hours-score correlation, plotting the score distribution, and checking whether a visible relationship is robust enough to motivate later modeling.
 
 Use the example in three visible passes:
 
-1. Name the object: a dataset, analysis question, model, and reporting constraint.
-2. Execute the method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.
-3. Compare with the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+1. Name the object: table, variable roles, groups, distributions, and anomaly notes.
+2. Execute the method: compute grouped summaries, inspect histograms and scatterplots, and record anomalies.
+3. Compare with the near-miss: treating an exploratory plot as a confirmed causal or predictive claim.
 
 ## Failure Modes
 
 - Treating `exploratory-data-analysis` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+- Omitting the near-miss: treating an exploratory plot as a confirmed causal or predictive claim.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

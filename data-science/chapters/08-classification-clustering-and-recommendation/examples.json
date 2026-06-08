@@ -2,27 +2,28 @@
   "examples": [
     {
       "id": "ex:classification-clustering-and-recommendation-routing",
-      "problem": "Route a Classification Clustering And Recommendation task by naming the object and certificate.",
-      "setup": "Object: a dataset, analysis question, model, and reporting constraint. Method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.",
+      "problem": "Route a classification, clustering, and recommendation task by separating the three objectives.",
+      "setup": "Feature points form two visible groups, and a small user-item matrix records ratings.",
       "steps": [
-        "Write the chapter object explicitly: a dataset, analysis question, model, and reporting constraint.",
-        "Carry out the chapter method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.",
-        "Compare against the boundary case: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+        "Use labels for classification.",
+        "Use distances for clustering geometry.",
+        "Use cosine similarity for recommendation.",
+        "Evaluate each answer against its own target."
       ],
-      "answer": "A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.",
-      "check": "A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "answer": "The same data table can support different workflow objects, but the certificate changes with the task.",
+      "check": "Labels, clusters, and recommendations are not interchangeable."
     },
     {
-      "id": "ex:classification-clustering-and-recommendation-calculation",
-      "problem": "Compute or prove the core Classification Clustering And Recommendation certificate on a small case.",
-      "setup": "A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.",
+      "id": "ex:classification-clustering-and-recommendation-boundary",
+      "problem": "Identify a task-confusion failure.",
+      "setup": "A report runs k-means and calls the resulting cluster id a verified class label without labeled examples.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Check whether labels exist.",
+        "Check whether the objective is supervised or unsupervised.",
+        "State the missing evaluation target."
       ],
-      "answer": "The certificate is valid because the solution uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.",
-      "check": "The boundary check is: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "answer": "The cluster may summarize geometry, but it is not a verified class label without a supervised target.",
+      "check": "Using cluster ids as ground-truth classes is outside the chapter method."
     }
   ]
 }

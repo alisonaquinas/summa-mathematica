@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Classification Clustering And Recommendation Working Object {#def:data-science-classification-clustering-and-recommendation}
-> The working object for this chapter is a dataset, analysis question, model, and reporting constraint. The chapter method is to
-> reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is labeled examples, unlabeled feature vectors, cluster or class rule, similarity score, and evaluation target. The chapter method is to
+> separate supervised classification from unsupervised clustering and recommendation, compute the relevant distance or similarity, and evaluate against the task target. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.
+A two-cluster feature table classifies a new point by nearest centroid, while a recommendation example computes user-user cosine similarity. The workflow records that class labels, cluster geometry, and recommendation similarity answer different questions.
 
 Use the example in three visible passes:
 
-1. Name the object: a dataset, analysis question, model, and reporting constraint.
-2. Execute the method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.
-3. Compare with the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+1. Name the object: labeled examples, feature vectors, cluster rule, similarity score, and evaluation target.
+2. Execute the method: compute nearest-centroid classification and recommendation similarity on separate task objects.
+3. Compare with the near-miss: using clustering labels as ground-truth classes or recommending by raw popularity without a similarity target.
 
 ## Failure Modes
 
 - Treating `classification-clustering-and-recommendation` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+- Omitting the near-miss: using clustering labels as ground-truth classes or recommending by raw popularity without a similarity target.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

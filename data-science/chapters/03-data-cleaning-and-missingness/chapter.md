@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Data Cleaning And Missingness Working Object {#def:data-science-data-cleaning-and-missingness}
-> The working object for this chapter is a dataset, analysis question, model, and reporting constraint. The chapter method is to
-> reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is an analysis table, missingness pattern, cleaning rule, retained-row set, and audit trail. The chapter method is to
+> measure missingness before cleaning, apply justified imputation or deletion rules, preserve the target variable definition, and record the rows changed or removed. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.
+A student table has missing study hours and one missing score. The workflow first reports missingness by column, imputes study hours within comparable groups, drops rows without the response, and records exactly which cleaning rule changed the table.
 
 Use the example in three visible passes:
 
-1. Name the object: a dataset, analysis question, model, and reporting constraint.
-2. Execute the method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.
-3. Compare with the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+1. Name the object: analysis table, missingness pattern, cleaning rule, retained rows, and audit trail.
+2. Execute the method: compute missingness rates, impute only justified predictors, drop unusable response rows, and record the rule.
+3. Compare with the near-miss: silently filling missing values before measuring or explaining missingness.
 
 ## Failure Modes
 
 - Treating `data-cleaning-and-missingness` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+- Omitting the near-miss: silently filling missing values before measuring or explaining missingness.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

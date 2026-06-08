@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:classification-clustering-and-recommendation-concept",
-      "prompt": "State the Classification Clustering And Recommendation object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "prompt": "State the Classification Clustering And Recommendation object in this form: labeled examples, unlabeled feature vectors, cluster or class rule, similarity score, and evaluation target. Then give one near-miss that breaks the chapter method.",
       "difficulty": "routine",
       "originality_signature": "classification-clustering-and-recommendation-concept-repo-authored",
       "solution_anchor": "sol:classification-clustering-and-recommendation-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:classification-clustering-and-recommendation-method",
-      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "prompt": "Use this method in a small case: classify one point by nearest centroid, compute one recommendation similarity, and explain why those certificates answer different questions. Show the intermediate certificate.",
       "difficulty": "medium",
       "originality_signature": "classification-clustering-and-recommendation-method-repo-authored",
       "solution_anchor": "sol:classification-clustering-and-recommendation-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:classification-clustering-and-recommendation-boundary",
-      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "prompt": "Explain why this case is outside the chapter: using clustering labels as ground-truth classes or recommending by raw popularity without a similarity target.",
       "difficulty": "medium",
       "originality_signature": "classification-clustering-and-recommendation-boundary-repo-authored",
       "solution_anchor": "sol:classification-clustering-and-recommendation-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:classification-clustering-and-recommendation-concept",
       "exercise_anchor": "exr:classification-clustering-and-recommendation-concept",
-      "solution": "A complete Classification Clustering And Recommendation solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "A complete Classification Clustering And Recommendation solution starts with labeled examples, unlabeled feature vectors, cluster or class rule, similarity score, and evaluation target and applies the method: separate supervised classification from unsupervised clustering and recommendation, compute the relevant distance or similarity, and evaluate against the task target."
     },
     {
       "anchor": "sol:classification-clustering-and-recommendation-method",
       "exercise_anchor": "exr:classification-clustering-and-recommendation-method",
-      "solution": "A complete Classification Clustering And Recommendation solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "The method certificate is visible only when the worked output is paired with the chapter-specific check: using clustering labels as ground-truth classes or recommending by raw popularity without a similarity target is rejected."
     },
     {
       "anchor": "sol:classification-clustering-and-recommendation-boundary",
       "exercise_anchor": "exr:classification-clustering-and-recommendation-boundary",
-      "solution": "A complete Classification Clustering And Recommendation solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "The case is outside classification clustering and recommendation because it violates the chapter certificate: using clustering labels as ground-truth classes or recommending by raw popularity without a similarity target."
     }
   ]
 }

@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:visualization-workflows-concept",
-      "prompt": "State the Visualization Workflows object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "prompt": "State the Visualization Workflows object in this form: a target comparison, encoded variables, scale choice, uncertainty display, and audience-facing caption. Then give one near-miss that breaks the chapter method.",
       "difficulty": "routine",
       "originality_signature": "visualization-workflows-concept-repo-authored",
       "solution_anchor": "sol:visualization-workflows-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:visualization-workflows-method",
-      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "prompt": "Use this method in a small case: redraw a two-method comparison with uncertainty intervals, labels, and a caption that does not overclaim. Show the intermediate certificate.",
       "difficulty": "medium",
       "originality_signature": "visualization-workflows-method-repo-authored",
       "solution_anchor": "sol:visualization-workflows-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:visualization-workflows-boundary",
-      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "prompt": "Explain why this case is outside the chapter: truncating an axis or hiding uncertainty to make a small difference look decisive.",
       "difficulty": "medium",
       "originality_signature": "visualization-workflows-boundary-repo-authored",
       "solution_anchor": "sol:visualization-workflows-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:visualization-workflows-concept",
       "exercise_anchor": "exr:visualization-workflows-concept",
-      "solution": "A complete Visualization Workflows solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "A complete Visualization Workflows solution starts with a target comparison, encoded variables, scale choice, uncertainty display, and audience-facing caption and applies the method: choose encodings matched to variable type, preserve honest scale context, show uncertainty when relevant, label units, and state the visual claim."
     },
     {
       "anchor": "sol:visualization-workflows-method",
       "exercise_anchor": "exr:visualization-workflows-method",
-      "solution": "A complete Visualization Workflows solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "The method certificate is visible only when the worked output is paired with the chapter-specific check: truncating an axis or hiding uncertainty to make a small difference look decisive is rejected."
     },
     {
       "anchor": "sol:visualization-workflows-boundary",
       "exercise_anchor": "exr:visualization-workflows-boundary",
-      "solution": "A complete Visualization Workflows solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "The case is outside visualization workflows because it violates the chapter certificate: truncating an axis or hiding uncertainty to make a small difference look decisive."
     }
   ]
 }

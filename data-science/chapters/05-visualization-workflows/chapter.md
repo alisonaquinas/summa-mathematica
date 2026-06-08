@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Visualization Workflows Working Object {#def:data-science-visualization-workflows}
-> The working object for this chapter is a dataset, analysis question, model, and reporting constraint. The chapter method is to
-> reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is a target comparison, encoded variables, scale choice, uncertainty display, and audience-facing caption. The chapter method is to
+> choose encodings matched to variable type, preserve honest scale context, show uncertainty when relevant, label units, and state the visual claim. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-A wide table with columns math_2025 and math_2026 becomes tidy after pivoting year into a variable and score into a value column.
+Two methods have mean scores and standard errors. A responsible bar chart includes uncertainty and enough axis context to show that overlapping intervals weaken a simple winner claim.
 
 Use the example in three visible passes:
 
-1. Name the object: a dataset, analysis question, model, and reporting constraint.
-2. Execute the method: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty.
-3. Compare with the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+1. Name the object: comparison, variables, scale, uncertainty, and caption.
+2. Execute the method: choose encodings, include uncertainty, label units, and check whether the scale exaggerates differences.
+3. Compare with the near-miss: truncating an axis or hiding uncertainty to make a small difference look decisive.
 
 ## Failure Modes
 
 - Treating `visualization-workflows` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.
+- Omitting the near-miss: truncating an axis or hiding uncertainty to make a small difference look decisive.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

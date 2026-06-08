@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:exploratory-data-analysis-concept",
-      "prompt": "State the Exploratory Data Analysis object in this form: a dataset, analysis question, model, and reporting constraint. Then give a variant that changes one condition.",
+      "prompt": "State the Exploratory Data Analysis object in this form: an analysis table, variable roles, grouped summaries, distribution views, and anomaly notes. Then give one near-miss that breaks the chapter method.",
       "difficulty": "routine",
       "originality_signature": "exploratory-data-analysis-concept-repo-authored",
       "solution_anchor": "sol:exploratory-data-analysis-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:exploratory-data-analysis-method",
-      "prompt": "Use this method in a small case: reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. Show the intermediate certificate.",
+      "prompt": "Use this method in a small case: compute grouped summaries, draw one distribution and one relationship plot, and write one hypothesis plus one limitation. Show the intermediate certificate.",
       "difficulty": "medium",
       "originality_signature": "exploratory-data-analysis-method-repo-authored",
       "solution_anchor": "sol:exploratory-data-analysis-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:exploratory-data-analysis-boundary",
-      "prompt": "Explain why this case is outside the chapter: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow.",
+      "prompt": "Explain why this case is outside the chapter: treating an exploratory plot as a confirmed causal or predictive claim.",
       "difficulty": "medium",
       "originality_signature": "exploratory-data-analysis-boundary-repo-authored",
       "solution_anchor": "sol:exploratory-data-analysis-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:exploratory-data-analysis-concept",
       "exercise_anchor": "exr:exploratory-data-analysis-concept",
-      "solution": "A complete Exploratory Data Analysis solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "A complete Exploratory Data Analysis solution starts with an analysis table, variable roles, grouped summaries, distribution views, and anomaly notes and applies the method: summarize variables, compare groups, visualize distributions and relationships, flag anomalies, and separate exploration from confirmation."
     },
     {
       "anchor": "sol:exploratory-data-analysis-method",
       "exercise_anchor": "exr:exploratory-data-analysis-method",
-      "solution": "A complete Exploratory Data Analysis solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "The method certificate is visible only when the worked output is paired with the chapter-specific check: treating an exploratory plot as a confirmed causal or predictive claim is rejected."
     },
     {
       "anchor": "sol:exploratory-data-analysis-boundary",
       "exercise_anchor": "exr:exploratory-data-analysis-boundary",
-      "solution": "A complete Exploratory Data Analysis solution starts with a dataset, analysis question, model, and reporting constraint. It then uses reshape variables into columns, audit missingness, visualize distributions, fit the model, and report uncertainty. The check is the chapter boundary: A plotted trend without sampling or missing-data notes is not a reproducible data-science workflow."
+      "solution": "The case is outside exploratory data analysis because it violates the chapter certificate: treating an exploratory plot as a confirmed causal or predictive claim."
     }
   ]
 }

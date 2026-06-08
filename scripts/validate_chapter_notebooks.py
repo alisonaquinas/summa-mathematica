@@ -119,8 +119,13 @@ REQUIRED_CHAPTER_MARKERS = {
     "machine-learning/notebooks/built/09-neural-networks.ipynb": ["ReLU prediction", "dead ReLU"],
     "machine-learning/notebooks/built/13-generative-models.ipynb": ["VAE ELBO", "mode collapse"],
     "machine-learning/notebooks/built/14-evaluation.ipynb": ["rough two-SE interval", "leakage features"],
+    "data-science/notebooks/built/02-data-import-and-tidy-data.ipynb": ["missing fraction by course", "tidy"],
+    "data-science/notebooks/built/03-data-cleaning-and-missingness.ipynb": ["missing fraction by column", "cleaning certificate"],
+    "data-science/notebooks/built/04-exploratory-data-analysis.ipynb": ["grouped EDA summary", "Score distribution"],
+    "data-science/notebooks/built/05-visualization-workflows.ipynb": ["visualization certificate", "Truncated scale"],
     "data-science/notebooks/built/06-resampling-and-experiments.ipynb": ["randomization p-value", "bootstrap 95% interval"],
     "data-science/notebooks/built/07-regression-workflow.ipynb": ["regression coefficients", "Residual check"],
+    "data-science/notebooks/built/08-classification-clustering-and-recommendation.ipynb": ["nearest-centroid classification", "recommendation similarity"],
     "data-science/notebooks/built/09-time-series-workflow.ipynb": ["first-difference check", "temporal"],
     "numerical-analysis/notebooks/built/08-eigenvalue-computation.ipynb": ["power step", "Rayleigh"],
     "probability-statistics/notebooks/built/08-sampling.ipynb": ["stratified population-weighted estimate", "nonresponse caveat"],
@@ -228,6 +233,13 @@ def main() -> None:
     for built in ROOT.glob("*/notebooks/built/*.ipynb"):
         if built.resolve() not in referenced:
             failures.append(f"orphan notebook: {built.relative_to(ROOT)}")
+
+    for rel in REQUIRED_CHAPTER_MARKERS:
+        required_path = ROOT / rel
+        if not required_path.exists():
+            failures.append(f"missing required-marker notebook: {rel}")
+        elif required_path.resolve() not in referenced:
+            failures.append(f"required-marker notebook not referenced by manifest: {rel}")
 
     for path in paths:
         if not path.exists():

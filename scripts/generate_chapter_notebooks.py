@@ -943,6 +943,81 @@ print(missing_by_course)
 assert set(tidy.columns) == {"student", "course", "score"}
 assert len(tidy) == 6
 ''',
+    ("data-science", "03-data-cleaning-and-missingness"): r'''
+import numpy as np
+import pandas as pd
+
+data = pd.DataFrame({
+    "student": ["A", "B", "C", "D", "E"],
+    "study_hours": [4.0, np.nan, 6.5, 3.0, np.nan],
+    "score": [78, 82, np.nan, 70, 88],
+    "group": ["first_year", "first_year", "senior", "senior", "senior"],
+})
+missing_report = data.isna().mean()
+clean = data.copy()
+clean["study_hours"] = clean.groupby("group")["study_hours"].transform(lambda s: s.fillna(s.median()))
+clean = clean.dropna(subset=["score"])
+
+print("missing fraction by column")
+print(missing_report)
+print("cleaned analysis table")
+print(clean)
+print("cleaning certificate: record missingness before imputing or dropping rows")
+assert missing_report["study_hours"] == 0.4
+assert clean["study_hours"].isna().sum() == 0
+''',
+    ("data-science", "04-exploratory-data-analysis"): r'''
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = pd.DataFrame({
+    "hours": [1, 2, 2.5, 3, 4, 5, 5.5, 6],
+    "score": [55, 58, 60, 63, 68, 72, 75, 78],
+    "cohort": ["A", "A", "B", "A", "B", "B", "A", "B"],
+})
+summary = data.groupby("cohort")["score"].agg(["count", "mean", "std"])
+correlation = data["hours"].corr(data["score"])
+print("grouped EDA summary")
+print(summary)
+print("hours-score correlation =", round(float(correlation), 3))
+
+fig, axes = plt.subplots(1, 2, figsize=(8, 3.4))
+axes[0].hist(data["score"], bins=5, edgecolor="black")
+axes[0].set_title("Score distribution")
+axes[1].scatter(data["hours"], data["score"], c=(data["cohort"] == "B"))
+axes[1].set_title("Hours vs score")
+plt.tight_layout()
+plt.show()
+assert correlation > 0.95
+''',
+    ("data-science", "05-visualization-workflows"): r'''
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = pd.DataFrame({
+    "method": ["baseline", "new"],
+    "mean_score": [72, 78],
+    "standard_error": [2.5, 3.0],
+})
+data["lower"] = data["mean_score"] - 2 * data["standard_error"]
+data["upper"] = data["mean_score"] + 2 * data["standard_error"]
+
+print(data)
+print("visualization certificate: include uncertainty and honest axis context")
+
+fig, axes = plt.subplots(1, 2, figsize=(8, 3.4))
+axes[0].bar(data["method"], data["mean_score"], yerr=2 * data["standard_error"], capsize=4)
+axes[0].set_ylim(0, 90)
+axes[0].set_title("Contextual scale")
+axes[1].bar(data["method"], data["mean_score"], yerr=2 * data["standard_error"], capsize=4)
+axes[1].set_ylim(70, 82)
+axes[1].set_title("Truncated scale: needs warning")
+plt.tight_layout()
+plt.show()
+assert data.loc[1, "lower"] < data.loc[0, "upper"]
+''',
     ("data-science", "06-resampling-and-experiments"): r'''
 import numpy as np
 
@@ -1003,6 +1078,37 @@ plt.tight_layout()
 plt.show()
 assert abs(float(data["residual"].sum())) < 1e-10
 assert beta[1] > 0
+''',
+    ("data-science", "08-classification-clustering-and-recommendation"): r'''
+import numpy as np
+import pandas as pd
+
+points = pd.DataFrame({
+    "x": [0.1, 0.2, 0.15, 2.0, 2.2, 1.9],
+    "y": [0.0, 0.1, 0.2, 2.1, 1.9, 2.2],
+    "label": [0, 0, 0, 1, 1, 1],
+})
+centroids = points.groupby("label")[["x", "y"]].mean()
+new_point = np.array([1.8, 2.0])
+distances = np.linalg.norm(centroids.to_numpy() - new_point, axis=1)
+predicted_label = int(centroids.index[np.argmin(distances)])
+
+ratings = np.array([
+    [5, 4, 0, 0],
+    [4, 5, 0, 1],
+    [0, 1, 5, 4],
+])
+target = ratings[0]
+candidate = ratings[1]
+cosine = np.dot(target, candidate) / (np.linalg.norm(target) * np.linalg.norm(candidate))
+
+print("cluster centroids")
+print(centroids)
+print("nearest-centroid classification for", new_point, "=", predicted_label)
+print("user-user recommendation similarity =", round(float(cosine), 3))
+print("workflow check: classification labels, cluster distances, and recommendation similarity answer different questions")
+assert predicted_label == 1
+assert cosine > 0.7
 ''',
     ("data-science", "09-time-series-workflow"): r'''
 import numpy as np

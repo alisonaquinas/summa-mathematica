@@ -14,14 +14,15 @@
     },
     {
       "id": "ex:07-advanced-emission-tomography-calculation",
-      "problem": "Compute a corrected bin mean.",
-      "setup": "The activity response is 20 counts, scatter is 3, and randoms are 2.",
+      "problem": "Apply attenuation correction before adding emission background terms.",
+      "setup": "The unattenuated activity response is 18 counts, attenuation factor is 0.80, scatter is 4, and randoms are 1.",
       "steps": [
-        "Add the background terms.",
-        "State the Poisson mean."
+        "Apply attenuation to the activity response.",
+        "Add scatter and random background terms.",
+        "State how the correction changes the Poisson mean."
       ],
-      "answer": "The bin mean is 25 counts.",
-      "check": "The likelihood must include correction terms before updating activity."
+      "answer": "The corrected bin mean is 18*0.80 + 4 + 1 = 19.4 counts.",
+      "check": "Advanced emission modeling distinguishes detector/attenuation physics from additive backgrounds."
     }
   ]
 }

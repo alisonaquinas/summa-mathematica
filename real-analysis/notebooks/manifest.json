@@ -6,10 +6,10 @@
     {
       "chapter": "01-real-numbers",
       "title": "Real Numbers",
-      "notebook": "real-analysis/notebooks/built/01-real-numbers.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:01-real-numbers-1",
         "ex:01-real-numbers-2",
@@ -20,10 +20,10 @@
     {
       "chapter": "02-sequences",
       "title": "Sequences",
-      "notebook": "real-analysis/notebooks/built/02-sequences.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:02-sequences-1",
         "ex:02-sequences-2",
@@ -48,10 +48,10 @@
     {
       "chapter": "04-metric-spaces",
       "title": "Metric Spaces",
-      "notebook": "real-analysis/notebooks/built/04-metric-spaces.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:04-metric-spaces-1",
         "ex:04-metric-spaces-2",
@@ -62,10 +62,10 @@
     {
       "chapter": "05-differentiation",
       "title": "Differentiation",
-      "notebook": "real-analysis/notebooks/built/05-differentiation.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:05-differentiation-1",
         "ex:05-differentiation-2",
@@ -90,10 +90,10 @@
     {
       "chapter": "07-sequences-of-functions",
       "title": "Sequences Of Functions",
-      "notebook": "real-analysis/notebooks/built/07-sequences-of-functions.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:07-sequences-of-functions-1",
         "ex:07-sequences-of-functions-2",
@@ -104,10 +104,10 @@
     {
       "chapter": "08-uniform-convergence",
       "title": "Uniform Convergence",
-      "notebook": "real-analysis/notebooks/built/08-uniform-convergence.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:08-uniform-convergence-1",
         "ex:08-uniform-convergence-2",
@@ -132,10 +132,10 @@
     {
       "chapter": "10-measure-motivation",
       "title": "Measure Motivation",
-      "notebook": "real-analysis/notebooks/built/10-measure-motivation.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:10-measure-motivation-1",
         "ex:10-measure-motivation-2",
@@ -174,10 +174,10 @@
     {
       "chapter": "13-lebesgue-integration",
       "title": "Lebesgue Integration",
-      "notebook": "real-analysis/notebooks/built/13-lebesgue-integration.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:13-lebesgue-integration-1",
         "ex:13-lebesgue-integration-2",
@@ -188,10 +188,10 @@
     {
       "chapter": "14-lp-spaces",
       "title": "Lp Spaces",
-      "notebook": "real-analysis/notebooks/built/14-lp-spaces.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:14-lp-spaces-1",
         "ex:14-lp-spaces-2",
@@ -202,10 +202,10 @@
     {
       "chapter": "15-convergence-theorems",
       "title": "Convergence Theorems",
-      "notebook": "real-analysis/notebooks/built/15-convergence-theorems.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:15-convergence-theorems-1",
         "ex:15-convergence-theorems-2",
@@ -216,10 +216,10 @@
     {
       "chapter": "16-real-analysis-synthesis",
       "title": "Real Analysis Synthesis",
-      "notebook": "real-analysis/notebooks/built/16-real-analysis-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:16-real-analysis-synthesis-1",
         "ex:16-real-analysis-synthesis-2",

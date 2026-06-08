@@ -22,7 +22,6 @@ TOPIC_RULES: list[tuple[str, str, str, tuple[str, ...]]] = [
         "Computational ML/data demo with a small synthetic data set.",
         (
             "machine-learning",
-            "data-science",
             "regression",
             "supervised",
             "loss",
@@ -544,27 +543,32 @@ print("roots modulo", modulus, "=", roots)
 print("value table =", values)
 ''',
     "geometry_topology": r'''
-import numpy as np
-import matplotlib.pyplot as plt
+X = {"a", "b", "c"}
+topology = [set(), {"a"}, {"a", "b"}, X]
 
-theta = np.linspace(0, 2*np.pi, 300)
-curve = np.vstack([(2 + np.cos(3*theta))*np.cos(theta), (2 + np.cos(3*theta))*np.sin(theta)])
-angle = np.pi / 5
-R = np.array([[np.cos(angle), -np.sin(angle)], [np.sin(angle), np.cos(angle)]])
-rotated = R @ curve
+def is_topology(open_sets, universe):
+    opens = [frozenset(s) for s in open_sets]
+    open_set = set(opens)
+    if frozenset() not in open_set or frozenset(universe) not in open_set:
+        return False
+    for u in opens:
+        for v in opens:
+            if u | v not in open_set or u & v not in open_set:
+                return False
+    return True
 
-print("rotation matrix:")
-print(np.round(R, 4))
-print("det(rotation) =", round(float(np.linalg.det(R)), 4))
+def closure(point_set, open_sets, universe):
+    closed_sets = [set(universe) - set(o) for o in open_sets]
+    containing = [c for c in closed_sets if set(point_set) <= c]
+    result = set(universe)
+    for c in containing:
+        result &= c
+    return result
 
-fig, ax = plt.subplots(figsize=(5, 5))
-ax.plot(curve[0], curve[1], label="curve")
-ax.plot(rotated[0], rotated[1], label="rotated")
-ax.set_aspect("equal")
-ax.axis("off")
-ax.set_title("Geometry through a parametrized curve")
-ax.legend()
-plt.show()
+print("finite topology:", topology)
+print("valid topology:", is_topology(topology, X))
+print("closure of {'b'}:", closure({"b"}, topology, X))
+assert is_topology(topology, X)
 ''',
     "numerical_image": r'''
 import numpy as np
@@ -648,6 +652,26 @@ print(missing_by_course)
 assert set(tidy.columns) == {"student", "course", "score"}
 assert len(tidy) == 6
 ''',
+    ("data-science", "09-time-series-workflow"): r'''
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+dates = pd.date_range("2026-01-01", periods=48, freq="W")
+t = np.arange(len(dates))
+trend = 0.08 * t
+season = 1.5 * np.sin(2 * np.pi * t / 12)
+series = pd.Series(10 + trend + season, index=dates)
+rolling = series.rolling(4).mean()
+print("first differences")
+print(series.diff().dropna().head())
+fig, ax = plt.subplots(figsize=(8, 3.6))
+series.plot(ax=ax, label="observed")
+rolling.plot(ax=ax, label="4-week rolling mean")
+ax.set_title("Time-series workflow: trend plus seasonality")
+ax.legend()
+plt.show()
+''',
     ("numerical-analysis", "01-floating-point-arithmetic"): r'''
 import numpy as np
 
@@ -660,6 +684,20 @@ print("naive cancellation result =", bad)
 print("stable algebraic rewrite =", stable)
 print("relative error =", abs(bad - stable) / stable)
 assert abs(bad - stable) / stable > 1e-9
+''',
+    ("numerical-analysis", "02-conditioning-and-stability"): r'''
+import numpy as np
+
+A = np.array([[1.0, 1.0], [1.0, 1.0001]])
+b = np.array([2.0, 2.0001])
+delta_b = np.array([0.0, 1e-6])
+x = np.linalg.solve(A, b)
+x_perturbed = np.linalg.solve(A, b + delta_b)
+print("condition number =", round(float(np.linalg.cond(A)), 1))
+print("solution =", x)
+print("perturbed solution =", x_perturbed)
+print("relative solution change =", np.linalg.norm(x_perturbed - x) / np.linalg.norm(x))
+assert np.linalg.cond(A) > 1e4
 ''',
     ("computational-imaging", "02-radon-transform-and-sinograms"): r'''
 import numpy as np
@@ -723,6 +761,82 @@ closure_ok = all(value in units for row in table for value in row)
 print("U(12) =", units)
 print("closure:", closure_ok, "identity:", identity_ok, "inverses:", inverse_ok)
 assert closure_ok and identity_ok and inverse_ok
+''',
+    ("machine-learning", "05-regularization"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(4)
+x = np.linspace(-1, 1, 30)
+y = 1 + 2*x + rng.normal(0, 0.25, size=x.size)
+X = np.column_stack([np.ones_like(x), x, x**2, x**3, x**4])
+lambdas = [0, 0.1, 1, 10]
+weights = []
+for lam in lambdas:
+    penalty = lam * np.eye(X.shape[1])
+    penalty[0, 0] = 0
+    weights.append(np.linalg.solve(X.T @ X + penalty, X.T @ y))
+print("coefficient norms:", [round(float(np.linalg.norm(w[1:])), 3) for w in weights])
+fig, ax = plt.subplots(figsize=(7, 4))
+ax.scatter(x, y, s=18)
+for lam, w in zip(lambdas, weights):
+    ax.plot(x, X @ w, label=f"lambda={lam}")
+ax.set_title("Regularization shrinks flexible fits")
+ax.legend()
+plt.show()
+''',
+    ("machine-learning", "07-kernels"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-3, 3, 80)[:, None]
+gamma = 0.8
+K = np.exp(-gamma * (x - x.T)**2)
+print("kernel matrix shape =", K.shape)
+print("symmetric:", np.allclose(K, K.T))
+print("minimum eigenvalue =", round(float(np.linalg.eigvalsh(K).min()), 8))
+fig, ax = plt.subplots(figsize=(4.5, 4))
+ax.imshow(K, cmap="viridis")
+ax.set_title("RBF kernel similarity matrix")
+ax.axis("off")
+plt.show()
+''',
+    ("machine-learning", "09-neural-networks"): r'''
+import numpy as np
+
+rng = np.random.default_rng(3)
+X = np.array([[0,0], [0,1], [1,0], [1,1]], dtype=float)
+y = np.array([[0], [1], [1], [0]], dtype=float)
+W1 = rng.normal(scale=1.0, size=(2, 4))
+b1 = np.zeros((1, 4))
+W2 = rng.normal(scale=1.0, size=(4, 1))
+b2 = np.zeros((1, 1))
+sigmoid = lambda z: 1 / (1 + np.exp(-z))
+h = sigmoid(X @ W1 + b1)
+pred = sigmoid(h @ W2 + b2)
+loss = float(np.mean((pred - y)**2))
+print("hidden activations")
+print(np.round(h, 3))
+print("predictions", np.round(pred.ravel(), 3))
+print("MSE before training =", round(loss, 4))
+''',
+    ("machine-learning", "12-unsupervised-learning"): r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(5)
+X = np.vstack([rng.normal([-1, 0], 0.25, (30, 2)), rng.normal([1, 0.3], 0.25, (30, 2))])
+centers = X[[0, -1]].copy()
+for _ in range(8):
+    dist = ((X[:, None, :] - centers[None, :, :])**2).sum(axis=2)
+    labels = dist.argmin(axis=1)
+    centers = np.vstack([X[labels == k].mean(axis=0) for k in range(2)])
+print("centers =", np.round(centers, 3))
+fig, ax = plt.subplots(figsize=(5, 4))
+ax.scatter(X[:,0], X[:,1], c=labels)
+ax.scatter(centers[:,0], centers[:,1], marker="x", s=120, color="black")
+ax.set_title("Unsupervised clustering by k-means")
+plt.show()
 ''',
 }
 
@@ -928,6 +1042,8 @@ def classify(book_slug: str, chapter: dict[str, Any], chapter_dir: Path) -> tupl
     raw_signal = max(keyword_score(text, keywords) for _, _, _, keywords in TOPIC_RULES)
     if keyword_score(text, SKIP_PROOF_ONLY_KEYWORDS) and raw_signal == 0:
         return None, "skip-proof-only", "No natural computational, visual, finite, or numerical demonstration was detected."
+    if raw_signal == 0:
+        return None, "skip-proof-only", "No chapter-specific computational keyword matched."
     default_template = BOOK_DEFAULT_TEMPLATE.get(book_slug)
     best: tuple[str, str, str, float] | None = None
     for template, label, rationale, keywords in TOPIC_RULES:

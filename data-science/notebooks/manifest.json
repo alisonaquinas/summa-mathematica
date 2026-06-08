@@ -6,10 +6,10 @@
     {
       "chapter": "01-data-science-lifecycle",
       "title": "Data Science Lifecycle",
-      "notebook": "data-science/notebooks/built/01-data-science-lifecycle.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:data-science-lifecycle-routing",
         "ex:data-science-lifecycle-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-data-cleaning-and-missingness",
       "title": "Data Cleaning And Missingness",
-      "notebook": "data-science/notebooks/built/03-data-cleaning-and-missingness.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:data-cleaning-and-missingness-routing",
         "ex:data-cleaning-and-missingness-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-exploratory-data-analysis",
       "title": "Exploratory Data Analysis",
-      "notebook": "data-science/notebooks/built/04-exploratory-data-analysis.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:exploratory-data-analysis-routing",
         "ex:exploratory-data-analysis-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-visualization-workflows",
       "title": "Visualization Workflows",
-      "notebook": "data-science/notebooks/built/05-visualization-workflows.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:visualization-workflows-routing",
         "ex:visualization-workflows-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-resampling-and-experiments",
       "title": "Resampling And Experiments",
-      "notebook": "data-science/notebooks/built/06-resampling-and-experiments.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:resampling-and-experiments-routing",
         "ex:resampling-and-experiments-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-classification-clustering-and-recommendation",
       "title": "Classification Clustering And Recommendation",
-      "notebook": "data-science/notebooks/built/08-classification-clustering-and-recommendation.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:classification-clustering-and-recommendation-routing",
         "ex:classification-clustering-and-recommendation-calculation"
@@ -103,9 +103,9 @@
       "chapter": "09-time-series-workflow",
       "title": "Time Series Workflow",
       "notebook": "data-science/notebooks/built/09-time-series-workflow.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
       "example_ids": [
         "ex:time-series-workflow-routing",
         "ex:time-series-workflow-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-reporting-ethics-and-synthesis",
       "title": "Reporting Ethics And Synthesis",
-      "notebook": "data-science/notebooks/built/10-reporting-ethics-and-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:reporting-ethics-and-synthesis-routing",
         "ex:reporting-ethics-and-synthesis-calculation"

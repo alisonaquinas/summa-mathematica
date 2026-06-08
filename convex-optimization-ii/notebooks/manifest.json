@@ -6,10 +6,10 @@
     {
       "chapter": "01-monotone-operators",
       "title": "Monotone Operators",
-      "notebook": "convex-optimization-ii/notebooks/built/01-monotone-operators.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:monotone-operators-routing",
         "ex:monotone-operators-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-admm-and-operator-splitting",
       "title": "Admm And Operator Splitting",
-      "notebook": "convex-optimization-ii/notebooks/built/02-admm-and-operator-splitting.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:admm-and-operator-splitting-routing",
         "ex:admm-and-operator-splitting-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-conic-optimization",
       "title": "Conic Optimization",
-      "notebook": "convex-optimization-ii/notebooks/built/03-conic-optimization.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:conic-optimization-routing",
         "ex:conic-optimization-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-semidefinite-programming",
       "title": "Semidefinite Programming",
-      "notebook": "convex-optimization-ii/notebooks/built/04-semidefinite-programming.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:semidefinite-programming-routing",
         "ex:semidefinite-programming-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-variational-inequalities",
       "title": "Variational Inequalities",
-      "notebook": "convex-optimization-ii/notebooks/built/05-variational-inequalities.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:variational-inequalities-routing",
         "ex:variational-inequalities-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-complementarity-problems",
       "title": "Complementarity Problems",
-      "notebook": "convex-optimization-ii/notebooks/built/06-complementarity-problems.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:complementarity-problems-routing",
         "ex:complementarity-problems-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-fixed-point-methods",
       "title": "Fixed Point Methods",
-      "notebook": "convex-optimization-ii/notebooks/built/07-fixed-point-methods.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:fixed-point-methods-routing",
         "ex:fixed-point-methods-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-robust-optimization",
       "title": "Robust Optimization",
-      "notebook": "convex-optimization-ii/notebooks/built/08-robust-optimization.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:robust-optimization-routing",
         "ex:robust-optimization-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-chance-constrained-optimization",
       "title": "Chance Constrained Optimization",
-      "notebook": "convex-optimization-ii/notebooks/built/09-chance-constrained-optimization.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:chance-constrained-optimization-routing",
         "ex:chance-constrained-optimization-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-convex-optimization-ii-synthesis",
       "title": "Convex Optimization Ii Synthesis",
-      "notebook": "convex-optimization-ii/notebooks/built/10-convex-optimization-ii-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:convex-optimization-ii-synthesis-routing",
         "ex:convex-optimization-ii-synthesis-calculation"

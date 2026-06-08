@@ -30,10 +30,10 @@
     {
       "chapter": "03-linear-models",
       "title": "Linear Models",
-      "notebook": "machine-learning/notebooks/built/03-linear-models.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:03-linear-models-routine",
         "ex:03-linear-models-diagnostic",
@@ -43,10 +43,10 @@
     {
       "chapter": "04-optimization",
       "title": "Optimization",
-      "notebook": "machine-learning/notebooks/built/04-optimization.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:04-optimization-routine",
         "ex:04-optimization-diagnostic",
@@ -132,10 +132,10 @@
     {
       "chapter": "11-probabilistic-models",
       "title": "Probabilistic Models",
-      "notebook": "machine-learning/notebooks/built/11-probabilistic-models.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:11-probabilistic-models-routine",
         "ex:11-probabilistic-models-diagnostic",
@@ -185,10 +185,10 @@
     {
       "chapter": "15-responsible-ml",
       "title": "Responsible Ml",
-      "notebook": "machine-learning/notebooks/built/15-responsible-ml.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:15-responsible-ml-routine",
         "ex:15-responsible-ml-diagnostic",

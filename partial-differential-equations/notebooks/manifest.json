@@ -20,10 +20,10 @@
     {
       "chapter": "02-heat-equation",
       "title": "Heat Equation",
-      "notebook": "partial-differential-equations/notebooks/built/02-heat-equation.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:heat-separated-bar",
         "ex:heat-multimode-coefficients",
@@ -35,10 +35,10 @@
     {
       "chapter": "03-wave-equation",
       "title": "Wave Equation",
-      "notebook": "partial-differential-equations/notebooks/built/03-wave-equation.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:wave-dalembert",
         "ex:wave-energy",
@@ -62,10 +62,10 @@
     {
       "chapter": "05-weak-solutions",
       "title": "Weak Solutions",
-      "notebook": "partial-differential-equations/notebooks/built/05-weak-solutions.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:weak-poisson",
         "ex:weak-transport-jump",
@@ -75,10 +75,10 @@
     {
       "chapter": "06-sobolev-methods",
       "title": "Sobolev Methods",
-      "notebook": "partial-differential-equations/notebooks/built/06-sobolev-methods.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:sobolev-weak-derivative",
         "ex:lax-milgram-poisson",
@@ -89,10 +89,10 @@
     {
       "chapter": "07-green-functions",
       "title": "Green Functions",
-      "notebook": "partial-differential-equations/notebooks/built/07-green-functions.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:green-interval-dirichlet",
         "ex:green-half-line-image",
@@ -145,10 +145,10 @@
     {
       "chapter": "11-nonlinear-introduction",
       "title": "Nonlinear Introduction",
-      "notebook": "partial-differential-equations/notebooks/built/11-nonlinear-introduction.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:burgers-characteristics",
         "ex:rankine-hugoniot",

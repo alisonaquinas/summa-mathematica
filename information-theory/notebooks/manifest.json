@@ -18,10 +18,10 @@
     {
       "chapter": "02-source-coding",
       "title": "Source Coding",
-      "notebook": "information-theory/notebooks/built/02-source-coding.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:02-source-coding-huffman",
         "ex:02-source-coding-kraft"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-typicality",
       "title": "Typicality",
-      "notebook": "information-theory/notebooks/built/06-typicality.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:06-typicality-bernoulli-frequency",
         "ex:06-typicality-size"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-error-correcting-codes",
       "title": "Error Correcting Codes",
-      "notebook": "information-theory/notebooks/built/07-error-correcting-codes.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:07-error-correcting-codes-syndrome",
         "ex:07-error-correcting-codes-distance"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-rate-distortion",
       "title": "Rate Distortion",
-      "notebook": "information-theory/notebooks/built/08-rate-distortion.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:08-rate-distortion-binary",
         "ex:08-rate-distortion-test-channel"

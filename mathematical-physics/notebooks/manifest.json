@@ -6,10 +6,10 @@
     {
       "chapter": "01-classical-to-quantum-models",
       "title": "Classical To Quantum Models",
-      "notebook": "mathematical-physics/notebooks/built/01-classical-to-quantum-models.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-classical-to-quantum-models",
         "ex:mathematical-physics-classical-to-quantum-models-routing"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-hilbert-space-quantum-mechanics",
       "title": "Hilbert Space Quantum Mechanics",
-      "notebook": "mathematical-physics/notebooks/built/02-hilbert-space-quantum-mechanics.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-hilbert-space-quantum-mechanics",
         "ex:mathematical-physics-hilbert-space-quantum-mechanics-routing"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-unbounded-operators",
       "title": "Unbounded Operators",
-      "notebook": "mathematical-physics/notebooks/built/03-unbounded-operators.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-unbounded-operators",
         "ex:mathematical-physics-unbounded-operators-routing"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-schrodinger-evolution",
       "title": "Schrodinger Evolution",
-      "notebook": "mathematical-physics/notebooks/built/04-schrodinger-evolution.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-schrodinger-evolution",
         "ex:mathematical-physics-schrodinger-evolution-routing"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-canonical-commutation-and-spin",
       "title": "Canonical Commutation And Spin",
-      "notebook": "mathematical-physics/notebooks/built/06-canonical-commutation-and-spin.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-canonical-commutation-and-spin",
         "ex:mathematical-physics-canonical-commutation-and-spin-routing"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-oscillator-and-hydrogen",
       "title": "Oscillator And Hydrogen",
-      "notebook": "mathematical-physics/notebooks/built/07-oscillator-and-hydrogen.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-oscillator-and-hydrogen",
         "ex:mathematical-physics-oscillator-and-hydrogen-routing"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-einstein-equations",
       "title": "Einstein Equations",
-      "notebook": "mathematical-physics/notebooks/built/09-einstein-equations.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-einstein-equations",
         "ex:mathematical-physics-einstein-equations-routing"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-black-holes-and-cosmology",
       "title": "Black Holes And Cosmology",
-      "notebook": "mathematical-physics/notebooks/built/10-black-holes-and-cosmology.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-black-holes-and-cosmology",
         "ex:mathematical-physics-black-holes-and-cosmology-routing"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-qft-and-scattering-preview",
       "title": "QFT And Scattering Preview",
-      "notebook": "mathematical-physics/notebooks/built/11-qft-and-scattering-preview.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-qft-and-scattering-preview",
         "ex:mathematical-physics-qft-and-scattering-preview-routing"
@@ -138,10 +138,10 @@
     {
       "chapter": "12-mathematical-physics-synthesis",
       "title": "Mathematical Physics Synthesis",
-      "notebook": "mathematical-physics/notebooks/built/12-mathematical-physics-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mathematical-physics-mathematical-physics-synthesis",
         "ex:mathematical-physics-mathematical-physics-synthesis-routing"

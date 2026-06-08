@@ -18,10 +18,10 @@
     {
       "chapter": "02-statistical-tests-for-randomness",
       "title": "Statistical Tests For Randomness",
-      "notebook": "seminumerical-algorithms/notebooks/built/02-statistical-tests-for-randomness.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:statistical-tests-for-randomness-routing",
         "ex:statistical-tests-for-randomness-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-cryptographic-computation-boundaries",
       "title": "Cryptographic Computation Boundaries",
-      "notebook": "seminumerical-algorithms/notebooks/built/07-cryptographic-computation-boundaries.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:cryptographic-computation-boundaries-routing",
         "ex:cryptographic-computation-boundaries-calculation"

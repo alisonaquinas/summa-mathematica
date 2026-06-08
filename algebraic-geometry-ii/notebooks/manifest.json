@@ -6,10 +6,10 @@
     {
       "chapter": "01-intersection-theory",
       "title": "Intersection Theory",
-      "notebook": "algebraic-geometry-ii/notebooks/built/01-intersection-theory.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:intersection-theory-routing",
         "ex:intersection-theory-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-moduli-spaces",
       "title": "Moduli Spaces",
-      "notebook": "algebraic-geometry-ii/notebooks/built/03-moduli-spaces.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:moduli-spaces-routing",
         "ex:moduli-spaces-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-weil-conjectures-orientation",
       "title": "Weil Conjectures Orientation",
-      "notebook": "algebraic-geometry-ii/notebooks/built/06-weil-conjectures-orientation.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:weil-conjectures-orientation-routing",
         "ex:weil-conjectures-orientation-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-derived-categories-in-ag",
       "title": "Derived Categories In Ag",
-      "notebook": "algebraic-geometry-ii/notebooks/built/07-derived-categories-in-ag.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:derived-categories-in-ag-routing",
         "ex:derived-categories-in-ag-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-hodge-theory-and-gaga",
       "title": "Hodge Theory And Gaga",
-      "notebook": "algebraic-geometry-ii/notebooks/built/08-hodge-theory-and-gaga.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:hodge-theory-and-gaga-routing",
         "ex:hodge-theory-and-gaga-calculation"

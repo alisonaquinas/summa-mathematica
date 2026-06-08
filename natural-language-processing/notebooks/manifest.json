@@ -6,10 +6,10 @@
     {
       "chapter": "01-corpora-and-lexical-resources",
       "title": "Corpora And Lexical Resources",
-      "notebook": "natural-language-processing/notebooks/built/01-corpora-and-lexical-resources.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:corpora-and-lexical-resources-routing",
         "ex:corpora-and-lexical-resources-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-tokenization-and-normalization",
       "title": "Tokenization And Normalization",
-      "notebook": "natural-language-processing/notebooks/built/02-tokenization-and-normalization.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:tokenization-and-normalization-routing",
         "ex:tokenization-and-normalization-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-feature-extraction",
       "title": "Feature Extraction",
-      "notebook": "natural-language-processing/notebooks/built/04-feature-extraction.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:feature-extraction-routing",
         "ex:feature-extraction-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-tagging",
       "title": "Tagging",
-      "notebook": "natural-language-processing/notebooks/built/05-tagging.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:tagging-routing",
         "ex:tagging-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-text-classification",
       "title": "Text Classification",
-      "notebook": "natural-language-processing/notebooks/built/06-text-classification.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:text-classification-routing",
         "ex:text-classification-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-chunking-and-named-entities",
       "title": "Chunking And Named Entities",
-      "notebook": "natural-language-processing/notebooks/built/08-chunking-and-named-entities.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:chunking-and-named-entities-routing",
         "ex:chunking-and-named-entities-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-feature-grammars-and-semantics",
       "title": "Feature Grammars And Semantics",
-      "notebook": "natural-language-processing/notebooks/built/10-feature-grammars-and-semantics.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:feature-grammars-and-semantics-routing",
         "ex:feature-grammars-and-semantics-calculation"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-nlp-synthesis",
       "title": "Nlp Synthesis",
-      "notebook": "natural-language-processing/notebooks/built/11-nlp-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:nlp-synthesis-routing",
         "ex:nlp-synthesis-calculation"

@@ -18,10 +18,10 @@
     {
       "chapter": "02-l-functions",
       "title": "L Functions",
-      "notebook": "number-theory-ii/notebooks/built/02-l-functions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:l-functions-routing",
         "ex:l-functions-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-bsd-and-fermat-orientation",
       "title": "Bsd And Fermat Orientation",
-      "notebook": "number-theory-ii/notebooks/built/03-bsd-and-fermat-orientation.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:bsd-and-fermat-orientation-routing",
         "ex:bsd-and-fermat-orientation-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-global-ec-arithmetic",
       "title": "Global Ec Arithmetic",
-      "notebook": "number-theory-ii/notebooks/built/06-global-ec-arithmetic.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:global-ec-arithmetic-routing",
         "ex:global-ec-arithmetic-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-p-adic-l-functions",
       "title": "P Adic L Functions",
-      "notebook": "number-theory-ii/notebooks/built/07-p-adic-l-functions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:p-adic-l-functions-routing",
         "ex:p-adic-l-functions-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-higher-genus-and-k3-calabi-yau-boundaries",
       "title": "Higher Genus And K3 Calabi Yau Boundaries",
-      "notebook": "number-theory-ii/notebooks/built/09-higher-genus-and-k3-calabi-yau-boundaries.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:higher-genus-and-k3-calabi-yau-boundaries-routing",
         "ex:higher-genus-and-k3-calabi-yau-boundaries-calculation"

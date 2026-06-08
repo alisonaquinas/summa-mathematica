@@ -21,8 +21,8 @@
       "title": "Conditioning And Stability",
       "notebook": "numerical-analysis/notebooks/built/02-conditioning-and-stability.ipynb",
       "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
         "ex:numerical-analysis-ill-conditioned-difference",
         "ex:numerical-analysis-residual-condition",
@@ -32,10 +32,10 @@
     {
       "chapter": "03-root-finding",
       "title": "Root Finding",
-      "notebook": "numerical-analysis/notebooks/built/03-root-finding.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:numerical-analysis-bisection-newton",
         "ex:numerical-analysis-secant-update",
@@ -45,10 +45,10 @@
     {
       "chapter": "04-interpolation",
       "title": "Interpolation",
-      "notebook": "numerical-analysis/notebooks/built/04-interpolation.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:numerical-analysis-three-point-lagrange",
         "ex:numerical-analysis-divided-difference",
@@ -71,10 +71,10 @@
     {
       "chapter": "06-quadrature",
       "title": "Quadrature",
-      "notebook": "numerical-analysis/notebooks/built/06-quadrature.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:numerical-analysis-simpson-quadratic",
         "ex:numerical-analysis-trapezoid-refinement",
@@ -84,10 +84,10 @@
     {
       "chapter": "07-linear-systems",
       "title": "Linear Systems",
-      "notebook": "numerical-analysis/notebooks/built/07-linear-systems.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:numerical-analysis-pivoting-warning",
         "ex:numerical-analysis-residual-conditioning",
@@ -99,10 +99,10 @@
     {
       "chapter": "08-eigenvalue-computation",
       "title": "Eigenvalue Computation",
-      "notebook": "numerical-analysis/notebooks/built/08-eigenvalue-computation.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:numerical-analysis-power-diagonal",
         "ex:numerical-analysis-eigen-residual-check",
@@ -114,10 +114,10 @@
     {
       "chapter": "09-least-squares",
       "title": "Least Squares",
-      "notebook": "numerical-analysis/notebooks/built/09-least-squares.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:numerical-analysis-line-fit",
         "ex:numerical-analysis-normal-warning",
@@ -140,10 +140,10 @@
     {
       "chapter": "11-error-estimation",
       "title": "Error Estimation",
-      "notebook": "numerical-analysis/notebooks/built/11-error-estimation.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:numerical-analysis-observed-rate",
         "ex:numerical-analysis-error-budget",

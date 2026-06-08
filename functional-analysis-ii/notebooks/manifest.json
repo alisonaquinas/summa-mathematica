@@ -18,10 +18,10 @@
     {
       "chapter": "02-sobolev-spaces",
       "title": "Sobolev Spaces",
-      "notebook": "functional-analysis-ii/notebooks/built/02-sobolev-spaces.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:sobolev-spaces-routing",
         "ex:sobolev-spaces-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-lax-milgram-and-variational-methods",
       "title": "Lax Milgram And Variational Methods",
-      "notebook": "functional-analysis-ii/notebooks/built/04-lax-milgram-and-variational-methods.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:lax-milgram-and-variational-methods-routing",
         "ex:lax-milgram-and-variational-methods-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-unbounded-operators",
       "title": "Unbounded Operators",
-      "notebook": "functional-analysis-ii/notebooks/built/05-unbounded-operators.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:unbounded-operators-routing",
         "ex:unbounded-operators-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-self-adjoint-extensions",
       "title": "Self Adjoint Extensions",
-      "notebook": "functional-analysis-ii/notebooks/built/06-self-adjoint-extensions.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:self-adjoint-extensions-routing",
         "ex:self-adjoint-extensions-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-semigroups",
       "title": "Semigroups",
-      "notebook": "functional-analysis-ii/notebooks/built/07-semigroups.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:semigroups-routing",
         "ex:semigroups-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-spectral-theorem-for-unbounded-operators",
       "title": "Spectral Theorem For Unbounded Operators",
-      "notebook": "functional-analysis-ii/notebooks/built/08-spectral-theorem-for-unbounded-operators.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:spectral-theorem-for-unbounded-operators-routing",
         "ex:spectral-theorem-for-unbounded-operators-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-functional-analysis-ii-synthesis",
       "title": "Functional Analysis Ii Synthesis",
-      "notebook": "functional-analysis-ii/notebooks/built/09-functional-analysis-ii-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:functional-analysis-ii-synthesis-routing",
         "ex:functional-analysis-ii-synthesis-calculation"

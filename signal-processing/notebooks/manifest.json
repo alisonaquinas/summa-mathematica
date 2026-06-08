@@ -19,10 +19,10 @@
     {
       "chapter": "02-sampling-and-quantization",
       "title": "Sampling And Quantization",
-      "notebook": "signal-processing/notebooks/built/02-sampling-and-quantization.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:02-alias-tone",
         "ex:02-rate-design",
@@ -32,10 +32,10 @@
     {
       "chapter": "03-lti-systems-and-convolution",
       "title": "LTI Systems And Convolution",
-      "notebook": "signal-processing/notebooks/built/03-lti-systems-and-convolution.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:03-convolution",
         "ex:03-moving-average",
@@ -71,10 +71,10 @@
     {
       "chapter": "06-fft-and-spectral-estimation",
       "title": "FFT And Spectral Estimation",
-      "notebook": "signal-processing/notebooks/built/06-fft-and-spectral-estimation.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:06-radix2",
         "ex:06-window-choice",
@@ -110,10 +110,10 @@
     {
       "chapter": "09-estimation-and-detection",
       "title": "Estimation And Detection",
-      "notebook": "signal-processing/notebooks/built/09-estimation-and-detection.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:09-binary",
         "ex:09-matched",
@@ -123,10 +123,10 @@
     {
       "chapter": "10-modulation-and-communications",
       "title": "Modulation And Communications",
-      "notebook": "signal-processing/notebooks/built/10-modulation-and-communications.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:10-pam",
         "ex:10-qpsk",

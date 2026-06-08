@@ -30,10 +30,10 @@
     {
       "chapter": "03-pomdps",
       "title": "Pomdps",
-      "notebook": "reinforcement-learning-ii/notebooks/built/03-pomdps.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:pomdps-routing",
         "ex:pomdps-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-belief-state-planning",
       "title": "Belief State Planning",
-      "notebook": "reinforcement-learning-ii/notebooks/built/04-belief-state-planning.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:belief-state-planning-routing",
         "ex:belief-state-planning-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-hierarchical-rl",
       "title": "Hierarchical Rl",
-      "notebook": "reinforcement-learning-ii/notebooks/built/05-hierarchical-rl.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:hierarchical-rl-routing",
         "ex:hierarchical-rl-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-multi-agent-rl",
       "title": "Multi Agent Rl",
-      "notebook": "reinforcement-learning-ii/notebooks/built/06-multi-agent-rl.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:multi-agent-rl-routing",
         "ex:multi-agent-rl-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-deep-q-networks",
       "title": "Deep Q Networks",
-      "notebook": "reinforcement-learning-ii/notebooks/built/07-deep-q-networks.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:deep-q-networks-routing",
         "ex:deep-q-networks-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-model-based-and-offline-rl",
       "title": "Model Based And Offline Rl",
-      "notebook": "reinforcement-learning-ii/notebooks/built/09-model-based-and-offline-rl.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:model-based-and-offline-rl-routing",
         "ex:model-based-and-offline-rl-calculation"

@@ -42,10 +42,10 @@
     {
       "chapter": "04-rigid-body-kinematics",
       "title": "Rigid Body Kinematics",
-      "notebook": "quaternion-math/notebooks/built/04-rigid-body-kinematics.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:rigid-body-kinematics-routing",
         "ex:rigid-body-kinematics-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-fueter-analysis",
       "title": "Fueter Analysis",
-      "notebook": "quaternion-math/notebooks/built/06-fueter-analysis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:fueter-analysis-routing",
         "ex:fueter-analysis-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-arithmetic-and-norm-forms",
       "title": "Arithmetic And Norm Forms",
-      "notebook": "quaternion-math/notebooks/built/08-arithmetic-and-norm-forms.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:arithmetic-and-norm-forms-routing",
         "ex:arithmetic-and-norm-forms-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-applications-and-synthesis",
       "title": "Applications And Synthesis",
-      "notebook": "quaternion-math/notebooks/built/09-applications-and-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:applications-and-synthesis-routing",
         "ex:applications-and-synthesis-calculation"

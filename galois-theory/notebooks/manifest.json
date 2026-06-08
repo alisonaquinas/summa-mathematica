@@ -18,10 +18,10 @@
     {
       "chapter": "02-normal-and-separable-extensions",
       "title": "Normal And Separable Extensions",
-      "notebook": "galois-theory/notebooks/built/02-normal-and-separable-extensions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:normal-and-separable-extensions-routing",
         "ex:normal-and-separable-extensions-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-fundamental-correspondence",
       "title": "Fundamental Correspondence",
-      "notebook": "galois-theory/notebooks/built/04-fundamental-correspondence.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:fundamental-correspondence-routing",
         "ex:fundamental-correspondence-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-solvability-by-radicals",
       "title": "Solvability By Radicals",
-      "notebook": "galois-theory/notebooks/built/05-solvability-by-radicals.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:solvability-by-radicals-routing",
         "ex:solvability-by-radicals-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-cyclotomic-extensions",
       "title": "Cyclotomic Extensions",
-      "notebook": "galois-theory/notebooks/built/06-cyclotomic-extensions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:cyclotomic-extensions-routing",
         "ex:cyclotomic-extensions-calculation"

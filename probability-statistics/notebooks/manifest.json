@@ -6,10 +6,10 @@
     {
       "chapter": "01-sample-spaces",
       "title": "Sample Spaces",
-      "notebook": "probability-statistics/notebooks/built/01-sample-spaces.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:01-sample-spaces-routine",
         "ex:01-sample-spaces-diagnostic",
@@ -45,10 +45,10 @@
     {
       "chapter": "04-expectation-and-variance",
       "title": "Expectation And Variance",
-      "notebook": "probability-statistics/notebooks/built/04-expectation-and-variance.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:04-expectation-and-variance-routine",
         "ex:04-expectation-and-variance-diagnostic",
@@ -105,10 +105,10 @@
     {
       "chapter": "08-sampling",
       "title": "Sampling",
-      "notebook": "probability-statistics/notebooks/built/08-sampling.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:08-sampling-routine",
         "ex:08-sampling-diagnostic",
@@ -118,10 +118,10 @@
     {
       "chapter": "09-estimation",
       "title": "Estimation",
-      "notebook": "probability-statistics/notebooks/built/09-estimation.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:09-estimation-routine",
         "ex:09-estimation-diagnostic",
@@ -132,10 +132,10 @@
     {
       "chapter": "10-confidence-intervals",
       "title": "Confidence Intervals",
-      "notebook": "probability-statistics/notebooks/built/10-confidence-intervals.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:10-confidence-intervals-routine",
         "ex:10-confidence-intervals-diagnostic",
@@ -145,10 +145,10 @@
     {
       "chapter": "11-hypothesis-tests",
       "title": "Hypothesis Tests",
-      "notebook": "probability-statistics/notebooks/built/11-hypothesis-tests.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:11-hypothesis-tests-routine",
         "ex:11-hypothesis-tests-two-sample",
@@ -173,10 +173,10 @@
     {
       "chapter": "13-bayesian-updating",
       "title": "Bayesian Updating",
-      "notebook": "probability-statistics/notebooks/built/13-bayesian-updating.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:13-bayesian-updating-routine",
         "ex:13-bayesian-updating-credible",
@@ -189,10 +189,10 @@
     {
       "chapter": "14-simulation",
       "title": "Simulation",
-      "notebook": "probability-statistics/notebooks/built/14-simulation.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:14-simulation-routine",
         "ex:14-simulation-diagnostic",
@@ -203,10 +203,10 @@
     {
       "chapter": "15-statistical-reporting",
       "title": "Statistical Reporting",
-      "notebook": "probability-statistics/notebooks/built/15-statistical-reporting.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:15-statistical-reporting-descriptive",
         "ex:15-statistical-reporting-report",

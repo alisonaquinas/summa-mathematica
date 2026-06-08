@@ -30,10 +30,10 @@
     {
       "chapter": "03-sturm-comparison",
       "title": "Sturm Comparison",
-      "notebook": "advanced-ode-special-functions/notebooks/built/03-sturm-comparison.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:sturm-comparison-routing",
         "ex:sturm-comparison-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-sturm-liouville-theory",
       "title": "Sturm Liouville Theory",
-      "notebook": "advanced-ode-special-functions/notebooks/built/04-sturm-liouville-theory.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:sturm-liouville-theory-routing",
         "ex:sturm-liouville-theory-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-floquet-theory",
       "title": "Floquet Theory",
-      "notebook": "advanced-ode-special-functions/notebooks/built/06-floquet-theory.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:floquet-theory-routing",
         "ex:floquet-theory-calculation"

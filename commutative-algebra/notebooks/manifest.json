@@ -28,10 +28,10 @@
     {
       "chapter": "03-localization",
       "title": "Localization",
-      "notebook": "commutative-algebra/notebooks/built/03-localization.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:commutative-algebra-localization"
       ]
@@ -50,10 +50,10 @@
     {
       "chapter": "05-primary-decomposition",
       "title": "Primary Decomposition",
-      "notebook": "commutative-algebra/notebooks/built/05-primary-decomposition.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:commutative-algebra-primary-decomposition"
       ]
@@ -83,10 +83,10 @@
     {
       "chapter": "08-dimension-theory",
       "title": "Dimension Theory",
-      "notebook": "commutative-algebra/notebooks/built/08-dimension-theory.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:commutative-algebra-dimension-theory"
       ]
@@ -94,10 +94,10 @@
     {
       "chapter": "09-completions",
       "title": "Completions",
-      "notebook": "commutative-algebra/notebooks/built/09-completions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:commutative-algebra-completions"
       ]

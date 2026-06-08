@@ -17,10 +17,10 @@
     {
       "chapter": "02-exponential-map-and-bch",
       "title": "Exponential Map And BCH",
-      "notebook": "lie-theory/notebooks/built/02-exponential-map-and-bch.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:lie-theory-exponential-map-and-bch"
       ]
@@ -39,10 +39,10 @@
     {
       "chapter": "04-solvable-nilpotent-semisimple",
       "title": "Solvable Nilpotent Semisimple",
-      "notebook": "lie-theory/notebooks/built/04-solvable-nilpotent-semisimple.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:lie-theory-solvable-nilpotent-semisimple"
       ]
@@ -61,10 +61,10 @@
     {
       "chapter": "06-sl2-and-highest-weights",
       "title": "SL2 And Highest Weights",
-      "notebook": "lie-theory/notebooks/built/06-sl2-and-highest-weights.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:lie-theory-sl2-and-highest-weights"
       ]
@@ -72,10 +72,10 @@
     {
       "chapter": "07-root-systems",
       "title": "Root Systems",
-      "notebook": "lie-theory/notebooks/built/07-root-systems.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:lie-theory-root-systems"
       ]
@@ -83,10 +83,10 @@
     {
       "chapter": "08-dynkin-classification",
       "title": "Dynkin Classification",
-      "notebook": "lie-theory/notebooks/built/08-dynkin-classification.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:lie-theory-dynkin-classification"
       ]
@@ -105,10 +105,10 @@
     {
       "chapter": "10-characters-and-weyl-formulas",
       "title": "Characters And Weyl Formulas",
-      "notebook": "lie-theory/notebooks/built/10-characters-and-weyl-formulas.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:lie-theory-characters-and-weyl-formulas"
       ]
@@ -116,10 +116,10 @@
     {
       "chapter": "11-noncompact-and-advanced-routes",
       "title": "Noncompact And Advanced Routes",
-      "notebook": "lie-theory/notebooks/built/11-noncompact-and-advanced-routes.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "geometry_topology",
-      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:lie-theory-noncompact-and-advanced-routes"
       ]

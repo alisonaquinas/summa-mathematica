@@ -6,10 +6,10 @@
     {
       "chapter": "01-axioms-and-classes",
       "title": "Axioms And Classes",
-      "notebook": "set-theory-foundations/notebooks/built/01-axioms-and-classes.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:axioms-and-classes-routing",
         "ex:axioms-and-classes-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-ordinals",
       "title": "Ordinals",
-      "notebook": "set-theory-foundations/notebooks/built/02-ordinals.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:ordinals-routing",
         "ex:ordinals-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-transfinite-induction",
       "title": "Transfinite Induction",
-      "notebook": "set-theory-foundations/notebooks/built/03-transfinite-induction.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:transfinite-induction-routing",
         "ex:transfinite-induction-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-transfinite-recursion",
       "title": "Transfinite Recursion",
-      "notebook": "set-theory-foundations/notebooks/built/04-transfinite-recursion.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:transfinite-recursion-routing",
         "ex:transfinite-recursion-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-cardinal-arithmetic",
       "title": "Cardinal Arithmetic",
-      "notebook": "set-theory-foundations/notebooks/built/05-cardinal-arithmetic.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:cardinal-arithmetic-routing",
         "ex:cardinal-arithmetic-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-choice-and-zorns-lemma",
       "title": "Choice And Zorns Lemma",
-      "notebook": "set-theory-foundations/notebooks/built/06-choice-and-zorns-lemma.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:choice-and-zorns-lemma-routing",
         "ex:choice-and-zorns-lemma-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-zf-zfc-and-independence",
       "title": "Zf Zfc And Independence",
-      "notebook": "set-theory-foundations/notebooks/built/08-zf-zfc-and-independence.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:zf-zfc-and-independence-routing",
         "ex:zf-zfc-and-independence-calculation"

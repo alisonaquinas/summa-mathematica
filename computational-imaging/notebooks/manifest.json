@@ -42,10 +42,10 @@
     {
       "chapter": "04-ct-system-geometries",
       "title": "CT System Geometries",
-      "notebook": "computational-imaging/notebooks/built/04-ct-system-geometries.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:computational-imaging-ct-system-geometries",
         "ex:computational-imaging-ct-system-geometries-boundary"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-statistical-ct",
       "title": "Statistical CT",
-      "notebook": "computational-imaging/notebooks/built/05-statistical-ct.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:computational-imaging-statistical-ct",
         "ex:computational-imaging-statistical-ct-boundary"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-emission-tomography",
       "title": "Emission Tomography",
-      "notebook": "computational-imaging/notebooks/built/06-emission-tomography.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:computational-imaging-emission-tomography",
         "ex:computational-imaging-emission-tomography-boundary"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-optimization-transfer",
       "title": "Optimization Transfer",
-      "notebook": "computational-imaging/notebooks/built/08-optimization-transfer.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:computational-imaging-optimization-transfer",
         "ex:computational-imaging-optimization-transfer-boundary"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-resolution-and-noise",
       "title": "Resolution And Noise",
-      "notebook": "computational-imaging/notebooks/built/09-resolution-and-noise.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:computational-imaging-resolution-and-noise",
         "ex:computational-imaging-resolution-and-noise-boundary"

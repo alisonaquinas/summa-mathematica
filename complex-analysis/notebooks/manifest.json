@@ -17,10 +17,10 @@
     {
       "chapter": "02-holomorphic-functions",
       "title": "Holomorphic Functions",
-      "notebook": "complex-analysis/notebooks/built/02-holomorphic-functions.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:holomorphic-functions-worked-check",
         "ex:holomorphic-functions-branch-domain"
@@ -65,10 +65,10 @@
     {
       "chapter": "06-cauchy-theorem",
       "title": "Cauchy Theorem",
-      "notebook": "complex-analysis/notebooks/built/06-cauchy-theorem.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:cauchy-theorem-worked-check",
         "ex:cauchy-theorem-derivative-formula"
@@ -89,10 +89,10 @@
     {
       "chapter": "08-conformal-maps",
       "title": "Conformal Maps",
-      "notebook": "complex-analysis/notebooks/built/08-conformal-maps.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:conformal-maps-worked-check",
         "ex:conformal-maps-cayley",
@@ -132,10 +132,10 @@
     {
       "chapter": "11-meromorphic-functions",
       "title": "Meromorphic Functions",
-      "notebook": "complex-analysis/notebooks/built/11-meromorphic-functions.ipynb",
-      "label": "notebook-required",
-      "template": "signal_complex",
-      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:meromorphic-functions-worked-check",
         "ex:meromorphic-functions-rouche"

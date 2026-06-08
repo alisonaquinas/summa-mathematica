@@ -6,10 +6,10 @@
     {
       "chapter": "01-counting-principles",
       "title": "Counting Principles",
-      "notebook": "graph-theory-combinatorics/notebooks/built/01-counting-principles.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:01-counting-principles-counting-principles-cases",
         "ex:01-counting-principles-counting-principles-stars-bars",
@@ -22,10 +22,10 @@
     {
       "chapter": "02-generating-functions",
       "title": "Generating Functions",
-      "notebook": "graph-theory-combinatorics/notebooks/built/02-generating-functions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:02-generating-functions-generating-functions-weak-compositions",
         "ex:02-generating-functions-generating-functions-convolution",
@@ -38,10 +38,10 @@
     {
       "chapter": "03-recurrence-relations",
       "title": "Recurrence Relations",
-      "notebook": "graph-theory-combinatorics/notebooks/built/03-recurrence-relations.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:03-recurrence-relations-recurrences-fibonacci-style",
         "ex:03-recurrence-relations-recurrences-repeated-root",
@@ -118,10 +118,10 @@
     {
       "chapter": "08-coloring",
       "title": "Coloring",
-      "notebook": "graph-theory-combinatorics/notebooks/built/08-coloring.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:08-coloring-coloring-c5",
         "ex:08-coloring-coloring-greedy",
@@ -134,10 +134,10 @@
     {
       "chapter": "09-planarity",
       "title": "Planarity",
-      "notebook": "graph-theory-combinatorics/notebooks/built/09-planarity.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:09-planarity-planarity-k5",
         "ex:09-planarity-planarity-k33",
@@ -166,10 +166,10 @@
     {
       "chapter": "11-probabilistic-method",
       "title": "Probabilistic Method",
-      "notebook": "graph-theory-combinatorics/notebooks/built/11-probabilistic-method.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:11-probabilistic-method-probabilistic-fixed-points",
         "ex:11-probabilistic-method-probabilistic-independent-set",
@@ -182,10 +182,10 @@
     {
       "chapter": "12-combinatorial-designs",
       "title": "Combinatorial Designs",
-      "notebook": "graph-theory-combinatorics/notebooks/built/12-combinatorial-designs.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:12-combinatorial-designs-designs-fano-parameters",
         "ex:12-combinatorial-designs-designs-nonexistence",

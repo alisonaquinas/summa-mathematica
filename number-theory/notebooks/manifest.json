@@ -6,10 +6,10 @@
     {
       "chapter": "01-divisibility",
       "title": "Divisibility",
-      "notebook": "number-theory/notebooks/built/01-divisibility.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:01-divisibility-routine",
         "ex:01-divisibility-diagnostic"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-congruences",
       "title": "Congruences",
-      "notebook": "number-theory/notebooks/built/02-congruences.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:02-congruences-routine",
         "ex:02-congruences-diagnostic",
@@ -46,10 +46,10 @@
     {
       "chapter": "04-multiplicative-functions",
       "title": "Multiplicative Functions",
-      "notebook": "number-theory/notebooks/built/04-multiplicative-functions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:04-multiplicative-functions-routine",
         "ex:04-multiplicative-functions-diagnostic",
@@ -60,10 +60,10 @@
     {
       "chapter": "05-quadratic-reciprocity",
       "title": "Quadratic Reciprocity",
-      "notebook": "number-theory/notebooks/built/05-quadratic-reciprocity.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:05-quadratic-reciprocity-routine",
         "ex:05-quadratic-reciprocity-diagnostic",
@@ -74,10 +74,10 @@
     {
       "chapter": "06-diophantine-equations",
       "title": "Diophantine Equations",
-      "notebook": "number-theory/notebooks/built/06-diophantine-equations.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:06-diophantine-equations-routine",
         "ex:06-diophantine-equations-diagnostic",
@@ -88,10 +88,10 @@
     {
       "chapter": "07-continued-fractions",
       "title": "Continued Fractions",
-      "notebook": "number-theory/notebooks/built/07-continued-fractions.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:07-continued-fractions-routine",
         "ex:07-continued-fractions-diagnostic",
@@ -116,10 +116,10 @@
     {
       "chapter": "09-p-adic-numbers",
       "title": "P Adic Numbers",
-      "notebook": "number-theory/notebooks/built/09-p-adic-numbers.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:09-p-adic-numbers-routine",
         "ex:09-p-adic-numbers-boundary",

@@ -6,10 +6,10 @@
     {
       "chapter": "01-ml-system-lifecycle",
       "title": "Ml System Lifecycle",
-      "notebook": "machine-learning-systems/notebooks/built/01-ml-system-lifecycle.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:ml-system-lifecycle-routing",
         "ex:ml-system-lifecycle-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-data-pipelines-and-feature-stores",
       "title": "Data Pipelines And Feature Stores",
-      "notebook": "machine-learning-systems/notebooks/built/02-data-pipelines-and-feature-stores.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:data-pipelines-and-feature-stores-routing",
         "ex:data-pipelines-and-feature-stores-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-distributed-training",
       "title": "Distributed Training",
-      "notebook": "machine-learning-systems/notebooks/built/04-distributed-training.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:distributed-training-routing",
         "ex:distributed-training-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-model-compression-and-acceleration",
       "title": "Model Compression And Acceleration",
-      "notebook": "machine-learning-systems/notebooks/built/05-model-compression-and-acceleration.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:model-compression-and-acceleration-routing",
         "ex:model-compression-and-acceleration-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-deployment-and-serving",
       "title": "Deployment And Serving",
-      "notebook": "machine-learning-systems/notebooks/built/07-deployment-and-serving.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:deployment-and-serving-routing",
         "ex:deployment-and-serving-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-monitoring-drift-and-rollbacks",
       "title": "Monitoring Drift And Rollbacks",
-      "notebook": "machine-learning-systems/notebooks/built/08-monitoring-drift-and-rollbacks.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:monitoring-drift-and-rollbacks-routing",
         "ex:monitoring-drift-and-rollbacks-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-privacy-security-and-robustness",
       "title": "Privacy Security And Robustness",
-      "notebook": "machine-learning-systems/notebooks/built/09-privacy-security-and-robustness.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:privacy-security-and-robustness-routing",
         "ex:privacy-security-and-robustness-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-sustainable-and-governed-ml-systems",
       "title": "Sustainable And Governed Ml Systems",
-      "notebook": "machine-learning-systems/notebooks/built/10-sustainable-and-governed-ml-systems.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:sustainable-and-governed-ml-systems-routing",
         "ex:sustainable-and-governed-ml-systems-calculation"
@@ -126,10 +126,10 @@
     {
       "chapter": "11-ml-systems-synthesis",
       "title": "Ml Systems Synthesis",
-      "notebook": "machine-learning-systems/notebooks/built/11-ml-systems-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:ml-systems-synthesis-routing",
         "ex:ml-systems-synthesis-calculation"

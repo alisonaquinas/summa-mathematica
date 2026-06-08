@@ -18,10 +18,10 @@
     {
       "chapter": "02-myhill-nerode-theorem",
       "title": "Myhill Nerode Theorem",
-      "notebook": "algebraic-automata-theory/notebooks/built/02-myhill-nerode-theorem.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:myhill-nerode-theorem-routing",
         "ex:myhill-nerode-theorem-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-syntactic-monoids",
       "title": "Syntactic Monoids",
-      "notebook": "algebraic-automata-theory/notebooks/built/03-syntactic-monoids.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:syntactic-monoids-routing",
         "ex:syntactic-monoids-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-krohn-rhodes-orientation",
       "title": "Krohn Rhodes Orientation",
-      "notebook": "algebraic-automata-theory/notebooks/built/05-krohn-rhodes-orientation.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:krohn-rhodes-orientation-routing",
         "ex:krohn-rhodes-orientation-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-profinite-methods",
       "title": "Profinite Methods",
-      "notebook": "algebraic-automata-theory/notebooks/built/06-profinite-methods.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "graph_combinatorics",
-      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:profinite-methods-routing",
         "ex:profinite-methods-calculation"

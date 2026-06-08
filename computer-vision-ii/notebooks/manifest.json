@@ -6,10 +6,10 @@
     {
       "chapter": "01-photogrammetry-workflow",
       "title": "Photogrammetry Workflow",
-      "notebook": "computer-vision-ii/notebooks/built/01-photogrammetry-workflow.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:photogrammetry-workflow-routing",
         "ex:photogrammetry-workflow-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-bundle-adjustment-at-depth",
       "title": "Bundle Adjustment At Depth",
-      "notebook": "computer-vision-ii/notebooks/built/02-bundle-adjustment-at-depth.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:bundle-adjustment-at-depth-routing",
         "ex:bundle-adjustment-at-depth-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-multi-view-stereo",
       "title": "Multi View Stereo",
-      "notebook": "computer-vision-ii/notebooks/built/03-multi-view-stereo.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:multi-view-stereo-routing",
         "ex:multi-view-stereo-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-3d-reconstruction-systems",
       "title": "3d Reconstruction Systems",
-      "notebook": "computer-vision-ii/notebooks/built/08-3d-reconstruction-systems.ipynb",
-      "label": "notebook-required",
-      "template": "numerical_image",
-      "rationale": "Array, finite-difference, or image-style computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:3d-reconstruction-systems-routing",
         "ex:3d-reconstruction-systems-calculation"

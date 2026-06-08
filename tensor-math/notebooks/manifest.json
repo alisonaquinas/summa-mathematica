@@ -6,10 +6,10 @@
     {
       "chapter": "01-multilinear-maps",
       "title": "Multilinear Maps",
-      "notebook": "tensor-math/notebooks/built/01-multilinear-maps.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:multilinear-maps-routing",
         "ex:multilinear-maps-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-bases-and-index-notation",
       "title": "Bases And Index Notation",
-      "notebook": "tensor-math/notebooks/built/03-bases-and-index-notation.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:bases-and-index-notation-routing",
         "ex:bases-and-index-notation-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-covariance-and-contravariance",
       "title": "Covariance And Contravariance",
-      "notebook": "tensor-math/notebooks/built/04-covariance-and-contravariance.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:covariance-and-contravariance-routing",
         "ex:covariance-and-contravariance-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-cp-and-tucker-decompositions",
       "title": "Cp And Tucker Decompositions",
-      "notebook": "tensor-math/notebooks/built/08-cp-and-tucker-decompositions.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:cp-and-tucker-decompositions-routing",
         "ex:cp-and-tucker-decompositions-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-secant-varieties-preview",
       "title": "Secant Varieties Preview",
-      "notebook": "tensor-math/notebooks/built/09-secant-varieties-preview.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:secant-varieties-preview-routing",
         "ex:secant-varieties-preview-calculation"

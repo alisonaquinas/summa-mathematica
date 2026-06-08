@@ -18,10 +18,10 @@
     {
       "chapter": "02-chapman-kolmogorov-and-master-equations",
       "title": "Chapman Kolmogorov And Master Equations",
-      "notebook": "stochastic-dynamics/notebooks/built/02-chapman-kolmogorov-and-master-equations.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:chapman-kolmogorov-and-master-equations-routing",
         "ex:chapman-kolmogorov-and-master-equations-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-brownian-motion-and-gaussian-processes",
       "title": "Brownian Motion And Gaussian Processes",
-      "notebook": "stochastic-dynamics/notebooks/built/03-brownian-motion-and-gaussian-processes.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:brownian-motion-and-gaussian-processes-routing",
         "ex:brownian-motion-and-gaussian-processes-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-fokker-planck-equations",
       "title": "Fokker Planck Equations",
-      "notebook": "stochastic-dynamics/notebooks/built/06-fokker-planck-equations.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:fokker-planck-equations-routing",
         "ex:fokker-planck-equations-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-langevin-dynamics",
       "title": "Langevin Dynamics",
-      "notebook": "stochastic-dynamics/notebooks/built/07-langevin-dynamics.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:langevin-dynamics-routing",
         "ex:langevin-dynamics-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-first-passage-and-renewal",
       "title": "First Passage And Renewal",
-      "notebook": "stochastic-dynamics/notebooks/built/08-first-passage-and-renewal.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:first-passage-and-renewal-routing",
         "ex:first-passage-and-renewal-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-filtering-and-smoothing",
       "title": "Filtering And Smoothing",
-      "notebook": "stochastic-dynamics/notebooks/built/09-filtering-and-smoothing.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:filtering-and-smoothing-routing",
         "ex:filtering-and-smoothing-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-sde-simulation-and-estimation",
       "title": "Sde Simulation And Estimation",
-      "notebook": "stochastic-dynamics/notebooks/built/10-sde-simulation-and-estimation.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:sde-simulation-and-estimation-routing",
         "ex:sde-simulation-and-estimation-calculation"

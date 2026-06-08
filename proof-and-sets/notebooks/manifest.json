@@ -6,10 +6,10 @@
     {
       "chapter": "01-mathematical-speech",
       "title": "Mathematical Speech",
-      "notebook": "proof-and-sets/notebooks/built/01-mathematical-speech.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:speech-classify",
         "ex:truth-table-implication",
@@ -32,10 +32,10 @@
     {
       "chapter": "03-functions-and-relations",
       "title": "Functions And Relations",
-      "notebook": "proof-and-sets/notebooks/built/03-functions-and-relations.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:function-check",
         "ex:image-preimage",
@@ -58,10 +58,10 @@
     {
       "chapter": "05-contrapositive-and-contradiction",
       "title": "Contrapositive And Contradiction",
-      "notebook": "proof-and-sets/notebooks/built/05-contrapositive-and-contradiction.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:contrapositive-parity",
         "ex:contradiction-membership",
@@ -74,10 +74,10 @@
     {
       "chapter": "06-induction",
       "title": "Induction",
-      "notebook": "proof-and-sets/notebooks/built/06-induction.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:induction-sum",
         "ex:strong-induction-setup",
@@ -89,10 +89,10 @@
     {
       "chapter": "07-set-operations",
       "title": "Set Operations",
-      "notebook": "proof-and-sets/notebooks/built/07-set-operations.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:set-distributive-law",
         "ex:de-morgan-complement",
@@ -103,10 +103,10 @@
     {
       "chapter": "08-relations-and-equivalence",
       "title": "Relations And Equivalence",
-      "notebook": "proof-and-sets/notebooks/built/08-relations-and-equivalence.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:equivalence-mod-three",
         "ex:equivalence-class-equality",
@@ -118,10 +118,10 @@
     {
       "chapter": "09-orders",
       "title": "Orders",
-      "notebook": "proof-and-sets/notebooks/built/09-orders.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:divisibility-order",
         "ex:minimal-not-least",
@@ -133,10 +133,10 @@
     {
       "chapter": "10-counting-and-cardinality",
       "title": "Counting And Cardinality",
-      "notebook": "proof-and-sets/notebooks/built/10-counting-and-cardinality.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "logic_finite_model",
-      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:even-integers-countable",
         "ex:diagonal-template",

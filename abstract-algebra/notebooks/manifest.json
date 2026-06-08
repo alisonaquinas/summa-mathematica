@@ -188,10 +188,10 @@
     {
       "chapter": "13-categories",
       "title": "Categories",
-      "notebook": "abstract-algebra/notebooks/built/13-categories.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:grp-category-check",
         "ex:unit-group-functor",
@@ -221,10 +221,10 @@
     {
       "chapter": "15-computational-algebra",
       "title": "Computational Algebra",
-      "notebook": "abstract-algebra/notebooks/built/15-computational-algebra.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:inverse-mod-seventy-nine",
         "ex:factor-screen-f3",

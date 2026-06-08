@@ -6,10 +6,10 @@
     {
       "chapter": "01-measure-preserving-systems",
       "title": "Measure Preserving Systems",
-      "notebook": "ergodic-theory/notebooks/built/01-measure-preserving-systems.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:measure-preserving-systems-routing",
         "ex:measure-preserving-systems-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-recurrence",
       "title": "Recurrence",
-      "notebook": "ergodic-theory/notebooks/built/02-recurrence.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:recurrence-routing",
         "ex:recurrence-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-birkhoff-ergodic-theorem",
       "title": "Birkhoff Ergodic Theorem",
-      "notebook": "ergodic-theory/notebooks/built/03-birkhoff-ergodic-theorem.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:birkhoff-ergodic-theorem-routing",
         "ex:birkhoff-ergodic-theorem-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-mean-ergodic-theorem",
       "title": "Mean Ergodic Theorem",
-      "notebook": "ergodic-theory/notebooks/built/04-mean-ergodic-theorem.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mean-ergodic-theorem-routing",
         "ex:mean-ergodic-theorem-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-symbolic-dynamics",
       "title": "Symbolic Dynamics",
-      "notebook": "ergodic-theory/notebooks/built/06-symbolic-dynamics.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:symbolic-dynamics-routing",
         "ex:symbolic-dynamics-calculation"
@@ -78,10 +78,10 @@
     {
       "chapter": "07-koopman-operators",
       "title": "Koopman Operators",
-      "notebook": "ergodic-theory/notebooks/built/07-koopman-operators.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:koopman-operators-routing",
         "ex:koopman-operators-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-mixing-and-spectral-methods",
       "title": "Mixing And Spectral Methods",
-      "notebook": "ergodic-theory/notebooks/built/08-mixing-and-spectral-methods.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:mixing-and-spectral-methods-routing",
         "ex:mixing-and-spectral-methods-calculation"
@@ -102,10 +102,10 @@
     {
       "chapter": "09-homogeneous-dynamics-preview",
       "title": "Homogeneous Dynamics Preview",
-      "notebook": "ergodic-theory/notebooks/built/09-homogeneous-dynamics-preview.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:homogeneous-dynamics-preview-routing",
         "ex:homogeneous-dynamics-preview-calculation"
@@ -114,10 +114,10 @@
     {
       "chapter": "10-smooth-ergodic-theory",
       "title": "Smooth Ergodic Theory",
-      "notebook": "ergodic-theory/notebooks/built/10-smooth-ergodic-theory.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:smooth-ergodic-theory-routing",
         "ex:smooth-ergodic-theory-calculation"
@@ -138,10 +138,10 @@
     {
       "chapter": "12-infinite-measure-ergodic-theory",
       "title": "Infinite Measure Ergodic Theory",
-      "notebook": "ergodic-theory/notebooks/built/12-infinite-measure-ergodic-theory.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:infinite-measure-ergodic-theory-routing",
         "ex:infinite-measure-ergodic-theory-calculation"
@@ -150,10 +150,10 @@
     {
       "chapter": "13-ergodic-theory-synthesis",
       "title": "Ergodic Theory Synthesis",
-      "notebook": "ergodic-theory/notebooks/built/13-ergodic-theory-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:ergodic-theory-synthesis-routing",
         "ex:ergodic-theory-synthesis-calculation"

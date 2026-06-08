@@ -6,10 +6,10 @@
     {
       "chapter": "01-structured-prediction",
       "title": "Structured Prediction",
-      "notebook": "machine-learning-ii/notebooks/built/01-structured-prediction.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:structured-prediction-routing",
         "ex:structured-prediction-calculation"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-sequence-labeling",
       "title": "Sequence Labeling",
-      "notebook": "machine-learning-ii/notebooks/built/02-sequence-labeling.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:sequence-labeling-routing",
         "ex:sequence-labeling-calculation"
@@ -30,10 +30,10 @@
     {
       "chapter": "03-graphical-models-for-structure",
       "title": "Graphical Models For Structure",
-      "notebook": "machine-learning-ii/notebooks/built/03-graphical-models-for-structure.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:graphical-models-for-structure-routing",
         "ex:graphical-models-for-structure-calculation"
@@ -42,10 +42,10 @@
     {
       "chapter": "04-ranking-and-recommendation",
       "title": "Ranking And Recommendation",
-      "notebook": "machine-learning-ii/notebooks/built/04-ranking-and-recommendation.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:ranking-and-recommendation-routing",
         "ex:ranking-and-recommendation-calculation"
@@ -54,10 +54,10 @@
     {
       "chapter": "05-causal-inference-for-ml",
       "title": "Causal Inference For Ml",
-      "notebook": "machine-learning-ii/notebooks/built/05-causal-inference-for-ml.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:causal-inference-for-ml-routing",
         "ex:causal-inference-for-ml-calculation"
@@ -90,10 +90,10 @@
     {
       "chapter": "08-deployment-boundary-routing",
       "title": "Deployment Boundary Routing",
-      "notebook": "machine-learning-ii/notebooks/built/08-deployment-boundary-routing.ipynb",
-      "label": "notebook-required",
-      "template": "machine_learning",
-      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:deployment-boundary-routing-routing",
         "ex:deployment-boundary-routing-calculation"

@@ -6,10 +6,10 @@
     {
       "chapter": "01-normed-spaces",
       "title": "Normed Spaces",
-      "notebook": "functional-analysis/notebooks/built/01-normed-spaces.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:01-normed-spaces-c0",
         "ex:01-normed-spaces-Ck",
@@ -19,10 +19,10 @@
     {
       "chapter": "02-banach-spaces",
       "title": "Banach Spaces",
-      "notebook": "functional-analysis/notebooks/built/02-banach-spaces.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:02-banach-spaces-c0",
         "ex:02-banach-spaces-polynomials",
@@ -32,10 +32,10 @@
     {
       "chapter": "03-hilbert-spaces",
       "title": "Hilbert Spaces",
-      "notebook": "functional-analysis/notebooks/built/03-hilbert-spaces.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:03-hilbert-spaces-canonical",
         "ex:03-hilbert-spaces-contrast",
@@ -46,10 +46,10 @@
     {
       "chapter": "04-bounded-linear-operators",
       "title": "Bounded Linear Operators",
-      "notebook": "functional-analysis/notebooks/built/04-bounded-linear-operators.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:04-bounded-linear-operators-canonical",
         "ex:04-bounded-linear-operators-contrast",
@@ -60,10 +60,10 @@
     {
       "chapter": "05-duality",
       "title": "Duality",
-      "notebook": "functional-analysis/notebooks/built/05-duality.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:05-duality-canonical",
         "ex:05-duality-contrast",
@@ -74,10 +74,10 @@
     {
       "chapter": "06-hahn-banach",
       "title": "Hahn Banach",
-      "notebook": "functional-analysis/notebooks/built/06-hahn-banach.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:06-hahn-banach-canonical",
         "ex:06-hahn-banach-contrast",
@@ -88,10 +88,10 @@
     {
       "chapter": "07-uniform-boundedness",
       "title": "Uniform Boundedness",
-      "notebook": "functional-analysis/notebooks/built/07-uniform-boundedness.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:07-uniform-boundedness-canonical",
         "ex:07-uniform-boundedness-contrast",
@@ -102,10 +102,10 @@
     {
       "chapter": "08-open-mapping",
       "title": "Open Mapping",
-      "notebook": "functional-analysis/notebooks/built/08-open-mapping.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:08-open-mapping-canonical",
         "ex:08-open-mapping-contrast",
@@ -116,10 +116,10 @@
     {
       "chapter": "09-compact-operators",
       "title": "Compact Operators",
-      "notebook": "functional-analysis/notebooks/built/09-compact-operators.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:09-compact-operators-canonical",
         "ex:09-compact-operators-contrast",
@@ -130,10 +130,10 @@
     {
       "chapter": "10-spectral-theory",
       "title": "Spectral Theory",
-      "notebook": "functional-analysis/notebooks/built/10-spectral-theory.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:10-spectral-theory-canonical",
         "ex:10-spectral-theory-contrast",
@@ -144,10 +144,10 @@
     {
       "chapter": "11-weak-topologies",
       "title": "Weak Topologies",
-      "notebook": "functional-analysis/notebooks/built/11-weak-topologies.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:11-weak-topologies-canonical",
         "ex:11-weak-topologies-contrast",
@@ -158,10 +158,10 @@
     {
       "chapter": "12-functional-analysis-synthesis",
       "title": "Functional Analysis Synthesis",
-      "notebook": "functional-analysis/notebooks/built/12-functional-analysis-synthesis.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "linear_algebra",
-      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No chapter-specific computational keyword matched.",
       "example_ids": [
         "ex:12-functional-analysis-synthesis-canonical",
         "ex:12-functional-analysis-synthesis-contrast",

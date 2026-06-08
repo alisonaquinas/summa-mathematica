@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-emission-tomography-model",
-      "prompt": "Write the explicit model for Emission Tomography, naming emission models, EM updates, penalized likelihood.",
+      "prompt": "For emission tomography with system matrix A, activity x, and background r, write the Poisson mean model for detector bin i.",
       "anchor": "exr:computational-imaging-emission-tomography-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-emission-tomography-computation",
-      "prompt": "Carry out the chapter computation: derive emission likelihood gradients.",
+      "prompt": "For A = [[1,0.5],[0.2,1]], x=(6,3), and r=(0,0), compute the predicted bin means.",
       "anchor": "exr:computational-imaging-emission-tomography-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-emission-tomography-boundary",
-      "prompt": "Give one example that belongs in Emission Tomography and one similar-looking example that should route elsewhere.",
+      "prompt": "Route these: EM update for emission counts, attenuation-free line-integral FBP, and penalty tuning for a noisy emission image.",
       "anchor": "exr:computational-imaging-emission-tomography-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-emission-tomography-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "State why emission likelihoods and EM updates are enough for a clean-room exercise lane.",
       "anchor": "exr:computational-imaging-emission-tomography-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-emission-tomography-model",
       "exercise_anchor": "exr:computational-imaging-emission-tomography-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Emission Tomography by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The mean is lambda_i=(Ax)_i+r_i. The activity emits counts, the system matrix maps voxels to detector bins, and r_i accounts for background/randoms/scatter when modeled."
     },
     {
       "anchor": "sol:computational-imaging-emission-tomography-computation",
       "exercise_anchor": "exr:computational-imaging-emission-tomography-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Emission Tomography by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The predicted means are (7.5, 4.2). Each is a weighted sum of voxel activities through the emission system matrix."
     },
     {
       "anchor": "sol:computational-imaging-emission-tomography-boundary",
       "exercise_anchor": "exr:computational-imaging-emission-tomography-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Emission Tomography by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The EM update routes here. Analytic line-integral FBP routes to Radon/FBP. Penalty tuning may route to regularization if the emission likelihood is not load-bearing."
     },
     {
       "anchor": "sol:computational-imaging-emission-tomography-source-map",
       "exercise_anchor": "exr:computational-imaging-emission-tomography-source-map",
-      "solution": "The supporting lane is emission tomography and statistical reconstruction; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Emission Tomography by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The lane is emission tomography/statistical reconstruction. Poisson means, system matrix entries, and EM or penalized-likelihood updates define the needed mathematics."
     }
   ]
 }

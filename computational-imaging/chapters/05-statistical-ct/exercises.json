@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-statistical-ct-model",
-      "prompt": "Write the explicit model for Statistical CT, naming Poisson model, likelihood, weighted least squares.",
+      "prompt": "For transmission CT with incident intensity I0 and line integral l=(Ax)_i, write the Poisson mean for measurement y_i and the log-transformed approximation.",
       "anchor": "exr:computational-imaging-statistical-ct-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-statistical-ct-computation",
-      "prompt": "Carry out the chapter computation: derive Poisson likelihood and WLS weights.",
+      "prompt": "Given counts y=(900,300) from I0=1000, compute approximate line integrals -log(y/I0) and state which ray has larger noise weight concerns.",
       "anchor": "exr:computational-imaging-statistical-ct-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-statistical-ct-boundary",
-      "prompt": "Give one example that belongs in Statistical CT and one similar-looking example that should route elsewhere.",
+      "prompt": "Decide whether Poisson likelihood, weighted least squares after log transform, and Fourier slice ramp filtering route to this chapter.",
       "anchor": "exr:computational-imaging-statistical-ct-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-statistical-ct-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "Explain the clean-room source lane for statistical CT exercises.",
       "anchor": "exr:computational-imaging-statistical-ct-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-statistical-ct-model",
       "exercise_anchor": "exr:computational-imaging-statistical-ct-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Statistical CT by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The mean is I0 exp(-l). After logs, -log(y_i/I0) approximates l when counts are high, with variance depending on photon counts."
     },
     {
       "anchor": "sol:computational-imaging-statistical-ct-computation",
       "exercise_anchor": "exr:computational-imaging-statistical-ct-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Statistical CT by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The line integrals are about 0.105 and 1.204. The lower-count ray has larger relative noise and needs more careful weighting."
     },
     {
       "anchor": "sol:computational-imaging-statistical-ct-boundary",
       "exercise_anchor": "exr:computational-imaging-statistical-ct-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Statistical CT by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "Poisson likelihood and WLS for transmission data route here. Ramp filtering routes to Fourier slice/FBP unless it is being compared with statistical CT."
     },
     {
       "anchor": "sol:computational-imaging-statistical-ct-source-map",
       "exercise_anchor": "exr:computational-imaging-statistical-ct-source-map",
-      "solution": "The supporting lane is statistical CT and transmission image reconstruction; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Statistical CT by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The lane is transmission statistical reconstruction. Exercises are supported by Poisson count models, log transforms, WLS approximations, and penalized likelihood checks."
     }
   ]
 }

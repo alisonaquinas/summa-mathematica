@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-radon-transform-and-sinograms-model",
-      "prompt": "Write the explicit model for Radon Transform And Sinograms, naming x-ray transform, sinogram, projection geometry.",
+      "prompt": "For a disk of radius R centered at the origin, state the Radon data p(theta,s) and the meaning of theta and detector offset s.",
       "anchor": "exr:computational-imaging-radon-transform-and-sinograms-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-radon-transform-and-sinograms-computation",
-      "prompt": "Carry out the chapter computation: compute Radon data for simple objects.",
+      "prompt": "For a point object at (x0,y0), derive the sinogram curve s(theta)=x0 cos(theta)+y0 sin(theta).",
       "anchor": "exr:computational-imaging-radon-transform-and-sinograms-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-radon-transform-and-sinograms-boundary",
-      "prompt": "Give one example that belongs in Radon Transform And Sinograms and one similar-looking example that should route elsewhere.",
+      "prompt": "Route these tasks: computing line integrals through an object, denoising an already reconstructed image, and segmenting a tumor mask from a reconstruction.",
       "anchor": "exr:computational-imaging-radon-transform-and-sinograms-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-radon-transform-and-sinograms-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "Name the analytical-tomography lane used here and explain the clean-room certificate for a Radon exercise.",
       "anchor": "exr:computational-imaging-radon-transform-and-sinograms-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-radon-transform-and-sinograms-model",
       "exercise_anchor": "exr:computational-imaging-radon-transform-and-sinograms-model",
-      "solution": "A complete answer states the object being imaged, the x-ray/Radon measurement operator, the projection geometry, and the sinogram coordinates. The check explains which projection angle and detector offset each measurement represents."
+      "solution": "The Radon value is a line integral. For the centered disk it is 2 sqrt(R^2-s^2) for |s| <= R and 0 otherwise; theta gives the projection angle and s gives detector offset."
     },
     {
       "anchor": "sol:computational-imaging-radon-transform-and-sinograms-computation",
       "exercise_anchor": "exr:computational-imaging-radon-transform-and-sinograms-computation",
-      "solution": "Compute line integrals through the simple object, arrange those values by angle and detector offset, and interpret the resulting array as Radon data. The operator assumptions must stay visible throughout the calculation."
+      "solution": "The point contributes when the projection line passes through it, so its detector coordinate is the dot product of (x0,y0) with the projection normal (cos theta, sin theta)."
     },
     {
       "anchor": "sol:computational-imaging-radon-transform-and-sinograms-boundary",
       "exercise_anchor": "exr:computational-imaging-radon-transform-and-sinograms-boundary",
-      "solution": "The in-scope example uses projection geometry and sinogram data as load-bearing structure. A similar-looking denoising or segmentation task should route elsewhere if it does not model Radon measurements."
+      "solution": "Line integrals route here. Denoising routes to regularization/restoration unless Radon data are modeled. Segmentation routes to downstream image analysis, not sinogram formation."
     },
     {
       "anchor": "sol:computational-imaging-radon-transform-and-sinograms-source-map",
       "exercise_anchor": "exr:computational-imaging-radon-transform-and-sinograms-source-map",
-      "solution": "The supporting lane is analytical tomography and Radon-transform geometry; the chapter is a clean-room synthesis of imaging operators, projection data, and reconstruction workflows."
+      "solution": "The lane is analytical tomography/Radon geometry. The certificate is projection geometry plus line-integral data arranged as a sinogram."
     }
   ]
 }

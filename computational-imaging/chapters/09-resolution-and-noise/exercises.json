@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-resolution-and-noise-model",
-      "prompt": "Write the explicit model for Resolution And Noise, naming point spread, covariance, task-based quality.",
+      "prompt": "For a linear estimator x_hat=By with data y=Ax+e, define the resolution operator and output covariance.",
       "anchor": "exr:computational-imaging-resolution-and-noise-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-resolution-and-noise-computation",
-      "prompt": "Carry out the chapter computation: propagate covariance through a linear estimator.",
+      "prompt": "Given B=[0.25,0.5,0.25] as a smoothing row and independent noise variance sigma^2, compute the output variance for that voxel.",
       "anchor": "exr:computational-imaging-resolution-and-noise-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-resolution-and-noise-boundary",
-      "prompt": "Give one example that belongs in Resolution And Noise and one similar-looking example that should route elsewhere.",
+      "prompt": "Explain why comparing a sharp noisy image to a blurred smooth image is not a fair noise comparison unless resolution is matched.",
       "anchor": "exr:computational-imaging-resolution-and-noise-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-resolution-and-noise-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "Name the clean-room objects that support resolution/noise exercises.",
       "anchor": "exr:computational-imaging-resolution-and-noise-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-resolution-and-noise-model",
       "exercise_anchor": "exr:computational-imaging-resolution-and-noise-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Resolution And Noise by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The resolution operator is BA, showing impulse blur/bias. If Cov(e)=K_y, then Cov(x_hat)=B K_y B^T."
     },
     {
       "anchor": "sol:computational-imaging-resolution-and-noise-computation",
       "exercise_anchor": "exr:computational-imaging-resolution-and-noise-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Resolution And Noise by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The output variance is sigma^2(0.25^2+0.5^2+0.25^2)=0.375 sigma^2."
     },
     {
       "anchor": "sol:computational-imaging-resolution-and-noise-boundary",
       "exercise_anchor": "exr:computational-imaging-resolution-and-noise-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Resolution And Noise by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "Noise can be reduced by blur. A fair comparison must control resolution, bias, and the task before declaring one method better."
     },
     {
       "anchor": "sol:computational-imaging-resolution-and-noise-source-map",
       "exercise_anchor": "exr:computational-imaging-resolution-and-noise-source-map",
-      "solution": "The supporting lane is spatial resolution, mean/variance analysis, and task-based quality; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Resolution And Noise by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The lane uses resolution operators, covariance propagation, bias/noise tradeoffs, and task-based image-quality metrics."
     }
   ]
 }

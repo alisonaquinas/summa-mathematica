@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-imaging-models-model",
-      "prompt": "Write the explicit model for Imaging Models, naming forward model, system matrix, noise model.",
+      "prompt": "For the three-pixel deblur model with A = [[0.75,0.25,0],[0.25,0.5,0.25],[0,0.25,0.75]], object x, and data y, write the forward model y = Ax + e and identify the measurement operator, unknown, and noise term.",
       "anchor": "exr:computational-imaging-imaging-models-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-imaging-models-computation",
-      "prompt": "Carry out the chapter computation: derive a system matrix and noise-weighted data term.",
+      "prompt": "Using y = (5, 4, 3) and diagonal noise variance (1, 4, 1), write the weighted least-squares data term and identify which residual is downweighted most.",
       "anchor": "exr:computational-imaging-imaging-models-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-imaging-models-boundary",
-      "prompt": "Give one example that belongs in Imaging Models and one similar-looking example that should route elsewhere.",
+      "prompt": "Decide whether each belongs to an imaging model: a system matrix with a noise law, a visual claim that edges look sharp, and a denoising filter with no measurement model.",
       "anchor": "exr:computational-imaging-imaging-models-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-imaging-models-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "Explain why the forward operator, noise model, and reconstruction objective are enough to teach this chapter without quoting a restricted imaging source.",
       "anchor": "exr:computational-imaging-imaging-models-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-imaging-models-model",
       "exercise_anchor": "exr:computational-imaging-imaging-models-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Imaging Models by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "A correct model names x as the object, A as the blur/system matrix, y as detector data, and e as measurement noise. The dimensions must match: A maps three image pixels to three measurements."
     },
     {
       "anchor": "sol:computational-imaging-imaging-models-computation",
       "exercise_anchor": "exr:computational-imaging-imaging-models-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Imaging Models by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The WLS term is sum_i (y_i-(Ax)_i)^2/sigma_i^2. The middle residual is downweighted most because its variance is 4, so its weight is 1/4."
     },
     {
       "anchor": "sol:computational-imaging-imaging-models-boundary",
       "exercise_anchor": "exr:computational-imaging-imaging-models-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Imaging Models by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The system matrix plus noise law belongs. A visual edge-quality slogan does not. A denoising filter belongs only after its measurement model or prior/objective is stated."
     },
     {
       "anchor": "sol:computational-imaging-imaging-models-source-map",
       "exercise_anchor": "exr:computational-imaging-imaging-models-source-map",
-      "solution": "The supporting lane is statistical image reconstruction and modality-specific reconstruction; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Imaging Models by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The chapter uses clean-room mathematical objects: operators, measurements, likelihoods, and objectives. Those define the model and checks without relying on restricted source prose."
     }
   ]
 }

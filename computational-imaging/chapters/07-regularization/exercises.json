@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-regularization-model",
-      "prompt": "Write the explicit model for Regularization, naming quadratic penalties, edge preserving penalties, priors.",
+      "prompt": "For min_x ||Ax-b||_2^2 + lambda ||Lx||_2^2, identify the data-fit term, penalty operator, regularization parameter, and expected bias-noise tradeoff.",
       "anchor": "exr:computational-imaging-regularization-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-regularization-computation",
-      "prompt": "Carry out the chapter computation: derive quadratic normal equations.",
+      "prompt": "Derive the normal equations for the quadratic Tikhonov objective with penalty L.",
       "anchor": "exr:computational-imaging-regularization-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-regularization-boundary",
-      "prompt": "Give one example that belongs in Regularization and one similar-looking example that should route elsewhere.",
+      "prompt": "Route these: choosing lambda for a deblurred image, deriving a fan-beam coordinate transform, and comparing edge-preserving with quadratic penalties.",
       "anchor": "exr:computational-imaging-regularization-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-regularization-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "Explain the clean-room lane for regularization exercises.",
       "anchor": "exr:computational-imaging-regularization-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-regularization-model",
       "exercise_anchor": "exr:computational-imaging-regularization-model",
-      "solution": "A complete answer states the unknown image, measurement operator, data-fit term, penalty, and regularization parameter. The check explains how the penalty changes the reconstruction relative to pure data fitting."
+      "solution": "The data fit is ||Ax-b||_2^2, L defines the penalized image feature, lambda controls penalty strength, and increasing lambda usually reduces noise while increasing bias or blur."
     },
     {
       "anchor": "sol:computational-imaging-regularization-computation",
       "exercise_anchor": "exr:computational-imaging-regularization-computation",
-      "solution": "For quadratic Tikhonov regularization, differentiate the data-fit plus penalty objective and derive the normal equation (A^T A + lambda L^T L)x = A^T b. State the operator and penalty assumptions."
+      "solution": "Differentiating gives 2A^T(Ax-b)+2 lambda L^T L x=0, so (A^T A + lambda L^T L)x=A^T b."
     },
     {
       "anchor": "sol:computational-imaging-regularization-boundary",
       "exercise_anchor": "exr:computational-imaging-regularization-boundary",
-      "solution": "The in-scope example uses a penalty or prior to trade data fit against smoothness, sparsity, or edge preservation. A task that only changes the measurement geometry or classifier objective should route elsewhere."
+      "solution": "Choosing lambda and comparing penalties route here. Fan-beam coordinate transforms route to CT system geometries."
     },
     {
       "anchor": "sol:computational-imaging-regularization-source-map",
       "exercise_anchor": "exr:computational-imaging-regularization-source-map",
-      "solution": "The supporting lane is regularization design, priors, and image-quality tradeoffs; the chapter is a clean-room synthesis of operators, objectives, penalties, and reconstruction workflows."
+      "solution": "The lane is regularization design, priors, and image-quality tradeoffs. Objectives, penalties, and reconstruction checks are enough to teach it."
     }
   ]
 }

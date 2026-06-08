@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-model",
-      "prompt": "Write the explicit model for MR And Fourier Sample Reconstruction, naming k-space, nonuniform samples, image restoration.",
+      "prompt": "For discrete MR data y_k=sum_n x_n exp(-2*pi*i*k*n/N), identify k-space samples, image unknowns, and the Fourier measurement row.",
       "anchor": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-computation",
-      "prompt": "Carry out the chapter computation: write Fourier-sample rows and restoration objectives.",
+      "prompt": "If every other Fourier sample is missing, explain what ambiguity or aliasing appears in the image domain.",
       "anchor": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-boundary",
-      "prompt": "Give one example that belongs in MR And Fourier Sample Reconstruction and one similar-looking example that should route elsewhere.",
+      "prompt": "Route these: nonuniform Fourier sampling, Tikhonov restoration of missing k-space, and Poisson transmission CT weighting.",
       "anchor": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "Explain the clean-room source lane for MR/Fourier reconstruction.",
       "anchor": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-mr-and-fourier-sample-reconstruction-model",
       "exercise_anchor": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses MR And Fourier Sample Reconstruction by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The unknowns are image samples x_n, each k indexes one Fourier row, and y_k is the measured k-space coefficient for that row."
     },
     {
       "anchor": "sol:computational-imaging-mr-and-fourier-sample-reconstruction-computation",
       "exercise_anchor": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses MR And Fourier Sample Reconstruction by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "Uniform undersampling in k-space aliases image-domain content. Missing half the samples means multiple images can match the same measured coefficients unless prior information or regularization is added."
     },
     {
       "anchor": "sol:computational-imaging-mr-and-fourier-sample-reconstruction-boundary",
       "exercise_anchor": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses MR And Fourier Sample Reconstruction by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "Fourier sampling and restoration route here. Poisson transmission weighting routes to statistical CT."
     },
     {
       "anchor": "sol:computational-imaging-mr-and-fourier-sample-reconstruction-source-map",
       "exercise_anchor": "exr:computational-imaging-mr-and-fourier-sample-reconstruction-source-map",
-      "solution": "The supporting lane is MR reconstruction, Fourier samples, and image restoration; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses MR And Fourier Sample Reconstruction by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The lane is Fourier-sample image reconstruction: k-space measurement rows, inverse/regularized reconstruction, sampling density, and restoration objectives."
     }
   ]
 }

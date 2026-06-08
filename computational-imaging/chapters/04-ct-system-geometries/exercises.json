@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-ct-system-geometries-model",
-      "prompt": "Write the explicit model for CT System Geometries, naming parallel beam, fan beam, cone beam.",
+      "prompt": "Compare parallel-beam coordinates (theta,s) with fan-beam coordinates (beta,gamma). What geometric object does each detector sample describe?",
       "anchor": "exr:computational-imaging-ct-system-geometries-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-ct-system-geometries-computation",
-      "prompt": "Carry out the chapter computation: match projector and backprojector geometry.",
+      "prompt": "For a ray crossing two unit pixels with chord lengths 0.4 and 0.9, write the corresponding row of the system matrix and predicted line integral.",
       "anchor": "exr:computational-imaging-ct-system-geometries-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-ct-system-geometries-boundary",
-      "prompt": "Give one example that belongs in CT System Geometries and one similar-looking example that should route elsewhere.",
+      "prompt": "Route these: converting fan-beam data to parallel geometry, computing ray-pixel intersection lengths, and tuning a denoising penalty.",
       "anchor": "exr:computational-imaging-ct-system-geometries-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-ct-system-geometries-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "State why geometry, detector indexing, and ray matrices form a clean-room CT-system exercise.",
       "anchor": "exr:computational-imaging-ct-system-geometries-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-ct-system-geometries-model",
       "exercise_anchor": "exr:computational-imaging-ct-system-geometries-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses CT System Geometries by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "Both describe x-ray lines. Parallel-beam uses normal angle and offset; fan-beam uses source angle beta and fan angle gamma from the source to the detector ray."
     },
     {
       "anchor": "sol:computational-imaging-ct-system-geometries-computation",
       "exercise_anchor": "exr:computational-imaging-ct-system-geometries-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses CT System Geometries by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The row has entries 0.4 and 0.9 for those pixels and zeros elsewhere. The predicted measurement is 0.4 x_1 + 0.9 x_2."
     },
     {
       "anchor": "sol:computational-imaging-ct-system-geometries-boundary",
       "exercise_anchor": "exr:computational-imaging-ct-system-geometries-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses CT System Geometries by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "Geometry conversion and ray intersections belong here. Tuning a denoising or reconstruction penalty routes to regularization or statistical reconstruction."
     },
     {
       "anchor": "sol:computational-imaging-ct-system-geometries-source-map",
       "exercise_anchor": "exr:computational-imaging-ct-system-geometries-source-map",
-      "solution": "The supporting lane is CT projection geometry and scanner-system modeling; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses CT System Geometries by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The exercise uses explicit geometry and linear operator entries. No restricted prose is needed once source/detector coordinates and ray lengths are specified."
     }
   ]
 }

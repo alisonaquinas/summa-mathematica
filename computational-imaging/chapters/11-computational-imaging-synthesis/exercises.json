@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-computational-imaging-synthesis-model",
-      "prompt": "Write the explicit model for Computational Imaging Synthesis, naming geometry-statistics-optimization routing, modality handoffs, continuation map.",
+      "prompt": "A proposed low-dose sparse-angle scanner includes geometry, count statistics, regularization, optimization, and resolution/noise reporting. Write the reconstruction specification checklist.",
       "anchor": "exr:computational-imaging-computational-imaging-synthesis-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-computational-imaging-synthesis-computation",
-      "prompt": "Carry out the chapter computation: write complete reconstruction specifications.",
+      "prompt": "Given a sparse-angle CT problem with Poisson counts and a quadratic penalty, route the pipeline from raw data to final quality report.",
       "anchor": "exr:computational-imaging-computational-imaging-synthesis-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-computational-imaging-synthesis-boundary",
-      "prompt": "Give one example that belongs in Computational Imaging Synthesis and one similar-looking example that should route elsewhere.",
+      "prompt": "Identify what is missing from a report that only shows a visually cleaner reconstruction from a neural network.",
       "anchor": "exr:computational-imaging-computational-imaging-synthesis-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-computational-imaging-synthesis-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "Explain why synthesis exercises can combine neighboring lanes without copying source prose.",
       "anchor": "exr:computational-imaging-computational-imaging-synthesis-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-computational-imaging-synthesis-model",
       "exercise_anchor": "exr:computational-imaging-computational-imaging-synthesis-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Computational Imaging Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The checklist should name the forward geometry, data likelihood/noise model, objective or prior, optimizer/update rule, stopping test, and resolution/noise/task metrics."
     },
     {
       "anchor": "sol:computational-imaging-computational-imaging-synthesis-computation",
       "exercise_anchor": "exr:computational-imaging-computational-imaging-synthesis-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Computational Imaging Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The route is geometry/system matrix -> statistical CT likelihood or WLS approximation -> penalized objective -> optimization transfer/iterative solver -> resolution/noise and task-quality report."
     },
     {
       "anchor": "sol:computational-imaging-computational-imaging-synthesis-boundary",
       "exercise_anchor": "exr:computational-imaging-computational-imaging-synthesis-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Computational Imaging Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "It lacks a measurement model, training/deployment boundary, comparison at matched resolution, uncertainty/noise analysis, and task-based evaluation."
     },
     {
       "anchor": "sol:computational-imaging-computational-imaging-synthesis-source-map",
       "exercise_anchor": "exr:computational-imaging-computational-imaging-synthesis-source-map",
-      "solution": "The supporting lane is durable topic lanes and neighboring-family routing; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Computational Imaging Synthesis by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The synthesis lane composes clean mathematical objects already defined in the book: geometry, statistics, penalties, algorithms, and quality certificates."
     }
   ]
 }

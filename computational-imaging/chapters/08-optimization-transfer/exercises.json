@@ -2,7 +2,7 @@
   "exercises": [
     {
       "id": "exr:computational-imaging-optimization-transfer-model",
-      "prompt": "Write the explicit model for Optimization Transfer, naming surrogates, majorize-minimize, iterative algorithms.",
+      "prompt": "Define a surrogate Q(x|x^k) for objective Phi(x). What two inequalities make it a valid majorize-minimize surrogate?",
       "anchor": "exr:computational-imaging-optimization-transfer-model",
       "type": "synthesis",
       "difficulty": "medium",
@@ -11,7 +11,7 @@
     },
     {
       "id": "exr:computational-imaging-optimization-transfer-computation",
-      "prompt": "Carry out the chapter computation: prove monotonicity from surrogate inequalities.",
+      "prompt": "Prove the monotonicity chain Phi(x^{k+1}) <= Q(x^{k+1}|x^k) <= Q(x^k|x^k)=Phi(x^k).",
       "anchor": "exr:computational-imaging-optimization-transfer-computation",
       "type": "synthesis",
       "difficulty": "medium",
@@ -20,7 +20,7 @@
     },
     {
       "id": "exr:computational-imaging-optimization-transfer-boundary",
-      "prompt": "Give one example that belongs in Optimization Transfer and one similar-looking example that should route elsewhere.",
+      "prompt": "Route these: EM as optimization transfer, a line search with no surrogate bound, and a surrogate for a penalized likelihood image update.",
       "anchor": "exr:computational-imaging-optimization-transfer-boundary",
       "type": "synthesis",
       "difficulty": "medium",
@@ -29,7 +29,7 @@
     },
     {
       "id": "exr:computational-imaging-optimization-transfer-source-map",
-      "prompt": "State which source lane supports this chapter and why no restricted source prose is needed.",
+      "prompt": "State why surrogate inequalities and monotone updates define a clean-room optimization-transfer exercise.",
       "anchor": "exr:computational-imaging-optimization-transfer-source-map",
       "type": "synthesis",
       "difficulty": "medium",
@@ -41,22 +41,22 @@
     {
       "anchor": "sol:computational-imaging-optimization-transfer-model",
       "exercise_anchor": "exr:computational-imaging-optimization-transfer-model",
-      "solution": "A complete answer states the object, measurement operator, assumptions, and the role of each listed term. This answer uses Optimization Transfer by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "A valid surrogate satisfies Q(x^k|x^k)=Phi(x^k) and Q(x|x^k) >= Phi(x) for candidate x. Minimizing Q then cannot increase Phi."
     },
     {
       "anchor": "sol:computational-imaging-optimization-transfer-computation",
       "exercise_anchor": "exr:computational-imaging-optimization-transfer-computation",
-      "solution": "Use the formulas in chapter.md and keep the operator or likelihood assumptions visible through the calculation. This answer uses Optimization Transfer by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The first inequality is majorization, the second follows because x^{k+1} minimizes or decreases Q, and the equality is tangency at x^k."
     },
     {
       "anchor": "sol:computational-imaging-optimization-transfer-boundary",
       "exercise_anchor": "exr:computational-imaging-optimization-transfer-boundary",
-      "solution": "The in-scope example must use the chapter source-backed terms as load-bearing structure; the out-of-scope example changes geometry, statistics, optimization, or task ownership. This answer uses Optimization Transfer by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "EM and bounded surrogate updates route here. A plain line search routes to general optimization unless a majorizing surrogate is explicit."
     },
     {
       "anchor": "sol:computational-imaging-optimization-transfer-source-map",
       "exercise_anchor": "exr:computational-imaging-optimization-transfer-source-map",
-      "solution": "The supporting lane is optimization transfer and iterative reconstruction; the chapter is a clean-room synthesis of operators, objectives, and workflows. This answer uses Optimization Transfer by naming the object, applying the relevant ideal/module/localization computation, and checking the stated condition."
+      "solution": "The source lane is iterative reconstruction/optimization transfer. The mathematical certificate is the surrogate bound plus monotonicity check."
     }
   ]
 }

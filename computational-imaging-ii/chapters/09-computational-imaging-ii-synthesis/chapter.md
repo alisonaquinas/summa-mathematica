@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Computational Imaging Ii Synthesis Working Object {#def:computational-imaging-ii-computational-imaging-ii-synthesis}
-> The working object for this chapter is a capstone problem combining at least two named tools from Computational Imaging II. The chapter method is to
-> choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is advanced imaging problem, acquisition physics, reconstruction method, workflow boundary, task metric, and risk check. The chapter method is to
+> route the problem to hardware, artifact, task-quality, learned reconstruction, workflow, MR, emission, or registration tools; solve a small model case; and state adjacent boundaries. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-A Computational Imaging II synthesis problem first names two earlier tools, uses one to compute or prove the result, and uses the other to check that the answer is compatible with the book's source boundary.
+A deployed reconstruction for low-count PET/MR must route count statistics, k-space or detector physics, learned reconstruction, workflow boundaries, and task metrics separately before making a clinical claim.
 
 Use the example in three visible passes:
 
-1. Name the object: a capstone problem combining at least two named tools from Computational Imaging II.
-2. Execute the method: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply.
-3. Compare with the near-miss: A one-topic drill with no routing decision is practice, not synthesis.
+1. Name the acquisition physics, reconstruction method, workflow boundary, and task metric.
+2. Route each part to the appropriate Computational Imaging II tool.
+3. Compare with the near-miss: one impressive image used as evidence for every technical and clinical claim.
 
 ## Failure Modes
 
 - Treating `computational-imaging-ii-synthesis` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A one-topic drill with no routing decision is practice, not synthesis.
+- Omitting the near-miss: one impressive image used as evidence for every technical and clinical claim.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

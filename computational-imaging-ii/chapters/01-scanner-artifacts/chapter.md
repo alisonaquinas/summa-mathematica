@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Scanner Artifacts Working Object {#def:computational-imaging-ii-scanner-artifacts}
-> The working object for this chapter is an imaging forward operator, acquisition hardware, noise, and reconstruction target. The chapter method is to
-> write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is artifact mechanism, acquisition setting, forward-model defect, reconstructed signature, and diagnostic check. The chapter method is to
+> identify whether the artifact comes from sampling, motion, beam hardening, detector defects, or noise; predict its image signature; and choose a task-relevant diagnostic. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.
+Sparse-angle CT creates streaks because the acquisition samples too few projection directions. The artifact is tied to angular sampling, so the diagnostic should inspect projection coverage and the image-domain streak direction rather than only PSNR.
 
 Use the example in three visible passes:
 
-1. Name the object: an imaging forward operator, acquisition hardware, noise, and reconstruction target.
-2. Execute the method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.
-3. Compare with the near-miss: A high PSNR image can still fail a lesion-detection task.
+1. Name the artifact mechanism, acquisition setting, and image signature.
+2. Trace the artifact to the forward model or acquisition defect and choose a diagnostic.
+3. Compare with the near-miss: a high PSNR reconstruction can still hide task-damaging streaks.
 
 ## Failure Modes
 
 - Treating `scanner-artifacts` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A high PSNR image can still fail a lesion-detection task.
+- Omitting the near-miss: a high PSNR reconstruction can still hide task-damaging streaks.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

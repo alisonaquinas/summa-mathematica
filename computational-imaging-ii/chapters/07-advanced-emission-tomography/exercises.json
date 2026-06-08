@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:advanced-emission-tomography-concept",
-      "prompt": "State the Advanced Emission Tomography object in this form: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Then give a variant that changes one condition.",
+      "prompt": "For PET with attenuation, scatter, and randoms, state the corrected Poisson mean and name each term.",
       "difficulty": "routine",
       "originality_signature": "advanced-emission-tomography-concept-repo-authored",
       "solution_anchor": "sol:advanced-emission-tomography-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:advanced-emission-tomography-method",
-      "prompt": "Use this method in a small case: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. Show the intermediate certificate.",
+      "prompt": "Given activity response 12, scatter 4, and randoms 1, compute the expected bin count and explain the effect of omitting scatter.",
       "difficulty": "medium",
       "originality_signature": "advanced-emission-tomography-method-repo-authored",
       "solution_anchor": "sol:advanced-emission-tomography-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:advanced-emission-tomography-boundary",
-      "prompt": "Explain why this case is outside the chapter: A high PSNR image can still fail a lesion-detection task.",
+      "prompt": "Explain why Gaussian y=Ax+eta is usually a poor certificate for low-count emission tomography.",
       "difficulty": "medium",
       "originality_signature": "advanced-emission-tomography-boundary-repo-authored",
       "solution_anchor": "sol:advanced-emission-tomography-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:advanced-emission-tomography-concept",
       "exercise_anchor": "exr:advanced-emission-tomography-concept",
-      "solution": "A complete Advanced Emission Tomography solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "A correct answer distinguishes activity response from additive or multiplicative correction terms."
     },
     {
       "anchor": "sol:advanced-emission-tomography-method",
       "exercise_anchor": "exr:advanced-emission-tomography-method",
-      "solution": "A complete Advanced Emission Tomography solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "The mean is 17; omitting scatter would attribute too much count evidence to activity."
     },
     {
       "anchor": "sol:advanced-emission-tomography-boundary",
       "exercise_anchor": "exr:advanced-emission-tomography-boundary",
-      "solution": "A complete Advanced Emission Tomography solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "Emission data are counts with Poisson-like statistics and correction physics, so the likelihood matters."
     }
   ]
 }

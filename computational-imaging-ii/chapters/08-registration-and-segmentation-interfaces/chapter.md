@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Registration And Segmentation Interfaces Working Object {#def:computational-imaging-ii-registration-and-segmentation-interfaces}
-> The working object for this chapter is an imaging forward operator, acquisition hardware, noise, and reconstruction target. The chapter method is to
-> write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is moving image, fixed image, transformation, segmentation target, interpolation rule, and task endpoint. The chapter method is to
+> state the registration transform, check interpolation/coordinate conventions, propagate or compare segmentation labels, and evaluate the downstream task boundary. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.
+A segmentation drawn on a moving image cannot be compared with fixed-image anatomy until the registration transform and interpolation convention are stated. The interface certificate names the transform and label-propagation rule.
 
 Use the example in three visible passes:
 
-1. Name the object: an imaging forward operator, acquisition hardware, noise, and reconstruction target.
-2. Execute the method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.
-3. Compare with the near-miss: A high PSNR image can still fail a lesion-detection task.
+1. Name moving/fixed images, transform, labels, and interpolation rule.
+2. Apply or inspect the transform before comparing segmentations.
+3. Compare with the near-miss: reporting Dice after mixing coordinate systems.
 
 ## Failure Modes
 
 - Treating `registration-and-segmentation-interfaces` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A high PSNR image can still fail a lesion-detection task.
+- Omitting the near-miss: reporting Dice after mixing coordinate systems.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

@@ -1,28 +1,27 @@
 {
   "examples": [
     {
-      "id": "ex:advanced-mr-reconstruction-routing",
-      "problem": "Route a Advanced Mr Reconstruction task by naming the object and certificate.",
-      "setup": "Object: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
+      "id": "ex:06-advanced-mr-reconstruction-routing",
+      "problem": "Route an advanced MR reconstruction by naming k-space and coil encoding.",
+      "setup": "Two coils have different sensitivity maps and half of phase-encode lines are missing.",
       "steps": [
-        "Write the chapter object explicitly: an imaging forward operator, acquisition hardware, noise, and reconstruction target.",
-        "Carry out the chapter method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
-        "Compare against the boundary case: A high PSNR image can still fail a lesion-detection task."
+        "Write the multi-coil encoding objects.",
+        "Identify the undersampling artifact.",
+        "State the data-consistency check."
       ],
-      "answer": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
-      "check": "A high PSNR image can still fail a lesion-detection task."
+      "answer": "The reconstruction routes to advanced MR because coil sensitivities and k-space sampling are load-bearing.",
+      "check": "The certificate is measured k-space consistency plus coil-aware encoding."
     },
     {
-      "id": "ex:advanced-mr-reconstruction-calculation",
-      "problem": "Compute or prove the core Advanced Mr Reconstruction certificate on a small case.",
-      "setup": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
+      "id": "ex:06-advanced-mr-reconstruction-calculation",
+      "problem": "Compute a single-coil data residual.",
+      "setup": "A measured k-space value is 5 and the model predicts 4.2 for that sample.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Subtract prediction from measurement.",
+        "Interpret the residual."
       ],
-      "answer": "The certificate is valid because the solution uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
-      "check": "The boundary check is: A high PSNR image can still fail a lesion-detection task."
+      "answer": "The residual is 0.8, indicating imperfect data consistency for that acquired sample.",
+      "check": "Measured k-space samples should not be ignored."
     }
   ]
 }

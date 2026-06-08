@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Advanced Emission Tomography Working Object {#def:computational-imaging-ii-advanced-emission-tomography}
-> The working object for this chapter is an imaging forward operator, acquisition hardware, noise, and reconstruction target. The chapter method is to
-> write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is emission activity, detector response, attenuation/scatter/randoms model, Poisson likelihood, and correction or update rule. The chapter method is to
+> write the corrected emission likelihood, account for detector physics and backgrounds, perform or inspect an EM/penalized update, and evaluate task quality. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.
+A PET bin mean can include activity response plus scatter and random backgrounds. The update certificate states which corrections enter the likelihood before interpreting hot-spot recovery.
 
 Use the example in three visible passes:
 
-1. Name the object: an imaging forward operator, acquisition hardware, noise, and reconstruction target.
-2. Execute the method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.
-3. Compare with the near-miss: A high PSNR image can still fail a lesion-detection task.
+1. Name activity, detector response, attenuation/scatter/randoms, and likelihood.
+2. Compute or inspect the corrected update and its task effect.
+3. Compare with the near-miss: using a plain y=Ax+eta Gaussian model for count-limited emission data.
 
 ## Failure Modes
 
 - Treating `advanced-emission-tomography` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A high PSNR image can still fail a lesion-detection task.
+- Omitting the near-miss: using a plain y=Ax+eta Gaussian model for count-limited emission data.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

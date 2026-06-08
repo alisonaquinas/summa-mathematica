@@ -1,28 +1,27 @@
 {
   "examples": [
     {
-      "id": "ex:task-based-image-quality-routing",
-      "problem": "Route a Task Based Image Quality task by naming the object and certificate.",
-      "setup": "Object: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
+      "id": "ex:03-task-based-image-quality-routing",
+      "problem": "Route an image-quality comparison by naming the task and metric.",
+      "setup": "Method A has lower RMSE; Method B gives higher detectability for a 3 mm low-contrast lesion.",
       "steps": [
-        "Write the chapter object explicitly: an imaging forward operator, acquisition hardware, noise, and reconstruction target.",
-        "Carry out the chapter method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
-        "Compare against the boundary case: A high PSNR image can still fail a lesion-detection task."
+        "State the task.",
+        "Choose detectability rather than global RMSE.",
+        "Require matched resolution before comparing noise."
       ],
-      "answer": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
-      "check": "A high PSNR image can still fail a lesion-detection task."
+      "answer": "For lesion detection, Method B can be better despite higher RMSE.",
+      "check": "The metric must match the declared task."
     },
     {
-      "id": "ex:task-based-image-quality-calculation",
-      "problem": "Compute or prove the core Task Based Image Quality certificate on a small case.",
-      "setup": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
+      "id": "ex:03-task-based-image-quality-calculation",
+      "problem": "Compute a simple detectability index.",
+      "setup": "A signal mean difference is 4 and background standard deviation is 2 after resolution matching.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Compute d prime as signal difference over standard deviation.",
+        "State what assumption this simplified metric uses."
       ],
-      "answer": "The certificate is valid because the solution uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
-      "check": "The boundary check is: A high PSNR image can still fail a lesion-detection task."
+      "answer": "The simplified d prime is 2.",
+      "check": "The calculation is task-based because it links image quality to a decision."
     }
   ]
 }

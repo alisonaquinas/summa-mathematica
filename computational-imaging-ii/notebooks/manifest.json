@@ -11,8 +11,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:scanner-artifacts-routing",
-        "ex:scanner-artifacts-calculation"
+        "ex:01-scanner-artifacts-routing",
+        "ex:01-scanner-artifacts-calculation"
       ]
     },
     {
@@ -23,8 +23,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:hardware-system-models-routing",
-        "ex:hardware-system-models-calculation"
+        "ex:02-hardware-system-models-routing",
+        "ex:02-hardware-system-models-calculation"
       ]
     },
     {
@@ -35,8 +35,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:task-based-image-quality-routing",
-        "ex:task-based-image-quality-calculation"
+        "ex:03-task-based-image-quality-routing",
+        "ex:03-task-based-image-quality-calculation"
       ]
     },
     {
@@ -47,8 +47,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:deep-learning-reconstruction-routing",
-        "ex:deep-learning-reconstruction-calculation"
+        "ex:04-deep-learning-reconstruction-routing",
+        "ex:04-deep-learning-reconstruction-calculation"
       ]
     },
     {
@@ -59,8 +59,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:radiology-workflow-boundaries-routing",
-        "ex:radiology-workflow-boundaries-calculation"
+        "ex:05-radiology-workflow-boundaries-routing",
+        "ex:05-radiology-workflow-boundaries-calculation"
       ]
     },
     {
@@ -71,8 +71,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:advanced-mr-reconstruction-routing",
-        "ex:advanced-mr-reconstruction-calculation"
+        "ex:06-advanced-mr-reconstruction-routing",
+        "ex:06-advanced-mr-reconstruction-calculation"
       ]
     },
     {
@@ -83,8 +83,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:advanced-emission-tomography-routing",
-        "ex:advanced-emission-tomography-calculation"
+        "ex:07-advanced-emission-tomography-routing",
+        "ex:07-advanced-emission-tomography-calculation"
       ]
     },
     {
@@ -95,8 +95,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:registration-and-segmentation-interfaces-routing",
-        "ex:registration-and-segmentation-interfaces-calculation"
+        "ex:08-registration-and-segmentation-interfaces-routing",
+        "ex:08-registration-and-segmentation-interfaces-calculation"
       ]
     },
     {
@@ -107,8 +107,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-ii-synthesis-routing",
-        "ex:computational-imaging-ii-synthesis-calculation"
+        "ex:09-computational-imaging-ii-synthesis-routing",
+        "ex:09-computational-imaging-ii-synthesis-calculation"
       ]
     }
   ]

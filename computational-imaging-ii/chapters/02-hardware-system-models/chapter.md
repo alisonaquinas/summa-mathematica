@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Hardware System Models Working Object {#def:computational-imaging-ii-hardware-system-models}
-> The working object for this chapter is formal languages, structures, proof systems, and satisfaction relations. The chapter method is to
-> separate syntax from semantics, then prove derivability or model existence with the relevant theorem. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is source trajectory, detector response, calibration parameter, system matrix entry, and uncertainty or drift check. The chapter method is to
+> write the hardware-dependent forward model, compute how calibration or geometry changes a measurement row, and test whether drift changes the reconstruction task. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-Soundness proves that if Gamma derives phi, every structure satisfying Gamma also satisfies phi.
+A detector-gain error multiplies one detector channel before reconstruction. The hardware model records the gain parameter, predicts a biased measurement row, and checks whether calibration drift creates a ring or band artifact.
 
 Use the example in three visible passes:
 
-1. Name the object: formal languages, structures, proof systems, and satisfaction relations.
-2. Execute the method: separate syntax from semantics, then prove derivability or model existence with the relevant theorem.
-3. Compare with the near-miss: A true statement in one intended model is not automatically derivable from the axioms.
+1. Name source, detector, calibration parameter, and affected system row.
+2. Perturb the hardware parameter and compute the measurement change.
+3. Compare with the near-miss: treating hardware drift as abstract logic syntax instead of an imaging-system error.
 
 ## Failure Modes
 
 - Treating `hardware-system-models` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A true statement in one intended model is not automatically derivable from the axioms.
+- Omitting the near-miss: treating hardware drift as abstract logic syntax instead of an imaging-system error.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

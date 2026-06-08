@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:deep-learning-reconstruction-routing",
-      "problem": "Route a Deep Learning Reconstruction task by naming the object and certificate.",
-      "setup": "Object: a learned reconstruction map combining measurement data, forward model, training loss, and task metric. Method: unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts.",
+      "id": "ex:04-deep-learning-reconstruction-routing",
+      "problem": "Route a learned reconstruction by naming the data-consistency check.",
+      "setup": "A network reconstructs undersampled MRI but changes measured k-space values.",
       "steps": [
-        "Write the chapter object explicitly: a learned reconstruction map combining measurement data, forward model, training loss, and task metric.",
-        "Carry out the chapter method: unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts.",
-        "Compare against the boundary case: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+        "Identify the measured data constraint.",
+        "Check whether the output agrees with sampled k-space.",
+        "Report task performance under a new sampling mask."
       ],
-      "answer": "An unrolled MRI network alternates learned denoising blocks with data-consistency steps against the measured k-space samples.",
-      "check": "A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+      "answer": "The reconstruction fails the data-consistency certificate if measured samples are changed without justification.",
+      "check": "Visual sharpness is not enough for learned reconstruction."
     },
     {
-      "id": "ex:deep-learning-reconstruction-calculation",
-      "problem": "Compute or prove the core Deep Learning Reconstruction certificate on a small case.",
-      "setup": "An unrolled MRI network alternates learned denoising blocks with data-consistency steps against the measured k-space samples.",
+      "id": "ex:04-deep-learning-reconstruction-calculation",
+      "problem": "Compute a data-consistency residual.",
+      "setup": "Measured sample y=3+2i and predicted Fourier sample is 2+2i.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Subtract predicted from measured.",
+        "Compute residual magnitude.",
+        "State whether it is zero."
       ],
-      "answer": "The certificate is valid because the solution uses unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts.",
-      "check": "The boundary check is: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+      "answer": "The residual is 1 with magnitude 1, so consistency is violated for that sample.",
+      "check": "Measured data constraints must be checked explicitly."
     }
   ]
 }

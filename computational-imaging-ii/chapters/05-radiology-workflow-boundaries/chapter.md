@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Radiology Workflow Boundaries Working Object {#def:computational-imaging-ii-radiology-workflow-boundaries}
-> The working object for this chapter is an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary. The chapter method is to
-> map where the algorithm enters the workflow and evaluate the task-relevant endpoint. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is acquisition step, reconstruction algorithm, reader or downstream task, clinical decision boundary, and governance check. The chapter method is to
+> locate where the algorithm enters the workflow, name the user-facing endpoint, test the endpoint, and separate reconstruction quality from clinical claims. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-A triage model is assessed by time-to-review and sensitivity at the operating threshold, not only by pixel loss.
+A denoising algorithm may improve image appearance but cannot claim better diagnosis unless the reader task and clinical endpoint are tested. The workflow boundary states where evidence stops.
 
 Use the example in three visible passes:
 
-1. Name the object: an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary.
-2. Execute the method: map where the algorithm enters the workflow and evaluate the task-relevant endpoint.
-3. Compare with the near-miss: Improving image similarity does not prove clinical workflow benefit.
+1. Name acquisition, reconstruction, reader task, and clinical endpoint.
+2. Evaluate the endpoint that the algorithm actually affects.
+3. Compare with the near-miss: claiming clinical benefit from reconstruction metrics alone.
 
 ## Failure Modes
 
 - Treating `radiology-workflow-boundaries` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: Improving image similarity does not prove clinical workflow benefit.
+- Omitting the near-miss: claiming clinical benefit from reconstruction metrics alone.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

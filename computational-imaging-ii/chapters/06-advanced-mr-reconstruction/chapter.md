@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Advanced Mr Reconstruction Working Object {#def:computational-imaging-ii-advanced-mr-reconstruction}
-> The working object for this chapter is an imaging forward operator, acquisition hardware, noise, and reconstruction target. The chapter method is to
-> write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is coil sensitivities, k-space sampling pattern, encoding operator, regularizer or prior, and data-consistency check. The chapter method is to
+> write the multi-coil Fourier encoding model, account for undersampling or non-Cartesian sampling, enforce measured k-space consistency, and evaluate artifacts/task quality. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.
+In parallel MRI, each coil measures Fourier samples of the image multiplied by that coil sensitivity. Undersampling creates aliasing unless coil sensitivities and regularization provide enough encoding information.
 
 Use the example in three visible passes:
 
-1. Name the object: an imaging forward operator, acquisition hardware, noise, and reconstruction target.
-2. Execute the method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.
-3. Compare with the near-miss: A high PSNR image can still fail a lesion-detection task.
+1. Name coil sensitivities, k-space mask, encoding operator, and data consistency.
+2. Trace aliasing or artifacts to undersampling and coil geometry.
+3. Compare with the near-miss: treating MR reconstruction as ordinary CT y=Ax+eta without k-space encoding.
 
 ## Failure Modes
 
 - Treating `advanced-mr-reconstruction` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A high PSNR image can still fail a lesion-detection task.
+- Omitting the near-miss: treating MR reconstruction as ordinary CT y=Ax+eta without k-space encoding.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

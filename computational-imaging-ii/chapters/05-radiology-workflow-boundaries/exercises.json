@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:radiology-workflow-boundaries-concept",
-      "prompt": "State the Radiology Workflow Boundaries object in this form: an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary. Then give a variant that changes one condition.",
+      "prompt": "For a reconstruction algorithm, list the acquisition, reconstruction, reader-task, and clinical-decision boundaries it touches or does not touch.",
       "difficulty": "routine",
       "originality_signature": "radiology-workflow-boundaries-concept-repo-authored",
       "solution_anchor": "sol:radiology-workflow-boundaries-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:radiology-workflow-boundaries-method",
-      "prompt": "Use this method in a small case: map where the algorithm enters the workflow and evaluate the task-relevant endpoint. Show the intermediate certificate.",
+      "prompt": "Given claims of lower noise and improved cancer detection, state what metric or study would be needed for each.",
       "difficulty": "medium",
       "originality_signature": "radiology-workflow-boundaries-method-repo-authored",
       "solution_anchor": "sol:radiology-workflow-boundaries-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:radiology-workflow-boundaries-boundary",
-      "prompt": "Explain why this case is outside the chapter: Improving image similarity does not prove clinical workflow benefit.",
+      "prompt": "Explain why a reconstruction metric cannot automatically imply a clinical workflow improvement.",
       "difficulty": "medium",
       "originality_signature": "radiology-workflow-boundaries-boundary-repo-authored",
       "solution_anchor": "sol:radiology-workflow-boundaries-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:radiology-workflow-boundaries-concept",
       "exercise_anchor": "exr:radiology-workflow-boundaries-concept",
-      "solution": "A complete Radiology Workflow Boundaries solution starts with an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary. It then uses map where the algorithm enters the workflow and evaluate the task-relevant endpoint. The check is the chapter boundary: Improving image similarity does not prove clinical workflow benefit."
+      "solution": "A correct answer separates the technical reconstruction stage from downstream interpretation and clinical outcomes."
     },
     {
       "anchor": "sol:radiology-workflow-boundaries-method",
       "exercise_anchor": "exr:radiology-workflow-boundaries-method",
-      "solution": "A complete Radiology Workflow Boundaries solution starts with an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary. It then uses map where the algorithm enters the workflow and evaluate the task-relevant endpoint. The check is the chapter boundary: Improving image similarity does not prove clinical workflow benefit."
+      "solution": "Lower noise needs image/noise metrics at matched resolution; cancer detection needs task or reader-study evidence."
     },
     {
       "anchor": "sol:radiology-workflow-boundaries-boundary",
       "exercise_anchor": "exr:radiology-workflow-boundaries-boundary",
-      "solution": "A complete Radiology Workflow Boundaries solution starts with an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary. It then uses map where the algorithm enters the workflow and evaluate the task-relevant endpoint. The check is the chapter boundary: Improving image similarity does not prove clinical workflow benefit."
+      "solution": "Clinical workflow claims require evidence about readers, decisions, or outcomes, not just image pixels."
     }
   ]
 }

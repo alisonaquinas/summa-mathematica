@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:computational-imaging-ii-synthesis-concept",
-      "prompt": "State the Computational Imaging Ii Synthesis object in this form: a capstone problem combining at least two named tools from Computational Imaging II. Then give a variant that changes one condition.",
+      "prompt": "For a learned sparse-MR tool used in radiology triage, list the acquisition, reconstruction, workflow, task, and risk checks.",
       "difficulty": "routine",
       "originality_signature": "computational-imaging-ii-synthesis-concept-repo-authored",
       "solution_anchor": "sol:computational-imaging-ii-synthesis-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:computational-imaging-ii-synthesis-method",
-      "prompt": "Use this method in a small case: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. Show the intermediate certificate.",
+      "prompt": "Route a low-count PET denoising claim through emission likelihood, learned reconstruction, and lesion-detectability checks.",
       "difficulty": "medium",
       "originality_signature": "computational-imaging-ii-synthesis-method-repo-authored",
       "solution_anchor": "sol:computational-imaging-ii-synthesis-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:computational-imaging-ii-synthesis-boundary",
-      "prompt": "Explain why this case is outside the chapter: A one-topic drill with no routing decision is practice, not synthesis.",
+      "prompt": "Explain why a single visually clean image cannot certify all Computational Imaging II claims.",
       "difficulty": "medium",
       "originality_signature": "computational-imaging-ii-synthesis-boundary-repo-authored",
       "solution_anchor": "sol:computational-imaging-ii-synthesis-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:computational-imaging-ii-synthesis-concept",
       "exercise_anchor": "exr:computational-imaging-ii-synthesis-concept",
-      "solution": "A complete Computational Imaging Ii Synthesis solution starts with a capstone problem combining at least two named tools from Computational Imaging II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+      "solution": "A good answer includes k-space data consistency, training-shift risk, reader/workflow endpoint, and task-based performance."
     },
     {
       "anchor": "sol:computational-imaging-ii-synthesis-method",
       "exercise_anchor": "exr:computational-imaging-ii-synthesis-method",
-      "solution": "A complete Computational Imaging Ii Synthesis solution starts with a capstone problem combining at least two named tools from Computational Imaging II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+      "solution": "The route separates count corrections, reconstruction/denoising behavior, and task metric evidence."
     },
     {
       "anchor": "sol:computational-imaging-ii-synthesis-boundary",
       "exercise_anchor": "exr:computational-imaging-ii-synthesis-boundary",
-      "solution": "A complete Computational Imaging Ii Synthesis solution starts with a capstone problem combining at least two named tools from Computational Imaging II. It then uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply. The check is the chapter boundary: A one-topic drill with no routing decision is practice, not synthesis."
+      "solution": "Different claims require different certificates: physics, data consistency, workflow impact, and task performance."
     }
   ]
 }

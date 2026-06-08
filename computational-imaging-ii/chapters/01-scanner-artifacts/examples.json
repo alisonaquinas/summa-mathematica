@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:scanner-artifacts-routing",
-      "problem": "Route a Scanner Artifacts task by naming the object and certificate.",
-      "setup": "Object: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
+      "id": "ex:01-scanner-artifacts-routing",
+      "problem": "Route a scanner-artifact case by naming the acquisition defect and image signature.",
+      "setup": "A sparse-angle CT scan uses 20 projection angles instead of 180 and shows long streaks through high-contrast edges.",
       "steps": [
-        "Write the chapter object explicitly: an imaging forward operator, acquisition hardware, noise, and reconstruction target.",
-        "Carry out the chapter method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
-        "Compare against the boundary case: A high PSNR image can still fail a lesion-detection task."
+        "Identify the undersampled angular variable.",
+        "Predict the streak signature.",
+        "Choose a task check such as lesion detectability near streaks."
       ],
-      "answer": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
-      "check": "A high PSNR image can still fail a lesion-detection task."
+      "answer": "The artifact routes to sparse-angle sampling, not to a generic denoising failure.",
+      "check": "The certificate ties the visible streak to angular sampling in the forward model."
     },
     {
-      "id": "ex:scanner-artifacts-calculation",
-      "problem": "Compute or prove the core Scanner Artifacts certificate on a small case.",
-      "setup": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
+      "id": "ex:01-scanner-artifacts-calculation",
+      "problem": "Distinguish sampling streaks from detector-ring artifacts.",
+      "setup": "One reconstruction has radial streaks from missing angles; another has circular rings centered on the rotation axis.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Match each pattern to a hardware or sampling cause.",
+        "State what raw-data diagnostic would confirm it.",
+        "State why PSNR is not enough."
       ],
-      "answer": "The certificate is valid because the solution uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
-      "check": "The boundary check is: A high PSNR image can still fail a lesion-detection task."
+      "answer": "Streaks suggest angular undersampling; rings suggest detector calibration defects.",
+      "check": "Artifact diagnosis must connect image signature to acquisition mechanism."
     }
   ]
 }

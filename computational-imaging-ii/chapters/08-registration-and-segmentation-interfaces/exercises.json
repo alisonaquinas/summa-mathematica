@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:registration-and-segmentation-interfaces-concept",
-      "prompt": "State the Registration And Segmentation Interfaces object in this form: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Then give a variant that changes one condition.",
+      "prompt": "Given moving/fixed images and a tumor mask, state the transform direction and interpolation rule needed before computing Dice.",
       "difficulty": "routine",
       "originality_signature": "registration-and-segmentation-interfaces-concept-repo-authored",
       "solution_anchor": "sol:registration-and-segmentation-interfaces-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:registration-and-segmentation-interfaces-method",
-      "prompt": "Use this method in a small case: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. Show the intermediate certificate.",
+      "prompt": "A centroid at (4,9) is transformed by translation (-1,2). Compute the fixed-coordinate centroid and state one segmentation caveat.",
       "difficulty": "medium",
       "originality_signature": "registration-and-segmentation-interfaces-method-repo-authored",
       "solution_anchor": "sol:registration-and-segmentation-interfaces-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:registration-and-segmentation-interfaces-boundary",
-      "prompt": "Explain why this case is outside the chapter: A high PSNR image can still fail a lesion-detection task.",
+      "prompt": "Explain why a good reconstruction metric does not certify a registration/segmentation interface.",
       "difficulty": "medium",
       "originality_signature": "registration-and-segmentation-interfaces-boundary-repo-authored",
       "solution_anchor": "sol:registration-and-segmentation-interfaces-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:registration-and-segmentation-interfaces-concept",
       "exercise_anchor": "exr:registration-and-segmentation-interfaces-concept",
-      "solution": "A complete Registration And Segmentation Interfaces solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "The answer must specify source and target coordinates and use label-safe interpolation such as nearest-neighbor for masks."
     },
     {
       "anchor": "sol:registration-and-segmentation-interfaces-method",
       "exercise_anchor": "exr:registration-and-segmentation-interfaces-method",
-      "solution": "A complete Registration And Segmentation Interfaces solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "The centroid becomes (3,11); label interpolation and transform direction must be checked."
     },
     {
       "anchor": "sol:registration-and-segmentation-interfaces-boundary",
       "exercise_anchor": "exr:registration-and-segmentation-interfaces-boundary",
-      "solution": "A complete Registration And Segmentation Interfaces solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "The interface depends on coordinates, transforms, labels, and downstream task boundaries, not reconstruction quality alone."
     }
   ]
 }

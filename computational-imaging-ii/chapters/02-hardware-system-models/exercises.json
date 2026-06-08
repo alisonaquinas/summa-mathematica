@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:hardware-system-models-concept",
-      "prompt": "State the Hardware System Models object in this form: formal languages, structures, proof systems, and satisfaction relations. Then give a variant that changes one condition.",
+      "prompt": "For a detector gain error, source-position error, and dead detector bin, name the affected part of the system model and the expected artifact.",
       "difficulty": "routine",
       "originality_signature": "hardware-system-models-concept-repo-authored",
       "solution_anchor": "sol:hardware-system-models-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:hardware-system-models-method",
-      "prompt": "Use this method in a small case: separate syntax from semantics, then prove derivability or model existence with the relevant theorem. Show the intermediate certificate.",
+      "prompt": "A detector row with true line integral 2.0 is scaled by gain 0.95. Compute the measured value and state the calibration correction.",
       "difficulty": "medium",
       "originality_signature": "hardware-system-models-method-repo-authored",
       "solution_anchor": "sol:hardware-system-models-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:hardware-system-models-boundary",
-      "prompt": "Explain why this case is outside the chapter: A true statement in one intended model is not automatically derivable from the axioms.",
+      "prompt": "Explain why hardware-system modeling is not formal-language soundness/completeness.",
       "difficulty": "medium",
       "originality_signature": "hardware-system-models-boundary-repo-authored",
       "solution_anchor": "sol:hardware-system-models-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:hardware-system-models-concept",
       "exercise_anchor": "exr:hardware-system-models-concept",
-      "solution": "A complete Hardware System Models solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+      "solution": "A good answer maps each hardware fault to a model parameter and image signature."
     },
     {
       "anchor": "sol:hardware-system-models-method",
       "exercise_anchor": "exr:hardware-system-models-method",
-      "solution": "A complete Hardware System Models solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+      "solution": "The measured value is 1.9 in scaled units; correction divides by 0.95 or recalibrates the detector gain."
     },
     {
       "anchor": "sol:hardware-system-models-boundary",
       "exercise_anchor": "exr:hardware-system-models-boundary",
-      "solution": "A complete Hardware System Models solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+      "solution": "The objects are scanner geometry, detectors, and calibration parameters, not abstract logic syntax."
     }
   ]
 }

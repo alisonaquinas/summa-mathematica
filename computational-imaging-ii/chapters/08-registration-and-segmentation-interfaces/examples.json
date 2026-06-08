@@ -1,28 +1,27 @@
 {
   "examples": [
     {
-      "id": "ex:registration-and-segmentation-interfaces-routing",
-      "problem": "Route a Registration And Segmentation Interfaces task by naming the object and certificate.",
-      "setup": "Object: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
+      "id": "ex:08-registration-and-segmentation-interfaces-routing",
+      "problem": "Route a registration/segmentation interface problem by naming coordinate systems.",
+      "setup": "A tumor mask from image A is overlaid on image B after a rigid transform.",
       "steps": [
-        "Write the chapter object explicitly: an imaging forward operator, acquisition hardware, noise, and reconstruction target.",
-        "Carry out the chapter method: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
-        "Compare against the boundary case: A high PSNR image can still fail a lesion-detection task."
+        "Name moving and fixed images.",
+        "State the transform direction.",
+        "Check whether label interpolation preserves masks."
       ],
-      "answer": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
-      "check": "A high PSNR image can still fail a lesion-detection task."
+      "answer": "The mask comparison is meaningful only after transform direction and interpolation are fixed.",
+      "check": "Dice scores are invalid if coordinate systems are mixed."
     },
     {
-      "id": "ex:registration-and-segmentation-interfaces-calculation",
-      "problem": "Compute or prove the core Registration And Segmentation Interfaces certificate on a small case.",
-      "setup": "In CT, sparse-angle sampling creates streak artifacts because the projection operator undersamples Fourier directions.",
+      "id": "ex:08-registration-and-segmentation-interfaces-calculation",
+      "problem": "Apply a 2D translation transform to a segmentation centroid.",
+      "setup": "The moving centroid is (10,15), and the transform to fixed coordinates adds (3,-2).",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Add the translation.",
+        "State the fixed-coordinate centroid."
       ],
-      "answer": "The certificate is valid because the solution uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric.",
-      "check": "The boundary check is: A high PSNR image can still fail a lesion-detection task."
+      "answer": "The fixed-coordinate centroid is (13,13).",
+      "check": "Segmentation interfaces require explicit coordinate transforms."
     }
   ]
 }

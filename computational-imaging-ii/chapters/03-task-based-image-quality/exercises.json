@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:task-based-image-quality-concept",
-      "prompt": "State the Task Based Image Quality object in this form: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Then give a variant that changes one condition.",
+      "prompt": "Choose between RMSE, SSIM, and lesion detectability for a low-contrast detection task and justify the choice.",
       "difficulty": "routine",
       "originality_signature": "task-based-image-quality-concept-repo-authored",
       "solution_anchor": "sol:task-based-image-quality-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:task-based-image-quality-method",
-      "prompt": "Use this method in a small case: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. Show the intermediate certificate.",
+      "prompt": "Given signal difference 3 and background standard deviation 1.5, compute a simple detectability score and state one limitation.",
       "difficulty": "medium",
       "originality_signature": "task-based-image-quality-method-repo-authored",
       "solution_anchor": "sol:task-based-image-quality-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:task-based-image-quality-boundary",
-      "prompt": "Explain why this case is outside the chapter: A high PSNR image can still fail a lesion-detection task.",
+      "prompt": "Explain why comparing noise before matching resolution can produce a false image-quality conclusion.",
       "difficulty": "medium",
       "originality_signature": "task-based-image-quality-boundary-repo-authored",
       "solution_anchor": "sol:task-based-image-quality-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:task-based-image-quality-concept",
       "exercise_anchor": "exr:task-based-image-quality-concept",
-      "solution": "A complete Task Based Image Quality solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "Lesion detectability is the direct task metric; RMSE and SSIM may be auxiliary but can miss task failures."
     },
     {
       "anchor": "sol:task-based-image-quality-method",
       "exercise_anchor": "exr:task-based-image-quality-method",
-      "solution": "A complete Task Based Image Quality solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "The score is 2; limitations include distribution assumptions and observer-model simplification."
     },
     {
       "anchor": "sol:task-based-image-quality-boundary",
       "exercise_anchor": "exr:task-based-image-quality-boundary",
-      "solution": "A complete Task Based Image Quality solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "Blurring reduces noise while degrading resolution, so comparisons must control resolution and task."
     }
   ]
 }

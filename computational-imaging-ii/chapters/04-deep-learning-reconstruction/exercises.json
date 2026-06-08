@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:deep-learning-reconstruction-concept",
-      "prompt": "State the Deep Learning Reconstruction object in this form: a learned reconstruction map combining measurement data, forward model, training loss, and task metric. Then give a variant that changes one condition.",
+      "prompt": "Name the forward operator, training distribution, and data-consistency term for an unrolled sparse-MRI network.",
       "difficulty": "routine",
       "originality_signature": "deep-learning-reconstruction-concept-repo-authored",
       "solution_anchor": "sol:deep-learning-reconstruction-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:deep-learning-reconstruction-method",
-      "prompt": "Use this method in a small case: unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts. Show the intermediate certificate.",
+      "prompt": "Given one measured Fourier coefficient and a network-predicted coefficient, compute the consistency residual and say whether a projection step is needed.",
       "difficulty": "medium",
       "originality_signature": "deep-learning-reconstruction-method-repo-authored",
       "solution_anchor": "sol:deep-learning-reconstruction-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:deep-learning-reconstruction-boundary",
-      "prompt": "Explain why this case is outside the chapter: A visually sharp reconstruction can hallucinate structure if data consistency is not checked.",
+      "prompt": "Explain why a high-PSNR learned reconstruction can still be unsafe under a new scanner protocol.",
       "difficulty": "medium",
       "originality_signature": "deep-learning-reconstruction-boundary-repo-authored",
       "solution_anchor": "sol:deep-learning-reconstruction-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:deep-learning-reconstruction-concept",
       "exercise_anchor": "exr:deep-learning-reconstruction-concept",
-      "solution": "A complete Deep Learning Reconstruction solution starts with a learned reconstruction map combining measurement data, forward model, training loss, and task metric. It then uses unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts. The check is the chapter boundary: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+      "solution": "The answer should identify the Fourier sampling operator, the distribution of masks/anatomies, and the term enforcing measured k-space consistency."
     },
     {
       "anchor": "sol:deep-learning-reconstruction-method",
       "exercise_anchor": "exr:deep-learning-reconstruction-method",
-      "solution": "A complete Deep Learning Reconstruction solution starts with a learned reconstruction map combining measurement data, forward model, training loss, and task metric. It then uses unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts. The check is the chapter boundary: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+      "solution": "Subtract prediction from measurement; a nonzero residual means a consistency/projection step is needed for that measured sample."
     },
     {
       "anchor": "sol:deep-learning-reconstruction-boundary",
       "exercise_anchor": "exr:deep-learning-reconstruction-boundary",
-      "solution": "A complete Deep Learning Reconstruction solution starts with a learned reconstruction map combining measurement data, forward model, training loss, and task metric. It then uses unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts. The check is the chapter boundary: A visually sharp reconstruction can hallucinate structure if data consistency is not checked."
+      "solution": "The training distribution may not cover the protocol, and task or data-consistency failures can be hidden by PSNR."
     }
   ]
 }

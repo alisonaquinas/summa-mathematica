@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:computational-imaging-ii-synthesis-routing",
-      "problem": "Route a Computational Imaging Ii Synthesis task by naming the object and certificate.",
-      "setup": "Object: a capstone problem combining at least two named tools from Computational Imaging II. Method: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply.",
+      "id": "ex:09-computational-imaging-ii-synthesis-routing",
+      "problem": "Route a combined advanced imaging scenario to the right lanes.",
+      "setup": "A learned sparse-MR reconstruction is proposed for radiology triage and evaluated only by PSNR.",
       "steps": [
-        "Write the chapter object explicitly: a capstone problem combining at least two named tools from Computational Imaging II.",
-        "Carry out the chapter method: choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply.",
-        "Compare against the boundary case: A one-topic drill with no routing decision is practice, not synthesis."
+        "Name the MR encoding and learned map.",
+        "Name the workflow endpoint.",
+        "Choose task and governance checks."
       ],
-      "answer": "A Computational Imaging II synthesis problem first names two earlier tools, uses one to compute or prove the result, and uses the other to check that the answer is compatible with the book's source boundary.",
-      "check": "A one-topic drill with no routing decision is practice, not synthesis."
+      "answer": "The problem needs MR data consistency, learned-reconstruction shift testing, and workflow/task evidence.",
+      "check": "A single PSNR score cannot close all lanes."
     },
     {
-      "id": "ex:computational-imaging-ii-synthesis-calculation",
-      "problem": "Compute or prove the core Computational Imaging Ii Synthesis certificate on a small case.",
-      "setup": "A Computational Imaging II synthesis problem first names two earlier tools, uses one to compute or prove the result, and uses the other to check that the answer is compatible with the book's source boundary.",
+      "id": "ex:09-computational-imaging-ii-synthesis-calculation",
+      "problem": "Build a minimal synthesis checklist for a PET reconstruction claim.",
+      "setup": "The claim mentions scatter correction, a neural denoiser, and improved lesion detection.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Route scatter to emission physics.",
+        "Route denoising to learned reconstruction or regularization.",
+        "Route lesion detection to task-based quality."
       ],
-      "answer": "The certificate is valid because the solution uses choose the source-indexed route, solve a small model case, and justify why adjacent routes do not apply.",
-      "check": "The boundary check is: A one-topic drill with no routing decision is practice, not synthesis."
+      "answer": "The checklist separates physical correction, algorithmic reconstruction, and task endpoint evidence.",
+      "check": "Synthesis means routing, not merging all checks into one metric."
     }
   ]
 }

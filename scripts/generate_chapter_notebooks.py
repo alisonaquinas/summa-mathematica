@@ -2445,6 +2445,14 @@ EXACT_DEMO_VARY_PROMPTS: dict[tuple[str, str], list[str]] = {
         "Change which points are identified.",
         "Check saturation and representative independence before using quotient data.",
     ],
+    ("computational-imaging", "02-radon-transform-and-sinograms"): [
+        "Change the phantom radius, point location, or projection angle count.",
+        "Compare how the sinogram changes when projection geometry changes.",
+    ],
+    ("computational-imaging", "07-regularization"): [
+        "Change lambda or the blur kernel and compare the reconstruction.",
+        "Compare data fit, smoothness, and visible edge preservation.",
+    ],
 }
 
 

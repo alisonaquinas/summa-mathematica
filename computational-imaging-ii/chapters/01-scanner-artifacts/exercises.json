@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:scanner-artifacts-concept",
-      "prompt": "State the Scanner Artifacts object in this form: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Then give a variant that changes one condition.",
+      "prompt": "Given streaks, rings, and motion blur, name the likely scanner/acquisition cause for each and one raw-data check that would distinguish them.",
       "difficulty": "routine",
       "originality_signature": "scanner-artifacts-concept-repo-authored",
       "solution_anchor": "sol:scanner-artifacts-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:scanner-artifacts-method",
-      "prompt": "Use this method in a small case: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. Show the intermediate certificate.",
+      "prompt": "For a sparse-angle scan with 30 angles, predict the artifact direction and choose a lesion-detection metric that could fail despite good PSNR.",
       "difficulty": "medium",
       "originality_signature": "scanner-artifacts-method-repo-authored",
       "solution_anchor": "sol:scanner-artifacts-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:scanner-artifacts-boundary",
-      "prompt": "Explain why this case is outside the chapter: A high PSNR image can still fail a lesion-detection task.",
+      "prompt": "Explain why removing Gaussian noise from an already reconstructed image is not, by itself, a scanner-artifact diagnosis.",
       "difficulty": "medium",
       "originality_signature": "scanner-artifacts-boundary-repo-authored",
       "solution_anchor": "sol:scanner-artifacts-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:scanner-artifacts-concept",
       "exercise_anchor": "exr:scanner-artifacts-concept",
-      "solution": "A complete Scanner Artifacts solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "Streaks often indicate sparse angles or high-contrast inconsistency, rings indicate detector gain/calibration defects, and motion blur indicates patient/object motion. Each needs a raw-data or acquisition-log check."
     },
     {
       "anchor": "sol:scanner-artifacts-method",
       "exercise_anchor": "exr:scanner-artifacts-method",
-      "solution": "A complete Scanner Artifacts solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "The prediction should connect angular undersampling to streaks and use a task metric such as detectability near high-contrast structures, not only global error."
     },
     {
       "anchor": "sol:scanner-artifacts-boundary",
       "exercise_anchor": "exr:scanner-artifacts-boundary",
-      "solution": "A complete Scanner Artifacts solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "Denoising can improve appearance without identifying the acquisition mechanism that created the artifact."
     }
   ]
 }

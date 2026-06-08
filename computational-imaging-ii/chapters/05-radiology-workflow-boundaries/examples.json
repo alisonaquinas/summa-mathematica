@@ -1,28 +1,27 @@
 {
   "examples": [
     {
-      "id": "ex:radiology-workflow-boundaries-routing",
-      "problem": "Route a Radiology Workflow Boundaries task by naming the object and certificate.",
-      "setup": "Object: an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary. Method: map where the algorithm enters the workflow and evaluate the task-relevant endpoint.",
+      "id": "ex:05-radiology-workflow-boundaries-routing",
+      "problem": "Route an algorithm claim through the radiology workflow.",
+      "setup": "A reconstruction method improves SSIM and claims shorter time to diagnosis.",
       "steps": [
-        "Write the chapter object explicitly: an imaging workflow with acquisition, reconstruction, reader task, and clinical boundary.",
-        "Carry out the chapter method: map where the algorithm enters the workflow and evaluate the task-relevant endpoint.",
-        "Compare against the boundary case: Improving image similarity does not prove clinical workflow benefit."
+        "Locate the algorithm in reconstruction.",
+        "Name the reader or clinical endpoint.",
+        "State what evidence is missing."
       ],
-      "answer": "A triage model is assessed by time-to-review and sensitivity at the operating threshold, not only by pixel loss.",
-      "check": "Improving image similarity does not prove clinical workflow benefit."
+      "answer": "The SSIM result supports an image-quality claim, not a diagnosis-time claim by itself.",
+      "check": "Workflow boundaries prevent metric overreach."
     },
     {
-      "id": "ex:radiology-workflow-boundaries-calculation",
-      "problem": "Compute or prove the core Radiology Workflow Boundaries certificate on a small case.",
-      "setup": "A triage model is assessed by time-to-review and sensitivity at the operating threshold, not only by pixel loss.",
+      "id": "ex:05-radiology-workflow-boundaries-calculation",
+      "problem": "Classify evidence levels for three claims.",
+      "setup": "Claims: lower noise, higher lesion detectability, fewer missed diagnoses.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Assign each to reconstruction metric, task metric, or clinical endpoint.",
+        "State the needed validation level."
       ],
-      "answer": "The certificate is valid because the solution uses map where the algorithm enters the workflow and evaluate the task-relevant endpoint.",
-      "check": "The boundary check is: Improving image similarity does not prove clinical workflow benefit."
+      "answer": "Lower noise is reconstruction quality, detectability is task quality, and missed diagnoses are clinical workflow evidence.",
+      "check": "Each claim needs evidence at its own boundary."
     }
   ]
 }

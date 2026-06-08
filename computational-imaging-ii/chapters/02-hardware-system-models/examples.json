@@ -1,28 +1,28 @@
 {
   "examples": [
     {
-      "id": "ex:hardware-system-models-routing",
-      "problem": "Route a Hardware System Models task by naming the object and certificate.",
-      "setup": "Object: formal languages, structures, proof systems, and satisfaction relations. Method: separate syntax from semantics, then prove derivability or model existence with the relevant theorem.",
+      "id": "ex:02-hardware-system-models-routing",
+      "problem": "Route a hardware model by naming the source path, detector response, and calibration parameter.",
+      "setup": "A detector channel has gain 1.08 while neighboring channels are calibrated to gain 1.00.",
       "steps": [
-        "Write the chapter object explicitly: formal languages, structures, proof systems, and satisfaction relations.",
-        "Carry out the chapter method: separate syntax from semantics, then prove derivability or model existence with the relevant theorem.",
-        "Compare against the boundary case: A true statement in one intended model is not automatically derivable from the axioms."
+        "Write the gain-corrected measurement model.",
+        "Identify which detector row is biased.",
+        "Predict the reconstruction artifact."
       ],
-      "answer": "Soundness proves that if Gamma derives phi, every structure satisfying Gamma also satisfies phi.",
-      "check": "A true statement in one intended model is not automatically derivable from the axioms."
+      "answer": "The channel gain error belongs to hardware-system modeling because it changes measurement rows before reconstruction.",
+      "check": "The check is a calibration or flat-field diagnostic, not a proof-system argument."
     },
     {
-      "id": "ex:hardware-system-models-calculation",
-      "problem": "Compute or prove the core Hardware System Models certificate on a small case.",
-      "setup": "Soundness proves that if Gamma derives phi, every structure satisfying Gamma also satisfies phi.",
+      "id": "ex:02-hardware-system-models-calculation",
+      "problem": "Compute the effect of a detector gain error on one measurement.",
+      "setup": "The ideal measurement is 120 counts and the detector gain is 1.08.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Multiply by the gain.",
+        "Compute the bias.",
+        "State how repeated biased bins can create rings or bands."
       ],
-      "answer": "The certificate is valid because the solution uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem.",
-      "check": "The boundary check is: A true statement in one intended model is not automatically derivable from the axioms."
+      "answer": "The recorded value is 129.6 counts, a bias of 9.6 counts.",
+      "check": "The error is hardware-dependent and should be calibrated before interpreting image quality."
     }
   ]
 }

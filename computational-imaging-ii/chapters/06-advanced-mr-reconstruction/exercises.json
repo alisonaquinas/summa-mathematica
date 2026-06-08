@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:advanced-mr-reconstruction-concept",
-      "prompt": "State the Advanced Mr Reconstruction object in this form: an imaging forward operator, acquisition hardware, noise, and reconstruction target. Then give a variant that changes one condition.",
+      "prompt": "State the multi-coil MR forward model objects for undersampled Cartesian data.",
       "difficulty": "routine",
       "originality_signature": "advanced-mr-reconstruction-concept-repo-authored",
       "solution_anchor": "sol:advanced-mr-reconstruction-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:advanced-mr-reconstruction-method",
-      "prompt": "Use this method in a small case: write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. Show the intermediate certificate.",
+      "prompt": "Given measured k-space value 2-i and predicted value 1-i, compute the data-consistency residual.",
       "difficulty": "medium",
       "originality_signature": "advanced-mr-reconstruction-method-repo-authored",
       "solution_anchor": "sol:advanced-mr-reconstruction-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:advanced-mr-reconstruction-boundary",
-      "prompt": "Explain why this case is outside the chapter: A high PSNR image can still fail a lesion-detection task.",
+      "prompt": "Explain why advanced MR reconstruction cannot be checked only by image-domain PSNR.",
       "difficulty": "medium",
       "originality_signature": "advanced-mr-reconstruction-boundary-repo-authored",
       "solution_anchor": "sol:advanced-mr-reconstruction-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:advanced-mr-reconstruction-concept",
       "exercise_anchor": "exr:advanced-mr-reconstruction-concept",
-      "solution": "A complete Advanced Mr Reconstruction solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "The answer should name image, coil sensitivities, Fourier transform, sampling mask, and measured k-space data."
     },
     {
       "anchor": "sol:advanced-mr-reconstruction-method",
       "exercise_anchor": "exr:advanced-mr-reconstruction-method",
-      "solution": "A complete Advanced Mr Reconstruction solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "The residual is 1, with magnitude 1 for that complex sample."
     },
     {
       "anchor": "sol:advanced-mr-reconstruction-boundary",
       "exercise_anchor": "exr:advanced-mr-reconstruction-boundary",
-      "solution": "A complete Advanced Mr Reconstruction solution starts with an imaging forward operator, acquisition hardware, noise, and reconstruction target. It then uses write y=Ax+eta, identify artifacts from A or eta, and choose a task-quality metric. The check is the chapter boundary: A high PSNR image can still fail a lesion-detection task."
+      "solution": "MR reconstruction must also respect measured k-space, coil encoding, sampling artifacts, and task behavior."
     }
   ]
 }

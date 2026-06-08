@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Deep Learning Reconstruction Working Object {#def:computational-imaging-ii-deep-learning-reconstruction}
-> The working object for this chapter is a learned reconstruction map combining measurement data, forward model, training loss, and task metric. The chapter method is to
-> unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is learned reconstruction map, measurement data, forward-model consistency term, training distribution, and task metric. The chapter method is to
+> state the learned map, enforce or test data consistency, evaluate distribution shift, and report task performance rather than only visual quality. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-An unrolled MRI network alternates learned denoising blocks with data-consistency steps against the measured k-space samples.
+An unrolled network alternates learned denoising with a data-consistency step. The certificate names the forward operator used in the consistency step and tests whether performance survives a change in sampling pattern.
 
 Use the example in three visible passes:
 
-1. Name the object: a learned reconstruction map combining measurement data, forward model, training loss, and task metric.
-2. Execute the method: unroll or train the reconstruction, enforce data consistency, and test generalization across acquisition shifts.
-3. Compare with the near-miss: A visually sharp reconstruction can hallucinate structure if data consistency is not checked.
+1. Name the learned map, forward operator, training distribution, and task metric.
+2. Check data consistency and generalization under acquisition shift.
+3. Compare with the near-miss: a visually pleasing hallucination that violates measured data.
 
 ## Failure Modes
 
 - Treating `deep-learning-reconstruction` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A visually sharp reconstruction can hallucinate structure if data consistency is not checked.
+- Omitting the near-miss: a visually pleasing hallucination that violates measured data.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

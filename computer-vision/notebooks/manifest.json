@@ -1,0 +1,203 @@
+{
+  "slug": "computer-vision",
+  "title": "Computer Vision",
+  "notebook_dir": "computer-vision/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-image-formation",
+      "title": "Image Formation",
+      "notebook": "computer-vision/notebooks/built/01-image-formation.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:01-image-formation-projection-ladder",
+        "ex:01-image-formation-distortion-pattern",
+        "ex:01-image-formation-demosaic-artifact",
+        "ex:01-image-formation-aliasing-check"
+      ]
+    },
+    {
+      "chapter": "02-filtering",
+      "title": "Filtering",
+      "notebook": "computer-vision/notebooks/built/02-filtering.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:02-filtering-median-impulse",
+        "ex:02-filtering-pyramid-step",
+        "ex:02-filtering-boundary-rule",
+        "ex:02-filtering-bilateral-scale"
+      ]
+    },
+    {
+      "chapter": "03-edges-and-corners",
+      "title": "Edges And Corners",
+      "notebook": "computer-vision/notebooks/built/03-edges-and-corners.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:03-edges-and-corners-nms-hysteresis",
+        "ex:03-edges-and-corners-harris-window",
+        "ex:03-edges-and-corners-scale-choice",
+        "ex:03-edges-and-corners-edge-map-artifact"
+      ]
+    },
+    {
+      "chapter": "04-feature-descriptors",
+      "title": "Feature Descriptors",
+      "notebook": "computer-vision/notebooks/built/04-feature-descriptors.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:04-feature-descriptors-descriptor-histogram",
+        "ex:04-feature-descriptors-ratio-test",
+        "ex:04-feature-descriptors-ransac-refit",
+        "ex:04-feature-descriptors-repeated-window"
+      ]
+    },
+    {
+      "chapter": "05-geometry-and-calibration",
+      "title": "Geometry And Calibration",
+      "notebook": "computer-vision/notebooks/built/05-geometry-and-calibration.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:05-geometry-and-calibration-homography-map",
+        "ex:05-geometry-and-calibration-dlt-assembly",
+        "ex:05-geometry-and-calibration-residual-map",
+        "ex:05-geometry-and-calibration-degenerate-plane"
+      ]
+    },
+    {
+      "chapter": "06-stereo",
+      "title": "Stereo",
+      "notebook": "computer-vision/notebooks/built/06-stereo.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:06-stereo-disparity-depth",
+        "ex:06-stereo-cost-table",
+        "ex:06-stereo-occlusion-check",
+        "ex:06-stereo-uncertainty"
+      ]
+    },
+    {
+      "chapter": "07-motion",
+      "title": "Motion",
+      "notebook": "computer-vision/notebooks/built/07-motion.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:07-motion-lk-residual",
+        "ex:07-motion-aperture-conditioning",
+        "ex:07-motion-pyramid-motion",
+        "ex:07-motion-background-model"
+      ]
+    },
+    {
+      "chapter": "08-segmentation",
+      "title": "Segmentation",
+      "notebook": "computer-vision/notebooks/built/08-segmentation.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:08-segmentation-mask-iou",
+        "ex:08-segmentation-graph-cut-energy",
+        "ex:08-segmentation-superpixel-merge",
+        "ex:08-segmentation-learned-bridge"
+      ]
+    },
+    {
+      "chapter": "09-object-recognition",
+      "title": "Object Recognition",
+      "notebook": "computer-vision/notebooks/built/09-object-recognition.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:09-object-recognition-bof-nearest",
+        "ex:09-object-recognition-visual-word",
+        "ex:09-object-recognition-confusion-matrix",
+        "ex:09-object-recognition-leakage-diagnosis"
+      ]
+    },
+    {
+      "chapter": "10-deep-vision",
+      "title": "Deep Vision",
+      "notebook": "computer-vision/notebooks/built/10-deep-vision.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:10-deep-vision-cross-entropy",
+        "ex:10-deep-vision-shape-flow",
+        "ex:10-deep-vision-overfit-trace",
+        "ex:10-deep-vision-vit-boundary"
+      ]
+    },
+    {
+      "chapter": "11-detection",
+      "title": "Detection",
+      "notebook": "computer-vision/notebooks/built/11-detection.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:11-detection-box-iou",
+        "ex:11-detection-ap-table",
+        "ex:11-detection-nms-crowd",
+        "ex:11-detection-map-average"
+      ]
+    },
+    {
+      "chapter": "12-tracking",
+      "title": "Tracking",
+      "notebook": "computer-vision/notebooks/built/12-tracking.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:12-tracking-association-matrix",
+        "ex:12-tracking-kalman-update",
+        "ex:12-tracking-track-management",
+        "ex:12-tracking-particle-contrast"
+      ]
+    },
+    {
+      "chapter": "13-reconstruction",
+      "title": "Reconstruction",
+      "notebook": "computer-vision/notebooks/built/13-reconstruction.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:13-reconstruction-triangulation-rays",
+        "ex:13-reconstruction-pose-estimation",
+        "ex:13-reconstruction-bundle-adjustment",
+        "ex:13-reconstruction-photogrammetry-control"
+      ]
+    },
+    {
+      "chapter": "14-computer-vision-synthesis",
+      "title": "Computer Vision Synthesis",
+      "notebook": "computer-vision/notebooks/built/14-computer-vision-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:14-computer-vision-synthesis-crack-inspection",
+        "ex:14-computer-vision-synthesis-lane-routing",
+        "ex:14-computer-vision-synthesis-rendering-boundary",
+        "ex:14-computer-vision-synthesis-computational-imaging-boundary"
+      ]
+    }
+  ]
+}

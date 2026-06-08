@@ -1,0 +1,139 @@
+{
+  "slug": "graph-theory-combinatorics-ii",
+  "title": "Graph Theory And Combinatorics II",
+  "notebook_dir": "graph-theory-combinatorics-ii/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-spectral-graph-theory",
+      "title": "Spectral Graph Theory",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/01-spectral-graph-theory.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:spectral-graph-theory-routing",
+        "ex:spectral-graph-theory-calculation"
+      ]
+    },
+    {
+      "chapter": "02-laplacians-and-random-walks",
+      "title": "Laplacians And Random Walks",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/02-laplacians-and-random-walks.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:laplacians-and-random-walks-routing",
+        "ex:laplacians-and-random-walks-calculation"
+      ]
+    },
+    {
+      "chapter": "03-expanders-and-sparsification",
+      "title": "Expanders And Sparsification",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/03-expanders-and-sparsification.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:expanders-and-sparsification-routing",
+        "ex:expanders-and-sparsification-calculation"
+      ]
+    },
+    {
+      "chapter": "04-directed-graphs-and-tournaments",
+      "title": "Directed Graphs And Tournaments",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/04-directed-graphs-and-tournaments.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:directed-graphs-and-tournaments-routing",
+        "ex:directed-graphs-and-tournaments-calculation"
+      ]
+    },
+    {
+      "chapter": "05-matroids-and-arboricity",
+      "title": "Matroids And Arboricity",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/05-matroids-and-arboricity.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:matroids-and-arboricity-routing",
+        "ex:matroids-and-arboricity-calculation"
+      ]
+    },
+    {
+      "chapter": "06-fractional-coloring-and-matching",
+      "title": "Fractional Coloring And Matching",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/06-fractional-coloring-and-matching.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:fractional-coloring-and-matching-routing",
+        "ex:fractional-coloring-and-matching-calculation"
+      ]
+    },
+    {
+      "chapter": "07-algorithmic-enumeration",
+      "title": "Algorithmic Enumeration",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/07-algorithmic-enumeration.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:algorithmic-enumeration-routing",
+        "ex:algorithmic-enumeration-calculation"
+      ]
+    },
+    {
+      "chapter": "08-sat-csp-and-exact-cover",
+      "title": "Sat Csp And Exact Cover",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/08-sat-csp-and-exact-cover.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:sat-csp-and-exact-cover-routing",
+        "ex:sat-csp-and-exact-cover-calculation"
+      ]
+    },
+    {
+      "chapter": "09-analytic-combinatorics",
+      "title": "Analytic Combinatorics",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/09-analytic-combinatorics.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:analytic-combinatorics-routing",
+        "ex:analytic-combinatorics-calculation"
+      ]
+    },
+    {
+      "chapter": "10-ramsey-and-hypergraph-methods",
+      "title": "Ramsey And Hypergraph Methods",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/10-ramsey-and-hypergraph-methods.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:ramsey-and-hypergraph-methods-routing",
+        "ex:ramsey-and-hypergraph-methods-calculation"
+      ]
+    },
+    {
+      "chapter": "11-graph-combinatorics-ii-synthesis",
+      "title": "Graph Combinatorics Ii Synthesis",
+      "notebook": "graph-theory-combinatorics-ii/notebooks/built/11-graph-combinatorics-ii-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:graph-combinatorics-ii-synthesis-routing",
+        "ex:graph-combinatorics-ii-synthesis-calculation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "advanced-linear-algebra",
+  "title": "Advanced Linear Algebra",
+  "notebook_dir": "advanced-linear-algebra/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-canonical-forms",
+      "title": "Canonical Forms",
+      "notebook": "advanced-linear-algebra/notebooks/built/01-canonical-forms.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:canonical-forms-routing",
+        "ex:canonical-forms-calculation"
+      ]
+    },
+    {
+      "chapter": "02-minimal-and-characteristic-polynomials",
+      "title": "Minimal And Characteristic Polynomials",
+      "notebook": "advanced-linear-algebra/notebooks/built/02-minimal-and-characteristic-polynomials.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:minimal-and-characteristic-polynomials-routing",
+        "ex:minimal-and-characteristic-polynomials-calculation"
+      ]
+    },
+    {
+      "chapter": "03-jordan-and-rational-forms",
+      "title": "Jordan And Rational Forms",
+      "notebook": "advanced-linear-algebra/notebooks/built/03-jordan-and-rational-forms.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:jordan-and-rational-forms-routing",
+        "ex:jordan-and-rational-forms-calculation"
+      ]
+    },
+    {
+      "chapter": "04-bilinear-and-quadratic-forms",
+      "title": "Bilinear And Quadratic Forms",
+      "notebook": "advanced-linear-algebra/notebooks/built/04-bilinear-and-quadratic-forms.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:bilinear-and-quadratic-forms-routing",
+        "ex:bilinear-and-quadratic-forms-calculation"
+      ]
+    },
+    {
+      "chapter": "05-inner-product-operators",
+      "title": "Inner Product Operators",
+      "notebook": "advanced-linear-algebra/notebooks/built/05-inner-product-operators.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:inner-product-operators-routing",
+        "ex:inner-product-operators-calculation"
+      ]
+    },
+    {
+      "chapter": "06-spectral-theorems",
+      "title": "Spectral Theorems",
+      "notebook": "advanced-linear-algebra/notebooks/built/06-spectral-theorems.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:spectral-theorems-routing",
+        "ex:spectral-theorems-calculation"
+      ]
+    },
+    {
+      "chapter": "07-singular-value-decomposition",
+      "title": "Singular Value Decomposition",
+      "notebook": "advanced-linear-algebra/notebooks/built/07-singular-value-decomposition.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:singular-value-decomposition-routing",
+        "ex:singular-value-decomposition-calculation"
+      ]
+    },
+    {
+      "chapter": "08-matrix-decompositions",
+      "title": "Matrix Decompositions",
+      "notebook": "advanced-linear-algebra/notebooks/built/08-matrix-decompositions.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:matrix-decompositions-routing",
+        "ex:matrix-decompositions-calculation"
+      ]
+    },
+    {
+      "chapter": "09-operator-norms-and-perturbation",
+      "title": "Operator Norms And Perturbation",
+      "notebook": "advanced-linear-algebra/notebooks/built/09-operator-norms-and-perturbation.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:operator-norms-and-perturbation-routing",
+        "ex:operator-norms-and-perturbation-calculation"
+      ]
+    },
+    {
+      "chapter": "10-advanced-linear-algebra-synthesis",
+      "title": "Advanced Linear Algebra Synthesis",
+      "notebook": "advanced-linear-algebra/notebooks/built/10-advanced-linear-algebra-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:advanced-linear-algebra-synthesis-routing",
+        "ex:advanced-linear-algebra-synthesis-calculation"
+      ]
+    }
+  ]
+}

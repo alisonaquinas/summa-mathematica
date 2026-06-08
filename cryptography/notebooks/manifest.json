@@ -1,0 +1,139 @@
+{
+  "slug": "cryptography",
+  "title": "Cryptography",
+  "notebook_dir": "cryptography/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-security-definitions",
+      "title": "Security Definitions",
+      "notebook": "cryptography/notebooks/built/01-security-definitions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-security-definitions",
+        "ex:cryptography-security-definitions-reduction"
+      ]
+    },
+    {
+      "chapter": "02-randomness-and-secret-key-encryption",
+      "title": "Randomness And Secret Key Encryption",
+      "notebook": "cryptography/notebooks/built/02-randomness-and-secret-key-encryption.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-randomness-and-secret-key-encryption",
+        "ex:cryptography-prg-boundary"
+      ]
+    },
+    {
+      "chapter": "03-block-ciphers-and-modes",
+      "title": "Block Ciphers And Modes",
+      "notebook": "cryptography/notebooks/built/03-block-ciphers-and-modes.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-block-ciphers-and-modes",
+        "ex:cryptography-ctr-nonce-reuse"
+      ]
+    },
+    {
+      "chapter": "04-hashes-and-macs",
+      "title": "Hashes And MACs",
+      "notebook": "cryptography/notebooks/built/04-hashes-and-macs.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-hashes-and-macs",
+        "ex:cryptography-universal-hash"
+      ]
+    },
+    {
+      "chapter": "05-authenticated-encryption",
+      "title": "Authenticated Encryption",
+      "notebook": "cryptography/notebooks/built/05-authenticated-encryption.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-authenticated-encryption",
+        "ex:cryptography-aead-associated-data"
+      ]
+    },
+    {
+      "chapter": "06-number-theoretic-assumptions",
+      "title": "Number Theoretic Assumptions",
+      "notebook": "cryptography/notebooks/built/06-number-theoretic-assumptions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-number-theoretic-assumptions",
+        "ex:cryptography-dh-toy"
+      ]
+    },
+    {
+      "chapter": "07-public-key-encryption",
+      "title": "Public Key Encryption",
+      "notebook": "cryptography/notebooks/built/07-public-key-encryption.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-public-key-encryption",
+        "ex:cryptography-unauthenticated-dh"
+      ]
+    },
+    {
+      "chapter": "08-digital-signatures",
+      "title": "Digital Signatures",
+      "notebook": "cryptography/notebooks/built/08-digital-signatures.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-digital-signatures",
+        "ex:cryptography-certificates"
+      ]
+    },
+    {
+      "chapter": "09-protocol-hygiene",
+      "title": "Protocol Hygiene",
+      "notebook": "cryptography/notebooks/built/09-protocol-hygiene.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-protocol-hygiene",
+        "ex:cryptography-context-binding"
+      ]
+    },
+    {
+      "chapter": "10-post-quantum-and-zero-knowledge-preview",
+      "title": "Post Quantum And Zero Knowledge Preview",
+      "notebook": "cryptography/notebooks/built/10-post-quantum-and-zero-knowledge-preview.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-post-quantum-and-zero-knowledge-preview",
+        "ex:cryptography-lattice-boundary"
+      ]
+    },
+    {
+      "chapter": "11-cryptography-synthesis",
+      "title": "Cryptography Synthesis",
+      "notebook": "cryptography/notebooks/built/11-cryptography-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cryptography-synthesis",
+        "ex:cryptography-signed-update-routing"
+      ]
+    }
+  ]
+}

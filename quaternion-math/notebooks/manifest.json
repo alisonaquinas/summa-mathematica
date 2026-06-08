@@ -1,0 +1,115 @@
+{
+  "slug": "quaternion-math",
+  "title": "Quaternion Math",
+  "notebook_dir": "quaternion-math/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-quaternion-algebra",
+      "title": "Quaternion Algebra",
+      "notebook": "quaternion-math/notebooks/built/01-quaternion-algebra.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:quaternion-algebra-routing",
+        "ex:quaternion-algebra-calculation"
+      ]
+    },
+    {
+      "chapter": "02-quaternion-geometry",
+      "title": "Quaternion Geometry",
+      "notebook": "quaternion-math/notebooks/built/02-quaternion-geometry.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:quaternion-geometry-routing",
+        "ex:quaternion-geometry-calculation"
+      ]
+    },
+    {
+      "chapter": "03-rotations-and-su2-so3",
+      "title": "Rotations And Su2 So3",
+      "notebook": "quaternion-math/notebooks/built/03-rotations-and-su2-so3.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:rotations-and-su2-so3-routing",
+        "ex:rotations-and-su2-so3-calculation"
+      ]
+    },
+    {
+      "chapter": "04-rigid-body-kinematics",
+      "title": "Rigid Body Kinematics",
+      "notebook": "quaternion-math/notebooks/built/04-rigid-body-kinematics.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:rigid-body-kinematics-routing",
+        "ex:rigid-body-kinematics-calculation"
+      ]
+    },
+    {
+      "chapter": "05-quaternionic-linear-algebra",
+      "title": "Quaternionic Linear Algebra",
+      "notebook": "quaternion-math/notebooks/built/05-quaternionic-linear-algebra.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:quaternionic-linear-algebra-routing",
+        "ex:quaternionic-linear-algebra-calculation"
+      ]
+    },
+    {
+      "chapter": "06-fueter-analysis",
+      "title": "Fueter Analysis",
+      "notebook": "quaternion-math/notebooks/built/06-fueter-analysis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:fueter-analysis-routing",
+        "ex:fueter-analysis-calculation"
+      ]
+    },
+    {
+      "chapter": "07-quaternion-algebras-and-orders",
+      "title": "Quaternion Algebras And Orders",
+      "notebook": "quaternion-math/notebooks/built/07-quaternion-algebras-and-orders.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:quaternion-algebras-and-orders-routing",
+        "ex:quaternion-algebras-and-orders-calculation"
+      ]
+    },
+    {
+      "chapter": "08-arithmetic-and-norm-forms",
+      "title": "Arithmetic And Norm Forms",
+      "notebook": "quaternion-math/notebooks/built/08-arithmetic-and-norm-forms.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:arithmetic-and-norm-forms-routing",
+        "ex:arithmetic-and-norm-forms-calculation"
+      ]
+    },
+    {
+      "chapter": "09-applications-and-synthesis",
+      "title": "Applications And Synthesis",
+      "notebook": "quaternion-math/notebooks/built/09-applications-and-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:applications-and-synthesis-routing",
+        "ex:applications-and-synthesis-calculation"
+      ]
+    }
+  ]
+}

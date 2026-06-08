@@ -1,0 +1,139 @@
+{
+  "slug": "galois-theory",
+  "title": "Galois Theory",
+  "notebook_dir": "galois-theory/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-field-extensions-review",
+      "title": "Field Extensions Review",
+      "notebook": "galois-theory/notebooks/built/01-field-extensions-review.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:field-extensions-review-routing",
+        "ex:field-extensions-review-calculation"
+      ]
+    },
+    {
+      "chapter": "02-normal-and-separable-extensions",
+      "title": "Normal And Separable Extensions",
+      "notebook": "galois-theory/notebooks/built/02-normal-and-separable-extensions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:normal-and-separable-extensions-routing",
+        "ex:normal-and-separable-extensions-calculation"
+      ]
+    },
+    {
+      "chapter": "03-galois-groups",
+      "title": "Galois Groups",
+      "notebook": "galois-theory/notebooks/built/03-galois-groups.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:galois-groups-routing",
+        "ex:galois-groups-calculation"
+      ]
+    },
+    {
+      "chapter": "04-fundamental-correspondence",
+      "title": "Fundamental Correspondence",
+      "notebook": "galois-theory/notebooks/built/04-fundamental-correspondence.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:fundamental-correspondence-routing",
+        "ex:fundamental-correspondence-calculation"
+      ]
+    },
+    {
+      "chapter": "05-solvability-by-radicals",
+      "title": "Solvability By Radicals",
+      "notebook": "galois-theory/notebooks/built/05-solvability-by-radicals.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:solvability-by-radicals-routing",
+        "ex:solvability-by-radicals-calculation"
+      ]
+    },
+    {
+      "chapter": "06-cyclotomic-extensions",
+      "title": "Cyclotomic Extensions",
+      "notebook": "galois-theory/notebooks/built/06-cyclotomic-extensions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cyclotomic-extensions-routing",
+        "ex:cyclotomic-extensions-calculation"
+      ]
+    },
+    {
+      "chapter": "07-finite-fields-and-applications",
+      "title": "Finite Fields And Applications",
+      "notebook": "galois-theory/notebooks/built/07-finite-fields-and-applications.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:finite-fields-and-applications-routing",
+        "ex:finite-fields-and-applications-calculation"
+      ]
+    },
+    {
+      "chapter": "08-infinite-and-profinite-galois-theory",
+      "title": "Infinite And Profinite Galois Theory",
+      "notebook": "galois-theory/notebooks/built/08-infinite-and-profinite-galois-theory.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:infinite-and-profinite-galois-theory-routing",
+        "ex:infinite-and-profinite-galois-theory-calculation"
+      ]
+    },
+    {
+      "chapter": "09-computational-galois-theory",
+      "title": "Computational Galois Theory",
+      "notebook": "galois-theory/notebooks/built/09-computational-galois-theory.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:computational-galois-theory-routing",
+        "ex:computational-galois-theory-calculation"
+      ]
+    },
+    {
+      "chapter": "10-galois-cohomology-preview",
+      "title": "Galois Cohomology Preview",
+      "notebook": "galois-theory/notebooks/built/10-galois-cohomology-preview.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:galois-cohomology-preview-routing",
+        "ex:galois-cohomology-preview-calculation"
+      ]
+    },
+    {
+      "chapter": "11-galois-theory-synthesis",
+      "title": "Galois Theory Synthesis",
+      "notebook": "galois-theory/notebooks/built/11-galois-theory-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:galois-theory-synthesis-routing",
+        "ex:galois-theory-synthesis-calculation"
+      ]
+    }
+  ]
+}

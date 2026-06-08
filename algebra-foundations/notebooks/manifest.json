@@ -1,0 +1,222 @@
+{
+  "slug": "algebra-foundations",
+  "title": "Algebra Foundations",
+  "notebook_dir": "algebra-foundations/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-numbers-and-expressions",
+      "title": "Numbers And Expressions",
+      "notebook": "algebra-foundations/notebooks/built/01-numbers-and-expressions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:numbers-and-expressions-check",
+        "ex:exponent-radical-rewrite",
+        "ex:scientific-notation-conversion"
+      ]
+    },
+    {
+      "chapter": "02-linear-equations",
+      "title": "Linear Equations",
+      "notebook": "algebra-foundations/notebooks/built/02-linear-equations.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:linear-equation-isolate",
+        "ex:linear-equation-distribute",
+        "ex:linear-equation-clear-fractions",
+        "ex:linear-equation-classify",
+        "ex:linear-equation-word"
+      ]
+    },
+    {
+      "chapter": "03-inequalities-and-intervals",
+      "title": "Inequalities And Intervals",
+      "notebook": "algebra-foundations/notebooks/built/03-inequalities-and-intervals.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:linear-inequality-sign-reversal",
+        "ex:interval-translation",
+        "ex:compound-inequality-and",
+        "ex:compound-inequality-or",
+        "ex:absolute-value-less",
+        "ex:absolute-value-greater"
+      ]
+    },
+    {
+      "chapter": "04-functions-and-graphs",
+      "title": "Functions And Graphs",
+      "notebook": "algebra-foundations/notebooks/built/04-functions-and-graphs.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:function-table-domain-range",
+        "ex:function-notation-transform",
+        "ex:average-rate-table",
+        "ex:extrema-graph-description",
+        "ex:composition-inverse-status"
+      ]
+    },
+    {
+      "chapter": "05-linear-models",
+      "title": "Linear Models",
+      "notebook": "algebra-foundations/notebooks/built/05-linear-models.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:linear-model-two-points",
+        "ex:linear-model-context-units",
+        "ex:linear-model-trend-summary",
+        "ex:linear-model-regression-line",
+        "ex:linear-model-residual-check"
+      ]
+    },
+    {
+      "chapter": "06-quadratic-structure",
+      "title": "Quadratic Structure",
+      "notebook": "algebra-foundations/notebooks/built/06-quadratic-structure.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:quadratic-factoring-check",
+        "ex:quadratic-completing-square",
+        "ex:quadratic-formula-discriminant",
+        "ex:quadratic-graph-features",
+        "ex:quadratic-method-choice"
+      ]
+    },
+    {
+      "chapter": "07-polynomials",
+      "title": "Polynomials",
+      "notebook": "algebra-foundations/notebooks/built/07-polynomials.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:polynomial-operations",
+        "ex:polynomial-long-division",
+        "ex:polynomial-factor-test",
+        "ex:polynomial-graph-behavior",
+        "ex:polynomial-error-diagnosis"
+      ]
+    },
+    {
+      "chapter": "08-rational-expressions",
+      "title": "Rational Expressions",
+      "notebook": "algebra-foundations/notebooks/built/08-rational-expressions.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:factor-cancel-domain",
+        "ex:illegal-term-cancellation",
+        "ex:lcd-addition",
+        "ex:complex-rational-expression",
+        "ex:rational-equation-check"
+      ]
+    },
+    {
+      "chapter": "09-radicals-and-exponents",
+      "title": "Radicals And Exponents",
+      "notebook": "algebra-foundations/notebooks/built/09-radicals-and-exponents.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:exponent-law-rewrite",
+        "ex:principal-root-absolute-value",
+        "ex:radical-simplification-like",
+        "ex:rationalize-denominator",
+        "ex:radical-equation-check"
+      ]
+    },
+    {
+      "chapter": "10-exponential-models",
+      "title": "Exponential Models",
+      "notebook": "algebra-foundations/notebooks/built/10-exponential-models.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:build-discrete-growth-model",
+        "ex:continuous-decay-interpretation",
+        "ex:compound-interest-comparison",
+        "ex:half-life-prediction",
+        "ex:transformed-exponential-features",
+        "ex:diagnose-non-exponential-data",
+        "ex:exponential-fit-residuals"
+      ]
+    },
+    {
+      "chapter": "11-logarithmic-models",
+      "title": "Logarithmic Models",
+      "notebook": "algebra-foundations/notebooks/built/11-logarithmic-models.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:exponential-logarithmic-conversion",
+        "ex:log-domain-asymptote",
+        "ex:expand-condense-log",
+        "ex:change-of-base-evaluation",
+        "ex:log-equation-extraneous",
+        "ex:logarithmic-time-threshold"
+      ]
+    },
+    {
+      "chapter": "12-systems-of-equations",
+      "title": "Systems Of Equations",
+      "notebook": "algebra-foundations/notebooks/built/12-systems-of-equations.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:graph-interpretation-system",
+        "ex:solution-type-classification",
+        "ex:substitution-system",
+        "ex:elimination-system",
+        "ex:application-system-setup"
+      ]
+    },
+    {
+      "chapter": "13-sequences-and-series",
+      "title": "Sequences And Series",
+      "notebook": "algebra-foundations/notebooks/built/13-sequences-and-series.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:arithmetic-common-difference",
+        "ex:recursive-to-explicit-arithmetic",
+        "ex:geometric-common-ratio",
+        "ex:arithmetic-finite-sum",
+        "ex:finite-geometric-series",
+        "ex:sigma-index-bounds",
+        "ex:geometric-modeling",
+        "ex:binomial-coefficient-sequence"
+      ]
+    },
+    {
+      "chapter": "14-algebraic-synthesis",
+      "title": "Algebraic Synthesis",
+      "notebook": "algebra-foundations/notebooks/built/14-algebraic-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:same-form-different-object",
+        "ex:inequality-routing-with-restrictions",
+        "ex:choose-linear-or-exponential-model",
+        "ex:log-radical-routing",
+        "ex:sequence-system-routing"
+      ]
+    }
+  ]
+}

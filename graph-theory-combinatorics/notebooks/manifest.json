@@ -1,0 +1,231 @@
+{
+  "slug": "graph-theory-combinatorics",
+  "title": "Graph Theory and Combinatorics",
+  "notebook_dir": "graph-theory-combinatorics/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-counting-principles",
+      "title": "Counting Principles",
+      "notebook": "graph-theory-combinatorics/notebooks/built/01-counting-principles.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:01-counting-principles-counting-principles-cases",
+        "ex:01-counting-principles-counting-principles-stars-bars",
+        "ex:01-counting-principles-counting-principles-proof",
+        "ex:01-counting-principles-counting-principles-sieve",
+        "ex:01-counting-principles-audit-proof",
+        "ex:01-counting-principles-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "02-generating-functions",
+      "title": "Generating Functions",
+      "notebook": "graph-theory-combinatorics/notebooks/built/02-generating-functions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:02-generating-functions-generating-functions-weak-compositions",
+        "ex:02-generating-functions-generating-functions-convolution",
+        "ex:02-generating-functions-generating-functions-recurrence",
+        "ex:02-generating-functions-generating-functions-egf-choice",
+        "ex:02-generating-functions-audit-proof",
+        "ex:02-generating-functions-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "03-recurrence-relations",
+      "title": "Recurrence Relations",
+      "notebook": "graph-theory-combinatorics/notebooks/built/03-recurrence-relations.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:03-recurrence-relations-recurrences-fibonacci-style",
+        "ex:03-recurrence-relations-recurrences-repeated-root",
+        "ex:03-recurrence-relations-recurrences-modeling",
+        "ex:03-recurrence-relations-recurrences-ogf",
+        "ex:03-recurrence-relations-audit-proof",
+        "ex:03-recurrence-relations-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "04-graph-basics",
+      "title": "Graph Basics",
+      "notebook": "graph-theory-combinatorics/notebooks/built/04-graph-basics.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:04-graph-basics-graph-basics-handshaking",
+        "ex:04-graph-basics-graph-basics-isomorphism-obstruction",
+        "ex:04-graph-basics-graph-basics-components",
+        "ex:04-graph-basics-graph-basics-boundary",
+        "ex:04-graph-basics-audit-proof",
+        "ex:04-graph-basics-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "05-trees-and-connectivity",
+      "title": "Trees And Connectivity",
+      "notebook": "graph-theory-combinatorics/notebooks/built/05-trees-and-connectivity.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:05-trees-and-connectivity-trees-edge-count",
+        "ex:05-trees-and-connectivity-trees-bridge",
+        "ex:05-trees-and-connectivity-trees-cut-vertex",
+        "ex:05-trees-and-connectivity-trees-spanning",
+        "ex:05-trees-and-connectivity-audit-proof",
+        "ex:05-trees-and-connectivity-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "06-matching",
+      "title": "Matching",
+      "notebook": "graph-theory-combinatorics/notebooks/built/06-matching.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:06-matching-matching-hall-success",
+        "ex:06-matching-matching-hall-obstruction",
+        "ex:06-matching-matching-augmenting",
+        "ex:06-matching-matching-maximal",
+        "ex:06-matching-audit-proof",
+        "ex:06-matching-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "07-flows",
+      "title": "Flows",
+      "notebook": "graph-theory-combinatorics/notebooks/built/07-flows.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:07-flows-flows-augmenting-table",
+        "ex:07-flows-flows-backward-edge",
+        "ex:07-flows-flows-cut-bound",
+        "ex:07-flows-flows-matching",
+        "ex:07-flows-audit-proof",
+        "ex:07-flows-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "08-coloring",
+      "title": "Coloring",
+      "notebook": "graph-theory-combinatorics/notebooks/built/08-coloring.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:08-coloring-coloring-c5",
+        "ex:08-coloring-coloring-greedy",
+        "ex:08-coloring-coloring-polynomial-tree",
+        "ex:08-coloring-coloring-edge-boundary",
+        "ex:08-coloring-audit-proof",
+        "ex:08-coloring-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "09-planarity",
+      "title": "Planarity",
+      "notebook": "graph-theory-combinatorics/notebooks/built/09-planarity.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:09-planarity-planarity-k5",
+        "ex:09-planarity-planarity-k33",
+        "ex:09-planarity-planarity-faces",
+        "ex:09-planarity-planarity-boundary",
+        "ex:09-planarity-audit-proof",
+        "ex:09-planarity-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "10-extremal-graphs",
+      "title": "Extremal Graphs",
+      "notebook": "graph-theory-combinatorics/notebooks/built/10-extremal-graphs.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:10-extremal-graphs-extremal-mantel",
+        "ex:10-extremal-graphs-extremal-turan-k4",
+        "ex:10-extremal-graphs-extremal-proof-step",
+        "ex:10-extremal-graphs-extremal-asymptotic",
+        "ex:10-extremal-graphs-audit-proof",
+        "ex:10-extremal-graphs-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "11-probabilistic-method",
+      "title": "Probabilistic Method",
+      "notebook": "graph-theory-combinatorics/notebooks/built/11-probabilistic-method.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:11-probabilistic-method-probabilistic-fixed-points",
+        "ex:11-probabilistic-method-probabilistic-independent-set",
+        "ex:11-probabilistic-method-probabilistic-first-moment",
+        "ex:11-probabilistic-method-probabilistic-lll",
+        "ex:11-probabilistic-method-audit-proof",
+        "ex:11-probabilistic-method-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "12-combinatorial-designs",
+      "title": "Combinatorial Designs",
+      "notebook": "graph-theory-combinatorics/notebooks/built/12-combinatorial-designs.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:12-combinatorial-designs-designs-fano-parameters",
+        "ex:12-combinatorial-designs-designs-nonexistence",
+        "ex:12-combinatorial-designs-designs-incidence-matrix",
+        "ex:12-combinatorial-designs-designs-sufficiency-warning",
+        "ex:12-combinatorial-designs-audit-proof",
+        "ex:12-combinatorial-designs-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "13-algebraic-combinatorics",
+      "title": "Algebraic Combinatorics",
+      "notebook": "graph-theory-combinatorics/notebooks/built/13-algebraic-combinatorics.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:13-algebraic-combinatorics-algebraic-adjacency",
+        "ex:13-algebraic-combinatorics-algebraic-regular",
+        "ex:13-algebraic-combinatorics-algebraic-mobius-boolean",
+        "ex:13-algebraic-combinatorics-algebraic-incidence",
+        "ex:13-algebraic-combinatorics-audit-proof",
+        "ex:13-algebraic-combinatorics-audit-procedure"
+      ]
+    },
+    {
+      "chapter": "14-graph-theory-combinatorics-synthesis",
+      "title": "Graph Theory Combinatorics Synthesis",
+      "notebook": "graph-theory-combinatorics/notebooks/built/14-graph-theory-combinatorics-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:14-graph-theory-combinatorics-synthesis-synthesis-mantel",
+        "ex:14-graph-theory-combinatorics-synthesis-synthesis-coloring",
+        "ex:14-graph-theory-combinatorics-synthesis-synthesis-flow-matching",
+        "ex:14-graph-theory-combinatorics-synthesis-synthesis-count-gf",
+        "ex:14-graph-theory-combinatorics-synthesis-audit-proof",
+        "ex:14-graph-theory-combinatorics-synthesis-audit-procedure"
+      ]
+    }
+  ]
+}

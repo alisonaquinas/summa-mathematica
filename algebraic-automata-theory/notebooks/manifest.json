@@ -1,0 +1,127 @@
+{
+  "slug": "algebraic-automata-theory",
+  "title": "Algebraic Automata Theory",
+  "notebook_dir": "algebraic-automata-theory/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-finite-automata-and-regular-languages",
+      "title": "Finite Automata And Regular Languages",
+      "notebook": "algebraic-automata-theory/notebooks/built/01-finite-automata-and-regular-languages.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:finite-automata-and-regular-languages-routing",
+        "ex:finite-automata-and-regular-languages-calculation"
+      ]
+    },
+    {
+      "chapter": "02-myhill-nerode-theorem",
+      "title": "Myhill Nerode Theorem",
+      "notebook": "algebraic-automata-theory/notebooks/built/02-myhill-nerode-theorem.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:myhill-nerode-theorem-routing",
+        "ex:myhill-nerode-theorem-calculation"
+      ]
+    },
+    {
+      "chapter": "03-syntactic-monoids",
+      "title": "Syntactic Monoids",
+      "notebook": "algebraic-automata-theory/notebooks/built/03-syntactic-monoids.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:syntactic-monoids-routing",
+        "ex:syntactic-monoids-calculation"
+      ]
+    },
+    {
+      "chapter": "04-regular-operations-and-varieties",
+      "title": "Regular Operations And Varieties",
+      "notebook": "algebraic-automata-theory/notebooks/built/04-regular-operations-and-varieties.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:regular-operations-and-varieties-routing",
+        "ex:regular-operations-and-varieties-calculation"
+      ]
+    },
+    {
+      "chapter": "05-krohn-rhodes-orientation",
+      "title": "Krohn Rhodes Orientation",
+      "notebook": "algebraic-automata-theory/notebooks/built/05-krohn-rhodes-orientation.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:krohn-rhodes-orientation-routing",
+        "ex:krohn-rhodes-orientation-calculation"
+      ]
+    },
+    {
+      "chapter": "06-profinite-methods",
+      "title": "Profinite Methods",
+      "notebook": "algebraic-automata-theory/notebooks/built/06-profinite-methods.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:profinite-methods-routing",
+        "ex:profinite-methods-calculation"
+      ]
+    },
+    {
+      "chapter": "07-cellular-automata",
+      "title": "Cellular Automata",
+      "notebook": "algebraic-automata-theory/notebooks/built/07-cellular-automata.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:cellular-automata-routing",
+        "ex:cellular-automata-calculation"
+      ]
+    },
+    {
+      "chapter": "08-weighted-tree-and-omega-automata",
+      "title": "Weighted Tree And Omega Automata",
+      "notebook": "algebraic-automata-theory/notebooks/built/08-weighted-tree-and-omega-automata.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:weighted-tree-and-omega-automata-routing",
+        "ex:weighted-tree-and-omega-automata-calculation"
+      ]
+    },
+    {
+      "chapter": "09-automata-learning",
+      "title": "Automata Learning",
+      "notebook": "algebraic-automata-theory/notebooks/built/09-automata-learning.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:automata-learning-routing",
+        "ex:automata-learning-calculation"
+      ]
+    },
+    {
+      "chapter": "10-algebraic-automata-synthesis",
+      "title": "Algebraic Automata Synthesis",
+      "notebook": "algebraic-automata-theory/notebooks/built/10-algebraic-automata-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:algebraic-automata-synthesis-routing",
+        "ex:algebraic-automata-synthesis-calculation"
+      ]
+    }
+  ]
+}

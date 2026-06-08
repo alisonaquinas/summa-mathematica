@@ -1,0 +1,115 @@
+{
+  "slug": "algebraic-geometry-ii",
+  "title": "Algebraic Geometry II",
+  "notebook_dir": "algebraic-geometry-ii/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-intersection-theory",
+      "title": "Intersection Theory",
+      "notebook": "algebraic-geometry-ii/notebooks/built/01-intersection-theory.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:intersection-theory-routing",
+        "ex:intersection-theory-calculation"
+      ]
+    },
+    {
+      "chapter": "02-chow-rings",
+      "title": "Chow Rings",
+      "notebook": "algebraic-geometry-ii/notebooks/built/02-chow-rings.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:chow-rings-routing",
+        "ex:chow-rings-calculation"
+      ]
+    },
+    {
+      "chapter": "03-moduli-spaces",
+      "title": "Moduli Spaces",
+      "notebook": "algebraic-geometry-ii/notebooks/built/03-moduli-spaces.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:moduli-spaces-routing",
+        "ex:moduli-spaces-calculation"
+      ]
+    },
+    {
+      "chapter": "04-hilbert-and-quot-schemes",
+      "title": "Hilbert And Quot Schemes",
+      "notebook": "algebraic-geometry-ii/notebooks/built/04-hilbert-and-quot-schemes.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:hilbert-and-quot-schemes-routing",
+        "ex:hilbert-and-quot-schemes-calculation"
+      ]
+    },
+    {
+      "chapter": "05-etale-cohomology",
+      "title": "Etale Cohomology",
+      "notebook": "algebraic-geometry-ii/notebooks/built/05-etale-cohomology.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:etale-cohomology-routing",
+        "ex:etale-cohomology-calculation"
+      ]
+    },
+    {
+      "chapter": "06-weil-conjectures-orientation",
+      "title": "Weil Conjectures Orientation",
+      "notebook": "algebraic-geometry-ii/notebooks/built/06-weil-conjectures-orientation.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:weil-conjectures-orientation-routing",
+        "ex:weil-conjectures-orientation-calculation"
+      ]
+    },
+    {
+      "chapter": "07-derived-categories-in-ag",
+      "title": "Derived Categories In Ag",
+      "notebook": "algebraic-geometry-ii/notebooks/built/07-derived-categories-in-ag.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:derived-categories-in-ag-routing",
+        "ex:derived-categories-in-ag-calculation"
+      ]
+    },
+    {
+      "chapter": "08-hodge-theory-and-gaga",
+      "title": "Hodge Theory And Gaga",
+      "notebook": "algebraic-geometry-ii/notebooks/built/08-hodge-theory-and-gaga.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:hodge-theory-and-gaga-routing",
+        "ex:hodge-theory-and-gaga-calculation"
+      ]
+    },
+    {
+      "chapter": "09-algebraic-geometry-ii-synthesis",
+      "title": "Algebraic Geometry Ii Synthesis",
+      "notebook": "algebraic-geometry-ii/notebooks/built/09-algebraic-geometry-ii-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:algebraic-geometry-ii-synthesis-routing",
+        "ex:algebraic-geometry-ii-synthesis-calculation"
+      ]
+    }
+  ]
+}

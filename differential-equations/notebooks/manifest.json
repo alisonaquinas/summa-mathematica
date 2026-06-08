@@ -1,0 +1,175 @@
+{
+  "slug": "differential-equations",
+  "title": "Differential Equations",
+  "notebook_dir": "differential-equations/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-modeling-with-odes",
+      "title": "Modeling With Odes",
+      "notebook": "differential-equations/notebooks/built/01-modeling-with-odes.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:01-modeling-with-odes-1",
+        "ex:01-modeling-with-odes-2",
+        "ex:01-modeling-with-odes-3",
+        "ex:01-modeling-with-odes-4"
+      ]
+    },
+    {
+      "chapter": "02-separable-equations",
+      "title": "Separable Equations",
+      "notebook": "differential-equations/notebooks/built/02-separable-equations.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:02-separable-equations-1",
+        "ex:02-separable-equations-2",
+        "ex:02-separable-equations-3",
+        "ex:02-separable-equations-4"
+      ]
+    },
+    {
+      "chapter": "03-linear-first-order-equations",
+      "title": "Linear First Order Equations",
+      "notebook": "differential-equations/notebooks/built/03-linear-first-order-equations.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:03-linear-first-order-equations-1",
+        "ex:03-linear-first-order-equations-2",
+        "ex:03-linear-first-order-equations-3",
+        "ex:03-linear-first-order-equations-4"
+      ]
+    },
+    {
+      "chapter": "04-qualitative-behavior",
+      "title": "Qualitative Behavior",
+      "notebook": "differential-equations/notebooks/built/04-qualitative-behavior.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:04-qualitative-behavior-1",
+        "ex:04-qualitative-behavior-2",
+        "ex:04-qualitative-behavior-3",
+        "ex:04-qualitative-behavior-4"
+      ]
+    },
+    {
+      "chapter": "05-second-order-equations",
+      "title": "Second Order Equations",
+      "notebook": "differential-equations/notebooks/built/05-second-order-equations.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:05-second-order-equations-1",
+        "ex:05-second-order-equations-2",
+        "ex:05-second-order-equations-3",
+        "ex:05-second-order-equations-4"
+      ]
+    },
+    {
+      "chapter": "06-forcing-and-resonance",
+      "title": "Forcing And Resonance",
+      "notebook": "differential-equations/notebooks/built/06-forcing-and-resonance.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:06-forcing-and-resonance-1",
+        "ex:06-forcing-and-resonance-2",
+        "ex:06-forcing-and-resonance-3",
+        "ex:06-forcing-and-resonance-4"
+      ]
+    },
+    {
+      "chapter": "07-systems-of-equations",
+      "title": "Systems Of Equations",
+      "notebook": "differential-equations/notebooks/built/07-systems-of-equations.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:07-systems-of-equations-1",
+        "ex:07-systems-of-equations-2",
+        "ex:07-systems-of-equations-3",
+        "ex:07-systems-of-equations-4"
+      ]
+    },
+    {
+      "chapter": "08-phase-plane",
+      "title": "Phase Plane",
+      "notebook": "differential-equations/notebooks/built/08-phase-plane.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:08-phase-plane-1",
+        "ex:08-phase-plane-2",
+        "ex:08-phase-plane-3",
+        "ex:08-phase-plane-4"
+      ]
+    },
+    {
+      "chapter": "09-series-solutions",
+      "title": "Series Solutions",
+      "notebook": "differential-equations/notebooks/built/09-series-solutions.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:09-series-solutions-1",
+        "ex:09-series-solutions-2",
+        "ex:09-series-solutions-3",
+        "ex:09-series-solutions-4"
+      ]
+    },
+    {
+      "chapter": "10-laplace-transform",
+      "title": "Laplace Transform",
+      "notebook": "differential-equations/notebooks/built/10-laplace-transform.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:10-laplace-transform-1",
+        "ex:10-laplace-transform-2",
+        "ex:10-laplace-transform-3",
+        "ex:10-laplace-transform-4"
+      ]
+    },
+    {
+      "chapter": "11-boundary-value-problems",
+      "title": "Boundary Value Problems",
+      "notebook": "differential-equations/notebooks/built/11-boundary-value-problems.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:11-boundary-value-problems-1",
+        "ex:11-boundary-value-problems-2",
+        "ex:11-boundary-value-problems-3",
+        "ex:11-boundary-value-problems-4"
+      ]
+    },
+    {
+      "chapter": "12-differential-equations-synthesis",
+      "title": "Differential Equations Synthesis",
+      "notebook": "differential-equations/notebooks/built/12-differential-equations-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:12-differential-equations-synthesis-1",
+        "ex:12-differential-equations-synthesis-2",
+        "ex:12-differential-equations-synthesis-3",
+        "ex:12-differential-equations-synthesis-4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+#!/usr/bin/env python3
+"""Generate companion Jupyter notebooks for Summa Mathematica chapters."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+
+ROOT = Path(__file__).resolve().parents[1]
+GENERATOR = "scripts/generate_chapter_notebooks.py"
+
+
+TOPIC_RULES: list[tuple[str, str, str, tuple[str, ...]]] = [
+    (
+        "machine_learning",
+        "notebook-required",
+        "Computational ML/data demo with a small synthetic data set.",
+        (
+            "machine-learning",
+            "data-science",
+            "regression",
+            "supervised",
+            "loss",
+            "risk",
+            "regularization",
+            "kernel",
+            "neural",
+            "cluster",
+            "generative",
+            "evaluation",
+            "reinforcement",
+            "policy",
+            "bandit",
+            "learning",
+        ),
+    ),
+    (
+        "numerical_image",
+        "notebook-required",
+        "Array, finite-difference, or image-style computation.",
+        (
+            "numerical",
+            "pde",
+            "hpc",
+            "image",
+            "imaging",
+            "vision",
+            "convolutional",
+            "filter",
+            "pixel",
+            "finite-difference",
+            "discret",
+        ),
+    ),
+    (
+        "ode_pde",
+        "notebook-required",
+        "Numerical evolution of a differential equation.",
+        (
+            "ode",
+            "differential-equations",
+            "differential equation",
+            "flow",
+            "stability",
+            "continuation",
+            "bessel",
+            "legendre",
+            "hermite",
+            "laguerre",
+            "hypergeometric",
+        ),
+    ),
+    (
+        "probability",
+        "notebook-required",
+        "Simulation of random variables, distributions, or information.",
+        (
+            "probability",
+            "statistics",
+            "stochastic",
+            "random",
+            "bayes",
+            "markov",
+            "martingale",
+            "distribution",
+            "entropy",
+            "information",
+            "mutual",
+            "channel",
+        ),
+    ),
+    (
+        "signal_complex",
+        "notebook-required",
+        "Signal, Fourier, complex-plane, or transform visualization.",
+        (
+            "signal",
+            "fourier",
+            "harmonic",
+            "complex",
+            "analytic",
+            "residue",
+            "contour",
+            "laplace",
+            "z-transform",
+            "wavelet",
+            "frequency",
+        ),
+    ),
+    (
+        "linear_algebra",
+        "notebook-recommended-visual",
+        "Matrix computation, transformations, spectra, or tensor slices.",
+        (
+            "linear-algebra",
+            "matrix",
+            "matrices",
+            "vector",
+            "basis",
+            "rank",
+            "nullity",
+            "determinant",
+            "eigen",
+            "diagonal",
+            "orthogonal",
+            "tensor",
+            "svd",
+            "inner product",
+        ),
+    ),
+    (
+        "calculus",
+        "notebook-recommended-visual",
+        "Function graph, derivative, integral, or series computation.",
+        (
+            "calculus",
+            "limit",
+            "continuity",
+            "derivative",
+            "integral",
+            "series",
+            "taylor",
+            "riemann",
+            "gradient",
+            "jacobian",
+            "surface",
+            "parametric",
+            "polar",
+        ),
+    ),
+    (
+        "graph_combinatorics",
+        "notebook-optional-symbolic",
+        "Finite graph, automaton, or combinatorial enumeration.",
+        (
+            "graph",
+            "combinatorics",
+            "tree",
+            "matching",
+            "flow",
+            "automata",
+            "language",
+            "regular",
+            "context-free",
+            "algorithm",
+            "data-structures",
+            "heap",
+            "search",
+        ),
+    ),
+    (
+        "algebra_number_crypto",
+        "notebook-optional-symbolic",
+        "Finite algebraic or modular-arithmetic computation.",
+        (
+            "abstract-algebra",
+            "algebraic",
+            "commutative",
+            "galois",
+            "number-theory",
+            "cryptography",
+            "group",
+            "homomorphism",
+            "quotient",
+            "subgroup",
+            "ring",
+            "field",
+            "ideal",
+            "module",
+            "prime",
+            "modular",
+            "elliptic",
+            "finite-field",
+            "polynomial",
+        ),
+    ),
+    (
+        "geometry_topology",
+        "notebook-recommended-visual",
+        "Geometric visualization or finite model of a topological idea.",
+        (
+            "geometry",
+            "topology",
+            "manifold",
+            "curve",
+            "surface",
+            "rotation",
+            "quaternion",
+            "lie",
+            "differential-geometry",
+            "knot",
+            "homology",
+            "cohomology",
+            "representation",
+        ),
+    ),
+    (
+        "logic_finite_model",
+        "notebook-optional-symbolic",
+        "Finite truth-table, relation, or proof-boundary model.",
+        (
+            "proof",
+            "sets",
+            "set-theory",
+            "logic",
+            "category",
+            "homological",
+            "universal",
+        ),
+    ),
+]
+
+
+SKIP_PROOF_ONLY_KEYWORDS = (
+    "proof",
+    "compactness",
+    "connectedness",
+    "separation axioms",
+    "lebesgue measure",
+    "caratheodory",
+    "measurable",
+    "universal property",
+    "category",
+    "natural transformation",
+    "galois correspondence",
+    "soundness",
+    "completeness",
+    "incompleteness",
+    "cohomology",
+    "scheme",
+    "sheaf",
+)
+
+
+BOOK_DEFAULT_TEMPLATE = {
+    "abstract-algebra": "algebra_number_crypto",
+    "advanced-linear-algebra": "linear_algebra",
+    "advanced-ode-special-functions": "ode_pde",
+    "advanced-probability": "probability",
+    "algebra-foundations": "algebra_number_crypto",
+    "algebraic-automata-theory": "graph_combinatorics",
+    "algebraic-geometry": "geometry_topology",
+    "algebraic-geometry-ii": "geometry_topology",
+    "calculus-sequence": "calculus",
+    "commutative-algebra": "algebra_number_crypto",
+    "complex-analysis": "signal_complex",
+    "complex-analysis-ii": "signal_complex",
+    "computational-imaging": "numerical_image",
+    "computational-imaging-ii": "numerical_image",
+    "computer-vision": "numerical_image",
+    "computer-vision-ii": "numerical_image",
+    "convex-optimization": "machine_learning",
+    "convex-optimization-ii": "machine_learning",
+    "cryptography": "algebra_number_crypto",
+    "cryptography-ii": "algebra_number_crypto",
+    "data-science": "machine_learning",
+    "data-structures-algorithms": "graph_combinatorics",
+    "differential-equations": "ode_pde",
+    "differential-geometry": "geometry_topology",
+    "differential-geometry-ii": "geometry_topology",
+    "ergodic-theory": "probability",
+    "functional-analysis": "linear_algebra",
+    "functional-analysis-ii": "linear_algebra",
+    "galois-theory": "algebra_number_crypto",
+    "game-theory": "machine_learning",
+    "geometric-algebra": "geometry_topology",
+    "geometry-trigonometry": "geometry_topology",
+    "graph-theory-combinatorics": "graph_combinatorics",
+    "graph-theory-combinatorics-ii": "graph_combinatorics",
+    "harmonic-analysis": "signal_complex",
+    "harmonic-analysis-ii": "signal_complex",
+    "homological-algebra": "logic_finite_model",
+    "information-theory": "probability",
+    "lie-theory": "geometry_topology",
+    "linear-algebra": "linear_algebra",
+    "machine-learning": "machine_learning",
+    "machine-learning-ii": "machine_learning",
+    "machine-learning-systems": "machine_learning",
+    "mathematical-logic": "logic_finite_model",
+    "mathematical-physics": "ode_pde",
+    "natural-language-processing": "machine_learning",
+    "number-theory": "algebra_number_crypto",
+    "number-theory-ii": "algebra_number_crypto",
+    "numerical-analysis": "numerical_image",
+    "numerical-pde-hpc": "numerical_image",
+    "partial-differential-equations": "ode_pde",
+    "probability-statistics": "probability",
+    "proof-and-sets": "logic_finite_model",
+    "quaternion-math": "geometry_topology",
+    "real-analysis": "calculus",
+    "reinforcement-learning": "machine_learning",
+    "reinforcement-learning-ii": "machine_learning",
+    "representation-theory": "algebra_number_crypto",
+    "seminumerical-algorithms": "numerical_image",
+    "set-theory-foundations": "logic_finite_model",
+    "signal-processing": "signal_complex",
+    "signal-processing-ii": "signal_complex",
+    "stochastic-dynamics": "probability",
+    "tensor-math": "linear_algebra",
+    "topology": "geometry_topology",
+    "topology-ii": "geometry_topology",
+}
+
+
+TEMPLATE_CODE: dict[str, str] = {
+    "linear_algebra": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+A = np.array([[1.3, 0.7], [0.4, 1.1]])
+theta = np.linspace(0, 2*np.pi, 200)
+circle = np.vstack([np.cos(theta), np.sin(theta)])
+image = A @ circle
+
+print("A =")
+print(A)
+print("det(A) =", round(float(np.linalg.det(A)), 4))
+print("rank(A) =", np.linalg.matrix_rank(A))
+print("eigenvalues =", np.round(np.linalg.eigvals(A), 4))
+
+fig, ax = plt.subplots(figsize=(5, 5))
+ax.plot(circle[0], circle[1], label="unit circle")
+ax.plot(image[0], image[1], label="image under A")
+ax.quiver([0, 0], [0, 0], A[0], A[1], angles="xy", scale_units="xy", scale=1, color=["C2", "C3"])
+ax.set_aspect("equal")
+ax.axhline(0, color="0.8", linewidth=0.8)
+ax.axvline(0, color="0.8", linewidth=0.8)
+ax.legend()
+ax.set_title("A matrix as geometry")
+plt.show()
+''',
+    "calculus": r'''
+import numpy as np
+import sympy as sp
+import matplotlib.pyplot as plt
+
+x = sp.symbols("x")
+f = sp.sin(x) + x**2/6
+df = sp.diff(f, x)
+area = sp.integrate(f, (x, 0, sp.pi))
+
+grid = np.linspace(0, float(np.pi), 300)
+fv = sp.lambdify(x, f, "numpy")(grid)
+dfv = sp.lambdify(x, df, "numpy")(grid)
+
+print("f(x) =", f)
+print("f'(x) =", df)
+print("Integral from 0 to pi =", sp.N(area, 8))
+
+fig, ax = plt.subplots(figsize=(7, 4))
+ax.plot(grid, fv, label="f")
+ax.plot(grid, dfv, label="f'")
+ax.fill_between(grid, 0, fv, alpha=0.18)
+ax.set_title("Function, derivative, and accumulated area")
+ax.legend()
+plt.show()
+''',
+    "ode_pde": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+def rk4_step(f, t, y, h):
+    k1 = f(t, y)
+    k2 = f(t + h/2, y + h*k1/2)
+    k3 = f(t + h/2, y + h*k2/2)
+    k4 = f(t + h, y + h*k3)
+    return y + h*(k1 + 2*k2 + 2*k3 + k4)/6
+
+def rhs(t, y):
+    return y * (1 - y/8) - 0.15
+
+t = np.linspace(0, 12, 241)
+y = np.empty_like(t)
+y[0] = 1.0
+for n in range(len(t)-1):
+    y[n+1] = rk4_step(rhs, t[n], y[n], t[n+1]-t[n])
+
+print("initial value =", y[0])
+print("final value =", round(float(y[-1]), 4))
+
+fig, ax = plt.subplots(figsize=(7, 4))
+ax.plot(t, y)
+ax.set_xlabel("t")
+ax.set_ylabel("y(t)")
+ax.set_title("Numerical solution of a nonlinear ODE")
+plt.show()
+''',
+    "probability": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(7)
+n_trials = 5000
+n_terms = 40
+samples = rng.exponential(scale=1.0, size=(n_trials, n_terms))
+standardized_means = np.sqrt(n_terms) * (samples.mean(axis=1) - 1.0)
+
+print("sample mean of standardized means =", round(float(standardized_means.mean()), 4))
+print("sample std of standardized means =", round(float(standardized_means.std()), 4))
+
+fig, ax = plt.subplots(figsize=(7, 4))
+ax.hist(standardized_means, bins=45, density=True, alpha=0.65, label="simulation")
+xs = np.linspace(-4, 4, 300)
+normal_pdf = np.exp(-xs**2/2) / np.sqrt(2*np.pi)
+ax.plot(xs, normal_pdf, color="black", label="N(0,1) density")
+ax.set_title("A central-limit style simulation")
+ax.legend()
+plt.show()
+''',
+    "signal_complex": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+t = np.linspace(0, 1, 512, endpoint=False)
+signal = np.sin(2*np.pi*5*t) + 0.5*np.sin(2*np.pi*17*t)
+freq = np.fft.rfftfreq(t.size, d=t[1]-t[0])
+amp = np.abs(np.fft.rfft(signal)) / t.size
+
+fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(10, 3.6))
+ax0.plot(t, signal)
+ax0.set_title("Signal")
+ax0.set_xlabel("time")
+ax1.stem(freq[:40], amp[:40], basefmt=" ")
+ax1.set_title("Fourier amplitudes")
+ax1.set_xlabel("frequency")
+plt.tight_layout()
+plt.show()
+''',
+    "machine_learning": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+rng = np.random.default_rng(7)
+x = np.linspace(-2, 2, 60)
+y = 1.2 - 0.7*x + 0.45*x**2 + rng.normal(0, 0.2, size=x.size)
+X = np.column_stack([np.ones_like(x), x, x**2])
+w = np.zeros(X.shape[1])
+lr = 0.04
+losses = []
+for _ in range(600):
+    pred = X @ w
+    grad = 2 * X.T @ (pred - y) / len(y)
+    w -= lr * grad
+    losses.append(float(np.mean((pred-y)**2)))
+
+print("fitted weights =", np.round(w, 4))
+print("final MSE =", round(losses[-1], 4))
+
+fig, (ax0, ax1) = plt.subplots(1, 2, figsize=(10, 3.6))
+ax0.scatter(x, y, s=18, label="data")
+ax0.plot(x, X @ w, color="black", label="fit")
+ax0.legend()
+ax0.set_title("Small regression model")
+ax1.plot(losses)
+ax1.set_title("Gradient descent loss")
+ax1.set_xlabel("iteration")
+plt.tight_layout()
+plt.show()
+''',
+    "graph_combinatorics": r'''
+import itertools
+import numpy as np
+import matplotlib.pyplot as plt
+
+nodes = list(range(6))
+edges = {(0,1), (0,2), (1,3), (2,3), (2,4), (3,5), (4,5)}
+A = np.zeros((len(nodes), len(nodes)), dtype=int)
+for i, j in edges:
+    A[i, j] = A[j, i] = 1
+
+def bfs(start):
+    seen, frontier, order = {start}, [start], []
+    while frontier:
+        v = frontier.pop(0)
+        order.append(v)
+        for u in np.where(A[v] == 1)[0]:
+            if int(u) not in seen:
+                seen.add(int(u))
+                frontier.append(int(u))
+    return order
+
+print("adjacency matrix:")
+print(A)
+print("BFS order from 0:", bfs(0))
+print("number of triangles:", sum(A[i,j] and A[j,k] and A[i,k] for i,j,k in itertools.combinations(nodes, 3)))
+
+pos = {i: (np.cos(2*np.pi*i/6), np.sin(2*np.pi*i/6)) for i in nodes}
+fig, ax = plt.subplots(figsize=(5, 5))
+for i, j in edges:
+    ax.plot([pos[i][0], pos[j][0]], [pos[i][1], pos[j][1]], color="0.55")
+ax.scatter([pos[i][0] for i in nodes], [pos[i][1] for i in nodes], s=180)
+for i in nodes:
+    ax.text(pos[i][0], pos[i][1], str(i), ha="center", va="center", color="white")
+ax.set_aspect("equal")
+ax.axis("off")
+ax.set_title("Finite graph model")
+plt.show()
+''',
+    "algebra_number_crypto": r'''
+import math
+import sympy as sp
+
+modulus = 11
+units = [a for a in range(1, modulus) if math.gcd(a, modulus) == 1]
+table = [[(a*b) % modulus for b in units] for a in units]
+
+x = sp.symbols("x")
+poly = x**4 + x + 1
+values = {a: int(poly.subs(x, a) % modulus) for a in range(modulus)}
+roots = [a for a, value in values.items() if value == 0]
+
+print("units modulo", modulus, "=", units)
+print("first multiplication-table row =", table[0])
+print("polynomial:", poly)
+print("roots modulo", modulus, "=", roots)
+print("value table =", values)
+''',
+    "geometry_topology": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+theta = np.linspace(0, 2*np.pi, 300)
+curve = np.vstack([(2 + np.cos(3*theta))*np.cos(theta), (2 + np.cos(3*theta))*np.sin(theta)])
+angle = np.pi / 5
+R = np.array([[np.cos(angle), -np.sin(angle)], [np.sin(angle), np.cos(angle)]])
+rotated = R @ curve
+
+print("rotation matrix:")
+print(np.round(R, 4))
+print("det(rotation) =", round(float(np.linalg.det(R)), 4))
+
+fig, ax = plt.subplots(figsize=(5, 5))
+ax.plot(curve[0], curve[1], label="curve")
+ax.plot(rotated[0], rotated[1], label="rotated")
+ax.set_aspect("equal")
+ax.axis("off")
+ax.set_title("Geometry through a parametrized curve")
+ax.legend()
+plt.show()
+''',
+    "numerical_image": r'''
+import numpy as np
+import matplotlib.pyplot as plt
+
+n = 40
+u = np.zeros((n, n))
+u[n//2-3:n//2+3, n//2-3:n//2+3] = 1.0
+alpha = 0.18
+snapshots = [u.copy()]
+for _ in range(60):
+    lap = np.roll(u, 1, 0) + np.roll(u, -1, 0) + np.roll(u, 1, 1) + np.roll(u, -1, 1) - 4*u
+    u = u + alpha * lap
+snapshots.append(u.copy())
+
+fig, axes = plt.subplots(1, 2, figsize=(7, 3.4))
+for ax, img, title in zip(axes, snapshots, ["initial array", "after diffusion"]):
+    im = ax.imshow(img, cmap="viridis", vmin=0, vmax=1)
+    ax.set_title(title)
+    ax.axis("off")
+fig.colorbar(im, ax=axes, fraction=0.046)
+plt.show()
+''',
+    "logic_finite_model": r'''
+import itertools
+
+def implies(p, q):
+    return (not p) or q
+
+rows = []
+for p, q in itertools.product([False, True], repeat=2):
+    rows.append((p, q, implies(p, q), implies(not q, not p)))
+
+print("p      q      p=>q   contrapositive")
+for row in rows:
+    print("{:<6} {:<6} {:<6} {:<6}".format(*map(str, row)))
+print("The columns match in every finite truth assignment:", all(r[2] == r[3] for r in rows))
+''',
+}
+
+
+def slug_text(*parts: str) -> str:
+    return " ".join(parts).lower().replace("_", "-")
+
+
+def normalized_tokens(text: str) -> tuple[str, set[str], str]:
+    tokens = re.findall(r"[a-z0-9]+", text.lower())
+    return " ".join(tokens), set(tokens), " ".join(tokens)
+
+
+def keyword_score(text: str, keywords: tuple[str, ...]) -> int:
+    normalized, token_set, phrase_text = normalized_tokens(text)
+    score = 0
+    for keyword in keywords:
+        key_tokens = re.findall(r"[a-z0-9]+", keyword.lower())
+        if not key_tokens:
+            continue
+        if len(key_tokens) == 1:
+            token = key_tokens[0]
+            if token in token_set or f"{token}s" in token_set:
+                score += 1
+        elif " ".join(key_tokens) in phrase_text:
+            score += 1
+    return score
+
+
+def compact_id_list(path: Path) -> list[str]:
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    if isinstance(data, list):
+        return [str(item.get("id", "")) for item in data if isinstance(item, dict) and item.get("id")]
+    if isinstance(data, dict):
+        ids: list[str] = []
+        for value in data.values():
+            if isinstance(value, list):
+                ids.extend(str(item.get("id", "")) for item in value if isinstance(item, dict) and item.get("id"))
+        return ids
+    return []
+
+
+def strip_markdown(text: str) -> str:
+    text = re.sub(r"<!--.*?-->", "", text)
+    text = re.sub(r"^\s*>\s?", "", text, flags=re.MULTILINE)
+    text = re.sub(r"\*\*(.*?)\*\*", r"\1", text)
+    text = re.sub(r"`([^`]*)`", r"\1", text)
+    return text.strip()
+
+
+def section_text(markdown: str, heading: str) -> str:
+    pattern = rf"^##+\s+{re.escape(heading)}\s*$"
+    match = re.search(pattern, markdown, flags=re.MULTILINE)
+    if not match:
+        return ""
+    start = match.end()
+    next_heading = re.search(r"^##+\s+", markdown[start:], flags=re.MULTILINE)
+    end = start + next_heading.start() if next_heading else len(markdown)
+    return strip_markdown(markdown[start:end])
+
+
+def bullet_section(markdown: str, heading: str, limit: int = 6) -> list[str]:
+    body = section_text(markdown, heading)
+    bullets: list[str] = []
+    for line in body.splitlines():
+        line = line.strip()
+        if line.startswith("- "):
+            bullets.append(strip_markdown(line[2:]))
+        if len(bullets) >= limit:
+            break
+    return bullets
+
+
+def callout_titles(markdown: str, limit: int = 6) -> list[str]:
+    titles: list[str] = []
+    for match in re.finditer(r"^\s*>\s*\[!(def|thm)\]\s+(.+?)(?:\s+\{#.+?\})?\s*$", markdown, flags=re.MULTILINE):
+        kind = "definition" if match.group(1) == "def" else "theorem"
+        title = strip_markdown(match.group(2))
+        titles.append(f"{kind}: {title}")
+        if len(titles) >= limit:
+            break
+    return titles
+
+
+def load_examples(path: Path, limit: int = 2) -> list[dict[str, str]]:
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    if not isinstance(data, list):
+        return []
+    examples: list[dict[str, str]] = []
+    for item in data:
+        if not isinstance(item, dict):
+            continue
+        examples.append(
+            {
+                "id": str(item.get("id", "")),
+                "problem": strip_markdown(str(item.get("problem", ""))),
+                "setup": strip_markdown(str(item.get("setup", ""))),
+                "answer": strip_markdown(str(item.get("answer", ""))),
+                "check": strip_markdown(str(item.get("check", ""))),
+            }
+        )
+        if len(examples) >= limit:
+            break
+    return examples
+
+
+def load_chapter_context(chapter_dir: Path) -> dict[str, Any]:
+    chapter_md = chapter_dir / "chapter.md"
+    markdown = chapter_md.read_text(encoding="utf-8") if chapter_md.exists() else ""
+    return {
+        "question": section_text(markdown, "Question"),
+        "concepts": bullet_section(markdown, "Load-Bearing Concepts"),
+        "anchors": callout_titles(markdown),
+        "examples": load_examples(chapter_dir / "examples.json"),
+    }
+
+
+def markdown_list(items: list[str], empty: str) -> str:
+    if not items:
+        return f"- {empty}"
+    return "\n".join(f"- {item}" for item in items)
+
+
+def example_markdown(examples: list[dict[str, str]]) -> str:
+    if not examples:
+        return "No structured examples were found in `examples.json`."
+    blocks: list[str] = []
+    for example in examples:
+        parts = [f"### {example['id'] or 'example'}"]
+        for label in ("problem", "setup", "answer", "check"):
+            value = example.get(label, "")
+            if value:
+                parts.append(f"**{label.title()}.** {value}")
+        blocks.append("\n\n".join(parts))
+    return "\n\n".join(blocks)
+
+
+def examples_data_code(examples: list[dict[str, str]]) -> str:
+    payload = json.dumps(examples, indent=2, ensure_ascii=False)
+    return (
+        f"chapter_examples = {payload}\n"
+        "print('Loaded', len(chapter_examples), 'chapter examples')\n"
+        "for ex in chapter_examples:\n"
+        "    print('\\n' + ex.get('id', 'example'))\n"
+        "    print('problem:', ex.get('problem', '')[:240])\n"
+        "    print('check:', ex.get('check', '')[:240])"
+    )
+
+
+def classify(book_slug: str, chapter: dict[str, Any], chapter_dir: Path) -> tuple[str | None, str, str]:
+    chapter_id = str(chapter.get("id", ""))
+    title = str(chapter.get("title", chapter_id))
+    bits = [chapter_id, title]
+    knowledge = chapter_dir / "knowledge.json"
+    if knowledge.exists():
+        try:
+            data = json.loads(knowledge.read_text(encoding="utf-8"))
+            bits.append(" ".join(data.get("exports", [])))
+        except Exception:
+            pass
+    text = slug_text(*bits)
+    default_template = BOOK_DEFAULT_TEMPLATE.get(book_slug)
+    best: tuple[str, str, str, float] | None = None
+    for template, label, rationale, keywords in TOPIC_RULES:
+        score = float(keyword_score(text, keywords))
+        if template == default_template:
+            score += 0.25
+        if score and (best is None or score > best[3]):
+            best = (template, label, rationale, score)
+    if best:
+        return best[0], best[1], best[2]
+    if keyword_score(text, SKIP_PROOF_ONLY_KEYWORDS):
+        return None, "skip-proof-only", "No natural computational, visual, finite, or numerical demonstration was detected."
+    return None, "skip-proof-only", "No strong computational keyword matched."
+
+
+def markdown_cell(source: str) -> dict[str, Any]:
+    return {"cell_type": "markdown", "metadata": {}, "source": source.splitlines(keepends=True)}
+
+
+def code_cell(source: str) -> dict[str, Any]:
+    clean = source.strip("\n") + "\n"
+    return {
+        "cell_type": "code",
+        "execution_count": None,
+        "metadata": {},
+        "outputs": [],
+        "source": clean.splitlines(keepends=True),
+    }
+
+
+def notebook_for(
+    book_slug: str,
+    book_title: str,
+    chapter: dict[str, Any],
+    template: str,
+    label: str,
+    rationale: str,
+    example_ids: list[str],
+    context: dict[str, Any],
+) -> dict[str, Any]:
+    chapter_id = str(chapter["id"])
+    chapter_title = str(chapter.get("title", chapter_id))
+    examples_note = ", ".join(example_ids[:6]) if example_ids else "none recorded"
+    if len(example_ids) > 6:
+        examples_note += f", and {len(example_ids) - 6} more"
+    cells = [
+        markdown_cell(
+            f"# {chapter_title}\n\n"
+            f"Companion notebook for `{book_slug}/chapters/{chapter_id}/chapter.md`.\n\n"
+            f"Label: `{label}`. Template: `{template}`. {rationale}\n\n"
+            "These cells are demonstrations, not replacements for the chapter proof or prose."
+        ),
+        markdown_cell(
+            "## Chapter hooks\n\n"
+            f"- Book: {book_title}\n"
+            f"- Chapter id: `{chapter_id}`\n"
+            f"- Example ids available in metadata: {examples_note}\n"
+            "- Change the parameters below to test nearby cases."
+        ),
+        markdown_cell(
+            "## Reading Map\n\n"
+            f"**Question.** {context.get('question') or 'No question section found.'}\n\n"
+            "**Load-bearing concepts.**\n\n"
+            f"{markdown_list(context.get('concepts', []), 'No explicit concept list found.')}\n\n"
+            "**Definitions and tests to keep beside the computation.**\n\n"
+            f"{markdown_list(context.get('anchors', []), 'No definition/theorem callouts found.')}"
+        ),
+        markdown_cell(
+            "## Chapter Examples\n\n"
+            "These are copied from the chapter sidecar metadata so the computation stays tied to the text.\n\n"
+            f"{example_markdown(context.get('examples', []))}"
+        ),
+        code_cell(
+            "import numpy as np\n"
+            "import sympy as sp\n"
+            "import matplotlib.pyplot as plt\n\n"
+            "np.set_printoptions(precision=4, suppress=True)\n"
+            "plt.rcParams.update({'figure.dpi': 120})\n"
+            "print('Notebook setup complete.')"
+        ),
+        code_cell(examples_data_code(context.get("examples", []))),
+        markdown_cell("## Demonstration\n\nRun the cell and inspect how the computed object changes as parameters change."),
+        code_cell(TEMPLATE_CODE[template]),
+        markdown_cell(
+            "## What to vary\n\n"
+            "- Change constants, matrix entries, sample sizes, or graph edges.\n"
+            "- Check which qualitative facts stay stable.\n"
+            "- Compare the computation with the chapter's definitions and examples.\n"
+            "- Write one sentence naming what the code verifies and what it does not prove."
+        ),
+    ]
+    return {
+        "cells": cells,
+        "metadata": {
+            "kernelspec": {
+                "display_name": "Python 3",
+                "language": "python",
+                "name": "python3",
+            },
+            "language_info": {
+                "codemirror_mode": {"name": "ipython", "version": 3},
+                "file_extension": ".py",
+                "mimetype": "text/x-python",
+                "name": "python",
+                "nbconvert_exporter": "python",
+                "pygments_lexer": "ipython3",
+            },
+            "summa_mathematica": {
+                "book": book_slug,
+                "chapter": chapter_id,
+                "generator": GENERATOR,
+                "label": label,
+                "template": template,
+            },
+        },
+        "nbformat": 4,
+        "nbformat_minor": 5,
+    }
+
+
+def discover_books(selected: set[str] | None = None) -> list[tuple[Path, dict[str, Any]]]:
+    books: list[tuple[Path, dict[str, Any]]] = []
+    for book_json in sorted(ROOT.glob("*/book.json")):
+        book_dir = book_json.parent
+        if book_dir.name == "_template":
+            continue
+        if selected and book_dir.name not in selected:
+            continue
+        try:
+            data = json.loads(book_json.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            raise SystemExit(f"Invalid JSON in {book_json}: {exc}") from exc
+        books.append((book_dir, data))
+    return books
+
+
+def write_json(path: Path, data: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def generate(selected: set[str] | None, dry_run: bool) -> dict[str, Any]:
+    generated_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    manifest: dict[str, Any] = {
+        "version": 1,
+        "generated_at": generated_at,
+        "generator": GENERATOR,
+        "books": [],
+        "totals": {"books": 0, "chapters": 0, "notebooks": 0},
+    }
+
+    for book_dir, book in discover_books(selected):
+        book_slug = str(book.get("slug", book_dir.name))
+        book_title = str(book.get("title", book_slug.replace("-", " ").title()))
+        chapters = list(book.get("chapters", []))
+        book_entry = {
+            "slug": book_slug,
+            "title": book_title,
+            "notebook_dir": f"{book_slug}/notebooks/built",
+            "chapters": [],
+        }
+        for chapter in chapters:
+            if not isinstance(chapter, dict) or not chapter.get("id"):
+                continue
+            chapter_id = str(chapter["id"])
+            chapter_dir = book_dir / "chapters" / chapter_id
+            template, label, rationale = classify(book_slug, chapter, chapter_dir)
+            example_ids = compact_id_list(chapter_dir / "examples.json")
+            rel_path = Path(book_slug) / "notebooks" / "built" / f"{chapter_id}.ipynb"
+            if template is not None:
+                abs_path = ROOT / rel_path
+                if not dry_run:
+                    context = load_chapter_context(chapter_dir)
+                    nb = notebook_for(book_slug, book_title, chapter, template, label, rationale, example_ids, context)
+                    write_json(abs_path, nb)
+            book_entry["chapters"].append(
+                {
+                    "chapter": chapter_id,
+                    "title": str(chapter.get("title", chapter_id)),
+                    "notebook": str(rel_path).replace("\\", "/") if template is not None else None,
+                    "label": label,
+                    "template": template,
+                    "rationale": rationale,
+                    "example_ids": example_ids,
+                }
+            )
+        manifest["books"].append(book_entry)
+
+    manifest["totals"]["books"] = len(manifest["books"])
+    manifest["totals"]["chapters"] = sum(len(book["chapters"]) for book in manifest["books"])
+    manifest["totals"]["notebooks"] = sum(
+        1 for book in manifest["books"] for chapter in book["chapters"] if chapter["notebook"]
+    )
+    manifest["totals"]["skipped"] = manifest["totals"]["chapters"] - manifest["totals"]["notebooks"]
+    if not dry_run:
+        for book in manifest["books"]:
+            write_json(ROOT / book["slug"] / "notebooks" / "manifest.json", book)
+        write_json(ROOT / "notebook-manifest.json", manifest)
+        summary = [
+            "# Notebook Manifest",
+            "",
+            f"Generated by `{GENERATOR}` at `{generated_at}`.",
+            "",
+            f"- Books: {manifest['totals']['books']}",
+            f"- Chapters: {manifest['totals']['chapters']}",
+            f"- Notebooks: {manifest['totals']['notebooks']}",
+            f"- Proof-only skipped: {manifest['totals']['skipped']}",
+            "",
+            "Each generated notebook lives at `<book>/notebooks/built/<chapter>.ipynb` and records its label/template in notebook metadata.",
+            "",
+        ]
+        (ROOT / "notebook-manifest.md").write_text("\n".join(summary), encoding="utf-8")
+    return manifest
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--book", action="append", help="Generate only this book slug. Repeatable.")
+    parser.add_argument("--dry-run", action="store_true", help="Report counts without writing files.")
+    args = parser.parse_args()
+
+    selected = set(args.book) if args.book else None
+    manifest = generate(selected, args.dry_run)
+    print(
+        "Generated"
+        if not args.dry_run
+        else "Would generate",
+        manifest["totals"]["notebooks"],
+        "notebooks across",
+        manifest["totals"]["books"],
+        "books.",
+    )
+
+
+if __name__ == "__main__":
+    main()

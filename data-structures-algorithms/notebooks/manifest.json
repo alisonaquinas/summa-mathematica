@@ -1,0 +1,223 @@
+{
+  "slug": "data-structures-algorithms",
+  "title": "Data Structures and Algorithms",
+  "notebook_dir": "data-structures-algorithms/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-algorithmic-thinking",
+      "title": "Algorithmic Thinking",
+      "notebook": "data-structures-algorithms/notebooks/built/01-algorithmic-thinking.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:01-algorithmic-thinking-worked-1",
+        "ex:01-algorithmic-thinking-worked-2"
+      ]
+    },
+    {
+      "chapter": "02-asymptotic-analysis",
+      "title": "Asymptotic Analysis",
+      "notebook": "data-structures-algorithms/notebooks/built/02-asymptotic-analysis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:02-asymptotic-analysis-worked-1",
+        "ex:02-asymptotic-analysis-worked-2"
+      ]
+    },
+    {
+      "chapter": "03-arrays-and-lists",
+      "title": "Arrays And Lists",
+      "notebook": "data-structures-algorithms/notebooks/built/03-arrays-and-lists.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:03-arrays-and-lists-worked-1",
+        "ex:03-arrays-and-lists-worked-2"
+      ]
+    },
+    {
+      "chapter": "04-stacks-and-queues",
+      "title": "Stacks And Queues",
+      "notebook": "data-structures-algorithms/notebooks/built/04-stacks-and-queues.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:04-stacks-and-queues-worked-1",
+        "ex:04-stacks-and-queues-worked-2"
+      ]
+    },
+    {
+      "chapter": "05-hash-tables",
+      "title": "Hash Tables",
+      "notebook": "data-structures-algorithms/notebooks/built/05-hash-tables.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:05-hash-tables-worked-1",
+        "ex:05-hash-tables-worked-2"
+      ]
+    },
+    {
+      "chapter": "06-trees",
+      "title": "Trees",
+      "notebook": "data-structures-algorithms/notebooks/built/06-trees.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:06-trees-worked-1",
+        "ex:06-trees-worked-2"
+      ]
+    },
+    {
+      "chapter": "07-binary-search-trees",
+      "title": "Binary Search Trees",
+      "notebook": "data-structures-algorithms/notebooks/built/07-binary-search-trees.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:07-binary-search-trees-worked-1",
+        "ex:07-binary-search-trees-worked-2"
+      ]
+    },
+    {
+      "chapter": "08-heaps",
+      "title": "Heaps",
+      "notebook": "data-structures-algorithms/notebooks/built/08-heaps.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:08-heaps-worked-1",
+        "ex:08-heaps-worked-2"
+      ]
+    },
+    {
+      "chapter": "09-graphs",
+      "title": "Graphs",
+      "notebook": "data-structures-algorithms/notebooks/built/09-graphs.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:09-graphs-worked-1",
+        "ex:09-graphs-worked-2"
+      ]
+    },
+    {
+      "chapter": "10-graph-search",
+      "title": "Graph Search",
+      "notebook": "data-structures-algorithms/notebooks/built/10-graph-search.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:10-graph-search-worked-1",
+        "ex:10-graph-search-worked-2"
+      ]
+    },
+    {
+      "chapter": "11-shortest-paths",
+      "title": "Shortest Paths",
+      "notebook": "data-structures-algorithms/notebooks/built/11-shortest-paths.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:11-shortest-paths-worked-1",
+        "ex:11-shortest-paths-worked-2"
+      ]
+    },
+    {
+      "chapter": "12-sorting",
+      "title": "Sorting",
+      "notebook": "data-structures-algorithms/notebooks/built/12-sorting.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:12-sorting-worked-1",
+        "ex:12-sorting-worked-2"
+      ]
+    },
+    {
+      "chapter": "13-selection",
+      "title": "Selection",
+      "notebook": "data-structures-algorithms/notebooks/built/13-selection.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:13-selection-worked-1",
+        "ex:13-selection-worked-2"
+      ]
+    },
+    {
+      "chapter": "14-divide-and-conquer",
+      "title": "Divide And Conquer",
+      "notebook": "data-structures-algorithms/notebooks/built/14-divide-and-conquer.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:14-divide-and-conquer-worked-1",
+        "ex:14-divide-and-conquer-worked-2"
+      ]
+    },
+    {
+      "chapter": "15-dynamic-programming",
+      "title": "Dynamic Programming",
+      "notebook": "data-structures-algorithms/notebooks/built/15-dynamic-programming.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:15-dynamic-programming-worked-1",
+        "ex:15-dynamic-programming-worked-2"
+      ]
+    },
+    {
+      "chapter": "16-greedy-algorithms",
+      "title": "Greedy Algorithms",
+      "notebook": "data-structures-algorithms/notebooks/built/16-greedy-algorithms.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:16-greedy-algorithms-worked-1",
+        "ex:16-greedy-algorithms-worked-2"
+      ]
+    },
+    {
+      "chapter": "17-intractability",
+      "title": "Intractability",
+      "notebook": "data-structures-algorithms/notebooks/built/17-intractability.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:17-intractability-worked-1",
+        "ex:17-intractability-worked-2"
+      ]
+    },
+    {
+      "chapter": "18-data-structures-algorithms-synthesis",
+      "title": "Data Structures Algorithms Synthesis",
+      "notebook": "data-structures-algorithms/notebooks/built/18-data-structures-algorithms-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "graph_combinatorics",
+      "rationale": "Finite graph, automaton, or combinatorial enumeration.",
+      "example_ids": [
+        "ex:18-data-structures-algorithms-synthesis-worked-1",
+        "ex:18-data-structures-algorithms-synthesis-worked-2"
+      ]
+    }
+  ]
+}

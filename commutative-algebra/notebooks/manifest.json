@@ -1,0 +1,139 @@
+{
+  "slug": "commutative-algebra",
+  "title": "Commutative Algebra",
+  "notebook_dir": "commutative-algebra/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-rings-and-ideals",
+      "title": "Rings And Ideals",
+      "notebook": "commutative-algebra/notebooks/built/01-rings-and-ideals.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-rings-and-ideals"
+      ]
+    },
+    {
+      "chapter": "02-modules-and-exactness",
+      "title": "Modules And Exactness",
+      "notebook": "commutative-algebra/notebooks/built/02-modules-and-exactness.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-modules-and-exactness"
+      ]
+    },
+    {
+      "chapter": "03-localization",
+      "title": "Localization",
+      "notebook": "commutative-algebra/notebooks/built/03-localization.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-localization"
+      ]
+    },
+    {
+      "chapter": "04-tensor-products-and-flatness",
+      "title": "Tensor Products And Flatness",
+      "notebook": "commutative-algebra/notebooks/built/04-tensor-products-and-flatness.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-tensor-products-and-flatness"
+      ]
+    },
+    {
+      "chapter": "05-primary-decomposition",
+      "title": "Primary Decomposition",
+      "notebook": "commutative-algebra/notebooks/built/05-primary-decomposition.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-primary-decomposition"
+      ]
+    },
+    {
+      "chapter": "06-integral-extensions",
+      "title": "Integral Extensions",
+      "notebook": "commutative-algebra/notebooks/built/06-integral-extensions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-integral-extensions"
+      ]
+    },
+    {
+      "chapter": "07-noetherian-and-artinian-rings",
+      "title": "Noetherian And Artinian Rings",
+      "notebook": "commutative-algebra/notebooks/built/07-noetherian-and-artinian-rings.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-noetherian-and-artinian-rings"
+      ]
+    },
+    {
+      "chapter": "08-dimension-theory",
+      "title": "Dimension Theory",
+      "notebook": "commutative-algebra/notebooks/built/08-dimension-theory.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-dimension-theory"
+      ]
+    },
+    {
+      "chapter": "09-completions",
+      "title": "Completions",
+      "notebook": "commutative-algebra/notebooks/built/09-completions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-completions"
+      ]
+    },
+    {
+      "chapter": "10-spec-and-zariski-topology",
+      "title": "Spec And Zariski Topology",
+      "notebook": "commutative-algebra/notebooks/built/10-spec-and-zariski-topology.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-spec-and-zariski-topology"
+      ]
+    },
+    {
+      "chapter": "11-homological-preview",
+      "title": "Homological Preview",
+      "notebook": "commutative-algebra/notebooks/built/11-homological-preview.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-homological-preview"
+      ]
+    },
+    {
+      "chapter": "12-commutative-algebra-synthesis",
+      "title": "Commutative Algebra Synthesis",
+      "notebook": "commutative-algebra/notebooks/built/12-commutative-algebra-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:commutative-algebra-commutative-algebra-synthesis"
+      ]
+    }
+  ]
+}

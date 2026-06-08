@@ -1,0 +1,213 @@
+{
+  "slug": "machine-learning",
+  "title": "Machine Learning",
+  "notebook_dir": "machine-learning/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-supervised-learning",
+      "title": "Supervised Learning",
+      "notebook": "machine-learning/notebooks/built/01-supervised-learning.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:01-supervised-learning-routine",
+        "ex:01-supervised-learning-diagnostic"
+      ]
+    },
+    {
+      "chapter": "02-loss-and-risk",
+      "title": "Loss And Risk",
+      "notebook": "machine-learning/notebooks/built/02-loss-and-risk.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:02-loss-and-risk-routine",
+        "ex:02-loss-and-risk-diagnostic"
+      ]
+    },
+    {
+      "chapter": "03-linear-models",
+      "title": "Linear Models",
+      "notebook": "machine-learning/notebooks/built/03-linear-models.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:03-linear-models-routine",
+        "ex:03-linear-models-diagnostic",
+        "ex:03-linear-models-classification"
+      ]
+    },
+    {
+      "chapter": "04-optimization",
+      "title": "Optimization",
+      "notebook": "machine-learning/notebooks/built/04-optimization.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:04-optimization-routine",
+        "ex:04-optimization-diagnostic",
+        "ex:04-optimization-momentum"
+      ]
+    },
+    {
+      "chapter": "05-regularization",
+      "title": "Regularization",
+      "notebook": "machine-learning/notebooks/built/05-regularization.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:05-regularization-routine",
+        "ex:05-regularization-diagnostic"
+      ]
+    },
+    {
+      "chapter": "06-classification",
+      "title": "Classification",
+      "notebook": "machine-learning/notebooks/built/06-classification.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:06-classification-routine",
+        "ex:06-classification-diagnostic"
+      ]
+    },
+    {
+      "chapter": "07-kernels",
+      "title": "Kernels",
+      "notebook": "machine-learning/notebooks/built/07-kernels.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:07-kernels-routine",
+        "ex:07-kernels-diagnostic",
+        "ex:07-kernels-support-vector-prediction"
+      ]
+    },
+    {
+      "chapter": "08-trees-and-ensembles",
+      "title": "Trees And Ensembles",
+      "notebook": "machine-learning/notebooks/built/08-trees-and-ensembles.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:08-trees-and-ensembles-routine",
+        "ex:08-trees-and-ensembles-diagnostic",
+        "ex:08-trees-and-ensembles-threshold-search",
+        "ex:08-trees-and-ensembles-boosting"
+      ]
+    },
+    {
+      "chapter": "09-neural-networks",
+      "title": "Neural Networks",
+      "notebook": "machine-learning/notebooks/built/09-neural-networks.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:09-neural-networks-routine",
+        "ex:09-neural-networks-diagnostic",
+        "ex:09-neural-networks-minibatch-shapes"
+      ]
+    },
+    {
+      "chapter": "10-representation-learning",
+      "title": "Representation Learning",
+      "notebook": "machine-learning/notebooks/built/10-representation-learning.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:10-representation-learning-routine",
+        "ex:10-representation-learning-diagnostic"
+      ]
+    },
+    {
+      "chapter": "11-probabilistic-models",
+      "title": "Probabilistic Models",
+      "notebook": "machine-learning/notebooks/built/11-probabilistic-models.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:11-probabilistic-models-routine",
+        "ex:11-probabilistic-models-diagnostic",
+        "ex:11-probabilistic-models-factorization"
+      ]
+    },
+    {
+      "chapter": "12-unsupervised-learning",
+      "title": "Unsupervised Learning",
+      "notebook": "machine-learning/notebooks/built/12-unsupervised-learning.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:12-unsupervised-learning-routine",
+        "ex:12-unsupervised-learning-diagnostic"
+      ]
+    },
+    {
+      "chapter": "13-generative-models",
+      "title": "Generative Models",
+      "notebook": "machine-learning/notebooks/built/13-generative-models.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:13-generative-models-routine",
+        "ex:13-generative-models-diagnostic",
+        "ex:13-generative-models-tradeoff",
+        "ex:13-generative-models-diffusion-step",
+        "ex:13-generative-models-likelihood-diversity"
+      ]
+    },
+    {
+      "chapter": "14-evaluation",
+      "title": "Evaluation",
+      "notebook": "machine-learning/notebooks/built/14-evaluation.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:14-evaluation-routine",
+        "ex:14-evaluation-diagnostic",
+        "ex:14-evaluation-cross-validation"
+      ]
+    },
+    {
+      "chapter": "15-responsible-ml",
+      "title": "Responsible Ml",
+      "notebook": "machine-learning/notebooks/built/15-responsible-ml.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:15-responsible-ml-routine",
+        "ex:15-responsible-ml-diagnostic",
+        "ex:15-responsible-ml-fairness-conflict",
+        "ex:15-responsible-ml-gate"
+      ]
+    },
+    {
+      "chapter": "16-machine-learning-synthesis",
+      "title": "Machine Learning Synthesis",
+      "notebook": "machine-learning/notebooks/built/16-machine-learning-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:16-machine-learning-synthesis-routine",
+        "ex:16-machine-learning-synthesis-diagnostic",
+        "ex:16-machine-learning-synthesis-capstone"
+      ]
+    }
+  ]
+}

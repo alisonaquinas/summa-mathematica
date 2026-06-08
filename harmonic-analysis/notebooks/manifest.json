@@ -1,0 +1,175 @@
+{
+  "slug": "harmonic-analysis",
+  "title": "Harmonic Analysis",
+  "notebook_dir": "harmonic-analysis/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-fourier-series",
+      "title": "Fourier Series",
+      "notebook": "harmonic-analysis/notebooks/built/01-fourier-series.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:01-fourier-series-coefficients",
+        "ex:01-fourier-series-fejer",
+        "ex:01-fourier-series-kernels",
+        "ex:01-fourier-series-poisson"
+      ]
+    },
+    {
+      "chapter": "02-fourier-transform",
+      "title": "Fourier Transform",
+      "notebook": "harmonic-analysis/notebooks/built/02-fourier-transform.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:02-fourier-transform-gaussian",
+        "ex:02-fourier-transform-heat",
+        "ex:02-fourier-transform-poisson-summation",
+        "ex:02-fourier-transform-l2"
+      ]
+    },
+    {
+      "chapter": "03-distributions",
+      "title": "Distributions",
+      "notebook": "harmonic-analysis/notebooks/built/03-distributions.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:03-distributions-heaviside",
+        "ex:03-distributions-delta",
+        "ex:03-distributions-principal-value",
+        "ex:03-distributions-classification"
+      ]
+    },
+    {
+      "chapter": "04-convolution",
+      "title": "Convolution",
+      "notebook": "harmonic-analysis/notebooks/built/04-convolution.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:04-convolution-indicators",
+        "ex:04-convolution-approximate-identity",
+        "ex:04-convolution-young",
+        "ex:04-convolution-distribution"
+      ]
+    },
+    {
+      "chapter": "05-l2-methods",
+      "title": "L2 Methods",
+      "notebook": "harmonic-analysis/notebooks/built/05-l2-methods.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:05-l2-methods-projection",
+        "ex:05-l2-methods-parseval",
+        "ex:05-l2-methods-bessel",
+        "ex:05-l2-methods-noncomplete"
+      ]
+    },
+    {
+      "chapter": "06-maximal-functions",
+      "title": "Maximal Functions",
+      "notebook": "harmonic-analysis/notebooks/built/06-maximal-functions.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:06-maximal-functions-indicator",
+        "ex:06-maximal-functions-weak",
+        "ex:06-maximal-functions-covering",
+        "ex:06-maximal-functions-differentiation"
+      ]
+    },
+    {
+      "chapter": "07-singular-integrals",
+      "title": "Singular Integrals",
+      "notebook": "harmonic-analysis/notebooks/built/07-singular-integrals.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:07-singular-integrals-riesz",
+        "ex:07-singular-integrals-littlewood-paley",
+        "ex:07-singular-integrals-smoothness",
+        "ex:07-singular-integrals-decomposition"
+      ]
+    },
+    {
+      "chapter": "08-hilbert-transform",
+      "title": "Hilbert Transform",
+      "notebook": "harmonic-analysis/notebooks/built/08-hilbert-transform.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:08-hilbert-transform-cosine",
+        "ex:08-hilbert-transform-interval",
+        "ex:08-hilbert-transform-endpoint",
+        "ex:08-hilbert-transform-hardy"
+      ]
+    },
+    {
+      "chapter": "09-sobolev-spaces",
+      "title": "Sobolev Spaces",
+      "notebook": "harmonic-analysis/notebooks/built/09-sobolev-spaces.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:09-sobolev-spaces-embedding",
+        "ex:09-sobolev-spaces-jump",
+        "ex:09-sobolev-spaces-fourier-weight",
+        "ex:09-sobolev-spaces-trace"
+      ]
+    },
+    {
+      "chapter": "10-pde-applications",
+      "title": "Pde Applications",
+      "notebook": "harmonic-analysis/notebooks/built/10-pde-applications.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:10-pde-applications-heat",
+        "ex:10-pde-applications-poisson",
+        "ex:10-pde-applications-wave",
+        "ex:10-pde-applications-estimate"
+      ]
+    },
+    {
+      "chapter": "11-abstract-harmonic-analysis",
+      "title": "Abstract Harmonic Analysis",
+      "notebook": "harmonic-analysis/notebooks/built/11-abstract-harmonic-analysis.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:11-abstract-harmonic-analysis-c3",
+        "ex:11-abstract-harmonic-analysis-duals",
+        "ex:11-abstract-harmonic-analysis-finite-transform",
+        "ex:11-abstract-harmonic-analysis-convolution"
+      ]
+    },
+    {
+      "chapter": "12-harmonic-analysis-synthesis",
+      "title": "Harmonic Analysis Synthesis",
+      "notebook": "harmonic-analysis/notebooks/built/12-harmonic-analysis-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:12-harmonic-analysis-synthesis-decision",
+        "ex:12-harmonic-analysis-synthesis-integrated",
+        "ex:12-harmonic-analysis-synthesis-distribution",
+        "ex:12-harmonic-analysis-synthesis-wavelet-handoff"
+      ]
+    }
+  ]
+}

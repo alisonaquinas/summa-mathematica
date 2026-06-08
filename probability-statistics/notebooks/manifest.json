@@ -1,0 +1,230 @@
+{
+  "slug": "probability-statistics",
+  "title": "Probability and Statistics",
+  "notebook_dir": "probability-statistics/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-sample-spaces",
+      "title": "Sample Spaces",
+      "notebook": "probability-statistics/notebooks/built/01-sample-spaces.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:01-sample-spaces-routine",
+        "ex:01-sample-spaces-diagnostic",
+        "ex:01-sample-spaces-granularity"
+      ]
+    },
+    {
+      "chapter": "02-conditional-probability",
+      "title": "Conditional Probability",
+      "notebook": "probability-statistics/notebooks/built/02-conditional-probability.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:02-conditional-probability-routine",
+        "ex:02-conditional-probability-diagnostic",
+        "ex:02-conditional-probability-tree-table"
+      ]
+    },
+    {
+      "chapter": "03-random-variables",
+      "title": "Random Variables",
+      "notebook": "probability-statistics/notebooks/built/03-random-variables.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:03-random-variables-routine",
+        "ex:03-random-variables-diagnostic",
+        "ex:03-random-variables-mixed-cdf"
+      ]
+    },
+    {
+      "chapter": "04-expectation-and-variance",
+      "title": "Expectation And Variance",
+      "notebook": "probability-statistics/notebooks/built/04-expectation-and-variance.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:04-expectation-and-variance-routine",
+        "ex:04-expectation-and-variance-diagnostic",
+        "ex:04-expectation-and-variance-conditional",
+        "ex:04-expectation-and-variance-indicator-covariance"
+      ]
+    },
+    {
+      "chapter": "05-common-distributions",
+      "title": "Common Distributions",
+      "notebook": "probability-statistics/notebooks/built/05-common-distributions.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:05-common-distributions-routine",
+        "ex:05-common-distributions-normal",
+        "ex:05-common-distributions-geometric-uniform",
+        "ex:05-common-distributions-diagnostic",
+        "ex:05-common-distributions-inference",
+        "ex:05-common-distributions-chi-square",
+        "ex:05-common-distributions-f"
+      ]
+    },
+    {
+      "chapter": "06-joint-distributions",
+      "title": "Joint Distributions",
+      "notebook": "probability-statistics/notebooks/built/06-joint-distributions.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:06-joint-distributions-routine",
+        "ex:06-joint-distributions-covariance",
+        "ex:06-joint-distributions-diagnostic",
+        "ex:06-joint-distributions-continuous",
+        "ex:06-joint-distributions-transform"
+      ]
+    },
+    {
+      "chapter": "07-limit-theorems",
+      "title": "Limit Theorems",
+      "notebook": "probability-statistics/notebooks/built/07-limit-theorems.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:07-limit-theorems-routine",
+        "ex:07-limit-theorems-diagnostic",
+        "ex:07-limit-theorems-monte-carlo",
+        "ex:07-limit-theorems-lln-clt-simulation"
+      ]
+    },
+    {
+      "chapter": "08-sampling",
+      "title": "Sampling",
+      "notebook": "probability-statistics/notebooks/built/08-sampling.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:08-sampling-routine",
+        "ex:08-sampling-diagnostic",
+        "ex:08-sampling-stratified-nonresponse"
+      ]
+    },
+    {
+      "chapter": "09-estimation",
+      "title": "Estimation",
+      "notebook": "probability-statistics/notebooks/built/09-estimation.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:09-estimation-routine",
+        "ex:09-estimation-diagnostic",
+        "ex:09-estimation-mse",
+        "ex:09-estimation-mom-likelihood"
+      ]
+    },
+    {
+      "chapter": "10-confidence-intervals",
+      "title": "Confidence Intervals",
+      "notebook": "probability-statistics/notebooks/built/10-confidence-intervals.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:10-confidence-intervals-routine",
+        "ex:10-confidence-intervals-diagnostic",
+        "ex:10-confidence-intervals-assumption-check"
+      ]
+    },
+    {
+      "chapter": "11-hypothesis-tests",
+      "title": "Hypothesis Tests",
+      "notebook": "probability-statistics/notebooks/built/11-hypothesis-tests.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:11-hypothesis-tests-routine",
+        "ex:11-hypothesis-tests-two-sample",
+        "ex:11-hypothesis-tests-chi-square",
+        "ex:11-hypothesis-tests-power"
+      ]
+    },
+    {
+      "chapter": "12-regression",
+      "title": "Regression",
+      "notebook": "probability-statistics/notebooks/built/12-regression.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:12-regression-routine",
+        "ex:12-regression-inference",
+        "ex:12-regression-anova",
+        "ex:12-regression-diagnostic"
+      ]
+    },
+    {
+      "chapter": "13-bayesian-updating",
+      "title": "Bayesian Updating",
+      "notebook": "probability-statistics/notebooks/built/13-bayesian-updating.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:13-bayesian-updating-routine",
+        "ex:13-bayesian-updating-credible",
+        "ex:13-bayesian-updating-diagnostic",
+        "ex:13-bayesian-updating-predictive",
+        "ex:13-bayesian-updating-sensitivity",
+        "ex:13-bayesian-updating-bayes-factor"
+      ]
+    },
+    {
+      "chapter": "14-simulation",
+      "title": "Simulation",
+      "notebook": "probability-statistics/notebooks/built/14-simulation.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:14-simulation-routine",
+        "ex:14-simulation-diagnostic",
+        "ex:14-simulation-bootstrap-table",
+        "ex:14-simulation-workflow-audit"
+      ]
+    },
+    {
+      "chapter": "15-statistical-reporting",
+      "title": "Statistical Reporting",
+      "notebook": "probability-statistics/notebooks/built/15-statistical-reporting.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:15-statistical-reporting-descriptive",
+        "ex:15-statistical-reporting-report",
+        "ex:15-statistical-reporting-model-check"
+      ]
+    },
+    {
+      "chapter": "16-probability-statistics-synthesis",
+      "title": "Probability Statistics Synthesis",
+      "notebook": "probability-statistics/notebooks/built/16-probability-statistics-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:16-probability-statistics-synthesis-routine",
+        "ex:16-probability-statistics-synthesis-model-check",
+        "ex:16-probability-statistics-synthesis-report"
+      ]
+    }
+  ]
+}

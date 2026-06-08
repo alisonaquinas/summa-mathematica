@@ -1,0 +1,150 @@
+{
+  "slug": "signal-processing",
+  "title": "Signal Processing",
+  "notebook_dir": "signal-processing/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-signals-and-systems",
+      "title": "Signals And Systems",
+      "notebook": "signal-processing/notebooks/built/01-signals-and-systems.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:01-signal-energy-power",
+        "ex:01-system-property-trace",
+        "ex:01-periodic-boundary"
+      ]
+    },
+    {
+      "chapter": "02-sampling-and-quantization",
+      "title": "Sampling And Quantization",
+      "notebook": "signal-processing/notebooks/built/02-sampling-and-quantization.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:02-alias-tone",
+        "ex:02-rate-design",
+        "ex:02-quantizer"
+      ]
+    },
+    {
+      "chapter": "03-lti-systems-and-convolution",
+      "title": "LTI Systems And Convolution",
+      "notebook": "signal-processing/notebooks/built/03-lti-systems-and-convolution.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:03-convolution",
+        "ex:03-moving-average",
+        "ex:03-stability"
+      ]
+    },
+    {
+      "chapter": "04-fourier-analysis-for-signals",
+      "title": "Fourier Analysis For Signals",
+      "notebook": "signal-processing/notebooks/built/04-fourier-analysis-for-signals.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:04-dtft",
+        "ex:04-dft-bin",
+        "ex:04-response"
+      ]
+    },
+    {
+      "chapter": "05-z-transform",
+      "title": "Z Transform",
+      "notebook": "signal-processing/notebooks/built/05-z-transform.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:05-roc",
+        "ex:05-stability",
+        "ex:05-difference"
+      ]
+    },
+    {
+      "chapter": "06-fft-and-spectral-estimation",
+      "title": "FFT And Spectral Estimation",
+      "notebook": "signal-processing/notebooks/built/06-fft-and-spectral-estimation.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:06-radix2",
+        "ex:06-window-choice",
+        "ex:06-periodogram"
+      ]
+    },
+    {
+      "chapter": "07-fir-and-iir-filter-design",
+      "title": "FIR And IIR Filter Design",
+      "notebook": "signal-processing/notebooks/built/07-fir-and-iir-filter-design.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:07-moving-average",
+        "ex:07-choice",
+        "ex:07-poles"
+      ]
+    },
+    {
+      "chapter": "08-random-signals-and-psd",
+      "title": "Random Signals And PSD",
+      "notebook": "signal-processing/notebooks/built/08-random-signals-and-psd.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:08-white-noise",
+        "ex:08-random-phase",
+        "ex:08-filter-noise"
+      ]
+    },
+    {
+      "chapter": "09-estimation-and-detection",
+      "title": "Estimation And Detection",
+      "notebook": "signal-processing/notebooks/built/09-estimation-and-detection.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:09-binary",
+        "ex:09-matched",
+        "ex:09-wiener"
+      ]
+    },
+    {
+      "chapter": "10-modulation-and-communications",
+      "title": "Modulation And Communications",
+      "notebook": "signal-processing/notebooks/built/10-modulation-and-communications.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:10-pam",
+        "ex:10-qpsk",
+        "ex:10-qam"
+      ]
+    },
+    {
+      "chapter": "11-signal-processing-synthesis",
+      "title": "Signal Processing Synthesis",
+      "notebook": "signal-processing/notebooks/built/11-signal-processing-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:11-noisy-tone",
+        "ex:11-smoother",
+        "ex:11-qam-errors"
+      ]
+    }
+  ]
+}

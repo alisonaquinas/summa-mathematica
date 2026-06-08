@@ -1,0 +1,292 @@
+{
+  "slug": "calculus-sequence",
+  "title": "Calculus: Single and Multivariable",
+  "notebook_dir": "calculus-sequence/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-change-and-limits",
+      "title": "Change And Limits",
+      "notebook": "calculus-sequence/notebooks/built/01-change-and-limits.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:limit-hole-three-views",
+        "ex:one-sided-jump-failure"
+      ]
+    },
+    {
+      "chapter": "02-continuity",
+      "title": "Continuity",
+      "notebook": "calculus-sequence/notebooks/built/02-continuity.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:continuity-fill-hole",
+        "ex:continuity-classify-piecewise",
+        "ex:continuity-infinite-discontinuity",
+        "ex:continuity-ivt-root"
+      ]
+    },
+    {
+      "chapter": "03-derivative-meaning",
+      "title": "Derivative Meaning",
+      "notebook": "calculus-sequence/notebooks/built/03-derivative-meaning.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:derivative-secant-tangent",
+        "ex:derivative-point-units",
+        "ex:derivative-function-limit",
+        "ex:derivative-continuity-not-enough"
+      ]
+    },
+    {
+      "chapter": "04-derivative-rules",
+      "title": "Derivative Rules",
+      "notebook": "calculus-sequence/notebooks/built/04-derivative-rules.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:derivative-product-versus-chain",
+        "ex:derivative-quotient-domain",
+        "ex:derivative-chain-stack",
+        "ex:derivative-implicit-circle"
+      ]
+    },
+    {
+      "chapter": "05-applications-of-derivatives",
+      "title": "Applications Of Derivatives",
+      "notebook": "calculus-sequence/notebooks/built/05-applications-of-derivatives.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:applications-curve-sketch",
+        "ex:applications-closed-interval",
+        "ex:applications-fence-optimization",
+        "ex:applications-linearization",
+        "ex:applications-related-rates",
+        "ex:applications-newton-lhopital"
+      ]
+    },
+    {
+      "chapter": "06-integral-meaning",
+      "title": "Integral Meaning",
+      "notebook": "calculus-sequence/notebooks/built/06-integral-meaning.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:integral-riemann-table",
+        "ex:integral-linear-rate",
+        "ex:integral-signed-total-area",
+        "ex:integral-properties",
+        "ex:integral-accumulation-function",
+        "ex:integral-average-value"
+      ]
+    },
+    {
+      "chapter": "07-integral-techniques",
+      "title": "Integral Techniques",
+      "notebook": "calculus-sequence/notebooks/built/07-integral-techniques.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:integral-techniques-parts",
+        "ex:integral-techniques-partial-fractions",
+        "ex:integral-techniques-trig-powers",
+        "ex:integral-techniques-trig-substitution",
+        "ex:integral-techniques-simpson",
+        "ex:integral-techniques-improper"
+      ]
+    },
+    {
+      "chapter": "08-applications-of-integrals",
+      "title": "Applications Of Integrals",
+      "notebook": "calculus-sequence/notebooks/built/08-applications-of-integrals.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:applications-integrals-area-between-curves",
+        "ex:applications-integrals-volume-choice",
+        "ex:applications-integrals-work-units",
+        "ex:applications-integrals-shell-washer-contrast",
+        "ex:applications-integrals-arc-length",
+        "ex:applications-integrals-surface-area",
+        "ex:applications-integrals-center-of-mass",
+        "ex:applications-integrals-signed-total"
+      ]
+    },
+    {
+      "chapter": "09-sequences-and-series",
+      "title": "Sequences And Series",
+      "notebook": "calculus-sequence/notebooks/built/09-sequences-and-series.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:harmonic-warning",
+        "ex:alternating-series-classification",
+        "ex:sequence-limit-rational",
+        "ex:geometric-series-sum",
+        "ex:series-direct-comparison",
+        "ex:series-limit-comparison",
+        "ex:series-integral-test",
+        "ex:alternating-estimate",
+        "ex:series-ratio-test",
+        "ex:series-root-test"
+      ]
+    },
+    {
+      "chapter": "10-power-series",
+      "title": "Power Series",
+      "notebook": "calculus-sequence/notebooks/built/10-power-series.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:power-series-interval",
+        "ex:taylor-known-series",
+        "ex:maclaurin-from-derivatives",
+        "ex:power-series-differentiate",
+        "ex:power-series-integrate",
+        "ex:taylor-remainder-bound"
+      ]
+    },
+    {
+      "chapter": "11-parametric-and-polar",
+      "title": "Parametric And Polar",
+      "notebook": "calculus-sequence/notebooks/built/11-parametric-and-polar.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:parametric-polar-parametric-slope-speed",
+        "ex:parametric-polar-velocity-acceleration-curvature",
+        "ex:parametric-polar-arc-length-evaluation",
+        "ex:parametric-polar-slope-tangent",
+        "ex:parametric-polar-polar-arc-length",
+        "ex:parametric-polar-one-loop-area"
+      ]
+    },
+    {
+      "chapter": "12-vectors-and-space",
+      "title": "Vectors And Space",
+      "notebook": "calculus-sequence/notebooks/built/12-vectors-and-space.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:projection-check",
+        "ex:cross-product-area",
+        "ex:plane-from-points",
+        "ex:line-from-two-points",
+        "ex:point-plane-distance",
+        "ex:coordinate-conversion-check",
+        "ex:standard-surface-identification"
+      ]
+    },
+    {
+      "chapter": "13-partial-derivatives",
+      "title": "Partial Derivatives",
+      "notebook": "calculus-sequence/notebooks/built/13-partial-derivatives.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:gradient-directional",
+        "ex:tangent-plane",
+        "ex:multivariable-limit-path-test",
+        "ex:multivariable-chain-rule",
+        "ex:multivariable-second-derivative-test",
+        "ex:lagrange-multiplier-full"
+      ]
+    },
+    {
+      "chapter": "14-multiple-integrals",
+      "title": "Multiple Integrals",
+      "notebook": "calculus-sequence/notebooks/built/14-multiple-integrals.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:multiple-integral-triangle",
+        "ex:order-change-region",
+        "ex:polar-quarter-annulus",
+        "ex:spherical-ball-volume"
+      ]
+    },
+    {
+      "chapter": "15-vector-fields",
+      "title": "Vector Fields",
+      "notebook": "calculus-sequence/notebooks/built/15-vector-fields.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:radial-field-flow",
+        "ex:flow-line-setup",
+        "ex:conservative-potential",
+        "ex:punctured-plane-circulation",
+        "ex:wind-field-model",
+        "ex:divergence-curl-contrast"
+      ]
+    },
+    {
+      "chapter": "16-line-integrals",
+      "title": "Line Integrals",
+      "notebook": "calculus-sequence/notebooks/built/16-line-integrals.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:line-integral-work",
+        "ex:line-integral-scalar",
+        "ex:line-integral-potential-endpoints",
+        "ex:line-integral-closed-circulation",
+        "ex:line-integral-path-comparison",
+        "ex:line-integral-green-theorem"
+      ]
+    },
+    {
+      "chapter": "17-surface-integrals",
+      "title": "Surface Integrals",
+      "notebook": "calculus-sequence/notebooks/built/17-surface-integrals.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:surface-integral-graph",
+        "ex:flux-square",
+        "ex:parametric-cylinder-surface",
+        "ex:closed-surface-flux-direct",
+        "ex:surface-stokes-routing",
+        "ex:surface-divergence-routing"
+      ]
+    },
+    {
+      "chapter": "18-calculus-synthesis",
+      "title": "Calculus Synthesis",
+      "notebook": "calculus-sequence/notebooks/built/18-calculus-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:synthesis-integral-choice",
+        "ex:synthesis-local-global",
+        "ex:synthesis-series-routing",
+        "ex:synthesis-coordinate-routing",
+        "ex:synthesis-optimization-accumulation",
+        "ex:synthesis-vector-theorem-selection",
+        "ex:synthesis-orientation-repair",
+        "ex:synthesis-differential-equation"
+      ]
+    }
+  ]
+}

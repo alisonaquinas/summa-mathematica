@@ -1,0 +1,127 @@
+{
+  "slug": "geometric-algebra",
+  "title": "Geometric Algebra",
+  "notebook_dir": "geometric-algebra/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-quadratic-forms-and-clifford-algebras",
+      "title": "Quadratic Forms And Clifford Algebras",
+      "notebook": "geometric-algebra/notebooks/built/01-quadratic-forms-and-clifford-algebras.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:quadratic-forms-and-clifford-algebras-routing",
+        "ex:quadratic-forms-and-clifford-algebras-calculation"
+      ]
+    },
+    {
+      "chapter": "02-vectors-bivectors-and-multivectors",
+      "title": "Vectors Bivectors And Multivectors",
+      "notebook": "geometric-algebra/notebooks/built/02-vectors-bivectors-and-multivectors.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:vectors-bivectors-and-multivectors-routing",
+        "ex:vectors-bivectors-and-multivectors-calculation"
+      ]
+    },
+    {
+      "chapter": "03-geometric-product",
+      "title": "Geometric Product",
+      "notebook": "geometric-algebra/notebooks/built/03-geometric-product.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:geometric-product-routing",
+        "ex:geometric-product-calculation"
+      ]
+    },
+    {
+      "chapter": "04-outer-product-and-duality",
+      "title": "Outer Product And Duality",
+      "notebook": "geometric-algebra/notebooks/built/04-outer-product-and-duality.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:outer-product-and-duality-routing",
+        "ex:outer-product-and-duality-calculation"
+      ]
+    },
+    {
+      "chapter": "05-rotors-and-reflections",
+      "title": "Rotors And Reflections",
+      "notebook": "geometric-algebra/notebooks/built/05-rotors-and-reflections.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:rotors-and-reflections-routing",
+        "ex:rotors-and-reflections-calculation"
+      ]
+    },
+    {
+      "chapter": "06-pin-and-spin-groups",
+      "title": "Pin And Spin Groups",
+      "notebook": "geometric-algebra/notebooks/built/06-pin-and-spin-groups.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:pin-and-spin-groups-routing",
+        "ex:pin-and-spin-groups-calculation"
+      ]
+    },
+    {
+      "chapter": "07-conformal-geometric-algebra",
+      "title": "Conformal Geometric Algebra",
+      "notebook": "geometric-algebra/notebooks/built/07-conformal-geometric-algebra.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:conformal-geometric-algebra-routing",
+        "ex:conformal-geometric-algebra-calculation"
+      ]
+    },
+    {
+      "chapter": "08-geometric-calculus",
+      "title": "Geometric Calculus",
+      "notebook": "geometric-algebra/notebooks/built/08-geometric-calculus.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:geometric-calculus-routing",
+        "ex:geometric-calculus-calculation"
+      ]
+    },
+    {
+      "chapter": "09-spacetime-algebra",
+      "title": "Spacetime Algebra",
+      "notebook": "geometric-algebra/notebooks/built/09-spacetime-algebra.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:spacetime-algebra-routing",
+        "ex:spacetime-algebra-calculation"
+      ]
+    },
+    {
+      "chapter": "10-geometric-algebra-synthesis",
+      "title": "Geometric Algebra Synthesis",
+      "notebook": "geometric-algebra/notebooks/built/10-geometric-algebra-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:geometric-algebra-synthesis-routing",
+        "ex:geometric-algebra-synthesis-calculation"
+      ]
+    }
+  ]
+}

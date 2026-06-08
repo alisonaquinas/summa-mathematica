@@ -1,0 +1,127 @@
+{
+  "slug": "game-theory",
+  "title": "Game Theory",
+  "notebook_dir": "game-theory/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-strategic-form-games",
+      "title": "Strategic Form Games",
+      "notebook": "game-theory/notebooks/built/01-strategic-form-games.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:strategic-form-games-routing",
+        "ex:strategic-form-games-calculation"
+      ]
+    },
+    {
+      "chapter": "02-dominance-and-best-responses",
+      "title": "Dominance And Best Responses",
+      "notebook": "game-theory/notebooks/built/02-dominance-and-best-responses.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:dominance-and-best-responses-routing",
+        "ex:dominance-and-best-responses-calculation"
+      ]
+    },
+    {
+      "chapter": "03-mixed-strategy-equilibrium",
+      "title": "Mixed Strategy Equilibrium",
+      "notebook": "game-theory/notebooks/built/03-mixed-strategy-equilibrium.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:mixed-strategy-equilibrium-routing",
+        "ex:mixed-strategy-equilibrium-calculation"
+      ]
+    },
+    {
+      "chapter": "04-extensive-form-games",
+      "title": "Extensive Form Games",
+      "notebook": "game-theory/notebooks/built/04-extensive-form-games.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:extensive-form-games-routing",
+        "ex:extensive-form-games-calculation"
+      ]
+    },
+    {
+      "chapter": "05-bargaining-and-cooperative-games",
+      "title": "Bargaining And Cooperative Games",
+      "notebook": "game-theory/notebooks/built/05-bargaining-and-cooperative-games.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:bargaining-and-cooperative-games-routing",
+        "ex:bargaining-and-cooperative-games-calculation"
+      ]
+    },
+    {
+      "chapter": "06-shapley-value",
+      "title": "Shapley Value",
+      "notebook": "game-theory/notebooks/built/06-shapley-value.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:shapley-value-routing",
+        "ex:shapley-value-calculation"
+      ]
+    },
+    {
+      "chapter": "07-bayesian-games",
+      "title": "Bayesian Games",
+      "notebook": "game-theory/notebooks/built/07-bayesian-games.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:bayesian-games-routing",
+        "ex:bayesian-games-calculation"
+      ]
+    },
+    {
+      "chapter": "08-auctions-and-mechanism-design",
+      "title": "Auctions And Mechanism Design",
+      "notebook": "game-theory/notebooks/built/08-auctions-and-mechanism-design.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:auctions-and-mechanism-design-routing",
+        "ex:auctions-and-mechanism-design-calculation"
+      ]
+    },
+    {
+      "chapter": "09-repeated-and-evolutionary-games",
+      "title": "Repeated And Evolutionary Games",
+      "notebook": "game-theory/notebooks/built/09-repeated-and-evolutionary-games.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:repeated-and-evolutionary-games-routing",
+        "ex:repeated-and-evolutionary-games-calculation"
+      ]
+    },
+    {
+      "chapter": "10-game-theory-synthesis",
+      "title": "Game Theory Synthesis",
+      "notebook": "game-theory/notebooks/built/10-game-theory-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:game-theory-synthesis-routing",
+        "ex:game-theory-synthesis-calculation"
+      ]
+    }
+  ]
+}

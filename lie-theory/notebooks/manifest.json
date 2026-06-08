@@ -1,0 +1,139 @@
+{
+  "slug": "lie-theory",
+  "title": "Lie Theory",
+  "notebook_dir": "lie-theory/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-matrix-lie-groups",
+      "title": "Matrix Lie Groups",
+      "notebook": "lie-theory/notebooks/built/01-matrix-lie-groups.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-matrix-lie-groups"
+      ]
+    },
+    {
+      "chapter": "02-exponential-map-and-bch",
+      "title": "Exponential Map And BCH",
+      "notebook": "lie-theory/notebooks/built/02-exponential-map-and-bch.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-exponential-map-and-bch"
+      ]
+    },
+    {
+      "chapter": "03-lie-algebras",
+      "title": "Lie Algebras",
+      "notebook": "lie-theory/notebooks/built/03-lie-algebras.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-lie-algebras"
+      ]
+    },
+    {
+      "chapter": "04-solvable-nilpotent-semisimple",
+      "title": "Solvable Nilpotent Semisimple",
+      "notebook": "lie-theory/notebooks/built/04-solvable-nilpotent-semisimple.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-solvable-nilpotent-semisimple"
+      ]
+    },
+    {
+      "chapter": "05-representations",
+      "title": "Representations",
+      "notebook": "lie-theory/notebooks/built/05-representations.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-representations"
+      ]
+    },
+    {
+      "chapter": "06-sl2-and-highest-weights",
+      "title": "SL2 And Highest Weights",
+      "notebook": "lie-theory/notebooks/built/06-sl2-and-highest-weights.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-sl2-and-highest-weights"
+      ]
+    },
+    {
+      "chapter": "07-root-systems",
+      "title": "Root Systems",
+      "notebook": "lie-theory/notebooks/built/07-root-systems.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-root-systems"
+      ]
+    },
+    {
+      "chapter": "08-dynkin-classification",
+      "title": "Dynkin Classification",
+      "notebook": "lie-theory/notebooks/built/08-dynkin-classification.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-dynkin-classification"
+      ]
+    },
+    {
+      "chapter": "09-compact-lie-groups",
+      "title": "Compact Lie Groups",
+      "notebook": "lie-theory/notebooks/built/09-compact-lie-groups.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-compact-lie-groups"
+      ]
+    },
+    {
+      "chapter": "10-characters-and-weyl-formulas",
+      "title": "Characters And Weyl Formulas",
+      "notebook": "lie-theory/notebooks/built/10-characters-and-weyl-formulas.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-characters-and-weyl-formulas"
+      ]
+    },
+    {
+      "chapter": "11-noncompact-and-advanced-routes",
+      "title": "Noncompact And Advanced Routes",
+      "notebook": "lie-theory/notebooks/built/11-noncompact-and-advanced-routes.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-noncompact-and-advanced-routes"
+      ]
+    },
+    {
+      "chapter": "12-lie-theory-synthesis",
+      "title": "Lie Theory Synthesis",
+      "notebook": "lie-theory/notebooks/built/12-lie-theory-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:lie-theory-lie-theory-synthesis"
+      ]
+    }
+  ]
+}

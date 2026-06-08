@@ -1,0 +1,127 @@
+{
+  "slug": "harmonic-analysis-ii",
+  "title": "Harmonic Analysis II",
+  "notebook_dir": "harmonic-analysis-ii/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-wavelets-and-multiresolution",
+      "title": "Wavelets And Multiresolution",
+      "notebook": "harmonic-analysis-ii/notebooks/built/01-wavelets-and-multiresolution.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:wavelets-and-multiresolution-routing",
+        "ex:wavelets-and-multiresolution-calculation"
+      ]
+    },
+    {
+      "chapter": "02-frames",
+      "title": "Frames",
+      "notebook": "harmonic-analysis-ii/notebooks/built/02-frames.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:frames-routing",
+        "ex:frames-calculation"
+      ]
+    },
+    {
+      "chapter": "03-gabor-analysis",
+      "title": "Gabor Analysis",
+      "notebook": "harmonic-analysis-ii/notebooks/built/03-gabor-analysis.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:gabor-analysis-routing",
+        "ex:gabor-analysis-calculation"
+      ]
+    },
+    {
+      "chapter": "04-time-frequency-localization",
+      "title": "Time Frequency Localization",
+      "notebook": "harmonic-analysis-ii/notebooks/built/04-time-frequency-localization.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:time-frequency-localization-routing",
+        "ex:time-frequency-localization-calculation"
+      ]
+    },
+    {
+      "chapter": "05-modulation-spaces",
+      "title": "Modulation Spaces",
+      "notebook": "harmonic-analysis-ii/notebooks/built/05-modulation-spaces.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:modulation-spaces-routing",
+        "ex:modulation-spaces-calculation"
+      ]
+    },
+    {
+      "chapter": "06-phase-plane-methods",
+      "title": "Phase Plane Methods",
+      "notebook": "harmonic-analysis-ii/notebooks/built/06-phase-plane-methods.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:phase-plane-methods-routing",
+        "ex:phase-plane-methods-calculation"
+      ]
+    },
+    {
+      "chapter": "07-restriction-and-strichartz",
+      "title": "Restriction And Strichartz",
+      "notebook": "harmonic-analysis-ii/notebooks/built/07-restriction-and-strichartz.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:restriction-and-strichartz-routing",
+        "ex:restriction-and-strichartz-calculation"
+      ]
+    },
+    {
+      "chapter": "08-microlocal-analysis-preview",
+      "title": "Microlocal Analysis Preview",
+      "notebook": "harmonic-analysis-ii/notebooks/built/08-microlocal-analysis-preview.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:microlocal-analysis-preview-routing",
+        "ex:microlocal-analysis-preview-calculation"
+      ]
+    },
+    {
+      "chapter": "09-scattering-and-probabilistic-fourier-methods",
+      "title": "Scattering And Probabilistic Fourier Methods",
+      "notebook": "harmonic-analysis-ii/notebooks/built/09-scattering-and-probabilistic-fourier-methods.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:scattering-and-probabilistic-fourier-methods-routing",
+        "ex:scattering-and-probabilistic-fourier-methods-calculation"
+      ]
+    },
+    {
+      "chapter": "10-harmonic-analysis-ii-synthesis",
+      "title": "Harmonic Analysis Ii Synthesis",
+      "notebook": "harmonic-analysis-ii/notebooks/built/10-harmonic-analysis-ii-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:harmonic-analysis-ii-synthesis-routing",
+        "ex:harmonic-analysis-ii-synthesis-calculation"
+      ]
+    }
+  ]
+}

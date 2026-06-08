@@ -1,0 +1,248 @@
+{
+  "slug": "abstract-algebra",
+  "title": "Abstract Algebra",
+  "notebook_dir": "abstract-algebra/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-groups",
+      "title": "Groups",
+      "notebook": "abstract-algebra/notebooks/built/01-groups.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:additive-residue-groups",
+        "ex:unit-group-u12",
+        "ex:permutation-s3",
+        "ex:dihedral-square",
+        "ex:matrix-group",
+        "ex:group-nonexamples"
+      ]
+    },
+    {
+      "chapter": "02-subgroups",
+      "title": "Subgroups",
+      "notebook": "abstract-algebra/notebooks/built/02-subgroups.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:z12-generated-subgroups",
+        "ex:s3-subgroup-lattice",
+        "ex:z12-cosets",
+        "ex:s3-cosets"
+      ]
+    },
+    {
+      "chapter": "03-homomorphisms",
+      "title": "Homomorphisms",
+      "notebook": "abstract-algebra/notebooks/built/03-homomorphisms.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:cyclic-z18-to-z6",
+        "ex:s3-sign-kernel",
+        "ex:determinant-gl2",
+        "ex:inner-automorphism"
+      ]
+    },
+    {
+      "chapter": "04-quotient-groups",
+      "title": "Quotient Groups",
+      "notebook": "abstract-algebra/notebooks/built/04-quotient-groups.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:z-mod-n-quotient",
+        "ex:s3-mod-a3",
+        "ex:nonnormal-coset-failure",
+        "ex:commutator-quotient-s3"
+      ]
+    },
+    {
+      "chapter": "05-group-actions",
+      "title": "Group Actions",
+      "notebook": "abstract-algebra/notebooks/built/05-group-actions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:d4-vertex-action",
+        "ex:s3-conjugation-centralizer",
+        "ex:burnside-square-colorings",
+        "ex:sylow-order-twenty-one",
+        "ex:sylow-proof-route-order-forty-five",
+        "ex:sylow-conjugacy-coset-action"
+      ]
+    },
+    {
+      "chapter": "06-rings",
+      "title": "Rings",
+      "notebook": "abstract-algebra/notebooks/built/06-rings.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:zmod-twelve-elements",
+        "ex:polynomial-ring-check",
+        "ex:matrix-noncommutative-ring",
+        "ex:domain-tower-z-and-fx"
+      ]
+    },
+    {
+      "chapter": "07-ideals-and-quotients",
+      "title": "Ideals And Quotients",
+      "notebook": "abstract-algebra/notebooks/built/07-ideals-and-quotients.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:ideal-vs-subring",
+        "ex:integer-principal-quotient",
+        "ex:polynomial-x-quotient",
+        "ex:zx-two-x-quotient",
+        "ex:crt-mod-fifteen"
+      ]
+    },
+    {
+      "chapter": "08-polynomial-rings",
+      "title": "Polynomial Rings",
+      "notebook": "abstract-algebra/notebooks/built/08-polynomial-rings.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:polynomial-division-q",
+        "ex:principal-ideal-fx",
+        "ex:factor-q-r-c",
+        "ex:finite-field-factorization",
+        "ex:mod-p-inconclusive",
+        "ex:finite-field-squarefree-factorization"
+      ]
+    },
+    {
+      "chapter": "09-modules",
+      "title": "Modules",
+      "notebook": "abstract-algebra/notebooks/built/09-modules.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:z-module-abelian-group",
+        "ex:vector-space-as-module",
+        "ex:ideal-as-module",
+        "ex:quotient-z-module",
+        "ex:module-hom-z-to-z6",
+        "ex:short-exact-z-four",
+        "ex:tensor-z-two-z-three",
+        "ex:smith-z-presentation",
+        "ex:projective-lifting-z",
+        "ex:smith-row-column-workflow",
+        "ex:fx-module-jordan-bridge",
+        "ex:rational-canonical-invariant-factors"
+      ]
+    },
+    {
+      "chapter": "10-fields",
+      "title": "Fields",
+      "notebook": "abstract-algebra/notebooks/built/10-fields.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:field-domain-classification",
+        "ex:fraction-field-f3t",
+        "ex:f2-quadratic-field",
+        "ex:reducible-quotient-failure"
+      ]
+    },
+    {
+      "chapter": "11-field-extensions",
+      "title": "Field Extensions",
+      "notebook": "abstract-algebra/notebooks/built/11-field-extensions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:q-sqrt-two-degree",
+        "ex:tower-degree",
+        "ex:splitting-field-cubic",
+        "ex:characteristic-p-separability"
+      ]
+    },
+    {
+      "chapter": "12-galois-correspondence",
+      "title": "Galois Correspondence",
+      "notebook": "abstract-algebra/notebooks/built/12-galois-correspondence.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:quadratic-correspondence",
+        "ex:biquadratic-correspondence",
+        "ex:non-galois-cubic-warning"
+      ]
+    },
+    {
+      "chapter": "13-categories",
+      "title": "Categories",
+      "notebook": "abstract-algebra/notebooks/built/13-categories.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:grp-category-check",
+        "ex:unit-group-functor",
+        "ex:double-dual-naturality",
+        "ex:abelianization-naturality"
+      ]
+    },
+    {
+      "chapter": "14-universal-properties",
+      "title": "Universal Properties",
+      "notebook": "abstract-algebra/notebooks/built/14-universal-properties.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:product-zmod-projections",
+        "ex:module-coproduct-direct-sum",
+        "ex:equalizer-kernel-like",
+        "ex:pushout-amalgamated-modules",
+        "ex:quotient-group-factor-map",
+        "ex:quotient-ring-factor-map",
+        "ex:free-module-extension",
+        "ex:free-group-extension",
+        "ex:tensor-factor-map"
+      ]
+    },
+    {
+      "chapter": "15-computational-algebra",
+      "title": "Computational Algebra",
+      "notebook": "abstract-algebra/notebooks/built/15-computational-algebra.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:inverse-mod-seventy-nine",
+        "ex:factor-screen-f3",
+        "ex:groebner-normal-form"
+      ]
+    },
+    {
+      "chapter": "16-abstract-algebra-synthesis",
+      "title": "Abstract Algebra Synthesis",
+      "notebook": "abstract-algebra/notebooks/built/16-abstract-algebra-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:quotient-field-module-universal",
+        "ex:galois-root-action-synthesis",
+        "ex:pid-module-presentation-synthesis"
+      ]
+    }
+  ]
+}

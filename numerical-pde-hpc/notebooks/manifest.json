@@ -1,0 +1,127 @@
+{
+  "slug": "numerical-pde-hpc",
+  "title": "Numerical PDE And HPC",
+  "notebook_dir": "numerical-pde-hpc/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-finite-difference-pdes",
+      "title": "Finite Difference Pdes",
+      "notebook": "numerical-pde-hpc/notebooks/built/01-finite-difference-pdes.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:finite-difference-pdes-routing",
+        "ex:finite-difference-pdes-calculation"
+      ]
+    },
+    {
+      "chapter": "02-finite-volume-methods",
+      "title": "Finite Volume Methods",
+      "notebook": "numerical-pde-hpc/notebooks/built/02-finite-volume-methods.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:finite-volume-methods-routing",
+        "ex:finite-volume-methods-calculation"
+      ]
+    },
+    {
+      "chapter": "03-finite-element-methods",
+      "title": "Finite Element Methods",
+      "notebook": "numerical-pde-hpc/notebooks/built/03-finite-element-methods.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:finite-element-methods-routing",
+        "ex:finite-element-methods-calculation"
+      ]
+    },
+    {
+      "chapter": "04-spectral-methods",
+      "title": "Spectral Methods",
+      "notebook": "numerical-pde-hpc/notebooks/built/04-spectral-methods.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:spectral-methods-routing",
+        "ex:spectral-methods-calculation"
+      ]
+    },
+    {
+      "chapter": "05-stability-and-cfl",
+      "title": "Stability And Cfl",
+      "notebook": "numerical-pde-hpc/notebooks/built/05-stability-and-cfl.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:stability-and-cfl-routing",
+        "ex:stability-and-cfl-calculation"
+      ]
+    },
+    {
+      "chapter": "06-sparse-solvers-and-preconditioning",
+      "title": "Sparse Solvers And Preconditioning",
+      "notebook": "numerical-pde-hpc/notebooks/built/06-sparse-solvers-and-preconditioning.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:sparse-solvers-and-preconditioning-routing",
+        "ex:sparse-solvers-and-preconditioning-calculation"
+      ]
+    },
+    {
+      "chapter": "07-multigrid",
+      "title": "Multigrid",
+      "notebook": "numerical-pde-hpc/notebooks/built/07-multigrid.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:multigrid-routing",
+        "ex:multigrid-calculation"
+      ]
+    },
+    {
+      "chapter": "08-parallel-cost-models",
+      "title": "Parallel Cost Models",
+      "notebook": "numerical-pde-hpc/notebooks/built/08-parallel-cost-models.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:parallel-cost-models-routing",
+        "ex:parallel-cost-models-calculation"
+      ]
+    },
+    {
+      "chapter": "09-moving-meshes",
+      "title": "Moving Meshes",
+      "notebook": "numerical-pde-hpc/notebooks/built/09-moving-meshes.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:moving-meshes-routing",
+        "ex:moving-meshes-calculation"
+      ]
+    },
+    {
+      "chapter": "10-numerical-pde-hpc-synthesis",
+      "title": "Numerical Pde Hpc Synthesis",
+      "notebook": "numerical-pde-hpc/notebooks/built/10-numerical-pde-hpc-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:numerical-pde-hpc-synthesis-routing",
+        "ex:numerical-pde-hpc-synthesis-calculation"
+      ]
+    }
+  ]
+}

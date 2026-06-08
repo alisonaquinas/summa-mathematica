@@ -1,0 +1,175 @@
+{
+  "slug": "partial-differential-equations",
+  "title": "Partial Differential Equations",
+  "notebook_dir": "partial-differential-equations/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-first-order-pdes",
+      "title": "First Order Pdes",
+      "notebook": "partial-differential-equations/notebooks/built/01-first-order-pdes.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:lagrange-two-integrals",
+        "ex:cauchy-curve-characteristics",
+        "ex:clairaut-nonlinear-integral",
+        "ex:charpit-computation"
+      ]
+    },
+    {
+      "chapter": "02-heat-equation",
+      "title": "Heat Equation",
+      "notebook": "partial-differential-equations/notebooks/built/02-heat-equation.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:heat-separated-bar",
+        "ex:heat-multimode-coefficients",
+        "ex:heat-neumann-zero-mode",
+        "ex:heat-steady-subtraction",
+        "ex:heat-kernel-line"
+      ]
+    },
+    {
+      "chapter": "03-wave-equation",
+      "title": "Wave Equation",
+      "notebook": "partial-differential-equations/notebooks/built/03-wave-equation.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:wave-dalembert",
+        "ex:wave-energy",
+        "ex:wave-fixed-string-modes"
+      ]
+    },
+    {
+      "chapter": "04-laplace-equation",
+      "title": "Laplace Equation",
+      "notebook": "partial-differential-equations/notebooks/built/04-laplace-equation.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:laplace-rectangle",
+        "ex:laplace-disk-poisson-mode",
+        "ex:laplace-neumann-compatibility",
+        "ex:laplace-maximum-principle"
+      ]
+    },
+    {
+      "chapter": "05-weak-solutions",
+      "title": "Weak Solutions",
+      "notebook": "partial-differential-equations/notebooks/built/05-weak-solutions.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:weak-poisson",
+        "ex:weak-transport-jump",
+        "ex:weak-natural-boundary"
+      ]
+    },
+    {
+      "chapter": "06-sobolev-methods",
+      "title": "Sobolev Methods",
+      "notebook": "partial-differential-equations/notebooks/built/06-sobolev-methods.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:sobolev-weak-derivative",
+        "ex:lax-milgram-poisson",
+        "ex:sobolev-trace-choice",
+        "ex:sobolev-dual-load"
+      ]
+    },
+    {
+      "chapter": "07-green-functions",
+      "title": "Green Functions",
+      "notebook": "partial-differential-equations/notebooks/built/07-green-functions.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:green-interval-dirichlet",
+        "ex:green-half-line-image",
+        "ex:green-free-space-poisson",
+        "ex:green-jump-computation"
+      ]
+    },
+    {
+      "chapter": "08-distributions",
+      "title": "Distributions",
+      "notebook": "partial-differential-equations/notebooks/built/08-distributions.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:distribution-heaviside",
+        "ex:distribution-delta-source",
+        "ex:distribution-test-function-practice"
+      ]
+    },
+    {
+      "chapter": "09-fourier-methods",
+      "title": "Fourier Methods",
+      "notebook": "partial-differential-equations/notebooks/built/09-fourier-methods.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:fourier-sine-coefficients",
+        "ex:fourier-transform-heat",
+        "ex:fourier-half-line-sine-transform",
+        "ex:fourier-parseval-decay",
+        "ex:fourier-routing-table"
+      ]
+    },
+    {
+      "chapter": "10-elliptic-equations",
+      "title": "Elliptic Equations",
+      "notebook": "partial-differential-equations/notebooks/built/10-elliptic-equations.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:elliptic-weak-poisson",
+        "ex:elliptic-maximum-uniqueness",
+        "ex:elliptic-variable-coefficient-check",
+        "ex:elliptic-regularity-limit"
+      ]
+    },
+    {
+      "chapter": "11-nonlinear-introduction",
+      "title": "Nonlinear Introduction",
+      "notebook": "partial-differential-equations/notebooks/built/11-nonlinear-introduction.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:burgers-characteristics",
+        "ex:rankine-hugoniot",
+        "ex:burgers-rarefaction-fan",
+        "ex:viscous-burgers-routing"
+      ]
+    },
+    {
+      "chapter": "12-partial-differential-equations-synthesis",
+      "title": "Partial Differential Equations Synthesis",
+      "notebook": "partial-differential-equations/notebooks/built/12-partial-differential-equations-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:synthesis-method-table",
+        "ex:synthesis-integrated-cases",
+        "ex:synthesis-operator-canonical-transform",
+        "ex:synthesis-laplace-transform-bvp",
+        "ex:synthesis-special-spectrum"
+      ]
+    }
+  ]
+}

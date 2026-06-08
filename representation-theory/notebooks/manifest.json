@@ -1,0 +1,115 @@
+{
+  "slug": "representation-theory",
+  "title": "Representation Theory",
+  "notebook_dir": "representation-theory/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-group-representations",
+      "title": "Group Representations",
+      "notebook": "representation-theory/notebooks/built/01-group-representations.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:group-representations-routing",
+        "ex:group-representations-calculation"
+      ]
+    },
+    {
+      "chapter": "02-characters",
+      "title": "Characters",
+      "notebook": "representation-theory/notebooks/built/02-characters.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:characters-routing",
+        "ex:characters-calculation"
+      ]
+    },
+    {
+      "chapter": "03-orthogonality-relations",
+      "title": "Orthogonality Relations",
+      "notebook": "representation-theory/notebooks/built/03-orthogonality-relations.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:orthogonality-relations-routing",
+        "ex:orthogonality-relations-calculation"
+      ]
+    },
+    {
+      "chapter": "04-maschke-and-semisimplicity",
+      "title": "Maschke And Semisimplicity",
+      "notebook": "representation-theory/notebooks/built/04-maschke-and-semisimplicity.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:maschke-and-semisimplicity-routing",
+        "ex:maschke-and-semisimplicity-calculation"
+      ]
+    },
+    {
+      "chapter": "05-induced-representations",
+      "title": "Induced Representations",
+      "notebook": "representation-theory/notebooks/built/05-induced-representations.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:induced-representations-routing",
+        "ex:induced-representations-calculation"
+      ]
+    },
+    {
+      "chapter": "06-representation-rings",
+      "title": "Representation Rings",
+      "notebook": "representation-theory/notebooks/built/06-representation-rings.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:representation-rings-routing",
+        "ex:representation-rings-calculation"
+      ]
+    },
+    {
+      "chapter": "07-semisimple-algebras",
+      "title": "Semisimple Algebras",
+      "notebook": "representation-theory/notebooks/built/07-semisimple-algebras.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:semisimple-algebras-routing",
+        "ex:semisimple-algebras-calculation"
+      ]
+    },
+    {
+      "chapter": "08-character-tables",
+      "title": "Character Tables",
+      "notebook": "representation-theory/notebooks/built/08-character-tables.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:character-tables-routing",
+        "ex:character-tables-calculation"
+      ]
+    },
+    {
+      "chapter": "09-representation-theory-synthesis",
+      "title": "Representation Theory Synthesis",
+      "notebook": "representation-theory/notebooks/built/09-representation-theory-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:representation-theory-synthesis-routing",
+        "ex:representation-theory-synthesis-calculation"
+      ]
+    }
+  ]
+}

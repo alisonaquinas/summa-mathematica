@@ -1,0 +1,115 @@
+{
+  "slug": "signal-processing-ii",
+  "title": "Signal Processing II",
+  "notebook_dir": "signal-processing-ii/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-multirate-dsp",
+      "title": "Multirate Dsp",
+      "notebook": "signal-processing-ii/notebooks/built/01-multirate-dsp.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:multirate-dsp-routing",
+        "ex:multirate-dsp-calculation"
+      ]
+    },
+    {
+      "chapter": "02-filter-banks",
+      "title": "Filter Banks",
+      "notebook": "signal-processing-ii/notebooks/built/02-filter-banks.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:filter-banks-routing",
+        "ex:filter-banks-calculation"
+      ]
+    },
+    {
+      "chapter": "03-wavelet-filtering",
+      "title": "Wavelet Filtering",
+      "notebook": "signal-processing-ii/notebooks/built/03-wavelet-filtering.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:wavelet-filtering-routing",
+        "ex:wavelet-filtering-calculation"
+      ]
+    },
+    {
+      "chapter": "04-array-processing",
+      "title": "Array Processing",
+      "notebook": "signal-processing-ii/notebooks/built/04-array-processing.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:array-processing-routing",
+        "ex:array-processing-calculation"
+      ]
+    },
+    {
+      "chapter": "05-beamforming",
+      "title": "Beamforming",
+      "notebook": "signal-processing-ii/notebooks/built/05-beamforming.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:beamforming-routing",
+        "ex:beamforming-calculation"
+      ]
+    },
+    {
+      "chapter": "06-synthetic-aperture-processing",
+      "title": "Synthetic Aperture Processing",
+      "notebook": "signal-processing-ii/notebooks/built/06-synthetic-aperture-processing.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:synthetic-aperture-processing-routing",
+        "ex:synthetic-aperture-processing-calculation"
+      ]
+    },
+    {
+      "chapter": "07-adaptive-filtering-at-depth",
+      "title": "Adaptive Filtering At Depth",
+      "notebook": "signal-processing-ii/notebooks/built/07-adaptive-filtering-at-depth.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:adaptive-filtering-at-depth-routing",
+        "ex:adaptive-filtering-at-depth-calculation"
+      ]
+    },
+    {
+      "chapter": "08-color-science-and-icc",
+      "title": "Color Science And Icc",
+      "notebook": "signal-processing-ii/notebooks/built/08-color-science-and-icc.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:color-science-and-icc-routing",
+        "ex:color-science-and-icc-calculation"
+      ]
+    },
+    {
+      "chapter": "09-signal-processing-ii-synthesis",
+      "title": "Signal Processing Ii Synthesis",
+      "notebook": "signal-processing-ii/notebooks/built/09-signal-processing-ii-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "signal_complex",
+      "rationale": "Signal, Fourier, complex-plane, or transform visualization.",
+      "example_ids": [
+        "ex:signal-processing-ii-synthesis-routing",
+        "ex:signal-processing-ii-synthesis-calculation"
+      ]
+    }
+  ]
+}

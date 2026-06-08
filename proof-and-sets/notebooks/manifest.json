@@ -1,0 +1,181 @@
+{
+  "slug": "proof-and-sets",
+  "title": "Proofs, Logic, and Sets",
+  "notebook_dir": "proof-and-sets/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-mathematical-speech",
+      "title": "Mathematical Speech",
+      "notebook": "proof-and-sets/notebooks/built/01-mathematical-speech.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:speech-classify",
+        "ex:truth-table-implication",
+        "ex:nested-quantifier-negation"
+      ]
+    },
+    {
+      "chapter": "02-sets-and-membership",
+      "title": "Sets And Membership",
+      "notebook": "proof-and-sets/notebooks/built/02-sets-and-membership.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:set-membership-test",
+        "ex:subset-proof",
+        "ex:power-set-cartesian-product"
+      ]
+    },
+    {
+      "chapter": "03-functions-and-relations",
+      "title": "Functions And Relations",
+      "notebook": "proof-and-sets/notebooks/built/03-functions-and-relations.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:function-check",
+        "ex:image-preimage",
+        "ex:not-function-repeated-input",
+        "ex:composition-inverse-check"
+      ]
+    },
+    {
+      "chapter": "04-direct-proof",
+      "title": "Direct Proof",
+      "notebook": "proof-and-sets/notebooks/built/04-direct-proof.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:direct-proof-divisibility",
+        "ex:direct-proof-subset"
+      ]
+    },
+    {
+      "chapter": "05-contrapositive-and-contradiction",
+      "title": "Contrapositive And Contradiction",
+      "notebook": "proof-and-sets/notebooks/built/05-contrapositive-and-contradiction.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:contrapositive-parity",
+        "ex:contradiction-membership",
+        "ex:quantified-negation-setup",
+        "ex:contradiction-parity-square",
+        "ex:contradiction-irrational-square-root-two",
+        "ex:indirect-method-choice"
+      ]
+    },
+    {
+      "chapter": "06-induction",
+      "title": "Induction",
+      "notebook": "proof-and-sets/notebooks/built/06-induction.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:induction-sum",
+        "ex:strong-induction-setup",
+        "ex:recursive-sequence-induction",
+        "ex:induction-invariant-parity",
+        "ex:broken-induction-diagnosis"
+      ]
+    },
+    {
+      "chapter": "07-set-operations",
+      "title": "Set Operations",
+      "notebook": "proof-and-sets/notebooks/built/07-set-operations.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:set-distributive-law",
+        "ex:de-morgan-complement",
+        "ex:difference-containment",
+        "ex:indexed-family-membership"
+      ]
+    },
+    {
+      "chapter": "08-relations-and-equivalence",
+      "title": "Relations And Equivalence",
+      "notebook": "proof-and-sets/notebooks/built/08-relations-and-equivalence.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:equivalence-mod-three",
+        "ex:equivalence-class-equality",
+        "ex:failed-equivalence-relation",
+        "ex:partition-from-equivalence",
+        "ex:representative-independence"
+      ]
+    },
+    {
+      "chapter": "09-orders",
+      "title": "Orders",
+      "notebook": "proof-and-sets/notebooks/built/09-orders.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:divisibility-order",
+        "ex:minimal-not-least",
+        "ex:bounds-subset-order",
+        "ex:hasse-diagram-covers",
+        "ex:failing-antisymmetry"
+      ]
+    },
+    {
+      "chapter": "10-counting-and-cardinality",
+      "title": "Counting And Cardinality",
+      "notebook": "proof-and-sets/notebooks/built/10-counting-and-cardinality.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:even-integers-countable",
+        "ex:diagonal-template",
+        "ex:finite-counting-principles",
+        "ex:permutation-combination-formula",
+        "ex:pigeonhole-residue",
+        "ex:countable-pairs-listing",
+        "ex:cantor-power-set"
+      ]
+    },
+    {
+      "chapter": "11-proof-strategy",
+      "title": "Proof Strategy",
+      "notebook": "proof-and-sets/notebooks/built/11-proof-strategy.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:direct-or-contrapositive",
+        "ex:set-equality-routing",
+        "ex:existence-uniqueness-routing",
+        "ex:counterexample-routing",
+        "ex:function-proof-routing"
+      ]
+    },
+    {
+      "chapter": "12-proof-and-sets-synthesis",
+      "title": "Proof And Sets Synthesis",
+      "notebook": "proof-and-sets/notebooks/built/12-proof-and-sets-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:sets-functions-relations-cardinality-thread",
+        "ex:order-set-proof-thread",
+        "ex:counting-cardinality-thread",
+        "ex:repair-function-proof",
+        "ex:counterexample-hypothesis-check"
+      ]
+    }
+  ]
+}

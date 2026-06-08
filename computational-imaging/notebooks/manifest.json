@@ -1,0 +1,139 @@
+{
+  "slug": "computational-imaging",
+  "title": "Computational Imaging",
+  "notebook_dir": "computational-imaging/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-imaging-models",
+      "title": "Imaging Models",
+      "notebook": "computational-imaging/notebooks/built/01-imaging-models.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-imaging-models",
+        "ex:computational-imaging-imaging-models-boundary"
+      ]
+    },
+    {
+      "chapter": "02-radon-transform-and-sinograms",
+      "title": "Radon Transform And Sinograms",
+      "notebook": "computational-imaging/notebooks/built/02-radon-transform-and-sinograms.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-radon-transform-and-sinograms",
+        "ex:computational-imaging-radon-transform-and-sinograms-boundary"
+      ]
+    },
+    {
+      "chapter": "03-fourier-slice-and-fbp",
+      "title": "Fourier Slice And FBP",
+      "notebook": "computational-imaging/notebooks/built/03-fourier-slice-and-fbp.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-fourier-slice-and-fbp",
+        "ex:computational-imaging-fourier-slice-and-fbp-boundary"
+      ]
+    },
+    {
+      "chapter": "04-ct-system-geometries",
+      "title": "CT System Geometries",
+      "notebook": "computational-imaging/notebooks/built/04-ct-system-geometries.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-ct-system-geometries",
+        "ex:computational-imaging-ct-system-geometries-boundary"
+      ]
+    },
+    {
+      "chapter": "05-statistical-ct",
+      "title": "Statistical CT",
+      "notebook": "computational-imaging/notebooks/built/05-statistical-ct.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-statistical-ct",
+        "ex:computational-imaging-statistical-ct-boundary"
+      ]
+    },
+    {
+      "chapter": "06-emission-tomography",
+      "title": "Emission Tomography",
+      "notebook": "computational-imaging/notebooks/built/06-emission-tomography.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-emission-tomography",
+        "ex:computational-imaging-emission-tomography-boundary"
+      ]
+    },
+    {
+      "chapter": "07-regularization",
+      "title": "Regularization",
+      "notebook": "computational-imaging/notebooks/built/07-regularization.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-regularization",
+        "ex:computational-imaging-regularization-boundary"
+      ]
+    },
+    {
+      "chapter": "08-optimization-transfer",
+      "title": "Optimization Transfer",
+      "notebook": "computational-imaging/notebooks/built/08-optimization-transfer.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-optimization-transfer",
+        "ex:computational-imaging-optimization-transfer-boundary"
+      ]
+    },
+    {
+      "chapter": "09-resolution-and-noise",
+      "title": "Resolution And Noise",
+      "notebook": "computational-imaging/notebooks/built/09-resolution-and-noise.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-resolution-and-noise",
+        "ex:computational-imaging-resolution-and-noise-boundary"
+      ]
+    },
+    {
+      "chapter": "10-mr-and-fourier-sample-reconstruction",
+      "title": "MR And Fourier Sample Reconstruction",
+      "notebook": "computational-imaging/notebooks/built/10-mr-and-fourier-sample-reconstruction.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-mr-and-fourier-sample-reconstruction",
+        "ex:computational-imaging-mr-and-fourier-sample-reconstruction-boundary"
+      ]
+    },
+    {
+      "chapter": "11-computational-imaging-synthesis",
+      "title": "Computational Imaging Synthesis",
+      "notebook": "computational-imaging/notebooks/built/11-computational-imaging-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-computational-imaging-synthesis",
+        "ex:computational-imaging-computational-imaging-synthesis-boundary"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "number-theory-ii",
+  "title": "Number Theory II",
+  "notebook_dir": "number-theory-ii/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-modular-forms",
+      "title": "Modular Forms",
+      "notebook": "number-theory-ii/notebooks/built/01-modular-forms.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:modular-forms-routing",
+        "ex:modular-forms-calculation"
+      ]
+    },
+    {
+      "chapter": "02-l-functions",
+      "title": "L Functions",
+      "notebook": "number-theory-ii/notebooks/built/02-l-functions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:l-functions-routing",
+        "ex:l-functions-calculation"
+      ]
+    },
+    {
+      "chapter": "03-bsd-and-fermat-orientation",
+      "title": "Bsd And Fermat Orientation",
+      "notebook": "number-theory-ii/notebooks/built/03-bsd-and-fermat-orientation.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:bsd-and-fermat-orientation-routing",
+        "ex:bsd-and-fermat-orientation-calculation"
+      ]
+    },
+    {
+      "chapter": "04-local-fields",
+      "title": "Local Fields",
+      "notebook": "number-theory-ii/notebooks/built/04-local-fields.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:local-fields-routing",
+        "ex:local-fields-calculation"
+      ]
+    },
+    {
+      "chapter": "05-elliptic-curve-reduction-types",
+      "title": "Elliptic Curve Reduction Types",
+      "notebook": "number-theory-ii/notebooks/built/05-elliptic-curve-reduction-types.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:elliptic-curve-reduction-types-routing",
+        "ex:elliptic-curve-reduction-types-calculation"
+      ]
+    },
+    {
+      "chapter": "06-global-ec-arithmetic",
+      "title": "Global Ec Arithmetic",
+      "notebook": "number-theory-ii/notebooks/built/06-global-ec-arithmetic.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:global-ec-arithmetic-routing",
+        "ex:global-ec-arithmetic-calculation"
+      ]
+    },
+    {
+      "chapter": "07-p-adic-l-functions",
+      "title": "P Adic L Functions",
+      "notebook": "number-theory-ii/notebooks/built/07-p-adic-l-functions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:p-adic-l-functions-routing",
+        "ex:p-adic-l-functions-calculation"
+      ]
+    },
+    {
+      "chapter": "08-hyperelliptic-curves",
+      "title": "Hyperelliptic Curves",
+      "notebook": "number-theory-ii/notebooks/built/08-hyperelliptic-curves.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:hyperelliptic-curves-routing",
+        "ex:hyperelliptic-curves-calculation"
+      ]
+    },
+    {
+      "chapter": "09-higher-genus-and-k3-calabi-yau-boundaries",
+      "title": "Higher Genus And K3 Calabi Yau Boundaries",
+      "notebook": "number-theory-ii/notebooks/built/09-higher-genus-and-k3-calabi-yau-boundaries.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:higher-genus-and-k3-calabi-yau-boundaries-routing",
+        "ex:higher-genus-and-k3-calabi-yau-boundaries-calculation"
+      ]
+    },
+    {
+      "chapter": "10-number-theory-ii-synthesis",
+      "title": "Number Theory Ii Synthesis",
+      "notebook": "number-theory-ii/notebooks/built/10-number-theory-ii-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:number-theory-ii-synthesis-routing",
+        "ex:number-theory-ii-synthesis-calculation"
+      ]
+    }
+  ]
+}

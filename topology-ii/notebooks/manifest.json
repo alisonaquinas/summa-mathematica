@@ -1,0 +1,115 @@
+{
+  "slug": "topology-ii",
+  "title": "Topology II",
+  "notebook_dir": "topology-ii/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-simplicial-and-singular-homology",
+      "title": "Simplicial And Singular Homology",
+      "notebook": "topology-ii/notebooks/built/01-simplicial-and-singular-homology.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:simplicial-and-singular-homology-routing",
+        "ex:simplicial-and-singular-homology-calculation"
+      ]
+    },
+    {
+      "chapter": "02-exact-sequences-in-homology",
+      "title": "Exact Sequences In Homology",
+      "notebook": "topology-ii/notebooks/built/02-exact-sequences-in-homology.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:exact-sequences-in-homology-routing",
+        "ex:exact-sequences-in-homology-calculation"
+      ]
+    },
+    {
+      "chapter": "03-cohomology-and-cup-products",
+      "title": "Cohomology And Cup Products",
+      "notebook": "topology-ii/notebooks/built/03-cohomology-and-cup-products.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:cohomology-and-cup-products-routing",
+        "ex:cohomology-and-cup-products-calculation"
+      ]
+    },
+    {
+      "chapter": "04-poincare-duality",
+      "title": "Poincare Duality",
+      "notebook": "topology-ii/notebooks/built/04-poincare-duality.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:poincare-duality-routing",
+        "ex:poincare-duality-calculation"
+      ]
+    },
+    {
+      "chapter": "05-higher-homotopy-groups",
+      "title": "Higher Homotopy Groups",
+      "notebook": "topology-ii/notebooks/built/05-higher-homotopy-groups.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:higher-homotopy-groups-routing",
+        "ex:higher-homotopy-groups-calculation"
+      ]
+    },
+    {
+      "chapter": "06-hurewicz-and-whitehead",
+      "title": "Hurewicz And Whitehead",
+      "notebook": "topology-ii/notebooks/built/06-hurewicz-and-whitehead.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:hurewicz-and-whitehead-routing",
+        "ex:hurewicz-and-whitehead-calculation"
+      ]
+    },
+    {
+      "chapter": "07-surface-classification",
+      "title": "Surface Classification",
+      "notebook": "topology-ii/notebooks/built/07-surface-classification.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:surface-classification-routing",
+        "ex:surface-classification-calculation"
+      ]
+    },
+    {
+      "chapter": "08-knot-invariants",
+      "title": "Knot Invariants",
+      "notebook": "topology-ii/notebooks/built/08-knot-invariants.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:knot-invariants-routing",
+        "ex:knot-invariants-calculation"
+      ]
+    },
+    {
+      "chapter": "09-topology-ii-synthesis",
+      "title": "Topology Ii Synthesis",
+      "notebook": "topology-ii/notebooks/built/09-topology-ii-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:topology-ii-synthesis-routing",
+        "ex:topology-ii-synthesis-calculation"
+      ]
+    }
+  ]
+}

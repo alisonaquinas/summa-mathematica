@@ -1,0 +1,115 @@
+{
+  "slug": "computational-imaging-ii",
+  "title": "Computational Imaging II",
+  "notebook_dir": "computational-imaging-ii/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-scanner-artifacts",
+      "title": "Scanner Artifacts",
+      "notebook": "computational-imaging-ii/notebooks/built/01-scanner-artifacts.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:scanner-artifacts-routing",
+        "ex:scanner-artifacts-calculation"
+      ]
+    },
+    {
+      "chapter": "02-hardware-system-models",
+      "title": "Hardware System Models",
+      "notebook": "computational-imaging-ii/notebooks/built/02-hardware-system-models.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:hardware-system-models-routing",
+        "ex:hardware-system-models-calculation"
+      ]
+    },
+    {
+      "chapter": "03-task-based-image-quality",
+      "title": "Task Based Image Quality",
+      "notebook": "computational-imaging-ii/notebooks/built/03-task-based-image-quality.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:task-based-image-quality-routing",
+        "ex:task-based-image-quality-calculation"
+      ]
+    },
+    {
+      "chapter": "04-deep-learning-reconstruction",
+      "title": "Deep Learning Reconstruction",
+      "notebook": "computational-imaging-ii/notebooks/built/04-deep-learning-reconstruction.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:deep-learning-reconstruction-routing",
+        "ex:deep-learning-reconstruction-calculation"
+      ]
+    },
+    {
+      "chapter": "05-radiology-workflow-boundaries",
+      "title": "Radiology Workflow Boundaries",
+      "notebook": "computational-imaging-ii/notebooks/built/05-radiology-workflow-boundaries.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:radiology-workflow-boundaries-routing",
+        "ex:radiology-workflow-boundaries-calculation"
+      ]
+    },
+    {
+      "chapter": "06-advanced-mr-reconstruction",
+      "title": "Advanced Mr Reconstruction",
+      "notebook": "computational-imaging-ii/notebooks/built/06-advanced-mr-reconstruction.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:advanced-mr-reconstruction-routing",
+        "ex:advanced-mr-reconstruction-calculation"
+      ]
+    },
+    {
+      "chapter": "07-advanced-emission-tomography",
+      "title": "Advanced Emission Tomography",
+      "notebook": "computational-imaging-ii/notebooks/built/07-advanced-emission-tomography.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:advanced-emission-tomography-routing",
+        "ex:advanced-emission-tomography-calculation"
+      ]
+    },
+    {
+      "chapter": "08-registration-and-segmentation-interfaces",
+      "title": "Registration And Segmentation Interfaces",
+      "notebook": "computational-imaging-ii/notebooks/built/08-registration-and-segmentation-interfaces.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:registration-and-segmentation-interfaces-routing",
+        "ex:registration-and-segmentation-interfaces-calculation"
+      ]
+    },
+    {
+      "chapter": "09-computational-imaging-ii-synthesis",
+      "title": "Computational Imaging Ii Synthesis",
+      "notebook": "computational-imaging-ii/notebooks/built/09-computational-imaging-ii-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "numerical_image",
+      "rationale": "Array, finite-difference, or image-style computation.",
+      "example_ids": [
+        "ex:computational-imaging-ii-synthesis-routing",
+        "ex:computational-imaging-ii-synthesis-calculation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "tensor-math",
+  "title": "Tensor Math",
+  "notebook_dir": "tensor-math/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-multilinear-maps",
+      "title": "Multilinear Maps",
+      "notebook": "tensor-math/notebooks/built/01-multilinear-maps.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:multilinear-maps-routing",
+        "ex:multilinear-maps-calculation"
+      ]
+    },
+    {
+      "chapter": "02-tensor-products",
+      "title": "Tensor Products",
+      "notebook": "tensor-math/notebooks/built/02-tensor-products.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:tensor-products-routing",
+        "ex:tensor-products-calculation"
+      ]
+    },
+    {
+      "chapter": "03-bases-and-index-notation",
+      "title": "Bases And Index Notation",
+      "notebook": "tensor-math/notebooks/built/03-bases-and-index-notation.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:bases-and-index-notation-routing",
+        "ex:bases-and-index-notation-calculation"
+      ]
+    },
+    {
+      "chapter": "04-covariance-and-contravariance",
+      "title": "Covariance And Contravariance",
+      "notebook": "tensor-math/notebooks/built/04-covariance-and-contravariance.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:covariance-and-contravariance-routing",
+        "ex:covariance-and-contravariance-calculation"
+      ]
+    },
+    {
+      "chapter": "05-metric-tensors",
+      "title": "Metric Tensors",
+      "notebook": "tensor-math/notebooks/built/05-metric-tensors.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:metric-tensors-routing",
+        "ex:metric-tensors-calculation"
+      ]
+    },
+    {
+      "chapter": "06-tensor-operations",
+      "title": "Tensor Operations",
+      "notebook": "tensor-math/notebooks/built/06-tensor-operations.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:tensor-operations-routing",
+        "ex:tensor-operations-calculation"
+      ]
+    },
+    {
+      "chapter": "07-tensor-rank-and-flattenings",
+      "title": "Tensor Rank And Flattenings",
+      "notebook": "tensor-math/notebooks/built/07-tensor-rank-and-flattenings.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:tensor-rank-and-flattenings-routing",
+        "ex:tensor-rank-and-flattenings-calculation"
+      ]
+    },
+    {
+      "chapter": "08-cp-and-tucker-decompositions",
+      "title": "Cp And Tucker Decompositions",
+      "notebook": "tensor-math/notebooks/built/08-cp-and-tucker-decompositions.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:cp-and-tucker-decompositions-routing",
+        "ex:cp-and-tucker-decompositions-calculation"
+      ]
+    },
+    {
+      "chapter": "09-secant-varieties-preview",
+      "title": "Secant Varieties Preview",
+      "notebook": "tensor-math/notebooks/built/09-secant-varieties-preview.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:secant-varieties-preview-routing",
+        "ex:secant-varieties-preview-calculation"
+      ]
+    },
+    {
+      "chapter": "10-tensor-math-synthesis",
+      "title": "Tensor Math Synthesis",
+      "notebook": "tensor-math/notebooks/built/10-tensor-math-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "linear_algebra",
+      "rationale": "Matrix computation, transformations, spectra, or tensor slices.",
+      "example_ids": [
+        "ex:tensor-math-synthesis-routing",
+        "ex:tensor-math-synthesis-calculation"
+      ]
+    }
+  ]
+}

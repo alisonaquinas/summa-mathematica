@@ -1,0 +1,163 @@
+{
+  "slug": "algebraic-geometry",
+  "title": "Algebraic Geometry",
+  "notebook_dir": "algebraic-geometry/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-affine-varieties",
+      "title": "Affine Varieties",
+      "notebook": "algebraic-geometry/notebooks/built/01-affine-varieties.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:ag-affine-parabola-ring",
+        "ex:ag-affine-two-lines",
+        "ex:ag-affine-nilpotent-warning"
+      ]
+    },
+    {
+      "chapter": "02-projective-varieties",
+      "title": "Projective Varieties",
+      "notebook": "algebraic-geometry/notebooks/built/02-projective-varieties.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-projective-line-chart",
+        "ex:ag-projective-closure-parabola",
+        "ex:ag-projective-bezout-line-conic"
+      ]
+    },
+    {
+      "chapter": "03-morphisms-and-rational-maps",
+      "title": "Morphisms And Rational Maps",
+      "notebook": "algebraic-geometry/notebooks/built/03-morphisms-and-rational-maps.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-morphism-parabola-param",
+        "ex:ag-rational-inverse-line",
+        "ex:ag-birational-line-conic"
+      ]
+    },
+    {
+      "chapter": "04-dimension-and-smoothness",
+      "title": "Dimension And Smoothness",
+      "notebook": "algebraic-geometry/notebooks/built/04-dimension-and-smoothness.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-smooth-parabola-jacobian",
+        "ex:ag-node-singularity",
+        "ex:ag-cusp-singularity"
+      ]
+    },
+    {
+      "chapter": "05-schemes-and-spec",
+      "title": "Schemes And Spec",
+      "notebook": "algebraic-geometry/notebooks/built/05-schemes-and-spec.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-spec-field",
+        "ex:ag-spec-z-basic-open",
+        "ex:ag-dual-numbers"
+      ]
+    },
+    {
+      "chapter": "06-scheme-morphisms",
+      "title": "Scheme Morphisms",
+      "notebook": "algebraic-geometry/notebooks/built/06-scheme-morphisms.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-fiber-product-affine",
+        "ex:ag-fiber-over-point",
+        "ex:ag-projective-proper"
+      ]
+    },
+    {
+      "chapter": "07-divisors-and-line-bundles",
+      "title": "Divisors And Line Bundles",
+      "notebook": "algebraic-geometry/notebooks/built/07-divisors-and-line-bundles.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-divisor-rational-function-p1",
+        "ex:ag-cartier-local-equation",
+        "ex:ag-pic-affine-line"
+      ]
+    },
+    {
+      "chapter": "08-sheaf-cohomology",
+      "title": "Sheaf Cohomology",
+      "notebook": "algebraic-geometry/notebooks/built/08-sheaf-cohomology.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-cech-p1-cover",
+        "ex:ag-affine-vanishing",
+        "ex:ag-serre-duality-p1"
+      ]
+    },
+    {
+      "chapter": "09-curves-and-riemann-roch",
+      "title": "Curves And Riemann Roch",
+      "notebook": "algebraic-geometry/notebooks/built/09-curves-and-riemann-roch.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-rr-p1-d-point",
+        "ex:ag-canonical-p1",
+        "ex:ag-rr-large-degree"
+      ]
+    },
+    {
+      "chapter": "10-toric-varieties",
+      "title": "Toric Varieties",
+      "notebook": "algebraic-geometry/notebooks/built/10-toric-varieties.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-toric-affine-line-cone",
+        "ex:ag-toric-p1-fan",
+        "ex:ag-toric-smooth-cone"
+      ]
+    },
+    {
+      "chapter": "11-moduli-and-intersection-preview",
+      "title": "Moduli And Intersection Preview",
+      "notebook": "algebraic-geometry/notebooks/built/11-moduli-and-intersection-preview.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-chow-p1-points",
+        "ex:ag-hilbert-points-p2",
+        "ex:ag-moduli-boundary-nodal-curve"
+      ]
+    },
+    {
+      "chapter": "12-algebraic-geometry-synthesis",
+      "title": "Algebraic Geometry Synthesis",
+      "notebook": "algebraic-geometry/notebooks/built/12-algebraic-geometry-synthesis.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "geometry_topology",
+      "rationale": "Geometric visualization or finite model of a topological idea.",
+      "example_ids": [
+        "ex:ag-synthesis-nilpotent-route",
+        "ex:ag-synthesis-curve-divisor-route",
+        "ex:ag-synthesis-toric-route"
+      ]
+    }
+  ]
+}

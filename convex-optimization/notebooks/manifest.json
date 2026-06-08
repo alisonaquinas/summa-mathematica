@@ -1,0 +1,139 @@
+{
+  "slug": "convex-optimization",
+  "title": "Convex Optimization",
+  "notebook_dir": "convex-optimization/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-convex-sets",
+      "title": "Convex Sets",
+      "notebook": "convex-optimization/notebooks/built/01-convex-sets.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "logic_finite_model",
+      "rationale": "Finite truth-table, relation, or proof-boundary model.",
+      "example_ids": [
+        "ex:convex-optimization-convex-sets-hull",
+        "ex:convex-optimization-convex-sets-cone-nonexample"
+      ]
+    },
+    {
+      "chapter": "02-convex-functions",
+      "title": "Convex Functions",
+      "notebook": "convex-optimization/notebooks/built/02-convex-functions.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:convex-optimization-convex-functions-epigraph",
+        "ex:convex-optimization-convex-functions-subgradient"
+      ]
+    },
+    {
+      "chapter": "03-convex-problems",
+      "title": "Convex Problems",
+      "notebook": "convex-optimization/notebooks/built/03-convex-problems.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:convex-optimization-convex-problems-epigraph",
+        "ex:convex-optimization-convex-problems-existence"
+      ]
+    },
+    {
+      "chapter": "04-duality",
+      "title": "Duality",
+      "notebook": "convex-optimization/notebooks/built/04-duality.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:convex-optimization-duality-weak",
+        "ex:convex-optimization-duality-sign"
+      ]
+    },
+    {
+      "chapter": "05-kkt-conditions",
+      "title": "KKT Conditions",
+      "notebook": "convex-optimization/notebooks/built/05-kkt-conditions.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:convex-optimization-kkt-active-set",
+        "ex:convex-optimization-kkt-complementarity"
+      ]
+    },
+    {
+      "chapter": "06-gradient-and-subgradient-methods",
+      "title": "Gradient And Subgradient Methods",
+      "notebook": "convex-optimization/notebooks/built/06-gradient-and-subgradient-methods.ipynb",
+      "label": "notebook-recommended-visual",
+      "template": "calculus",
+      "rationale": "Function graph, derivative, integral, or series computation.",
+      "example_ids": [
+        "ex:convex-optimization-gradient-step-failure",
+        "ex:convex-optimization-subgradient-iterate"
+      ]
+    },
+    {
+      "chapter": "07-proximal-and-splitting-methods",
+      "title": "Proximal And Splitting Methods",
+      "notebook": "convex-optimization/notebooks/built/07-proximal-and-splitting-methods.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:convex-optimization-proximal-box-projection",
+        "ex:convex-optimization-proximal-soft-threshold"
+      ]
+    },
+    {
+      "chapter": "08-newton-and-interior-point-methods",
+      "title": "Newton And Interior Point Methods",
+      "notebook": "convex-optimization/notebooks/built/08-newton-and-interior-point-methods.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:convex-optimization-newton-step",
+        "ex:convex-optimization-barrier-central-path"
+      ]
+    },
+    {
+      "chapter": "09-applications",
+      "title": "Applications",
+      "notebook": "convex-optimization/notebooks/built/09-applications.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:convex-optimization-applications-least-squares",
+        "ex:convex-optimization-applications-gp"
+      ]
+    },
+    {
+      "chapter": "10-online-and-stochastic-optimization",
+      "title": "Online And Stochastic Optimization",
+      "notebook": "convex-optimization/notebooks/built/10-online-and-stochastic-optimization.ipynb",
+      "label": "notebook-required",
+      "template": "probability",
+      "rationale": "Simulation of random variables, distributions, or information.",
+      "example_ids": [
+        "ex:convex-optimization-online-regret",
+        "ex:convex-optimization-online-ogd"
+      ]
+    },
+    {
+      "chapter": "11-convex-optimization-synthesis",
+      "title": "Convex Optimization Synthesis",
+      "notebook": "convex-optimization/notebooks/built/11-convex-optimization-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:convex-optimization-synthesis-route",
+        "ex:convex-optimization-synthesis-sdp"
+      ]
+    }
+  ]
+}

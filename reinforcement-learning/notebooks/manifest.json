@@ -1,0 +1,128 @@
+{
+  "slug": "reinforcement-learning",
+  "title": "Reinforcement Learning",
+  "notebook_dir": "reinforcement-learning/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-agent-environment-loop",
+      "title": "Agent Environment Loop",
+      "notebook": "reinforcement-learning/notebooks/built/01-agent-environment-loop.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-agent-environment-loop"
+      ]
+    },
+    {
+      "chapter": "02-markov-decision-processes",
+      "title": "Markov Decision Processes",
+      "notebook": "reinforcement-learning/notebooks/built/02-markov-decision-processes.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-markov-decision-processes"
+      ]
+    },
+    {
+      "chapter": "03-bellman-equations",
+      "title": "Bellman Equations",
+      "notebook": "reinforcement-learning/notebooks/built/03-bellman-equations.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-bellman-equations"
+      ]
+    },
+    {
+      "chapter": "04-dynamic-programming",
+      "title": "Dynamic Programming",
+      "notebook": "reinforcement-learning/notebooks/built/04-dynamic-programming.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-dynamic-programming"
+      ]
+    },
+    {
+      "chapter": "05-monte-carlo-and-td-prediction",
+      "title": "Monte Carlo And TD Prediction",
+      "notebook": "reinforcement-learning/notebooks/built/05-monte-carlo-and-td-prediction.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-monte-carlo-and-td-prediction"
+      ]
+    },
+    {
+      "chapter": "06-q-learning-and-sarsa",
+      "title": "Q Learning And SARSA",
+      "notebook": "reinforcement-learning/notebooks/built/06-q-learning-and-sarsa.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-q-learning-and-sarsa"
+      ]
+    },
+    {
+      "chapter": "07-function-approximation",
+      "title": "Function Approximation",
+      "notebook": "reinforcement-learning/notebooks/built/07-function-approximation.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-function-approximation"
+      ]
+    },
+    {
+      "chapter": "08-actor-critic-and-policy-gradient",
+      "title": "Actor Critic And Policy Gradient",
+      "notebook": "reinforcement-learning/notebooks/built/08-actor-critic-and-policy-gradient.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-actor-critic-and-policy-gradient"
+      ]
+    },
+    {
+      "chapter": "09-exploration-and-regret",
+      "title": "Exploration And Regret",
+      "notebook": "reinforcement-learning/notebooks/built/09-exploration-and-regret.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-exploration-and-regret"
+      ]
+    },
+    {
+      "chapter": "10-batch-offline-and-deep-rl-preview",
+      "title": "Batch Offline And Deep RL Preview",
+      "notebook": "reinforcement-learning/notebooks/built/10-batch-offline-and-deep-rl-preview.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-batch-offline-and-deep-rl-preview"
+      ]
+    },
+    {
+      "chapter": "11-reinforcement-learning-synthesis",
+      "title": "Reinforcement Learning Synthesis",
+      "notebook": "reinforcement-learning/notebooks/built/11-reinforcement-learning-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "machine_learning",
+      "rationale": "Computational ML/data demo with a small synthetic data set.",
+      "example_ids": [
+        "ex:reinforcement-learning-reinforcement-learning-synthesis"
+      ]
+    }
+  ]
+}

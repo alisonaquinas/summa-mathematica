@@ -1,0 +1,202 @@
+{
+  "slug": "number-theory",
+  "title": "Number Theory",
+  "notebook_dir": "number-theory/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-divisibility",
+      "title": "Divisibility",
+      "notebook": "number-theory/notebooks/built/01-divisibility.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:01-divisibility-routine",
+        "ex:01-divisibility-diagnostic"
+      ]
+    },
+    {
+      "chapter": "02-congruences",
+      "title": "Congruences",
+      "notebook": "number-theory/notebooks/built/02-congruences.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:02-congruences-routine",
+        "ex:02-congruences-diagnostic",
+        "ex:02-congruences-inverse-route",
+        "ex:02-congruences-noncoprime-crt"
+      ]
+    },
+    {
+      "chapter": "03-primes",
+      "title": "Primes",
+      "notebook": "number-theory/notebooks/built/03-primes.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:03-primes-routine",
+        "ex:03-primes-valuation-route",
+        "ex:03-primes-divisibility-valuations",
+        "ex:03-primes-diagnostic"
+      ]
+    },
+    {
+      "chapter": "04-multiplicative-functions",
+      "title": "Multiplicative Functions",
+      "notebook": "number-theory/notebooks/built/04-multiplicative-functions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:04-multiplicative-functions-routine",
+        "ex:04-multiplicative-functions-diagnostic",
+        "ex:04-multiplicative-functions-convolution-table",
+        "ex:04-multiplicative-functions-euler-product"
+      ]
+    },
+    {
+      "chapter": "05-quadratic-reciprocity",
+      "title": "Quadratic Reciprocity",
+      "notebook": "number-theory/notebooks/built/05-quadratic-reciprocity.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:05-quadratic-reciprocity-routine",
+        "ex:05-quadratic-reciprocity-diagnostic",
+        "ex:05-quadratic-reciprocity-gauss-lemma",
+        "ex:05-quadratic-reciprocity-jacobi-false-positive"
+      ]
+    },
+    {
+      "chapter": "06-diophantine-equations",
+      "title": "Diophantine Equations",
+      "notebook": "number-theory/notebooks/built/06-diophantine-equations.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:06-diophantine-equations-routine",
+        "ex:06-diophantine-equations-diagnostic",
+        "ex:06-diophantine-equations-route",
+        "ex:06-diophantine-equations-parametric"
+      ]
+    },
+    {
+      "chapter": "07-continued-fractions",
+      "title": "Continued Fractions",
+      "notebook": "number-theory/notebooks/built/07-continued-fractions.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:07-continued-fractions-routine",
+        "ex:07-continued-fractions-diagnostic",
+        "ex:07-continued-fractions-error-bound"
+      ]
+    },
+    {
+      "chapter": "08-algebraic-number-theory",
+      "title": "Algebraic Number Theory",
+      "notebook": "number-theory/notebooks/built/08-algebraic-number-theory.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:08-algebraic-number-theory-routine",
+        "ex:08-algebraic-number-theory-boundary",
+        "ex:08-algebraic-number-theory-continuation",
+        "ex:08-algebraic-number-theory-quadratic-order",
+        "ex:08-algebraic-number-theory-ideal-route"
+      ]
+    },
+    {
+      "chapter": "09-p-adic-numbers",
+      "title": "P Adic Numbers",
+      "notebook": "number-theory/notebooks/built/09-p-adic-numbers.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:09-p-adic-numbers-routine",
+        "ex:09-p-adic-numbers-boundary",
+        "ex:09-p-adic-numbers-continuation",
+        "ex:09-p-adic-numbers-completion-tower",
+        "ex:09-p-adic-numbers-two-step-hensel"
+      ]
+    },
+    {
+      "chapter": "10-elliptic-curves",
+      "title": "Elliptic Curves",
+      "notebook": "number-theory/notebooks/built/10-elliptic-curves.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:10-elliptic-curves-routine",
+        "ex:10-elliptic-curves-boundary",
+        "ex:10-elliptic-curves-continuation",
+        "ex:10-elliptic-curves-rational-torsion",
+        "ex:10-elliptic-curves-local-global"
+      ]
+    },
+    {
+      "chapter": "11-modular-arithmetic-algorithms",
+      "title": "Modular Arithmetic Algorithms",
+      "notebook": "number-theory/notebooks/built/11-modular-arithmetic-algorithms.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:11-modular-arithmetic-algorithms-routine",
+        "ex:11-modular-arithmetic-algorithms-boundary",
+        "ex:11-modular-arithmetic-algorithms-continuation"
+      ]
+    },
+    {
+      "chapter": "12-cryptographic-number-theory",
+      "title": "Cryptographic Number Theory",
+      "notebook": "number-theory/notebooks/built/12-cryptographic-number-theory.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:12-cryptographic-number-theory-routine",
+        "ex:12-cryptographic-number-theory-boundary",
+        "ex:12-cryptographic-number-theory-continuation"
+      ]
+    },
+    {
+      "chapter": "13-analytic-number-theory",
+      "title": "Analytic Number Theory",
+      "notebook": "number-theory/notebooks/built/13-analytic-number-theory.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:13-analytic-number-theory-routine",
+        "ex:13-analytic-number-theory-boundary",
+        "ex:13-analytic-number-theory-continuation",
+        "ex:13-analytic-number-theory-dirichlet-character",
+        "ex:13-analytic-number-theory-summatory-error"
+      ]
+    },
+    {
+      "chapter": "14-number-theory-synthesis",
+      "title": "Number Theory Synthesis",
+      "notebook": "number-theory/notebooks/built/14-number-theory-synthesis.ipynb",
+      "label": "notebook-optional-symbolic",
+      "template": "algebra_number_crypto",
+      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "example_ids": [
+        "ex:14-number-theory-synthesis-routine",
+        "ex:14-number-theory-synthesis-boundary",
+        "ex:14-number-theory-synthesis-continuation",
+        "ex:14-number-theory-synthesis-cross-lane"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "advanced-ode-special-functions",
+  "title": "Advanced ODE And Special Functions",
+  "notebook_dir": "advanced-ode-special-functions/notebooks/built",
+  "chapters": [
+    {
+      "chapter": "01-existence-and-continuation",
+      "title": "Existence And Continuation",
+      "notebook": "advanced-ode-special-functions/notebooks/built/01-existence-and-continuation.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:existence-and-continuation-routing",
+        "ex:existence-and-continuation-calculation"
+      ]
+    },
+    {
+      "chapter": "02-linear-systems-and-fundamental-matrices",
+      "title": "Linear Systems And Fundamental Matrices",
+      "notebook": "advanced-ode-special-functions/notebooks/built/02-linear-systems-and-fundamental-matrices.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:linear-systems-and-fundamental-matrices-routing",
+        "ex:linear-systems-and-fundamental-matrices-calculation"
+      ]
+    },
+    {
+      "chapter": "03-sturm-comparison",
+      "title": "Sturm Comparison",
+      "notebook": "advanced-ode-special-functions/notebooks/built/03-sturm-comparison.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:sturm-comparison-routing",
+        "ex:sturm-comparison-calculation"
+      ]
+    },
+    {
+      "chapter": "04-sturm-liouville-theory",
+      "title": "Sturm Liouville Theory",
+      "notebook": "advanced-ode-special-functions/notebooks/built/04-sturm-liouville-theory.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:sturm-liouville-theory-routing",
+        "ex:sturm-liouville-theory-calculation"
+      ]
+    },
+    {
+      "chapter": "05-green-functions-for-odes",
+      "title": "Green Functions For Odes",
+      "notebook": "advanced-ode-special-functions/notebooks/built/05-green-functions-for-odes.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:green-functions-for-odes-routing",
+        "ex:green-functions-for-odes-calculation"
+      ]
+    },
+    {
+      "chapter": "06-floquet-theory",
+      "title": "Floquet Theory",
+      "notebook": "advanced-ode-special-functions/notebooks/built/06-floquet-theory.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:floquet-theory-routing",
+        "ex:floquet-theory-calculation"
+      ]
+    },
+    {
+      "chapter": "07-regular-singular-points",
+      "title": "Regular Singular Points",
+      "notebook": "advanced-ode-special-functions/notebooks/built/07-regular-singular-points.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:regular-singular-points-routing",
+        "ex:regular-singular-points-calculation"
+      ]
+    },
+    {
+      "chapter": "08-legendre-and-bessel-functions",
+      "title": "Legendre And Bessel Functions",
+      "notebook": "advanced-ode-special-functions/notebooks/built/08-legendre-and-bessel-functions.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:legendre-and-bessel-functions-routing",
+        "ex:legendre-and-bessel-functions-calculation"
+      ]
+    },
+    {
+      "chapter": "09-hermite-laguerre-and-hypergeometric-functions",
+      "title": "Hermite Laguerre And Hypergeometric Functions",
+      "notebook": "advanced-ode-special-functions/notebooks/built/09-hermite-laguerre-and-hypergeometric-functions.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:hermite-laguerre-and-hypergeometric-functions-routing",
+        "ex:hermite-laguerre-and-hypergeometric-functions-calculation"
+      ]
+    },
+    {
+      "chapter": "10-advanced-ode-synthesis",
+      "title": "Advanced Ode Synthesis",
+      "notebook": "advanced-ode-special-functions/notebooks/built/10-advanced-ode-synthesis.ipynb",
+      "label": "notebook-required",
+      "template": "ode_pde",
+      "rationale": "Numerical evolution of a differential equation.",
+      "example_ids": [
+        "ex:advanced-ode-synthesis-routing",
+        "ex:advanced-ode-synthesis-calculation"
+      ]
+    }
+  ]
+}

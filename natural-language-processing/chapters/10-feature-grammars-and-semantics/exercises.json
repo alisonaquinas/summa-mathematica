@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:feature-grammars-and-semantics-concept",
-      "prompt": "State the Feature Grammars And Semantics object in this form: formal languages, structures, proof systems, and satisfaction relations. Then give a variant that changes one condition.",
+      "prompt": "State the Feature Grammars And Semantics object in this form: feature structures, agreement constraints, unification result, syntactic category, and semantic attachment. Then give one conflicting feature pair.",
       "difficulty": "routine",
       "originality_signature": "feature-grammars-and-semantics-concept-repo-authored",
       "solution_anchor": "sol:feature-grammars-and-semantics-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:feature-grammars-and-semantics-method",
-      "prompt": "Use this method in a small case: separate syntax from semantics, then prove derivability or model existence with the relevant theorem. Show the intermediate certificate.",
+      "prompt": "Unify two small feature maps, reject one conflict, and state when a semantic label can be attached.",
       "difficulty": "medium",
       "originality_signature": "feature-grammars-and-semantics-method-repo-authored",
       "solution_anchor": "sol:feature-grammars-and-semantics-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:feature-grammars-and-semantics-boundary",
-      "prompt": "Explain why this case is outside the chapter: A true statement in one intended model is not automatically derivable from the axioms.",
+      "prompt": "Explain why this case is outside the chapter: a context-free category label is not a feature-grammar certificate.",
       "difficulty": "medium",
       "originality_signature": "feature-grammars-and-semantics-boundary-repo-authored",
       "solution_anchor": "sol:feature-grammars-and-semantics-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:feature-grammars-and-semantics-concept",
       "exercise_anchor": "exr:feature-grammars-and-semantics-concept",
-      "solution": "A complete Feature Grammars And Semantics solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+      "solution": "A complete Feature Grammars And Semantics solution starts with feature structures, agreement constraints, unification result, syntactic category, and semantic attachment. NUM=singular and NUM=plural conflict."
     },
     {
       "anchor": "sol:feature-grammars-and-semantics-method",
       "exercise_anchor": "exr:feature-grammars-and-semantics-method",
-      "solution": "A complete Feature Grammars And Semantics solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+      "solution": "Unification merges compatible feature maps, rejects conflicting values for the same feature, and permits semantic attachment only after syntactic constraints pass."
     },
     {
       "anchor": "sol:feature-grammars-and-semantics-boundary",
       "exercise_anchor": "exr:feature-grammars-and-semantics-boundary",
-      "solution": "A complete Feature Grammars And Semantics solution starts with formal languages, structures, proof systems, and satisfaction relations. It then uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem. The check is the chapter boundary: A true statement in one intended model is not automatically derivable from the axioms."
+      "solution": "A category label records phrase type, but a feature grammar must also certify agreement and feature unification."
     }
   ]
 }

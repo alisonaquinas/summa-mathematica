@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:chunking-and-named-entities-concept",
-      "prompt": "State the Chunking And Named Entities object in this form: linguistic labels, features, parse states, or semantic roles. Then give a variant that changes one condition.",
+      "prompt": "State the Chunking And Named Entities object in this form: token sequence, BIO tags, entity spans, boundary validity, and span-level evaluation. Then give a sequence with one invalid I-* tag.",
       "difficulty": "routine",
       "originality_signature": "chunking-and-named-entities-concept-repo-authored",
       "solution_anchor": "sol:chunking-and-named-entities-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:chunking-and-named-entities-method",
-      "prompt": "Use this method in a small case: construct features or grammar rules, decode the best label structure, and evaluate against annotated data. Show the intermediate certificate.",
+      "prompt": "Extract spans from a short BIO sequence, identify any invalid continuation tag, and compute one span-level precision or recall check.",
       "difficulty": "medium",
       "originality_signature": "chunking-and-named-entities-method-repo-authored",
       "solution_anchor": "sol:chunking-and-named-entities-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:chunking-and-named-entities-boundary",
-      "prompt": "Explain why this case is outside the chapter: High document accuracy does not prove named-entity spans are correct.",
+      "prompt": "Explain why this case is outside the chapter: token accuracy alone does not prove named-entity spans are correct.",
       "difficulty": "medium",
       "originality_signature": "chunking-and-named-entities-boundary-repo-authored",
       "solution_anchor": "sol:chunking-and-named-entities-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:chunking-and-named-entities-concept",
       "exercise_anchor": "exr:chunking-and-named-entities-concept",
-      "solution": "A complete Chunking And Named Entities solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+      "solution": "A complete Chunking And Named Entities solution starts with token sequence, BIO tags, entity spans, boundary validity, and span-level evaluation. A sequence beginning O, I-ORG is invalid unless the policy explicitly repairs it."
     },
     {
       "anchor": "sol:chunking-and-named-entities-method",
       "exercise_anchor": "exr:chunking-and-named-entities-method",
-      "solution": "A complete Chunking And Named Entities solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+      "solution": "Start spans at B-* tags, continue only same-type I-* tags, close spans at O or a new B-* tag, and compare predicted spans with gold spans for precision or recall."
     },
     {
       "anchor": "sol:chunking-and-named-entities-boundary",
       "exercise_anchor": "exr:chunking-and-named-entities-boundary",
-      "solution": "A complete Chunking And Named Entities solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+      "solution": "Token accuracy can hide boundary errors. Named-entity evaluation must check full spans and valid BIO transitions."
     }
   ]
 }

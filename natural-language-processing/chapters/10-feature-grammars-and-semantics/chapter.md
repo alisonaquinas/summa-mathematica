@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Feature Grammars And Semantics Working Object {#def:natural-language-processing-feature-grammars-and-semantics}
-> The working object for this chapter is formal languages, structures, proof systems, and satisfaction relations. The chapter method is to
-> separate syntax from semantics, then prove derivability or model existence with the relevant theorem. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is feature structures, agreement constraints, unification result, syntactic category, and semantic attachment. The chapter method is to
+> represent constituents as feature maps, unify compatible constraints, reject conflicts, and attach semantics only after the syntactic constraints pass. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,21 @@ source prose.
 
 ## Worked Example
 
-Soundness proves that if Gamma derives phi, every structure satisfying Gamma also satisfies phi.
+A determiner with `NUM=plural` and a noun with `NUM=singular` fail an NP
+agreement rule that requires matching number. A parse tree with category labels
+alone is incomplete until the feature structures unify.
 
 Use the example in three visible passes:
 
-1. Name the object: formal languages, structures, proof systems, and satisfaction relations.
-2. Execute the method: separate syntax from semantics, then prove derivability or model existence with the relevant theorem.
-3. Compare with the near-miss: A true statement in one intended model is not automatically derivable from the axioms.
+1. Name the object: feature structures, agreement constraints, unification result, syntactic category, and semantic attachment.
+2. Execute the method: unify compatible features, reject conflicts, and carry semantics after constraints pass.
+3. Compare with the near-miss: a context-free category label is not a feature-grammar certificate.
 
 ## Failure Modes
 
 - Treating `feature-grammars-and-semantics` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A true statement in one intended model is not automatically derivable from the axioms.
+- Omitting the near-miss: a context-free category label is not a feature-grammar certificate.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

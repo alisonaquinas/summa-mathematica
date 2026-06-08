@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Chunking And Named Entities Working Object {#def:natural-language-processing-chunking-and-named-entities}
-> The working object for this chapter is linguistic labels, features, parse states, or semantic roles. The chapter method is to
-> construct features or grammar rules, decode the best label structure, and evaluate against annotated data. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is token sequence, BIO tags, entity spans, boundary validity, and span-level evaluation. The chapter method is to
+> extract chunks from BIO labels, reject invalid continuation tags, compare predicted spans with annotated spans, and report precision and recall. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,21 @@ source prose.
 
 ## Worked Example
 
-A Viterbi tagger stores the best score for each tag at each token and backtracks the highest-scoring tag sequence.
+BIO tags mark entity boundaries. A `B-LOC I-LOC` run becomes one location span,
+while an `I-ORG` tag with no open organization span is invalid. The evaluation
+unit is the extracted span, not just the token label.
 
 Use the example in three visible passes:
 
-1. Name the object: linguistic labels, features, parse states, or semantic roles.
-2. Execute the method: construct features or grammar rules, decode the best label structure, and evaluate against annotated data.
-3. Compare with the near-miss: High document accuracy does not prove named-entity spans are correct.
+1. Name the object: token sequence, BIO tags, entity spans, boundary validity, and span-level evaluation.
+2. Execute the method: extract spans, validate `I-*` boundaries, and compare predicted spans with annotated spans.
+3. Compare with the near-miss: token accuracy alone does not prove named-entity spans are correct.
 
 ## Failure Modes
 
 - Treating `chunking-and-named-entities` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: High document accuracy does not prove named-entity spans are correct.
+- Omitting the near-miss: token accuracy alone does not prove named-entity spans are correct.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

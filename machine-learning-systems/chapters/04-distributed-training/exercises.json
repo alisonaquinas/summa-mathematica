@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:distributed-training-concept",
-      "prompt": "State the Distributed Training object in this form: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. Then give a variant that changes one condition.",
+      "prompt": "State the Distributed Training object in this form: workers, data shards, local gradients, synchronization rule, averaged update, and per-worker timing. Then give one stale-gradient boundary case.",
       "difficulty": "routine",
       "originality_signature": "distributed-training-concept-repo-authored",
       "solution_anchor": "sol:distributed-training-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:distributed-training-method",
-      "prompt": "Use this method in a small case: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. Show the intermediate certificate.",
+      "prompt": "Average four local gradients with an all-reduce step, apply the synchronized update, and identify the straggler from four worker times.",
       "difficulty": "medium",
       "originality_signature": "distributed-training-method-repo-authored",
       "solution_anchor": "sol:distributed-training-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:distributed-training-boundary",
-      "prompt": "Explain why this case is outside the chapter: A notebook accuracy score is not a deployable ML system.",
+      "prompt": "Explain why this case is outside the chapter: independent local updates or ignored stragglers masquerading as distributed training.",
       "difficulty": "medium",
       "originality_signature": "distributed-training-boundary-repo-authored",
       "solution_anchor": "sol:distributed-training-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:distributed-training-concept",
       "exercise_anchor": "exr:distributed-training-concept",
-      "solution": "A complete Distributed Training solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+      "solution": "A complete Distributed Training solution starts with workers, data shards, local gradients, synchronization rule, averaged update, and per-worker timing. A worker updating before all-reduce creates a stale-gradient boundary case."
     },
     {
       "anchor": "sol:distributed-training-method",
       "exercise_anchor": "exr:distributed-training-method",
-      "solution": "A complete Distributed Training solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+      "solution": "The all-reduce gradient is the arithmetic mean of local gradients. Each worker applies that same update, and the slowest worker determines synchronous step time."
     },
     {
       "anchor": "sol:distributed-training-boundary",
       "exercise_anchor": "exr:distributed-training-boundary",
-      "solution": "A complete Distributed Training solution starts with data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. It then uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. The check is the chapter boundary: A notebook accuracy score is not a deployable ML system."
+      "solution": "Independent local updates do not implement synchronous data-parallel training. Ignored stragglers also hide the real throughput certificate."
     }
   ]
 }

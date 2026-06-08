@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Distributed Training Working Object {#def:machine-learning-systems-distributed-training}
-> The working object for this chapter is data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. The chapter method is to
-> version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is workers, data shards, local gradients, synchronization rule, averaged update, and per-worker timing. The chapter method is to
+> split data across workers, compute local gradients, all-reduce an averaged gradient, apply a synchronized update, and measure straggler time. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-A serving rollout compares latency, error rate, and prediction distribution against the previous model before increasing traffic.
+Four workers compute local gradients on separate mini-batches. An all-reduce averages the gradients, each worker applies the same update, and the slowest worker determines the synchronous step time.
 
 Use the example in three visible passes:
 
-1. Name the object: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria.
-2. Execute the method: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift.
-3. Compare with the near-miss: A notebook accuracy score is not a deployable ML system.
+1. Name the object: workers, shards, gradients, synchronization, averaged update, and timing.
+2. Execute the method: average local gradients with all-reduce and apply the synchronized update.
+3. Compare with the near-miss: independent local updates or ignored stragglers masquerading as distributed training.
 
 ## Failure Modes
 
 - Treating `distributed-training` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: A notebook accuracy score is not a deployable ML system.
+- Omitting the near-miss: independent local updates or ignored stragglers masquerading as distributed training.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

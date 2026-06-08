@@ -2,27 +2,28 @@
   "examples": [
     {
       "id": "ex:frameworks-and-computation-graphs-routing",
-      "problem": "Route a Frameworks And Computation Graphs task by naming the object and certificate.",
-      "setup": "Object: a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry. Method: define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk.",
+      "problem": "Route a computation-graph task by naming graph nodes, forward values, and reverse-mode gradient flow.",
+      "setup": "A graph computes y=(wx+b)^2 from input x, parameter w, and bias b.",
       "steps": [
-        "Write the chapter object explicitly: a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry.",
-        "Carry out the chapter method: define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk.",
-        "Compare against the boundary case: Notebook accuracy alone is not a serving, monitoring, or governance plan."
+        "List graph nodes and dependencies.",
+        "Run the forward pass in topological order.",
+        "Store a tape of local derivatives.",
+        "Backpropagate adjoints to w and b."
       ],
-      "answer": "A model rollout compares latency, error rate, and prediction-distribution shift before increasing traffic.",
-      "check": "Notebook accuracy alone is not a serving, monitoring, or governance plan."
+      "answer": "The computation graph certificate records both forward prediction and reverse-mode gradients.",
+      "check": "A framework call is not explained unless graph dependencies and gradient flow are visible."
     },
     {
-      "id": "ex:frameworks-and-computation-graphs-calculation",
-      "problem": "Compute or prove the core Frameworks And Computation Graphs certificate on a small case.",
-      "setup": "A model rollout compares latency, error rate, and prediction-distribution shift before increasing traffic.",
+      "id": "ex:frameworks-and-computation-graphs-boundary",
+      "problem": "Identify a static/dynamic graph boundary case.",
+      "setup": "A model changes control flow based on an input value, but the graph trace was recorded for only one branch.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Name the traced nodes.",
+        "Check whether the branch condition changes the graph.",
+        "State what gradient path is missing."
       ],
-      "answer": "The certificate is valid because the solution uses define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk.",
-      "check": "The boundary check is: Notebook accuracy alone is not a serving, monitoring, or governance plan."
+      "answer": "The recorded graph may be valid only for the branch it traced.",
+      "check": "Computation-graph certificates must state the graph boundary, not just a final numeric loss."
     }
   ]
 }

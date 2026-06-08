@@ -2,27 +2,28 @@
   "examples": [
     {
       "id": "ex:feature-grammars-and-semantics-routing",
-      "problem": "Route a Feature Grammars And Semantics task by naming the object and certificate.",
-      "setup": "Object: formal languages, structures, proof systems, and satisfaction relations. Method: separate syntax from semantics, then prove derivability or model existence with the relevant theorem.",
+      "problem": "Route a feature-grammar task by naming feature structures, agreement constraints, unification, and semantics attachment.",
+      "setup": "A determiner has NUM=plural, a noun has NUM=singular, and the NP rule requires matching NUM features.",
       "steps": [
-        "Write the chapter object explicitly: formal languages, structures, proof systems, and satisfaction relations.",
-        "Carry out the chapter method: separate syntax from semantics, then prove derivability or model existence with the relevant theorem.",
-        "Compare against the boundary case: A true statement in one intended model is not automatically derivable from the axioms."
+        "Represent each constituent as a feature map.",
+        "Unify compatible features.",
+        "Reject conflicts such as plural with singular.",
+        "Carry a simple semantic label after syntactic constraints pass."
       ],
-      "answer": "Soundness proves that if Gamma derives phi, every structure satisfying Gamma also satisfies phi.",
-      "check": "A true statement in one intended model is not automatically derivable from the axioms."
+      "answer": "The plural determiner and singular noun fail agreement because unification finds conflicting NUM values.",
+      "check": "A grammatical-looking string is rejected if its feature constraints cannot unify."
     },
     {
-      "id": "ex:feature-grammars-and-semantics-calculation",
-      "problem": "Compute or prove the core Feature Grammars And Semantics certificate on a small case.",
-      "setup": "Soundness proves that if Gamma derives phi, every structure satisfying Gamma also satisfies phi.",
+      "id": "ex:feature-grammars-and-semantics-boundary",
+      "problem": "Explain why syntax labels alone are not enough for a feature grammar.",
+      "setup": "A parse tree has NP and VP nodes, but no number or person features were checked.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "List required agreement features.",
+        "Attempt unification.",
+        "Attach semantics only after constraints pass."
       ],
-      "answer": "The certificate is valid because the solution uses separate syntax from semantics, then prove derivability or model existence with the relevant theorem.",
-      "check": "The boundary check is: A true statement in one intended model is not automatically derivable from the axioms."
+      "answer": "The parse tree is incomplete as a feature-grammar certificate because agreement constraints are missing.",
+      "check": "Feature grammars require unification, not just context-free category labels."
     }
   ]
 }

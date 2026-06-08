@@ -3,7 +3,7 @@
     {
       "type": "concept-check",
       "anchor": "exr:context-free-parsing-concept",
-      "prompt": "State the Context Free Parsing object in this form: linguistic labels, features, parse states, or semantic roles. Then give a variant that changes one condition.",
+      "prompt": "State the Context Free Parsing object in this form: context-free grammar, input tokens, chart items, span boundaries, and full-sentence acceptance. Then give a boundary case with no full-span S item.",
       "difficulty": "routine",
       "originality_signature": "context-free-parsing-concept-repo-authored",
       "solution_anchor": "sol:context-free-parsing-concept"
@@ -11,7 +11,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:context-free-parsing-method",
-      "prompt": "Use this method in a small case: construct features or grammar rules, decode the best label structure, and evaluate against annotated data. Show the intermediate certificate.",
+      "prompt": "For a tiny CFG, add lexical chart items, combine adjacent spans with productions, and state whether S spans the whole sentence.",
       "difficulty": "medium",
       "originality_signature": "context-free-parsing-method-repo-authored",
       "solution_anchor": "sol:context-free-parsing-method"
@@ -19,7 +19,7 @@
     {
       "type": "synthesis",
       "anchor": "exr:context-free-parsing-boundary",
-      "prompt": "Explain why this case is outside the chapter: High document accuracy does not prove named-entity spans are correct.",
+      "prompt": "Explain why this case is outside the chapter: local part-of-speech labels do not certify a full context-free parse.",
       "difficulty": "medium",
       "originality_signature": "context-free-parsing-boundary-repo-authored",
       "solution_anchor": "sol:context-free-parsing-boundary"
@@ -29,17 +29,17 @@
     {
       "anchor": "sol:context-free-parsing-concept",
       "exercise_anchor": "exr:context-free-parsing-concept",
-      "solution": "A complete Context Free Parsing solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+      "solution": "A complete Context Free Parsing solution starts with grammar productions, tokens, chart items, span boundaries, and a check for the start symbol over the full input."
     },
     {
       "anchor": "sol:context-free-parsing-method",
       "exercise_anchor": "exr:context-free-parsing-method",
-      "solution": "A complete Context Free Parsing solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+      "solution": "Lexical entries fill one-token spans. Productions combine adjacent spans. The sentence is accepted only if an S item spans from the first token boundary to the last."
     },
     {
       "anchor": "sol:context-free-parsing-boundary",
       "exercise_anchor": "exr:context-free-parsing-boundary",
-      "solution": "A complete Context Free Parsing solution starts with linguistic labels, features, parse states, or semantic roles. It then uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data. The check is the chapter boundary: High document accuracy does not prove named-entity spans are correct."
+      "solution": "Part-of-speech labels are local token labels. CFG parsing requires constituent structure and a full-span start symbol."
     }
   ]
 }

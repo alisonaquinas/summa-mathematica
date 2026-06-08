@@ -2,27 +2,28 @@
   "examples": [
     {
       "id": "ex:chunking-and-named-entities-routing",
-      "problem": "Route a Chunking And Named Entities task by naming the object and certificate.",
-      "setup": "Object: linguistic labels, features, parse states, or semantic roles. Method: construct features or grammar rules, decode the best label structure, and evaluate against annotated data.",
+      "problem": "Route a chunking and named-entity task by naming BIO tags, spans, and span-level checks.",
+      "setup": "Tokens are labeled B-LOC, I-LOC, O, B-ORG. The task is to extract entity spans and reject invalid BIO boundaries.",
       "steps": [
-        "Write the chapter object explicitly: linguistic labels, features, parse states, or semantic roles.",
-        "Carry out the chapter method: construct features or grammar rules, decode the best label structure, and evaluate against annotated data.",
-        "Compare against the boundary case: High document accuracy does not prove named-entity spans are correct."
+        "Read BIO tags from left to right.",
+        "Start a new span at B-*.",
+        "Continue only matching I-* tags.",
+        "Score predicted spans against annotated spans with precision and recall."
       ],
-      "answer": "A Viterbi tagger stores the best score for each tag at each token and backtracks the highest-scoring tag sequence.",
-      "check": "High document accuracy does not prove named-entity spans are correct."
+      "answer": "A valid BIO pass turns B-LOC I-LOC into one location span and B-ORG into one organization span.",
+      "check": "Token accuracy alone does not prove named-entity spans are correct."
     },
     {
-      "id": "ex:chunking-and-named-entities-calculation",
-      "problem": "Compute or prove the core Chunking And Named Entities certificate on a small case.",
-      "setup": "A Viterbi tagger stores the best score for each tag at each token and backtracks the highest-scoring tag sequence.",
+      "id": "ex:chunking-and-named-entities-boundary",
+      "problem": "Identify an invalid BIO boundary.",
+      "setup": "A sequence begins O, I-ORG, O with no preceding B-ORG span.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Locate every I-* tag.",
+        "Check whether it continues a span of the same type.",
+        "State the repair or rejection rule."
       ],
-      "answer": "The certificate is valid because the solution uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data.",
-      "check": "The boundary check is: High document accuracy does not prove named-entity spans are correct."
+      "answer": "The I-ORG tag is invalid as a continuation because no ORG span is open.",
+      "check": "BIO span extraction must validate boundaries before entity scoring."
     }
   ]
 }

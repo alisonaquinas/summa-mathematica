@@ -36,7 +36,7 @@
       "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:frameworks-and-computation-graphs-routing",
-        "ex:frameworks-and-computation-graphs-calculation"
+        "ex:frameworks-and-computation-graphs-boundary"
       ]
     },
     {
@@ -48,7 +48,7 @@
       "rationale": "Chapter-specific computational demonstration.",
       "example_ids": [
         "ex:distributed-training-routing",
-        "ex:distributed-training-calculation"
+        "ex:distributed-training-boundary"
       ]
     },
     {

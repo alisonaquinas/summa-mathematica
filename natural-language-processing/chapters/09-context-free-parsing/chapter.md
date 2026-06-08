@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Context Free Parsing Working Object {#def:natural-language-processing-context-free-parsing}
-> The working object for this chapter is linguistic labels, features, parse states, or semantic roles. The chapter method is to
-> construct features or grammar rules, decode the best label structure, and evaluate against annotated data. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is context-free grammar, input tokens, chart items, span boundaries, and full-sentence acceptance. The chapter method is to
+> add lexical chart entries, combine constituents with grammar productions, record ambiguity, and accept only when the start symbol spans the full input. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,21 @@ source prose.
 
 ## Worked Example
 
-A Viterbi tagger stores the best score for each tag at each token and backtracks the highest-scoring tag sequence.
+A small grammar with productions `S -> NP VP`, `NP -> N`, and `VP -> V NP`
+parses `students read books` when the chart contains an `S` item spanning the
+whole sentence. Multiple full-span `S` derivations record ambiguity.
 
 Use the example in three visible passes:
 
-1. Name the object: linguistic labels, features, parse states, or semantic roles.
-2. Execute the method: construct features or grammar rules, decode the best label structure, and evaluate against annotated data.
-3. Compare with the near-miss: High document accuracy does not prove named-entity spans are correct.
+1. Name the object: grammar productions, input tokens, chart items, span boundaries, and start symbol.
+2. Execute the method: add lexical items, combine spans with CFG rules, and check for a full-span `S`.
+3. Compare with the near-miss: local part-of-speech labels do not certify a full context-free parse.
 
 ## Failure Modes
 
 - Treating `context-free-parsing` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: High document accuracy does not prove named-entity spans are correct.
+- Omitting the near-miss: local part-of-speech labels do not certify a full context-free parse.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

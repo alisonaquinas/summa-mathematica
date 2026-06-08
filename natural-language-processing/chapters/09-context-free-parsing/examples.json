@@ -2,27 +2,27 @@
   "examples": [
     {
       "id": "ex:context-free-parsing-routing",
-      "problem": "Route a Context Free Parsing task by naming the object and certificate.",
-      "setup": "Object: linguistic labels, features, parse states, or semantic roles. Method: construct features or grammar rules, decode the best label structure, and evaluate against annotated data.",
+      "problem": "Route a context-free parsing task by naming grammar rules, chart items, and parse acceptance.",
+      "setup": "Grammar: S -> NP VP, NP -> N, VP -> V NP, N -> students/books, V -> read. Sentence: students read books.",
       "steps": [
-        "Write the chapter object explicitly: linguistic labels, features, parse states, or semantic roles.",
-        "Carry out the chapter method: construct features or grammar rules, decode the best label structure, and evaluate against annotated data.",
-        "Compare against the boundary case: High document accuracy does not prove named-entity spans are correct."
+        "Add lexical chart items for each token.",
+        "Combine adjacent constituents with CFG productions.",
+        "Accept the sentence only if S spans the full input."
       ],
-      "answer": "A Viterbi tagger stores the best score for each tag at each token and backtracks the highest-scoring tag sequence.",
-      "check": "High document accuracy does not prove named-entity spans are correct."
+      "answer": "The sentence is parsed when an S item covers tokens 0 through 3.",
+      "check": "A tag sequence is not a context-free parse tree."
     },
     {
-      "id": "ex:context-free-parsing-calculation",
-      "problem": "Compute or prove the core Context Free Parsing certificate on a small case.",
-      "setup": "A Viterbi tagger stores the best score for each tag at each token and backtracks the highest-scoring tag sequence.",
+      "id": "ex:context-free-parsing-boundary",
+      "problem": "Identify a parsing ambiguity or failure certificate.",
+      "setup": "Two different production paths yield S over the same full span, or no S covers the full input.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "List top chart items.",
+        "Count full-span S derivations.",
+        "State whether the sentence is accepted, rejected, or ambiguous."
       ],
-      "answer": "The certificate is valid because the solution uses construct features or grammar rules, decode the best label structure, and evaluate against annotated data.",
-      "check": "The boundary check is: High document accuracy does not prove named-entity spans are correct."
+      "answer": "CFG parsing reports full-span acceptance and can record multiple parses as ambiguity.",
+      "check": "Local part-of-speech labels do not certify full-sentence CFG acceptance."
     }
   ]
 }

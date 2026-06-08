@@ -2,27 +2,28 @@
   "examples": [
     {
       "id": "ex:distributed-training-routing",
-      "problem": "Route a Distributed Training task by naming the object and certificate.",
-      "setup": "Object: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria. Method: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift.",
+      "problem": "Route a distributed-training task by naming workers, shards, gradients, synchronization, and timing bottlenecks.",
+      "setup": "Four workers compute gradients on different mini-batches before an all-reduce step averages their gradients.",
       "steps": [
-        "Write the chapter object explicitly: data pipelines, model artifacts, serving endpoints, telemetry, and rollback criteria.",
-        "Carry out the chapter method: version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift.",
-        "Compare against the boundary case: A notebook accuracy score is not a deployable ML system."
+        "List data-parallel workers and local gradients.",
+        "Average gradients with all-reduce.",
+        "Apply the synchronized update.",
+        "Compare worker times to identify the straggler."
       ],
-      "answer": "A serving rollout compares latency, error rate, and prediction distribution against the previous model before increasing traffic.",
-      "check": "A notebook accuracy score is not a deployable ML system."
+      "answer": "The distributed step is correct only when every worker applies the same averaged gradient after synchronization.",
+      "check": "Independent local updates without synchronization are not the same as synchronous data-parallel training."
     },
     {
-      "id": "ex:distributed-training-calculation",
-      "problem": "Compute or prove the core Distributed Training certificate on a small case.",
-      "setup": "A serving rollout compares latency, error rate, and prediction distribution against the previous model before increasing traffic.",
+      "id": "ex:distributed-training-boundary",
+      "problem": "Identify a straggler or stale-gradient failure.",
+      "setup": "One worker takes twice as long as the others, or a worker applies an update before receiving the averaged gradient.",
       "steps": [
-        "Extract the object from the setup.",
-        "Perform the method step with the condition written next to it.",
-        "State why the near-miss fails."
+        "Measure per-worker step times.",
+        "Check whether the update used the all-reduced gradient.",
+        "State the throughput or correctness risk."
       ],
-      "answer": "The certificate is valid because the solution uses version inputs and models, test offline/online metrics, deploy behind a guardrail, and monitor drift.",
-      "check": "The boundary check is: A notebook accuracy score is not a deployable ML system."
+      "answer": "The slow worker controls synchronous step time, and stale local updates break the intended gradient average.",
+      "check": "Distributed-training certificates must include synchronization and straggler behavior."
     }
   ]
 }

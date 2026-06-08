@@ -35,8 +35,8 @@ source prose.
 ## Core Definition
 
 > [!def] Frameworks And Computation Graphs Working Object {#def:machine-learning-systems-frameworks-and-computation-graphs}
-> The working object for this chapter is a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry. The chapter method is to
-> define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk. This pins the topic to a concrete object, a legal operation, and a
+> The working object for this chapter is graph nodes, tensor values, operation dependencies, a forward pass, and a reverse-mode gradient tape. The chapter method is to
+> build the computation graph, evaluate nodes in dependency order, record local derivatives, backpropagate adjoints, and state static or dynamic graph boundaries. This pins the topic to a concrete object, a legal operation, and a
 > verification certificate rather than to a label alone.
 
 ## Main Test
@@ -53,19 +53,19 @@ source prose.
 
 ## Worked Example
 
-A model rollout compares latency, error rate, and prediction-distribution shift before increasing traffic.
+A small graph computes `y=(wx+b)^2`. The workflow lists input, parameter, bias, affine, and square nodes; evaluates the forward pass; records local derivatives; and backpropagates gradients to `w` and `b`.
 
 Use the example in three visible passes:
 
-1. Name the object: a production ML system component for frameworks and computation graphs with versioned data, model artifacts, service behavior, and telemetry.
-2. Execute the method: define the artifact boundary, test offline and online metrics, deploy with rollback criteria, and monitor drift or risk.
-3. Compare with the near-miss: Notebook accuracy alone is not a serving, monitoring, or governance plan.
+1. Name the object: graph nodes, tensor values, dependencies, forward pass, and gradient tape.
+2. Execute the method: evaluate the graph, record local derivatives, and backpropagate adjoints.
+3. Compare with the near-miss: reporting a framework loss without graph dependencies or gradient flow.
 
 ## Failure Modes
 
 - Treating `frameworks-and-computation-graphs` as vocabulary rather than as the object above.
 - Running the method without the preserved condition that makes it valid.
-- Omitting the near-miss: Notebook accuracy alone is not a serving, monitoring, or governance plan.
+- Omitting the near-miss: reporting a framework loss without graph dependencies or gradient flow.
 - Claiming source coverage without a chapter-level example, exercise, and
   source-map entry.
 

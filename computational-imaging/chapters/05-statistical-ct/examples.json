@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:computational-imaging-statistical-ct",
-    "problem": "Work the chapter's main computational-imaging model: two-ray weighted attenuation estimate.",
-    "setup": "Use Poisson model, likelihood, weighted least squares with the source lane 'statistical CT and transmission image reconstruction'.",
+    "id": "ex:computational-imaging-stat-ct-poisson",
+    "problem": "Write the transmission CT Poisson mean and log-transform approximation.",
+    "setup": "Incident intensity is I0 and line integral is l=(Ax)_i.",
     "steps": [
-      "State the object, measurements, and operator.",
-      "Write the data term or reconstruction equation.",
-      "Check the result against the forward model or quality metric."
+      "Write the count mean.",
+      "Apply the negative log transform.",
+      "State why low counts need statistical weighting."
     ],
-    "answer": "The worked route is valid when Poisson model, likelihood, weighted least squares are all explicitly represented in the model.",
-    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+    "answer": "The mean is I0 exp(-l), and -log(y_i/I0) approximates l when counts are high.",
+    "check": "The noise model changes with photon counts."
   },
   {
-    "id": "ex:computational-imaging-statistical-ct-boundary",
-    "problem": "Identify a boundary case for Statistical CT.",
-    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "id": "ex:computational-imaging-stat-ct-counts",
+    "problem": "Compute two approximate CT line integrals from photon counts.",
+    "setup": "Use I0=1000 and measured counts 900 and 300.",
     "steps": [
-      "Name the changed assumption.",
-      "Explain which operator, statistic, or optimization guarantee changes.",
-      "Route the problem to the correct adjacent chapter if needed."
+      "Compute -log(y/I0) for each ray.",
+      "Compare the count levels.",
+      "State which ray is noisier."
     ],
-    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
-    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
+    "answer": "The estimates are about 0.105 and 1.204; the 300-count ray is noisier.",
+    "check": "The calculation links attenuation and count-dependent uncertainty."
   }
 ]

@@ -11,8 +11,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-imaging-models",
-        "ex:computational-imaging-imaging-models-boundary"
+        "ex:computational-imaging-imaging-models-forward-matrix",
+        "ex:computational-imaging-imaging-models-wls"
       ]
     },
     {
@@ -23,8 +23,8 @@
       "template": "numerical_image",
       "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
-        "ex:computational-imaging-radon-transform-and-sinograms",
-        "ex:computational-imaging-radon-transform-and-sinograms-boundary"
+        "ex:computational-imaging-radon-disk",
+        "ex:computational-imaging-radon-point"
       ]
     },
     {
@@ -35,8 +35,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-fourier-slice-and-fbp",
-        "ex:computational-imaging-fourier-slice-and-fbp-boundary"
+        "ex:computational-imaging-fbp-slice-theorem",
+        "ex:computational-imaging-fbp-ramp"
       ]
     },
     {
@@ -47,8 +47,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-ct-system-geometries",
-        "ex:computational-imaging-ct-system-geometries-boundary"
+        "ex:computational-imaging-ct-ray-row",
+        "ex:computational-imaging-ct-fan-parallel"
       ]
     },
     {
@@ -59,8 +59,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-statistical-ct",
-        "ex:computational-imaging-statistical-ct-boundary"
+        "ex:computational-imaging-stat-ct-poisson",
+        "ex:computational-imaging-stat-ct-counts"
       ]
     },
     {
@@ -71,8 +71,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-emission-tomography",
-        "ex:computational-imaging-emission-tomography-boundary"
+        "ex:computational-imaging-emission-mean",
+        "ex:computational-imaging-emission-background"
       ]
     },
     {
@@ -83,8 +83,8 @@
       "template": "numerical_image",
       "rationale": "Array, finite-difference, or image-style computation.",
       "example_ids": [
-        "ex:computational-imaging-regularization",
-        "ex:computational-imaging-regularization-boundary"
+        "ex:computational-imaging-regularization-normal-equation",
+        "ex:computational-imaging-regularization-tradeoff"
       ]
     },
     {
@@ -95,8 +95,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-optimization-transfer",
-        "ex:computational-imaging-optimization-transfer-boundary"
+        "ex:computational-imaging-ot-surrogate",
+        "ex:computational-imaging-ot-monotonicity"
       ]
     },
     {
@@ -107,8 +107,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-resolution-and-noise",
-        "ex:computational-imaging-resolution-and-noise-boundary"
+        "ex:computational-imaging-resolution-operator",
+        "ex:computational-imaging-resolution-smoothing"
       ]
     },
     {
@@ -119,8 +119,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-mr-and-fourier-sample-reconstruction",
-        "ex:computational-imaging-mr-and-fourier-sample-reconstruction-boundary"
+        "ex:computational-imaging-mr-fourier-row",
+        "ex:computational-imaging-mr-undersampling"
       ]
     },
     {
@@ -131,8 +131,8 @@
       "template": null,
       "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
-        "ex:computational-imaging-computational-imaging-synthesis",
-        "ex:computational-imaging-computational-imaging-synthesis-boundary"
+        "ex:computational-imaging-synthesis-route",
+        "ex:computational-imaging-synthesis-boundary"
       ]
     }
   ]

@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:computational-imaging-radon-transform-and-sinograms",
-    "problem": "Work the chapter's main computational-imaging model: point-object and disk sinograms.",
-    "setup": "Use x-ray transform, sinogram, projection geometry with the source lane 'analytical tomography and Radon-transform geometry'.",
+    "id": "ex:computational-imaging-radon-disk",
+    "problem": "Compute the sinogram profile of a centered disk at one projection angle.",
+    "setup": "A disk of radius R is centered at the origin; the detector coordinate is s.",
     "steps": [
-      "State the object, measurements, and operator.",
-      "Write the data term or reconstruction equation.",
-      "Check the result against the forward model or quality metric."
+      "Interpret each measurement as a line integral.",
+      "Find the chord length through the disk.",
+      "State the support in detector coordinate s."
     ],
-    "answer": "The worked route is valid when x-ray transform, sinogram, projection geometry are all explicitly represented in the model.",
-    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+    "answer": "The Radon value is 2 sqrt(R^2 - s^2) for |s| <= R and 0 otherwise.",
+    "check": "The answer names both projection geometry and sinogram coordinate."
   },
   {
-    "id": "ex:computational-imaging-radon-transform-and-sinograms-boundary",
-    "problem": "Identify a boundary case for Radon Transform And Sinograms.",
-    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "id": "ex:computational-imaging-radon-point",
+    "problem": "Derive the sinusoidal trace of a point object in a sinogram.",
+    "setup": "A point lies at (x0,y0), and projection angle theta uses normal (cos theta, sin theta).",
     "steps": [
-      "Name the changed assumption.",
-      "Explain which operator, statistic, or optimization guarantee changes.",
-      "Route the problem to the correct adjacent chapter if needed."
+      "Project the point onto the detector normal.",
+      "Write s(theta).",
+      "Explain why the trace is sinusoidal."
     ],
-    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
-    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
+    "answer": "The detector coordinate is s(theta)=x0 cos(theta)+y0 sin(theta).",
+    "check": "The point-object curve changes when the point location or projection angle changes."
   }
 ]

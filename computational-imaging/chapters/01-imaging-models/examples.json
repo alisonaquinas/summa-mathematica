@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:computational-imaging-imaging-models",
-    "problem": "Work the chapter's main computational-imaging model: three-pixel deblur.",
-    "setup": "Use forward model, system matrix, noise model with the source lane 'statistical image reconstruction and modality-specific reconstruction'.",
+    "id": "ex:computational-imaging-imaging-models-forward-matrix",
+    "problem": "Build the three-pixel deblur forward model and identify each term in y = Ax + e.",
+    "setup": "Use A = [[0.75,0.25,0],[0.25,0.5,0.25],[0,0.25,0.75]], unknown image x, detector data y, and additive noise e.",
     "steps": [
-      "State the object, measurements, and operator.",
-      "Write the data term or reconstruction equation.",
-      "Check the result against the forward model or quality metric."
+      "Check that A maps three pixels to three measurements.",
+      "Name the object, measurements, operator, and noise term.",
+      "State why a reconstruction objective must reference this model."
     ],
-    "answer": "The worked route is valid when forward model, system matrix, noise model are all explicitly represented in the model.",
-    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+    "answer": "A is the blur/system matrix, x is the image, y is detector data, and e is measurement noise.",
+    "check": "The dimensions and operator roles are explicit before any reconstruction claim."
   },
   {
-    "id": "ex:computational-imaging-imaging-models-boundary",
-    "problem": "Identify a boundary case for Imaging Models.",
-    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "id": "ex:computational-imaging-imaging-models-wls",
+    "problem": "Write a noise-weighted data term for unequal detector variances.",
+    "setup": "Use y = (5,4,3) and variances (1,4,1) for the three detector readings.",
     "steps": [
-      "Name the changed assumption.",
-      "Explain which operator, statistic, or optimization guarantee changes.",
-      "Route the problem to the correct adjacent chapter if needed."
+      "Assign weights as inverse variances.",
+      "Write the weighted residual sum.",
+      "Identify which detector contributes least to the objective."
     ],
-    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
-    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
+    "answer": "The middle residual has weight 1/4, so it is downweighted relative to the first and third residuals.",
+    "check": "The data term reflects the stated noise model."
   }
 ]

@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:computational-imaging-regularization",
-    "problem": "Work the chapter's main computational-imaging model: Tikhonov deblurring singular-value filter.",
-    "setup": "Use quadratic penalties, edge preserving penalties, priors with the source lane 'regularization design, priors, and image-quality tradeoffs'.",
+    "id": "ex:computational-imaging-regularization-normal-equation",
+    "problem": "Derive the Tikhonov normal equations for a quadratic penalty.",
+    "setup": "Minimize ||Ax-b||_2^2 + lambda ||Lx||_2^2.",
     "steps": [
-      "State the object, measurements, and operator.",
-      "Write the data term or reconstruction equation.",
-      "Check the result against the forward model or quality metric."
+      "Differentiate the objective.",
+      "Set the gradient to zero.",
+      "Name the role of lambda and L."
     ],
-    "answer": "The worked route is valid when quadratic penalties, edge preserving penalties, priors are all explicitly represented in the model.",
-    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+    "answer": "The normal equation is (A^T A + lambda L^T L)x = A^T b.",
+    "check": "The penalty changes the inverse problem, bias, and noise behavior."
   },
   {
-    "id": "ex:computational-imaging-regularization-boundary",
-    "problem": "Identify a boundary case for Regularization.",
-    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "id": "ex:computational-imaging-regularization-tradeoff",
+    "problem": "Explain how increasing lambda changes a deblurred reconstruction.",
+    "setup": "A blur inversion is noisy at lambda=0 and smooth at large lambda.",
     "steps": [
-      "Name the changed assumption.",
-      "Explain which operator, statistic, or optimization guarantee changes.",
-      "Route the problem to the correct adjacent chapter if needed."
+      "Compare data fit and smoothness.",
+      "State the bias-noise tradeoff.",
+      "Name an edge-preserving alternative."
     ],
-    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
-    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
+    "answer": "Larger lambda usually lowers noise and increases bias or blur; edge-preserving penalties try to reduce smoothing across edges.",
+    "check": "A regularization claim must report the tradeoff, not only visual smoothness."
   }
 ]

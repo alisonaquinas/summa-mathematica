@@ -1,26 +1,27 @@
 [
   {
-    "id": "ex:computational-imaging-computational-imaging-synthesis",
-    "problem": "Work the chapter's main computational-imaging model: sparse-angle low-dose CT route.",
-    "setup": "Use geometry-statistics-optimization routing, modality handoffs, continuation map with the source lane 'durable topic lanes and neighboring-family routing'.",
+    "id": "ex:computational-imaging-synthesis-route",
+    "problem": "Route a sparse-angle low-dose CT reconstruction claim through the book's lanes.",
+    "setup": "The claim uses few angles, low photon counts, a quadratic penalty, and a lesion-detection endpoint.",
     "steps": [
-      "State the object, measurements, and operator.",
-      "Write the data term or reconstruction equation.",
-      "Check the result against the forward model or quality metric."
+      "Route geometry to system modeling.",
+      "Route counts to statistical CT.",
+      "Route the penalty to regularization.",
+      "Route the endpoint to task-based quality."
     ],
-    "answer": "The worked route is valid when geometry-statistics-optimization routing, modality handoffs, continuation map are all explicitly represented in the model.",
-    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+    "answer": "The route is geometry -> statistics -> regularization/optimization -> resolution-noise and task report.",
+    "check": "A synthesis answer separates claims instead of collapsing them into one image metric."
   },
   {
-    "id": "ex:computational-imaging-computational-imaging-synthesis-boundary",
-    "problem": "Identify a boundary case for Computational Imaging Synthesis.",
-    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "id": "ex:computational-imaging-synthesis-boundary",
+    "problem": "Identify missing certificates in a visually clean reconstruction report.",
+    "setup": "A report shows one clean image but omits acquisition geometry, likelihood, optimizer, and task metric.",
     "steps": [
-      "Name the changed assumption.",
-      "Explain which operator, statistic, or optimization guarantee changes.",
-      "Route the problem to the correct adjacent chapter if needed."
+      "List the missing model pieces.",
+      "Name the missing quality checks.",
+      "State why visual quality is insufficient."
     ],
-    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
-    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
+    "answer": "The report lacks forward model, noise model, objective, algorithm, and task-quality certificates.",
+    "check": "Synthesis requires all relevant lanes, not one impressive picture."
   }
 ]

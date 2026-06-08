@@ -2736,11 +2736,6 @@ def demo_code_for(book_slug: str, chapter_id: str, template: str) -> str:
 
 def vary_prompt_for(book_slug: str, chapter_id: str, template: str) -> str:
     prompts = EXACT_DEMO_VARY_PROMPTS.get((book_slug, chapter_id))
-    if prompts is None and (book_slug, chapter_id) in CHAPTER_DEMO_CODE:
-        prompts = [
-            "Change one numeric value or finite object in the demonstration.",
-            "Re-run the chapter's check and compare it with the sidecar example.",
-        ]
     if prompts is None:
         prompts = TEMPLATE_VARY_PROMPTS.get(template, ["Change parameters.", "Compare with the chapter text."])
     return "\n".join(f"- {prompt}" for prompt in prompts)

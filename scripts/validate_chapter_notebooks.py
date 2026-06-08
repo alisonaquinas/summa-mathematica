@@ -63,6 +63,11 @@ GENERIC_MARKERS = {
     "LCG sequence": {"seminumerical-algorithms", "random-number-generation", "arithmetic"},
 }
 
+FORBIDDEN_NOTEBOOK_TEXT = (
+    "Change one numeric value or finite object in the demonstration.",
+    "Re-run the chapter's check and compare it with the sidecar example.",
+)
+
 MIN_APPLIED_COVERAGE: dict[str, float] = {}
 
 REQUIRED_CHAPTER_MARKERS = {
@@ -312,6 +317,9 @@ def main() -> None:
             failures.append(f"missing chapter examples: {path.relative_to(ROOT)}")
         if "No structured examples were found" in text or "Loaded 0 chapter examples" in text:
             failures.append(f"empty examples: {path.relative_to(ROOT)}")
+        for forbidden in FORBIDDEN_NOTEBOOK_TEXT:
+            if forbidden in text:
+                failures.append(f"forbidden generic notebook text: {path.relative_to(ROOT)}: {forbidden}")
         for cell in nb.get("cells", []):
             if cell.get("cell_type") == "code" and cell.get("outputs"):
                 failures.append(f"saved code outputs: {path.relative_to(ROOT)}")

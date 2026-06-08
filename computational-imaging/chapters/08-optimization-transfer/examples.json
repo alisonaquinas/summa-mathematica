@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:computational-imaging-optimization-transfer",
-    "problem": "Work the chapter's main computational-imaging model: quadratic surrogate descent step.",
-    "setup": "Use surrogates, majorize-minimize, iterative algorithms with the source lane 'optimization transfer and iterative reconstruction'.",
+    "id": "ex:computational-imaging-ot-surrogate",
+    "problem": "Verify the two inequalities that make a majorize-minimize surrogate valid.",
+    "setup": "A surrogate Q(x|xk) is used for objective Phi(x).",
     "steps": [
-      "State the object, measurements, and operator.",
-      "Write the data term or reconstruction equation.",
-      "Check the result against the forward model or quality metric."
+      "Check tangency at xk.",
+      "Check Q upper-bounds Phi.",
+      "Use the minimizer of Q to prove monotonicity."
     ],
-    "answer": "The worked route is valid when surrogates, majorize-minimize, iterative algorithms are all explicitly represented in the model.",
-    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+    "answer": "If Q(xk|xk)=Phi(xk) and Q(x|xk)>=Phi(x), minimizing Q cannot increase Phi.",
+    "check": "The descent guarantee comes from the surrogate inequalities."
   },
   {
-    "id": "ex:computational-imaging-optimization-transfer-boundary",
-    "problem": "Identify a boundary case for Optimization Transfer.",
-    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "id": "ex:computational-imaging-ot-monotonicity",
+    "problem": "Write the monotonicity chain for one optimization-transfer step.",
+    "setup": "x^{k+1} decreases Q(x|x^k).",
     "steps": [
-      "Name the changed assumption.",
-      "Explain which operator, statistic, or optimization guarantee changes.",
-      "Route the problem to the correct adjacent chapter if needed."
+      "Start with Phi(x^{k+1}) <= Q(x^{k+1}|x^k).",
+      "Use the Q decrease.",
+      "End at Phi(x^k)."
     ],
-    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
-    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
+    "answer": "Phi(x^{k+1}) <= Q(x^{k+1}|x^k) <= Q(x^k|x^k)=Phi(x^k).",
+    "check": "This is stronger than saying an iterative algorithm seems to improve."
   }
 ]

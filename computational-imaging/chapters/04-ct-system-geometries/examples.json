@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:computational-imaging-ct-system-geometries",
-    "problem": "Work the chapter's main computational-imaging model: fan-beam ray matrix entries.",
-    "setup": "Use parallel beam, fan beam, cone beam with the source lane 'CT projection geometry and scanner-system modeling'.",
+    "id": "ex:computational-imaging-ct-ray-row",
+    "problem": "Construct a ray-matrix row from pixel intersection lengths.",
+    "setup": "A CT ray crosses three pixels with chord lengths 0.2, 0.7, and 0.1.",
     "steps": [
-      "State the object, measurements, and operator.",
-      "Write the data term or reconstruction equation.",
-      "Check the result against the forward model or quality metric."
+      "Place each chord length in the corresponding system-matrix row.",
+      "Write the predicted line integral.",
+      "State what zero entries mean."
     ],
-    "answer": "The worked route is valid when parallel beam, fan beam, cone beam are all explicitly represented in the model.",
-    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+    "answer": "The row has entries 0.2, 0.7, and 0.1 for those pixels, and the prediction is 0.2x1+0.7x2+0.1x3.",
+    "check": "System-matrix entries come from geometry, not image intensity."
   },
   {
-    "id": "ex:computational-imaging-ct-system-geometries-boundary",
-    "problem": "Identify a boundary case for CT System Geometries.",
-    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "id": "ex:computational-imaging-ct-fan-parallel",
+    "problem": "Distinguish fan-beam coordinates from parallel-beam coordinates.",
+    "setup": "Parallel beam uses (theta,s); fan beam uses source angle beta and fan angle gamma.",
     "steps": [
-      "Name the changed assumption.",
-      "Explain which operator, statistic, or optimization guarantee changes.",
-      "Route the problem to the correct adjacent chapter if needed."
+      "Name what each coordinate indexes.",
+      "Explain why rebinning may be needed.",
+      "State a failure caused by mixing coordinate systems."
     ],
-    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
-    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
+    "answer": "Both parameterize x-ray lines, but fan-beam coordinates are source-centered while parallel-beam coordinates use normal angle and offset.",
+    "check": "A reconstruction program must know which geometry produced the projection bins."
   }
 ]

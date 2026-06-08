@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:computational-imaging-resolution-and-noise",
-    "problem": "Work the chapter's main computational-imaging model: smoothing estimator variance and impulse response.",
-    "setup": "Use point spread, covariance, task-based quality with the source lane 'spatial resolution, mean/variance analysis, and task-based quality'.",
+    "id": "ex:computational-imaging-resolution-operator",
+    "problem": "Compute the resolution operator and output covariance for a linear estimator.",
+    "setup": "Use x_hat=By and y=Ax+e with data covariance K_y.",
     "steps": [
-      "State the object, measurements, and operator.",
-      "Write the data term or reconstruction equation.",
-      "Check the result against the forward model or quality metric."
+      "Write the mean response to x.",
+      "Identify BA as the resolution operator.",
+      "Propagate covariance through B."
     ],
-    "answer": "The worked route is valid when point spread, covariance, task-based quality are all explicitly represented in the model.",
-    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+    "answer": "The resolution operator is BA and the output covariance is B K_y B^T.",
+    "check": "Resolution and noise are coupled through the estimator."
   },
   {
-    "id": "ex:computational-imaging-resolution-and-noise-boundary",
-    "problem": "Identify a boundary case for Resolution And Noise.",
-    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "id": "ex:computational-imaging-resolution-smoothing",
+    "problem": "Compute variance after a one-dimensional smoothing row.",
+    "setup": "Use smoothing row B=[0.25,0.5,0.25] and independent noise variance sigma^2.",
     "steps": [
-      "Name the changed assumption.",
-      "Explain which operator, statistic, or optimization guarantee changes.",
-      "Route the problem to the correct adjacent chapter if needed."
+      "Square and sum the weights.",
+      "Multiply by sigma^2.",
+      "State the resolution cost."
     ],
-    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
-    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
+    "answer": "The output variance is 0.375 sigma^2, but the smoothing broadens resolution.",
+    "check": "Lower noise alone is not a fair comparison."
   }
 ]

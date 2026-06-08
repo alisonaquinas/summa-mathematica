@@ -1,26 +1,26 @@
 [
   {
-    "id": "ex:computational-imaging-mr-and-fourier-sample-reconstruction",
-    "problem": "Work the chapter's main computational-imaging model: masked Fourier reconstruction and zero-filled backprojection.",
-    "setup": "Use k-space, nonuniform samples, image restoration with the source lane 'MR reconstruction, Fourier samples, and image restoration'.",
+    "id": "ex:computational-imaging-mr-fourier-row",
+    "problem": "Write one Fourier measurement row for discrete MR reconstruction.",
+    "setup": "Use y_k=sum_n x_n exp(-2*pi*i*k*n/N).",
     "steps": [
-      "State the object, measurements, and operator.",
-      "Write the data term or reconstruction equation.",
-      "Check the result against the forward model or quality metric."
+      "Identify the k-space sample index.",
+      "Write the row entries for image samples.",
+      "State how missing k values affect reconstruction."
     ],
-    "answer": "The worked route is valid when k-space, nonuniform samples, image restoration are all explicitly represented in the model.",
-    "check": "The chapter.md file contains the concrete calculation or workflow; this sidecar records its reusable example target."
+    "answer": "Each k-space sample is one Fourier row applied to the image vector.",
+    "check": "The measurement operator is Fourier sampling, not a spatial ray matrix."
   },
   {
-    "id": "ex:computational-imaging-mr-and-fourier-sample-reconstruction-boundary",
-    "problem": "Identify a boundary case for MR And Fourier Sample Reconstruction.",
-    "setup": "Change one modeling assumption while keeping the surface vocabulary similar.",
+    "id": "ex:computational-imaging-mr-undersampling",
+    "problem": "Explain aliasing from missing every other Fourier sample.",
+    "setup": "Only even k-space indices are measured.",
     "steps": [
-      "Name the changed assumption.",
-      "Explain which operator, statistic, or optimization guarantee changes.",
-      "Route the problem to the correct adjacent chapter if needed."
+      "Name the sampling pattern.",
+      "State the ambiguity in image space.",
+      "Explain how regularization or priors can help."
     ],
-    "answer": "The boundary case belongs elsewhere when the changed assumption, not the chapter vocabulary, controls the solution.",
-    "check": "This guards against treating vocabulary overlap as a proof of chapter fit."
+    "answer": "Uniform undersampling creates aliasing because multiple images can match the measured samples.",
+    "check": "The reconstruction claim must address missing Fourier data."
   }
 ]

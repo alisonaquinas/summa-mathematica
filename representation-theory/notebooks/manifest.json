@@ -6,10 +6,10 @@
     {
       "chapter": "01-group-representations",
       "title": "Group Representations",
-      "notebook": "representation-theory/notebooks/built/01-group-representations.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:group-representations-routing",
         "ex:group-representations-calculation"
@@ -21,7 +21,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:characters-routing",
         "ex:characters-calculation"
@@ -33,7 +33,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:orthogonality-relations-routing",
         "ex:orthogonality-relations-calculation"
@@ -45,7 +45,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:maschke-and-semisimplicity-routing",
         "ex:maschke-and-semisimplicity-calculation"
@@ -57,7 +57,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:induced-representations-routing",
         "ex:induced-representations-calculation"
@@ -66,10 +66,10 @@
     {
       "chapter": "06-representation-rings",
       "title": "Representation Rings",
-      "notebook": "representation-theory/notebooks/built/06-representation-rings.ipynb",
-      "label": "notebook-optional-symbolic",
-      "template": "algebra_number_crypto",
-      "rationale": "Finite algebraic or modular-arithmetic computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:representation-rings-routing",
         "ex:representation-rings-calculation"
@@ -81,7 +81,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:semisimple-algebras-routing",
         "ex:semisimple-algebras-calculation"
@@ -93,7 +93,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:character-tables-routing",
         "ex:character-tables-calculation"
@@ -105,7 +105,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:representation-theory-synthesis-routing",
         "ex:representation-theory-synthesis-calculation"

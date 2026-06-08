@@ -9,7 +9,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:lagrange-two-integrals",
         "ex:cauchy-curve-characteristics",
@@ -23,7 +23,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:heat-separated-bar",
         "ex:heat-multimode-coefficients",
@@ -38,7 +38,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:wave-dalembert",
         "ex:wave-energy",
@@ -51,7 +51,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:laplace-rectangle",
         "ex:laplace-disk-poisson-mode",
@@ -65,7 +65,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:weak-poisson",
         "ex:weak-transport-jump",
@@ -78,7 +78,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:sobolev-weak-derivative",
         "ex:lax-milgram-poisson",
@@ -92,7 +92,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:green-interval-dirichlet",
         "ex:green-half-line-image",
@@ -103,10 +103,10 @@
     {
       "chapter": "08-distributions",
       "title": "Distributions",
-      "notebook": "partial-differential-equations/notebooks/built/08-distributions.ipynb",
-      "label": "notebook-required",
-      "template": "probability",
-      "rationale": "Simulation of random variables, distributions, or information.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:distribution-heaviside",
         "ex:distribution-delta-source",
@@ -116,10 +116,10 @@
     {
       "chapter": "09-fourier-methods",
       "title": "Fourier Methods",
-      "notebook": "partial-differential-equations/notebooks/built/09-fourier-methods.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:fourier-sine-coefficients",
         "ex:fourier-transform-heat",
@@ -134,7 +134,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:elliptic-weak-poisson",
         "ex:elliptic-maximum-uniqueness",
@@ -148,7 +148,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:burgers-characteristics",
         "ex:rankine-hugoniot",
@@ -159,10 +159,10 @@
     {
       "chapter": "12-partial-differential-equations-synthesis",
       "title": "Partial Differential Equations Synthesis",
-      "notebook": "partial-differential-equations/notebooks/built/12-partial-differential-equations-synthesis.ipynb",
-      "label": "notebook-required",
-      "template": "ode_pde",
-      "rationale": "Numerical evolution of a differential equation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:synthesis-method-table",
         "ex:synthesis-integrated-cases",

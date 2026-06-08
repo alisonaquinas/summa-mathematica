@@ -346,11 +346,13 @@ APPLIED_DEFAULT_BOOKS = {
 EXACT_ONLY_BOOKS = {
     "abstract-algebra",
     "advanced-linear-algebra",
+    "advanced-ode-special-functions",
     "advanced-probability",
     "algebra-foundations",
     "algebraic-automata-theory",
     "algebraic-geometry",
     "algebraic-geometry-ii",
+    "calculus-sequence",
     "commutative-algebra",
     "complex-analysis",
     "complex-analysis-ii",
@@ -362,6 +364,7 @@ EXACT_ONLY_BOOKS = {
     "convex-optimization-ii",
     "cryptography",
     "cryptography-ii",
+    "data-structures-algorithms",
     "differential-geometry",
     "differential-geometry-ii",
     "ergodic-theory",
@@ -384,12 +387,15 @@ EXACT_ONLY_BOOKS = {
     "number-theory",
     "number-theory-ii",
     "numerical-pde-hpc",
+    "partial-differential-equations",
     "proof-and-sets",
     "quaternion-math",
     "real-analysis",
     "reinforcement-learning",
     "reinforcement-learning-ii",
+    "representation-theory",
     "seminumerical-algorithms",
+    "set-theory-foundations",
     "signal-processing",
     "signal-processing-ii",
     "tensor-math",
@@ -1909,23 +1915,19 @@ print("impurity decrease =", round(float(parent - weighted), 3))
 assert parent > weighted
 ''',
     ("machine-learning", "09-neural-networks"): r'''
-import numpy as np
-
-rng = np.random.default_rng(3)
-X = np.array([[0,0], [0,1], [1,0], [1,1]], dtype=float)
-y = np.array([[0], [1], [1], [0]], dtype=float)
-W1 = rng.normal(scale=1.0, size=(2, 4))
-b1 = np.zeros((1, 4))
-W2 = rng.normal(scale=1.0, size=(4, 1))
-b2 = np.zeros((1, 1))
-sigmoid = lambda z: 1 / (1 + np.exp(-z))
-h = sigmoid(X @ W1 + b1)
-pred = sigmoid(h @ W2 + b2)
-loss = float(np.mean((pred - y)**2))
-print("hidden activations")
-print(np.round(h, 3))
-print("predictions", np.round(pred.ravel(), 3))
-print("MSE before training =", round(loss, 4))
+x, w, b, y = 2.0, 3.0, -1.0, 4.0
+z = w*x + b
+yhat = max(0.0, z)
+loss = 0.5 * (yhat - y)**2
+relu_grad = 1.0 if z > 0 else 0.0
+d_loss_dw = (yhat - y) * relu_grad * x
+dead_z = -0.4
+dead_relu_grad = 1.0 if dead_z > 0 else 0.0
+print("ReLU prediction:", yhat)
+print("squared loss:", loss)
+print("gradient dL/dw:", d_loss_dw)
+print("dead ReLU gradient path:", dead_relu_grad)
+assert yhat == 5 and loss == 0.5 and d_loss_dw == 2
 ''',
     ("machine-learning", "10-representation-learning"): r'''
 import numpy as np
@@ -1966,34 +1968,35 @@ ax.set_title("Unsupervised clustering by k-means")
 plt.show()
 ''',
     ("machine-learning", "13-generative-models"): r'''
-import numpy as np
-import matplotlib.pyplot as plt
-
-rng = np.random.default_rng(9)
-mu = np.array([0.0, 1.0])
-cov = np.array([[1.0, 0.75], [0.75, 1.2]])
-samples = rng.multivariate_normal(mu, cov, size=400)
-print("sample mean =", np.round(samples.mean(axis=0), 3))
-print("sample covariance")
-print(np.round(np.cov(samples.T), 3))
-fig, ax = plt.subplots(figsize=(5, 4))
-ax.scatter(samples[:,0], samples[:,1], s=8, alpha=0.5)
-ax.set_title("Generative model: sampling from a fitted distribution")
-plt.show()
+reconstruction_term = -12
+kl_term = 3
+elbo = reconstruction_term - kl_term
+true_noise = 0.8
+predicted_noise = 0.5
+denoising_loss = (true_noise - predicted_noise)**2
+sample_types = ["cat", "cat", "cat"]
+mode_collapse = len(set(sample_types)) < 3
+print("VAE ELBO:", elbo)
+print("scalar denoising loss:", round(denoising_loss, 3))
+print("GAN mode collapse detected:", mode_collapse)
+print("evaluation axis: likelihood, fidelity, and diversity are separate")
+assert elbo == -15 and round(denoising_loss, 3) == 0.09 and mode_collapse
 ''',
     ("machine-learning", "14-evaluation"): r'''
-import numpy as np
+import math
 
-scores = np.array([0.95, 0.8, 0.7, 0.55, 0.45, 0.3, 0.2, 0.1])
-y = np.array([1, 1, 0, 1, 0, 0, 1, 0])
-for threshold in [0.25, 0.5, 0.75]:
-    pred = scores >= threshold
-    tp = int(((pred == 1) & (y == 1)).sum())
-    fp = int(((pred == 1) & (y == 0)).sum())
-    fn = int(((pred == 0) & (y == 1)).sum())
-    precision = tp / max(tp + fp, 1)
-    recall = tp / max(tp + fn, 1)
-    print(threshold, {"precision": round(precision, 3), "recall": round(recall, 3)})
+correct, n = 84, 100
+accuracy = correct / n
+se = math.sqrt(accuracy * (1 - accuracy) / n)
+interval = (accuracy - 2*se, accuracy + 2*se)
+features = ["age", "prior_visits", "billing_code_after_readmission"]
+leakage = [feature for feature in features if "after" in feature]
+folds = [0.78, 0.80, 0.79, 0.83, 0.75]
+print("accuracy:", accuracy)
+print("rough two-SE interval:", tuple(round(x, 3) for x in interval))
+print("leakage features:", leakage)
+print("cross-validation mean:", round(sum(folds)/len(folds), 3), "range:", (min(folds), max(folds)))
+assert round(accuracy, 2) == 0.84 and leakage
 ''',
     ("probability-statistics", "03-random-variables"): r'''
 import numpy as np

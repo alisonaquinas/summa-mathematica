@@ -116,6 +116,9 @@ REQUIRED_CHAPTER_MARKERS = {
     "machine-learning-systems/notebooks/built/10-sustainable-and-governed-ml-systems.ipynb": ["CO2e", "governance release"],
     "natural-language-processing/notebooks/built/08-chunking-and-named-entities.ipynb": ["BIO chunks", "New York"],
     "natural-language-processing/notebooks/built/10-feature-grammars-and-semantics.ipynb": ["feature-unification", "agreement"],
+    "machine-learning/notebooks/built/09-neural-networks.ipynb": ["ReLU prediction", "dead ReLU"],
+    "machine-learning/notebooks/built/13-generative-models.ipynb": ["VAE ELBO", "mode collapse"],
+    "machine-learning/notebooks/built/14-evaluation.ipynb": ["rough two-SE interval", "leakage features"],
 }
 
 

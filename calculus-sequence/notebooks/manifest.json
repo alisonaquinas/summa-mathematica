@@ -6,10 +6,10 @@
     {
       "chapter": "01-change-and-limits",
       "title": "Change And Limits",
-      "notebook": "calculus-sequence/notebooks/built/01-change-and-limits.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:limit-hole-three-views",
         "ex:one-sided-jump-failure"
@@ -18,10 +18,10 @@
     {
       "chapter": "02-continuity",
       "title": "Continuity",
-      "notebook": "calculus-sequence/notebooks/built/02-continuity.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:continuity-fill-hole",
         "ex:continuity-classify-piecewise",
@@ -32,10 +32,10 @@
     {
       "chapter": "03-derivative-meaning",
       "title": "Derivative Meaning",
-      "notebook": "calculus-sequence/notebooks/built/03-derivative-meaning.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:derivative-secant-tangent",
         "ex:derivative-point-units",
@@ -46,10 +46,10 @@
     {
       "chapter": "04-derivative-rules",
       "title": "Derivative Rules",
-      "notebook": "calculus-sequence/notebooks/built/04-derivative-rules.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:derivative-product-versus-chain",
         "ex:derivative-quotient-domain",
@@ -60,10 +60,10 @@
     {
       "chapter": "05-applications-of-derivatives",
       "title": "Applications Of Derivatives",
-      "notebook": "calculus-sequence/notebooks/built/05-applications-of-derivatives.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:applications-curve-sketch",
         "ex:applications-closed-interval",
@@ -76,10 +76,10 @@
     {
       "chapter": "06-integral-meaning",
       "title": "Integral Meaning",
-      "notebook": "calculus-sequence/notebooks/built/06-integral-meaning.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:integral-riemann-table",
         "ex:integral-linear-rate",
@@ -92,10 +92,10 @@
     {
       "chapter": "07-integral-techniques",
       "title": "Integral Techniques",
-      "notebook": "calculus-sequence/notebooks/built/07-integral-techniques.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:integral-techniques-parts",
         "ex:integral-techniques-partial-fractions",
@@ -111,7 +111,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:applications-integrals-area-between-curves",
         "ex:applications-integrals-volume-choice",
@@ -126,10 +126,10 @@
     {
       "chapter": "09-sequences-and-series",
       "title": "Sequences And Series",
-      "notebook": "calculus-sequence/notebooks/built/09-sequences-and-series.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:harmonic-warning",
         "ex:alternating-series-classification",
@@ -146,10 +146,10 @@
     {
       "chapter": "10-power-series",
       "title": "Power Series",
-      "notebook": "calculus-sequence/notebooks/built/10-power-series.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:power-series-interval",
         "ex:taylor-known-series",
@@ -165,7 +165,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:parametric-polar-parametric-slope-speed",
         "ex:parametric-polar-velocity-acceleration-curvature",
@@ -181,7 +181,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:projection-check",
         "ex:cross-product-area",
@@ -195,10 +195,10 @@
     {
       "chapter": "13-partial-derivatives",
       "title": "Partial Derivatives",
-      "notebook": "calculus-sequence/notebooks/built/13-partial-derivatives.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:gradient-directional",
         "ex:tangent-plane",
@@ -211,10 +211,10 @@
     {
       "chapter": "14-multiple-integrals",
       "title": "Multiple Integrals",
-      "notebook": "calculus-sequence/notebooks/built/14-multiple-integrals.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:multiple-integral-triangle",
         "ex:order-change-region",
@@ -228,7 +228,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:radial-field-flow",
         "ex:flow-line-setup",
@@ -241,10 +241,10 @@
     {
       "chapter": "16-line-integrals",
       "title": "Line Integrals",
-      "notebook": "calculus-sequence/notebooks/built/16-line-integrals.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:line-integral-work",
         "ex:line-integral-scalar",
@@ -257,10 +257,10 @@
     {
       "chapter": "17-surface-integrals",
       "title": "Surface Integrals",
-      "notebook": "calculus-sequence/notebooks/built/17-surface-integrals.ipynb",
-      "label": "notebook-recommended-visual",
-      "template": "calculus",
-      "rationale": "Function graph, derivative, integral, or series computation.",
+      "notebook": null,
+      "label": "skip-proof-only",
+      "template": null,
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:surface-integral-graph",
         "ex:flux-square",
@@ -276,7 +276,7 @@
       "notebook": null,
       "label": "skip-proof-only",
       "template": null,
-      "rationale": "Generic fallback demo did not fit this chapter closely enough.",
+      "rationale": "No exact computational companion demo is registered for this chapter.",
       "example_ids": [
         "ex:synthesis-integral-choice",
         "ex:synthesis-local-global",
